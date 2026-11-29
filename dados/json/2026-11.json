@@ -15,7 +15,7 @@
 "l": 1,
 "to": "Samsung Electronics gears up for debut of its first humanoid robot",
 "lg": "en",
-"p": 14.6,
+"p": 16.1,
 "o": [
 {
 "f": "RNZ",
@@ -28,6 +28,12 @@
 "u": "https://www.japantimes.co.jp/business/2026/11/29/samsung-humanoid-robot-debut/",
 "s": "japantimes.co.jp",
 "id": "c3f78fd864da7e"
+},
+{
+"f": "News24",
+"u": "https://www.news24.com/business/tech/samsung-gears-up-to-debut-its-first-humanoid-robot-dexterity-a-top-priority-20261129-0535",
+"s": "news24.com",
+"id": "85692727eed96e"
 }
 ],
 "xid": [
@@ -37,6 +43,55 @@
 "cv": "Reuters",
 "mx": 1,
 "rx": "A Samsung Electronics apresentou seu protótipo de robô humanóide ao seu conselho e planeja revelar o modelo ao público em janeiro, enquanto a fabricante de chips de memória e smartphones busca novos impulsionadores de crescimento. A empresa sul-coreana planeja apresentar o robô na Consumer Electronics Show em Las Vegas, disse uma pessoa familiarizada com o assunto, entrando em um mercado cada vez mais concorrido que inclui a chinesa Unitree, a Tesla e a Boston Dynamics da Hyundai Motor.\nA estreia planejada segue a criação pela Samsung, em julho, de sua unidade Robotics eXperience (RX), que se reporta diretamente ao co-presidente-executivo TM Roh, e supervisiona a pesquisa e desenvolvimento de robótica, estratégia de longo prazo e comercialização. A Samsung disse que planeja construir uma linha de produção de robôs humanóides em Gumi, uma cidade no sudeste da Coreia do Sul que abriga suas fábricas de smartphones."
+},
+{
+"id": "ee62a192ad0250",
+"t": "Ubtech apresenta Walker S3 para fabricação e logística",
+"r": "A UBTECH Robotics apresentou o Walker S3 em 29 de novembro de 2026, como seu próximo humanóide industrial para fabricação e logística, de acordo com a Unite.AI. A empresa descreve uma estrutura mais leve, respostas mais rápidas, execução de tarefas mais estável e melhor tomada de decisão. Suas aplicações declaradas incluem materiais de precisão…",
+"u": "https://humanoid.guide/ubtech-unveils-walker-s3-for-manufacturing-and-logistics/",
+"f": "Humanoid.guide",
+"s": "humanoid.guide",
+"i": "https://humanoid.guide/wp-content/uploads/2026/11/image-43.jpg",
+"d": "2026-11-29T09:00-03:00",
+"c": [
+"humanoides",
+"logistica",
+"industriais"
+],
+"l": 1,
+"to": "Ubtech unveils Walker S3 for manufacturing and logistics",
+"lg": "en",
+"esp": 1,
+"p": 12.4,
+"cr": 3,
+"cv": "Humanoid.guide",
+"mx": 1,
+"rx": "A UBTECH Robotics apresentou o Walker S3 em 29 de novembro de 2026, como seu próximo humanóide industrial para fabricação e logística, de acordo com a Unite.AI. O anúncio industrial seguiu-se a uma demonstração de 26 de novembro postada pela UBTECH no X, que destacou rapel, corrida, rastejamento, salto e movimento coordenado. A UBTECH descreveu o Walker S3 como o primeiro robô humanóide do mundo a fazer rapel. O rapel é uma capacidade incomum de colocar em primeiro plano um humanóide de fábrica; sua relevância para o trabalho de manuseio de materiais que a UBTECH almeja dependerá de como essa capacidade de movimento suporta tarefas práticas.\nEm uma postagem no Instagram de 27 de novembro, a conta educacional de IA do robô da UBTECH disse que o Walker S3 se baseia nas plataformas humanoides industriais da empresa, atribuindo à máquina maior destreza, estabilidade e capacidade cognitiva."
+},
+{
+"id": "f72201dba3cd91",
+"t": "UK ID TechX apresenta direção para desenvolvimento de tecnologia de robôs de serviço, humanóides e robôs colaborativos",
+"r": "A indústria robótica abrange uma ampla gama de campos, desde armazéns e logística até construção e interação social. IDTechEx, uma agência britânica de pesquisa de mercado, está analisando vários campos de robôs, como robôs de serviço, robôs colaborativos e humanóides, por meio de relatórios de pesquisa e serviços de assinatura relacionados a robôs e sistemas autônomos. ■ Robôs de serviço Os robôs de serviço abrangem vários tipos de robôs, desde robôs de limpeza e entrega até robôs de construção e robôs de cozinha e restaurante. O portfólio de pesquisa da IDTechX também inclui humanóides para serviços logísticos e drones para agricultura. Os robôs de serviço são semelhantes aos humanos.",
+"u": "https://www.irobotnews.com/news/articleView.html?idxno=49851",
+"f": "Robot Newspaper (Coreia)",
+"s": "irobotnews.com",
+"i": "https://cdn.irobotnews.com/news/photo/202611/49851_106059_4523.png",
+"d": "2026-11-29T16:23-03:00",
+"c": [
+"servico",
+"humanoides",
+"cobots",
+"logistica"
+],
+"l": 1,
+"to": "英 ID테크엑스, 서비스 로봇·휴머노이드·협동로봇 기술 발전 방향 제시",
+"lg": "ko",
+"esp": 1,
+"p": 12.4,
+"cr": 3,
+"cv": "Robot Newspaper",
+"mx": 1,
+"rx": "A indústria robótica abrange uma ampla gama de campos, desde armazéns e logística até construção e interação social. IDTechEx, uma agência britânica de pesquisa de mercado,"
 },
 {
 "id": "49bc7543631614",
@@ -62,6 +117,73 @@
 "rx": "O conselho de administração da Samsung Electronics visitou o Robot Experience (RX) Business Promotion Office, uma organização dedicada a robôs, e inspecionou o status do desenvolvimento do robô, incluindo uma demonstração de um humanóide (robô humanóide) sendo desenvolvido internamente. Depois de concluir a verificação do conselho, a Samsung Electronics lançará seu primeiro humanóide na ‘CES 2027’, que será realizada em Las Vegas, EUA, em janeiro do próximo ano."
 },
 {
+"id": "eb6c660152ffc3",
+"t": "Pendleton UAS Range desenvolve nova instalação de testes de drones urbanos",
+"r": "A nova infraestrutura apoiará testes de drones, desenvolvimento de sistemas autônomos e treinamento de segurança pública em ambientes urbanos simulados. A Pendleton UAS Range (PUR) em Oregon começou a desenvolver uma nova instalação de teste e treinamento de operações urbanas. O projeto permitirá que desenvolvedores e operadores de drones testem…",
+"u": "https://dronelife.com/2026/11/29/pendleton-urban-drone-testing-facility/",
+"f": "DroneLife",
+"s": "dronelife.com",
+"i": "https://dronelife.com/wp-content/uploads/2026/11/PUR-Containers-On-Site.png",
+"d": "2026-11-29T10:43-03:00",
+"c": [
+"drones"
+],
+"l": 1,
+"to": "Pendleton UAS Range Develops New Urban Drone Testing Facility",
+"lg": "en",
+"esp": 1,
+"p": 11.6,
+"cr": 3,
+"cv": "DroneLife",
+"mx": 1,
+"rx": "A Pendleton UAS Range (PUR) em Oregon começou a desenvolver um novo Centro de Treinamento e Teste de Operações Urbanas. O projeto permitirá que desenvolvedores e operadores de drones testem tecnologia em ambientes urbanos complexos. No entanto, Pendleton planeja apoiar uma gama mais ampla de aplicações comerciais, de pesquisa e de segurança pública. “Os sistemas não tripulados estão sendo cada vez mais desenvolvidos para operar em ambientes complexos onde aeronaves, veículos terrestres e pessoal precisam trabalhar juntos”, disse Jesse Steele, gerente de alcance da Pendleton UAS Range.\nO layout configurável suportará operações de drones com visão em primeira pessoa (FPV), vigilância e reconhecimento e testes de tecnologia contra drones. A nova instalação de testes urbanos permanece em fase inicial de desenvolvimento."
+},
+{
+"id": "bf6ce348164560",
+"t": "SenseTime da China revela modelo de robô de IA com 27 bilhões de parâmetros",
+"r": "SenseTime, uma empresa chinesa de inteligência artificial, revelou um novo modelo de IA de robô que combina tecnologia de controle de robô baseada em visual, linguagem e comportamento (VLA) com tecnologia de controle baseada em código. Segundo Robotics.world, meio de comunicação de robôs, no dia 28, o nome do modelo de IA divulgado pela SenseTime é ‘SenseNova-RoboRSI-27B’. Possui 27 bilhões de parâmetros. O modelo foi projetado para permitir a seleção de geração de movimento baseada em VLA e métodos de controle baseados em código, dependendo da tarefa que o robô deve executar. SenseTime fornece simulação",
+"u": "https://www.irobotnews.com/news/articleView.html?idxno=49858",
+"f": "Robot Newspaper (Coreia)",
+"s": "irobotnews.com",
+"i": "https://cdn.irobotnews.com/news/photo/202611/49858_106069_1323.jpg",
+"d": "2026-11-29T16:23-03:00",
+"c": [
+"ia",
+"negocios"
+],
+"l": 1,
+"to": "中 센스타임, 270억개 매개변수 로봇 AI 모델 공개",
+"lg": "ko",
+"esp": 1,
+"p": 11.6,
+"cr": 3,
+"cv": "Robot Newspaper",
+"mx": 1,
+"rx": "SenseTime, uma empresa chinesa de inteligência artificial, está desenvolvendo uma nova IA de robô que combina tecnologia de controle de robô baseada em visão, linguagem e comportamento (VLA) e tecnologia de controle baseada em código."
+},
+{
+"id": "2ea74697021230",
+"t": "Ant Group RobiAnt da China lança reconhecimento espacial de robô de código aberto e modelo de IA de direção autônoma",
+"r": "O AI Insider, um meio de comunicação de IA estrangeiro, informou no dia 28 que Robbyant, uma empresa especializada em IA incorporada do Ant Group da China, lançou dois tipos de modelos de IA para melhorar a consciência espacial e as capacidades de condução autônoma de robôs como código aberto. Os modelos lançados desta vez são ‘LingBot-Map 2.0’ e ‘LingBot-Map 2.0’. ‘LingBot-Navi’. Ambos os modelos se concentram em ajudar os robôs a construir e lembrar informações espaciais do ambiente circundante e usá-las para se moverem de forma autônoma. Em particular, os mapas são acumulados durante movimentos de longa distância.",
+"u": "https://www.irobotnews.com/news/articleView.html?idxno=49855",
+"f": "Robot Newspaper (Coreia)",
+"s": "irobotnews.com",
+"i": "https://cdn.irobotnews.com/news/photo/202611/49855_106065_4840.jpg",
+"d": "2026-11-29T16:23-03:00",
+"c": [
+"ia"
+],
+"l": 1,
+"to": "中 앤트그룹 로비앤트, 로봇 공간 인식·자율주행 AI 모델 오픈소스 공개",
+"lg": "ko",
+"esp": 1,
+"p": 11.6,
+"cr": 3,
+"cv": "Robot Newspaper",
+"mx": 1,
+"rx": "Robbyant, uma empresa especializada em IA incorporada do Ant Group da China, desenvolveu dois tipos de modelos de IA para melhorar a consciência espacial e as capacidades de condução autônoma dos robôs."
+},
+{
 "id": "49b44d61a752b8",
 "t": "Samsung revela robô com ‘mãos humanas’ na CES",
 "r": "Você pode ver artigos sobre economia coreana com mais frequência nas pesquisas do Google. Os Samsung Lions estão doando um total de mais de 2 bilhões de won em comemoração à vitória na Série Coreana pela primeira vez em 12 anos. Em comemoração ao 9º campeonato do time no total, o clube doou 9 vezes mais às doações…",
@@ -71,7 +193,8 @@
 "i": "https://img.hankyung.com/photo/202611/AA.46581222.1.jpg",
 "d": "2026-11-29T06:10-03:00",
 "c": [
-"competicoes"
+"competicoes",
+"negocios"
 ],
 "l": 1,
 "to": "삼성, CES서 '사람 같은 손' 단 로봇 공개한다",
@@ -81,6 +204,48 @@
 "cv": "Korea Economic Daily",
 "mx": 1,
 "rx": "Você pode ver artigos sobre economia coreana com mais frequência nas pesquisas do Google. Os Samsung Lions estão doando um total de mais de 2 bilhões de won em comemoração à vitória na Série Coreana pela primeira vez em 12 anos. Em comemoração ao 9º campeonato do time no total, o clube doou 9 vezes mais às doações arrecadadas pelos jogadores, e o valor arrecadado com o evento com torcedores também foi devolvido à comunidade local... 'O presidente está estável, os executivos são enérgicos.' A Samsung Electronics pagou dividendos em dinheiro no valor de 30 trilhões de won no dia 27, o maior de todos os tempos para uma empresa nacional. A SK Hynix pagará dividendos no valor de 14 trilhões de won no próximo mês. A análise mostra que só os dividendos das duas empresas serão libertados, contribuindo para a recuperação da enfraquecida procura interna ao libertarem aproximadamente 44 biliões de won..."
+},
+{
+"id": "f4cdf14d7dedc6",
+"t": "Reuters: Samsung demonstrou robô humanóide ao conselho de administração e planeja lançá-lo na CES em janeiro",
+"r": "(Agência Central de Notícias, Seul, reportagem abrangente de notícias estrangeiras no dia 29) De acordo com pessoas familiarizadas com o assunto, a gigante de tecnologia sul-coreana Samsung mostrou um protótipo de robô humanóide ao conselho de administração no dia 26 e planeja lançá-lo ao público em janeiro do próximo…",
+"u": "https://www.cna.com.tw/news/ait/202611290153.aspx",
+"f": "中央社 CNA",
+"s": "cna.com.tw",
+"i": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
+"d": "2026-11-29T07:35-03:00",
+"c": [
+"humanoides",
+"competicoes"
+],
+"l": 0,
+"to": "路透：三星已向董事會展示人形機器人 擬1月CES發表",
+"lg": "en",
+"p": 10.1,
+"o": [
+{
+"f": "經濟日報",
+"u": "https://money.udn.com/money/story/5599/9909392",
+"s": "money.udn.com",
+"id": "4a4b31a54c146a"
+},
+{
+"f": "UDN",
+"u": "https://udn.com/news/story/6811/9909392",
+"s": "udn.com",
+"id": "901231bc853591"
+},
+{
+"f": "自由時報",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QR3UxdEMtZjNUZnFET3VzN3duNzAwV0dfSURDTmhxNmpaYV8yQ19LMGV1UEFSYWFFeVZYaEdPLUVZcTRTYW9uUjZaNlBhdkVvQ21yV1ZhQmotdzZlVEVtNWM0XzRUZ9IBa0FVX3lxTE9EQVZMQ0RDY2VaRlN3bUY1RnVJNkZkZlVYazE4bXRXdU1GdHgzOFJhYnltZXF1OEYzMlM0N2hLdVZjdm84NDdSUVg1V0sya3dRa3pNMFE5cjdOaV9YTWdvaU9uZV9wLTV0dmhJ?oc=5",
+"s": "news.ltn.com.tw",
+"id": "7f19688f114ae8"
+}
+],
+"cr": 3,
+"cv": "CNA Taiwan",
+"mx": 1,
+"rx": "(Agência Central de Notícias, Seul, reportagem abrangente de notícias estrangeiras no dia 29) De acordo com pessoas familiarizadas com o assunto, a gigante de tecnologia sul-coreana Samsung mostrou um protótipo de robô humanóide ao conselho de administração no dia 26 e planeja lançá-lo ao público em janeiro do próximo ano. Isso mostra que a Samsung está buscando novos impulsionadores de crescimento fora dos negócios de chips de memória e smartphones. A Reuters informou que o mercado de robôs humanóides está cada vez mais competitivo, com grandes players incluindo a chinesa Unitree e a Boston Dynamics e Tesla dos Estados Unidos.\nAtualmente, a Samsung produz chips, displays, celulares, TVs e eletrodomésticos. Em março, afirmou que pretendia converter as suas fábricas para o domínio da inteligência artificial (IA) até 2030, o mais tardar, e introduzir robôs humanóides no processo de produção."
 },
 {
 "id": "10e1b50591b29c",
@@ -101,7 +266,7 @@
 "p": 9.3,
 "cr": 2,
 "cv": "IT之家 (IThome)",
-"mx": 1,
+"mx": 2,
 "rx": "A IT House informou em 29 de novembro que a UBTECH lançou hoje uma nova geração de robô humanóide industrial Walker S3, que é considerado “mais leve, mais rápido, mais forte e mais inteligente”. De acordo com relatos, o Walker S3 pode ser iniciado imediatamente, com a eficiência de implantação aumentada em 38% e a precisão antropomórfica do movimento da mão hábil autodesenvolvida aumentada em 22%. Tem 174 cm de altura, utiliza materiais leves de qualidade aeronáutica e pesa 59,3 kg (uma redução de 14,29%). Os componentes principais são bastante simplificados, o número de chicotes de fios é reduzido em 66% e o número de parafusos é reduzido em 50%. Todo o corpo tem 51 DoF, adota um novo design de estrutura da articulação do quadril e suporta 2 m/s. Caminhada antropomórfica."
 },
 {
@@ -122,7 +287,33 @@
 "p": 9.0,
 "cr": 2,
 "cv": "Tech in Asia",
-"mx": 1
+"mx": 2
+},
+{
+"id": "2b9cb7cfb35458",
+"t": "Samsung Electronics planeja estreia na CES para protótipo humanóide",
+"r": "A Reuters informou no dia 29 (horário local) que a Samsung Electronics planeja revelar seu primeiro protótipo de robô humanóide autodesenvolvido na CES 2027, a maior exposição de eletrodomésticos e TI do mundo, realizada em Las Vegas, EUA, em janeiro do próximo ano. A Samsung Electronics demonstrou a tecnologia de controle de corpo inteiro e as capacidades de agarrar e manipular objetos de um robô humanóide em sua base de pesquisa de robôs em Seul. A Samsung Electronics está se concentrando na sofisticada capacidade de manipulação das mãos robóticas como uma tecnologia chave para o uso estável de robôs humanóides em instalações industriais. Estamos prestando atenção. Em julho passado, estabelecemos a organização RX (Robotics eXperience), responsável pelo negócio de robôs e pela pesquisa e desenvolvimento.",
+"u": "https://www.irobotnews.com/news/articleView.html?idxno=49853",
+"f": "Robot Newspaper (Coreia)",
+"s": "irobotnews.com",
+"i": "https://cdn.irobotnews.com/news/photo/202611/49853_106061_647.png",
+"d": "2026-11-29T00:50-03:00",
+"c": [
+"humanoides",
+"competicoes"
+],
+"l": 0,
+"to": "Samsung Electronics Plans CES Debut for Humanoid Prototype",
+"lg": "en",
+"p": 6.4,
+"esp": 1,
+"xid": [
+"5121da87bad538"
+],
+"cr": 3,
+"cv": "Robot Newspaper",
+"mx": 1,
+"rx": "A Samsung Electronics planeja revelar seu primeiro protótipo de robô humanóide autodesenvolvido na CES 2027, a maior exposição de eletrodomésticos e TI do mundo, realizada em Las Vegas, EUA, em janeiro do próximo ano."
 },
 {
 "id": "5be78c50a795f1",
@@ -147,6 +338,224 @@
 "rx": "A Samsung demonstrou o controle de equilíbrio e manipulação de objetos de seu humanóide aos membros do conselho em 26 de novembro, de acordo com o Chosun Daily, adicionando uma demonstração privada de hardware aos seus planos de desenvolvimento relatados anteriormente. Durante a demonstração, o diretor externo Cho Hye-kyung, ex-chefe da Sociedade Coreana de Robótica, teria questionado como a tecnologia da Samsung diferia dos sistemas dos concorrentes em cada estágio.\nA abordagem de treinamento combina aprendizagem de imitação de movimentos humanos de mãos e braços com prática repetida de tarefas em simulação, relata o Chosun Daily. Ele relata que Kris Hauser, chefe do laboratório de robótica da unidade RX da Samsung, disse em setembro que o proprietário de uma fábrica ainda riria de uma taxa de sucesso de 99% porque a implantação na fábrica exigiria 99,99%."
 },
 {
+"id": "db22b40bab518e",
+"t": "IA ajuda um cão-robô a fazer uma caminhada solo nos Alpes Suíços",
+"r": "Um cão-robô de quatro patas chamado ANYmal D completou uma caminhada de 10,1 quilômetros pelos Alpes Suíços com o mínimo de intervenção humana. O facto de ter sido capaz de tomar as suas próprias decisões sobre onde caminhar e navegar em diferentes tipos de terreno deveu-se em grande parte a um novo sistema de navegação de IA desenvolvido por investigadores…",
+"u": "https://techxplore.com/news/2026-11-ai-robot-dog-solo-hike.html",
+"f": "Tech Xplore",
+"s": "techxplore.com",
+"i": "https://scx1.b-cdn.net/csz/news/tmb/2026/ai-helps-a-robot-dog-g.jpg",
+"d": "2026-11-29T10:00-03:00",
+"c": [
+"quadrupedes",
+"inspecao"
+],
+"l": 0,
+"to": "AI helps a robot dog go on a solo hike in the Swiss Alps",
+"lg": "en",
+"esp": 1,
+"p": 6.4,
+"cr": 3,
+"cv": "Tech Xplore",
+"mx": 1
+},
+{
+"id": "4bbe94fbb8abfe",
+"t": "Robotera da China implanta 45 robôs humanóides no Centro de Logística Postal da China",
+"r": "A ROBOTERA, uma empresa chinesa especializada em robôs humanóides, está conduzindo uma demonstração de automação logística ao implantar 45 robôs humanóides no China Post. Segundo dados divulgados pela Robotera no dia 27, robôs humanóides estão realizando a tarefa de colocar os pacotes em instalações de triagem. A movimentação de encomendas era de cerca de 500 a 600 por hora no início da manifestação em abril passado. Aumentou para cerca de 1.200 em algumas seções de teste. Robotera anunciou que sua precisão de trabalho também ultrapassou 90%. Esta demonstração foi conduzida através da implantação de vários robôs humanóides em um ambiente logístico real e da melhoria da eficiência e operação do trabalho.",
+"u": "https://www.irobotnews.com/news/articleView.html?idxno=49854",
+"f": "Robot Newspaper (Coreia)",
+"s": "irobotnews.com",
+"i": "https://cdn.irobotnews.com/news/photo/202611/49854_106064_4143.jpg",
+"d": "2026-11-29T16:23-03:00",
+"c": [
+"humanoides",
+"logistica"
+],
+"l": 0,
+"to": "中 로보테라, 중국 우정 물류센터에 휴머노이드 로봇 45대 투입",
+"lg": "ko",
+"esp": 1,
+"p": 6.4,
+"cr": 3,
+"cv": "Robot Newspaper",
+"mx": 1,
+"rx": "A ROBOTERA, uma empresa chinesa especializada em robôs humanóides, demonstrou automação logística ao implantar 45 robôs humanóides no China Post."
+},
+{
+"id": "78852af04f96e4",
+"t": "伊 Angelini Technologies adquire ações da Obersonic Robotics",
+"r": "A Robotics & Automation News informou no dia 25 (horário local) que a italiana Angelini Technologies adquiriu uma participação parcial na Oversonic Robotics, empresa especializada no desenvolvimento e fabricação de robôs humanóides cognitivos. Este investimento foi feito em junho pela ST Microelectronics, Fondazione Tech e Biomedical e Fondazione Tech. Isso segue a adesão da SpotInvest como acionista da Obersonic. A Obersonic Robotics se dedica ao desenvolvimento e fabricação de robôs humanoides cognitivos.",
+"u": "https://www.irobotnews.com/news/articleView.html?idxno=49852",
+"f": "Robot Newspaper (Coreia)",
+"s": "irobotnews.com",
+"i": "https://cdn.irobotnews.com/news/photo/202611/49852_106060_5242.jpg",
+"d": "2026-11-29T16:23-03:00",
+"c": [
+"negocios",
+"humanoides"
+],
+"l": 0,
+"to": "伊 엔젤리니 테크놀로지스, 오베르소닉 로보틱스 지분 인수",
+"lg": "ko",
+"esp": 1,
+"p": 6.4,
+"cr": 3,
+"cv": "Robot Newspaper",
+"mx": 1,
+"rx": "A italiana Angelini Technologies fez parceria com a Oversonic Robotics, empresa especializada no desenvolvimento e fabricação de robôs humanoides cognitivos."
+},
+{
+"id": "ede031e12e6cd8",
+"t": "O tempo de aprendizado do movimento do robô humanóide está ficando mais rápido... a competição de desenvolvimento de código aberto está esquentando",
+"r": "O tempo de aprendizagem do movimento para robôs humanóides está se tornando mais rápido, especialmente no ecossistema de desenvolvimento de código aberto. Na verdade, uma tarefa de aprendizagem que costumava levar cerca de uma semana usando 128 GPUs de alto desempenho tornou-se recentemente possível com uma única GPU em cerca de 3 minutos. De acordo com um relatório do 'Humanoid Daily', a equipe de pesquisa da UC Berkeley nos EUA revelou o 'SuperMimic', uma tecnologia de controle de robô humanóide, no 'ArXiv', um site para publicação de artigos pré-impressos, em 20 de outubro. Desde então, os desenvolvedores lançaram programas de código aberto que aprimoraram essa tecnologia um após o outro, e a velocidade de aprendizado dos robôs tornou-se ainda mais rápida. Fivela UC",
+"u": "https://www.irobotnews.com/news/articleView.html?idxno=49832",
+"f": "Robot Newspaper (Coreia)",
+"s": "irobotnews.com",
+"i": "https://cdn.irobotnews.com/news/photo/202611/49832_106036_2235.png",
+"d": "2026-11-29T16:23-03:00",
+"c": [
+"humanoides",
+"ia",
+"competicoes"
+],
+"l": 0,
+"to": "점점 빨라지는 휴머노이드 로봇 동작 학습 시간...오픈소스 개발 경쟁 가열",
+"lg": "ko",
+"esp": 1,
+"p": 6.4,
+"cr": 3,
+"cv": "Robot Newspaper",
+"mx": 1,
+"rx": "O tempo de aprendizagem do movimento para robôs humanóides está se tornando mais rápido, especialmente no ecossistema de desenvolvimento de código aberto. Na verdade, a tarefa de aprendizagem que durou cerca de uma semana foi concluída usando 128 GPUs de alto desempenho."
+},
+{
+"id": "2a32f7e1a2ea0a",
+"t": "CEO da Unitree: “A produção de robôs na China ultrapassará a de automóveis dentro de 5 anos, no mínimo.”",
+"r": "Foi alegado que a produção de robôs humanóides na China ultrapassará a produção de automóveis já em 2030. De acordo com a mídia econômica chinesa Meijing Newspaper no dia 27, o CEO Wang Xingxing, fundador da UNITREE (宇树科技), participou da conferência WISE 2026 realizada em Pequim e disse: \"A produção de robôs na China pode ultrapassar a produção de automóveis dentro de 5 a 10 anos.\" “Vai ultrapassar 20 milhões de unidades”, previu. De acordo com dados publicados, a produção de automóveis na China ultrapassará 30 milhões de unidades até 2025. Segundo o governo chinês, a produção de robôs humanóides no primeiro semestre deste ano foi de mais de 40.000 unidades.",
+"u": "https://www.irobotnews.com/news/articleView.html?idxno=49848",
+"f": "Robot Newspaper (Coreia)",
+"s": "irobotnews.com",
+"i": "https://cdn.irobotnews.com/news/photo/202611/49848_106056_3136.jpg",
+"d": "2026-11-29T16:23-03:00",
+"c": [
+"humanoides"
+],
+"l": 0,
+"to": "유니트리 CEO \"빠르면 5년 내 중국 로봇 생산량, 자동차 넘어설 것\"",
+"lg": "ko",
+"esp": 1,
+"p": 6.4,
+"cr": 3,
+"cv": "Robot Newspaper",
+"mx": 1,
+"rx": "Foi alegado que a produção de robôs humanóides na China excederá a produção de automóveis já em 2030. De acordo com a mídia econômica chinesa, o jornal Meirjing, no dia 27, UNITREE"
+},
+{
+"id": "de0f5a49749b52",
+"t": "Evento para desenvolvedores humanóides em Yizhuang, Pequim, China",
+"r": "Os desenvolvedores de robôs humanóides se reuniram em Pequim, capital da China. De acordo com a mídia estatal chinesa Renmin Wang, no dia 27, a 'Conferência de Desenvolvedores de Robôs Humanóides e Festival de Inteligência Incorporada' Dia do E-Bot 2026 'foi realizada em Yizhuang, em Pequim. É um evento do ecossistema de desenvolvedores onde as mais recentes conquistas da tecnologia de robôs inteligentes são compartilhadas. Com o objetivo de transformar Pequim numa cidade líder mundial na indústria de robôs inteligentes, Yizhuang está a promover o chamado '1+ Já 300",
+"u": "https://www.irobotnews.com/news/articleView.html?idxno=49849",
+"f": "Robot Newspaper (Coreia)",
+"s": "irobotnews.com",
+"i": "https://cdn.irobotnews.com/news/photo/202611/49849_106057_3355.jpeg",
+"d": "2026-11-29T16:23-03:00",
+"c": [
+"humanoides",
+"ia"
+],
+"l": 0,
+"to": "中 베이징 이좡서 휴머노이드 개발자 행사",
+"lg": "ko",
+"esp": 1,
+"p": 6.4,
+"cr": 3,
+"cv": "Robot Newspaper",
+"mx": 1,
+"rx": "Os desenvolvedores de robôs humanóides se reuniram em Pequim, capital da China. De acordo com a mídia estatal chinesa Renmin Wang, no dia 27, a 'Conferência de Desenvolvedores de Robôs Humanóides' foi realizada em Pequim Yizhuang."
+},
+{
+"id": "9bcda898f7dd64",
+"t": "Goldman Sachs: “O valor corporativo da Unitree está supervalorizado”",
+"r": "Uma análise sugere que a Unitree Robotics, uma empresa chinesa de robôs humanóides, pode ter dificuldade em garantir valor empresarial e rentabilidade a longo prazo, apesar da sua competitividade em hardware e do domínio inicial do mercado. De acordo com uma reportagem do South China Morning Post (SCMP) de Hong Kong no dia 27 (hora local), o banco de investimento americano Goldman Sachs apresentou recentemente sua opinião de investimento sobre a Unitree como 'Venda' e estabeleceu um preço-alvo de 12 meses de 347,10 yuans (aproximadamente 70.000 won). Isto é cerca de 48% inferior ao preço de fechamento de 666 yuans (cerca de 134.000 won) no dia do anúncio do relatório. Preço atual das ações",
+"u": "https://www.irobotnews.com/news/articleView.html?idxno=49850",
+"f": "Robot Newspaper (Coreia)",
+"s": "irobotnews.com",
+"i": "https://cdn.irobotnews.com/news/photo/202611/49850_106058_3058.png",
+"d": "2026-11-29T16:23-03:00",
+"c": [
+"negocios",
+"humanoides"
+],
+"l": 0,
+"to": "골드만삭스 “유니트리 기업 가치 과대평가됐다”",
+"lg": "ko",
+"esp": 1,
+"p": 6.4,
+"cr": 3,
+"cv": "Robot Newspaper",
+"mx": 1,
+"rx": "A empresa chinesa de robôs humanóides Unitree Robotics está lutando para garantir valor corporativo e lucratividade a longo prazo, apesar de sua competitividade em hardware e domínio inicial do mercado."
+},
+{
+"id": "acb07bc949cbcb",
+"t": "“Nanorrobôs impulsionados pela luz entregam drogas ao cérebro.”",
+"r": "(Ulsan = Yonhap News) Repórter Kim Yong-tae = Foi desenvolvido um nanorrobô que se move sozinho quando exposto à luz e transporta drogas para o tecido cerebral. No dia 29, o Instituto Nacional de Ciência e Tecnologia de Ulsan (UNIST) anunciou que a equipe do Professor Jinmyeong Joo do Departamento de Engenharia…",
+"u": "https://www.yna.co.kr/view/AKR20261129031600057",
+"f": "연합뉴스",
+"s": "yna.co.kr",
+"i": "https://img6.yna.co.kr/etc/inner/KR/2026/11/29/AKR20261129031600057_01_i_P4.jpg",
+"d": "2026-11-29T01:54-03:00",
+"c": [
+"microrrobos"
+],
+"l": 0,
+"to": "\"빛으로 추진력 얻은 나노로봇이 뇌까지 약물 전달한다\"",
+"lg": "ko",
+"p": 6.3,
+"cr": 3,
+"cv": "Yonhap",
+"mx": 1,
+"rx": "(Ulsan = Yonhap News) Repórter Kim Yong-tae = Foi desenvolvido um nanorrobô que se move sozinho quando exposto à luz e transporta drogas para o tecido cerebral. No dia 29, o Instituto Nacional de Ciência e Tecnologia de Ulsan (UNIST) anunciou que a equipe do Professor Jinmyeong Joo do Departamento de Engenharia Biomédica, juntamente com a equipe do Professor Wei Gao do Instituto de Tecnologia da Califórnia (Caltech), desenvolveram um nanorrobô chamado 'BrainBot' que fornece medicamentos além da barreira hematoencefálica ao tecido cerebral usando raios infravermelhos próximos. Impede que substâncias nocivas no sangue entrem no tecido cerebral fora dos vasos sanguíneos, mas também bloqueia a administração de medicamentos anticâncer, dificultando o tratamento do tumor cerebral. Quando o Brainbot recebe luz externa, ele emite gás e pode se mover por conta própria para entregar medicamentos ao tecido canceroso através das células endoteliais vasculares. O Brainbot aumentou a quantidade de medicamentos anticâncer administrados ao tecido cerebral em mais de cinco vezes.\nJeong-Hyeon Yoo, primeiro autor, disse: \"O momento e o local da operação podem ser controlados com luz, para que possamos controlar externamente quando e onde o medicamento é administrado. O Brainbot é um material biodegradável e, três semanas após a administração, os componentes transportadores restantes no cérebro diminuíram para perto do nível antes da administração. \" A estrutura do nanorrobô 'Brainbot' que se move recebendo luz e o princípio de passar pela barreira hematoencefálica. [Fornecido pelo Instituto Ulsan de Ciência e Tecnologia.",
+"o": [
+{
+"f": "동아일보",
+"u": "https://www.donga.com/news/Economy/article/all/20261129/135109824/2",
+"s": "donga.com",
+"id": "5cfc0a497eadde"
+}
+]
+},
+{
+"id": "b2e8e11dc9517e",
+"t": "Alliance se concentra em embalagens avançadas e robótica para alcançar novos máximos de lucros este ano",
+"r": "O fabricante de equipamentos de automação Mengli (2464) está aproveitando as oportunidades de negócios em embalagens avançadas e robôs. Seus equipamentos avançados de sistema de automação de embalagens e produtos conjuntos robóticos são enviados em grandes quantidades e suas operações estão avançando. Espera-se que o…",
+"u": "https://udn.com/news/story/7252/9909417",
+"f": "UDN",
+"s": "udn.com",
+"i": "https://udn.com/static/img/UDN_BABY.png",
+"d": "2026-11-29T14:14-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "盟立強攻先進封裝與機器人 今年獲利拚新高",
+"lg": "en",
+"p": 6.3,
+"o": [
+{
+"f": "經濟日報",
+"u": "https://money.udn.com/money/story/5710/9909417?from=udnamp-referralnews_ch1001artbottom",
+"s": "money.udn.com",
+"id": "4ef7161be4b7ec"
+}
+],
+"cr": 3,
+"cv": "United Daily News",
+"mx": 1,
+"rx": "O fabricante de equipamentos de automação Mengli (2464) está aproveitando as oportunidades de negócios em embalagens avançadas e robôs. Seus equipamentos avançados de sistema de automação de embalagens e produtos conjuntos robóticos são enviados em grandes quantidades e suas operações estão avançando. Espera-se que o lucro em 2026 reescreva a história. A empresa também investiu na popular tecnologia solar perovskita para aproveitar as oportunidades de negócios de IA espacial, acrescentando impulso às perspectivas do mercado.\nA principal força motriz para a operação da Mengli é o sistema de integração automatizado necessário para processos avançados de embalagem, a entrada em um período de entrega intensiva de novos projetos e o florescimento da implantação de robôs. A julgar pela estrutura de pedidos, os negócios relacionados a semicondutores e placas transportadoras da Mengli representam atualmente cerca de 70% a 75% dos pedidos disponíveis, indicando que o foco operacional da empresa continua a mudar para as áreas de automação de semicondutores e embalagens avançadas.\nO Grupo Mengli também investiu na popular tecnologia solar perovskita para aproveitar oportunidades de negócios de IA espacial."
+},
+{
 "id": "c1e3d0a363ccc0",
 "t": "Samsung se junta à Tesla, a Unitree da China, na corrida de robôs humanóides; planeja estreia do protótipo em janeiro: O que sabemos",
 "r": "(Veja todas as notícias de negócios, notícias de última hora e atualizações mais recentes no The Economic Times.)",
@@ -167,6 +576,29 @@
 "cv": "The Economic Times",
 "mx": 1,
 "rx": "(Veja todas as notícias de negócios, notícias de última hora e atualizações mais recentes no The Economic Times.)"
+},
+{
+"id": "2befa96bf3022e",
+"t": "A estratégia de IA física da Coreia fica para trás... \"Precisamos investir em robôs que trabalhem ao lado das pessoas\"",
+"r": "Embora a Coreia seja uma potência em robôs industriais, fica atrás da China no mercado humanóide. Assim, o Instituto Coreano de Economia Industrial e Comércio sugeriu que a orientação da política de IA física do governo deveria ser expandida do foco de produção existente para robôs humanóides e de serviços, e que a…",
+"u": "https://www.chosun.com/economy/tech_it/2026/11/29/KMHDBUNWRFG6LIKBD5ZWJ6OZDQ/",
+"f": "조선일보",
+"s": "chosun.com",
+"i": "https://www.chosun.com/resizer/v2/6XKEUJ6STFDSLH6HSTPMAU6HJQ.png?auth=70bad467ae2b54ff465473aea17104442c48f9dba3e96f1b65d01f5ded19419e&width=480&height=252&smart=true",
+"d": "2026-11-29T02:09-03:00",
+"c": [
+"ia",
+"humanoides",
+"industriais"
+],
+"l": 0,
+"to": "韓 피지컬 AI 전략 뒤쳐져...\"사람과 함께 일할 로봇에 투자해야\"",
+"lg": "ko",
+"p": 5.6,
+"cr": 3,
+"cv": "Chosun Ilbo",
+"mx": 1,
+"rx": "Embora a Coreia seja uma potência em robôs industriais, fica atrás da China no mercado humanóide. Assim, o Instituto Coreano de Economia Industrial e Comércio sugeriu que a orientação da política de IA física do governo deveria ser expandida do foco de produção existente para robôs humanóides e de serviços, e que a segurança dos dados de campo e o estabelecimento de padrões de certificação internacionais são essenciais."
 },
 {
 "id": "3ad7276ab8c7e0",
@@ -212,6 +644,342 @@
 "rx": "Autonomia é a capacidade de um sistema sentir, decidir e agir autonomamente para cumprir a sua missão, com operadores humanos fornecendo apenas objetivos e comandos de alto nível. Nos ambientes marítimos contestados de hoje, a autonomia aérea distribuída está a remodelar a guerra naval. Para as forças navais modernas, esta capacidade já não é opcional. Descubra como transformamos a complexidade em domínio operacional para forças navais em todo o mundo.\nA autonomia aérea distribuída aborda esses desafios criando um espaço de batalha inteligente e em rede, onde sistemas tripulados e não tripulados operam em perfeita sincronização, impulsionados por IA e sensores avançados. As soluções da Thales, como o BeamTracker ou EagleTracker para EW e sistemas de radar avançados como I-Master ou AirMaster C, ou soluções conteinerizadas em USV (Captas, Sentinel) permitem que as forças navais:"
 },
 {
+"id": "e871afb1f50572",
+"t": "MOD do Reino Unido – Treinamento UBIQUITY FPV",
+"r": "UK6: Aviso de adjudicação de contrato – Procurement Act 2023 – visualizar informações sobre tipos de aviso Aviso",
+"u": "https://www.suasnews.com/2026/11/uk-mod-ubiquity-fpv-training/",
+"f": "sUAS News",
+"s": "suasnews.com",
+"i": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2025/10/military-fpv.webp?fit=1000%2C595&ssl=1",
+"d": "2026-11-29T07:24-03:00",
+"c": [
+"negocios"
+],
+"l": 0,
+"to": "UK MOD – UBIQUITY FPV Training",
+"lg": "en",
+"esp": 1,
+"p": 5.6,
+"cr": 3,
+"cv": "sUAS News",
+"mx": 1,
+"rx": "Aquisição de sistemas de treinamento escalonáveis ​​e não energéticos First Person View (FPV) para apoiar o programa RAPSTONE. O contrato fornece sistemas de treinamento FPV e serviços de suporte associados para permitir a entrega de treinamento individual e coletivo de operadores. O contrato inclui um período de prorrogação opcional de 12 meses que pode ser exercido a critério da Autoridade. O ano de opção destina-se a apoiar o fornecimento contínuo de bens, suporte de garantia, atividades de manutenção, assistência técnica e quaisquer requisitos de sustentação associados, garantindo a continuidade da capacidade enquanto requisitos futuros e acordos de financiamento são considerados.\nO contrato inclui uma opção para a Autoridade adquirir conjuntos de navios FPV adicionais durante a vigência do contrato, até o valor máximo do contrato, sujeito à disponibilidade de financiamento aprovado e requisitos operacionais."
+},
+{
+"id": "1ecc1664633445",
+"t": "Além da detecção de RF: protegendo o Grande Prêmio de Las Vegas contra ameaças de drones",
+"r": "Robin Radar e a polícia de Las Vegas integram a detecção de drones baseada em radar em uma operação mais ampla de segurança do espaço aéreo. A Robin Radar Systems fez parceria com o Departamento de Polícia Metropolitana de Las Vegas (LVMPD) para apoiar a segurança do espaço aéreo durante o Grande Prêmio de Fórmula 1 de Las Vegas de 2026. A implantação trouxe base em radar…",
+"u": "https://dronelife.com/2026/11/29/las-vegas-grand-prix-drone-security/",
+"f": "DroneLife",
+"s": "dronelife.com",
+"i": "https://dronelife.com/wp-content/uploads/2026/11/20261119_215607-scaled.jpg",
+"d": "2026-11-29T10:05-03:00",
+"c": [
+"drones"
+],
+"l": 0,
+"to": "Beyond RF Detection: Protecting the Las Vegas Grand Prix from Drone Threats",
+"lg": "en",
+"esp": 1,
+"p": 5.6,
+"cr": 3,
+"cv": "DroneLife",
+"mx": 1,
+"rx": "A Robin Radar Systems fez parceria com o Departamento de Polícia Metropolitana de Las Vegas (LVMPD) para apoiar a segurança do espaço aéreo durante o Grande Prêmio de Fórmula 1 de Las Vegas de 2026. A implantação trouxe a detecção de drones baseada em radar para a operação mais ampla de segurança contra drones do departamento. De acordo com Robin Radar, nenhuma incursão de drones ou atividade aérea hostil relatada interrompeu o Grande Prêmio.\nAs mudanças na tecnologia dos drones também apresentam desafios para as equipes de segurança. “Grandes eventos internacionais, como o Grande Prêmio de Fórmula 1 de Las Vegas, apresentam um desafio complexo de segurança do espaço aéreo. Nesse evento, a Robin Radar integrou sua tecnologia IRIS com sistemas do fornecedor espanhol de tecnologia de drones Squadrone.es. Ambas as implantações demonstram o papel do radar nos sistemas integrados de segurança do espaço aéreo em grandes eventos esportivos internacionais."
+},
+{
+"id": "3188e82dc3ac7e",
+"t": "Além dos balões meteorológicos: drones ajudam a preencher lacunas críticas de previsão",
+"r": "A Meteomatics expande sua rede de drones em Oklahoma em parceria com a NOAA, apoiando previsões climáticas severas e a crescente demanda por dados do setor de energia. por DRONELIFE Editor de recursos Jim Magil Com um aumento previsto na demanda de eletricidade em áreas altamente dependentes de fontes de geração dependentes do clima, como…",
+"u": "https://dronelife.com/2026/11/29/weather-drones-meteomatics-forecasting/",
+"f": "DroneLife",
+"s": "dronelife.com",
+"i": "https://dronelife.com/wp-content/uploads/2026/11/Drone-Flying-1.jpg",
+"d": "2026-11-29T10:20-03:00",
+"c": [
+"drones"
+],
+"l": 0,
+"to": "Beyond Weather Balloons: Drones Help Close Critical Forecasting Gaps",
+"lg": "en",
+"esp": 1,
+"p": 5.6,
+"cr": 3,
+"cv": "DroneLife",
+"mx": 1,
+"rx": "Com um aumento previsto na procura de electricidade em áreas altamente dependentes de fontes de geração dependentes do clima, como a eólica e a solar, há uma necessidade crescente de dados precisos e actualizados de previsão meteorológica. Para ajudar a preencher esta necessidade, a empresa suíça de recolha de dados meteorológicos Meteomatics estabeleceu uma base no sudeste de Oklahoma a partir da qual planeia lançar drones de previsão meteorológica.\n“Isso significa que estamos começando a preencher mais lacunas de dados em Oklahoma, coletando mais dados que o Serviço Meteorológico pode usar para melhorar as previsões de coisas como fortes tempestades e tornados, bem como tempestades de inverno.” Como a rede de dados inicial da empresa, montada na fase piloto do programa, está localizada perto do local de lançamento de balões meteorológicos do NWS, os drones da Meteomatics são capazes de obter conjuntos de dados semelhantes aos dos balões."
+},
+{
+"id": "61381112b051c7",
+"t": "Everdrone e Avincis testam tecnologia para ajudar drones e helicópteros a compartilhar espaço aéreo com segurança",
+"r": "A tecnologia de visibilidade eletrônica permite que os pilotos de ambulância aérea vejam drones de resposta a emergências próximos em sistemas de navegação existentes. A empresa sueca de tecnologia de drones Everdrone e o provedor de serviços de aviação de emergência Avincis testaram com sucesso uma nova abordagem para a segurança do espaço aéreo compartilhado. A tecnologia permite que o ar…",
+"u": "https://dronelife.com/2026/11/29/everdrone-drone-helicopter-airspace-safety/",
+"f": "DroneLife",
+"s": "dronelife.com",
+"i": "https://dronelife.com/wp-content/uploads/2026/11/unnamed-131.png",
+"d": "2026-11-29T10:30-03:00",
+"c": [
+"drones",
+"resgate"
+],
+"l": 0,
+"to": "Everdrone and Avincis Test Technology to Help Drones and Helicopters Share Airspace Safely",
+"lg": "en",
+"esp": 1,
+"p": 5.6,
+"cr": 3,
+"cv": "DroneLife",
+"mx": 1,
+"rx": "A empresa sueca de tecnologia de drones Everdrone e o provedor de serviços de aviação de emergência Avincis testaram com sucesso uma nova abordagem para a segurança do espaço aéreo compartilhado. A tecnologia permite que os pilotos de ambulâncias aéreas vejam a posição dos drones próximos através dos sistemas de navegação existentes. O drone E3 da Everdrone usa FLARM, uma tecnologia eletrônica de visibilidade que transmite informações da aeronave, incluindo a posição.\n\"Para que os drones se tornem parte integrante dos serviços médicos de emergência, eles também devem ser capazes de operar com segurança ao lado de aeronaves, como helicópteros de ambulância aérea. A Everdrone desenvolve sistemas autônomos de drones para cuidados de saúde e resposta a emergências. Para fornecedores de drones de resposta a emergências, esta abordagem poderia ajudar a apoiar uma implantação mais ampla, ao mesmo tempo que atende às necessidades de segurança de outros usuários do espaço aéreo."
+},
+{
+"id": "865ed57171f3d9",
+"t": "Samsung Electronics demonstra seu próprio humanóide ao conselho de administração... Concentre-se em ‘robôs de trabalho’ em vez de movimentos dançantes",
+"r": "O conselho de administração da Samsung Electronics visitou o Robot Experience (RX) Business Promotion Office, uma organização dedicada a robôs, e inspecionou o status do desenvolvimento do robô, incluindo uma demonstração de um humanóide (robô humanóide) sendo desenvolvido internamente. Depois de concluir a…",
+"u": "https://www.donga.com/news/Economy/article/all/20261129/135111000/2",
+"f": "동아일보",
+"s": "donga.com",
+"i": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/11/30/135112056.1.jpg",
+"d": "2026-11-29T12:30-03:00",
+"c": [
+"humanoides"
+],
+"l": 0,
+"to": "삼성전자, 자체 휴머노이드 이사회에 시연… 춤-텀블링 동작보다 ‘일하는 로봇’에 집중",
+"lg": "ko",
+"p": 5.6,
+"cr": 3,
+"cv": "Dong-A Ilbo",
+"mx": 1,
+"rx": "O conselho de administração da Samsung Electronics visitou o Robot Experience (RX) Business Promotion Office, uma organização dedicada a robôs, e inspecionou o status do desenvolvimento do robô, incluindo uma demonstração de um humanóide (robô humanóide) sendo desenvolvido internamente. Depois de concluir a verificação do conselho, a Samsung Electronics participará da ‘CES 2’, uma exposição de tecnologia da informação (TI) e eletrodomésticos realizada em Las Vegas, EUA, em janeiro do próximo ano…"
+},
+{
+"id": "7b9a5aece0c9c9",
+"t": "O primeiro local de trabalho da K Humanoid é uma fábrica de telefones celulares, automóveis e eletrodomésticos.",
+"r": "Empresas nacionais como Samsung, Hyundai Motors e LG estão se concentrando no desenvolvimento de robôs humanóides para automatizar locais de fabricação. A Samsung aplicou tecnologia de telefone dobrável em mãos robóticas, a Hyundai Motor Company usou robôs Boston Dynamics no processo e a LG avançou robôs de limpeza…",
+"u": "https://www.chosun.com/economy/tech_it/2026/11/30/Z6BZT26QIVE6JCAE3SFI7IVQYA/",
+"f": "조선일보",
+"s": "chosun.com",
+"i": "https://www.chosun.com/resizer/v2/UX4RYSLVR5GAPF6X45EF5AMQGQ.png?auth=36d35a714f1355cab09561ecbb57ddbccf2a6d236ec2443cb069cb08a46f92ea&width=1200&height=630&smart=true",
+"d": "2026-11-29T12:34-03:00",
+"c": [
+"humanoides",
+"industriais"
+],
+"l": 0,
+"to": "K휴머노이드 첫 일터는 휴대폰·車·가전 공장",
+"lg": "ko",
+"p": 5.6,
+"cr": 3,
+"cv": "Chosun Ilbo",
+"mx": 1,
+"rx": "Empresas nacionais como Samsung, Hyundai Motors e LG estão se concentrando no desenvolvimento de robôs humanóides para automatizar locais de fabricação. A Samsung aplicou tecnologia de telefone dobrável em mãos robóticas, a Hyundai Motor Company usou robôs Boston Dynamics no processo e a LG avançou robôs de limpeza usando dados de fábrica. Esta é uma estratégia para garantir a competitividade da indústria em resposta às mudanças no ambiente de trabalho."
+},
+{
+"id": "6a6a55a07ab013",
+"t": "Primeiro local de trabalho dos robôs humanóides coreanos: fábricas",
+"r": "Primeiro local de trabalho dos robôs humanóides coreanos: fábricas",
+"u": "https://www.chosun.com/english/industry-en/2026/11/30/XMQDKBUMLRFUVJKEPA7SYMFAAY/",
+"f": "조선일보",
+"s": "chosun.com",
+"i": "https://www.chosun.com/resizer/v2/UX4RYSLVR5GAPF6X45EF5AMQGQ.png?auth=36d35a714f1355cab09561ecbb57ddbccf2a6d236ec2443cb069cb08a46f92ea&width=1200&height=630&smart=true",
+"d": "2026-11-29T12:35-03:00",
+"c": [
+"humanoides",
+"industriais"
+],
+"l": 0,
+"to": "Korean Humanoid Robots' First Workplace: Factories",
+"lg": "en",
+"p": 5.6,
+"cr": 3,
+"cv": "Chosun Ilbo",
+"mx": 1,
+"rx": "Primeiro local de trabalho dos robôs humanóides coreanos: fábricas"
+},
+{
+"id": "367e415bcfec4e",
+"t": "‘Jovem roboticista’ (97) Pesquisador sênior Moon Ye-cheol, Instituto Coreano de Máquinas e Materiais",
+"r": "O canto ‘Jovem Engenheiro Robô’ é uma série planejada em conjunto pela Sociedade Coreana de Robótica e Robot News para descobrir e apresentar jovens engenheiros robóticos que liderarão a futura indústria robótica coreana. A 97ª entrevista é com o pesquisador sênior Moon Ye-cheol do Instituto Coreano de Máquinas e Materiais (KIMM). O pesquisador sênior Moon nasceu em 1994 e se formou no Departamento de Engenharia Mecânica da Universidade Hanyang em fevereiro de 2018. Ele recebeu um mestrado em engenharia mecânica de convergência pela escola de pós-graduação da mesma universidade em fevereiro de 2020 e um doutorado em 2025. Ele também visitou a Universidade da Pensilvânia, nos Estados Unidos, como pesquisador visitante de setembro de 2021 a fevereiro de 2022, enquanto fazia seu mestrado. doutor",
+"u": "https://www.irobotnews.com/news/articleView.html?idxno=49859",
+"f": "Robot Newspaper (Coreia)",
+"s": "irobotnews.com",
+"i": "https://cdn.irobotnews.com/news/photo/202611/49859_106077_314.png",
+"d": "2026-11-29T16:23-03:00",
+"c": [
+"ia",
+"espaco",
+"educacao"
+],
+"l": 0,
+"to": "‘젊은 로봇 공학자’ (97) 한국기계연구원 문예철 선임연구원",
+"lg": "ko",
+"esp": 1,
+"p": 5.6,
+"cr": 3,
+"cv": "Robot Newspaper",
+"mx": 1,
+"rx": "O canto ‘Young Robot Engineer’ é uma série planejada em conjunto pela Sociedade Coreana de Robótica e pelo Robot Newspaper, apresentando jovens robôs que liderarão a futura indústria robótica coreana."
+},
+{
+"id": "ba7fd4d68ebfce",
+"t": "MIT desenvolve robô voador ultrapequeno equipado com sensores e computador próprios",
+"r": "Uma equipe de pesquisa do MIT, nos EUA, desenvolveu um robô voador ultrapequeno equipado com seus próprios sensores e dispositivo de computação (computador). O robô conseguiu pousar precisamente em um girassol depois de percorrer uma trajetória de vôo complexa e espera-se que possa ser usado nas áreas de polinização artificial e agricultura de precisão no futuro. A equipa de investigação do MIT anunciou que desenvolveu uma tecnologia para estimar a sua própria posição e postura através da montagem de sensores e microcontroladores num robô em miniatura que voa batendo as asas. Os resultados da pesquisa foram publicados na revista acadêmica internacional ‘Science Robotics’. Título do artigo Voo controlado de um i",
+"u": "https://www.irobotnews.com/news/articleView.html?idxno=49830",
+"f": "Robot Newspaper (Coreia)",
+"s": "irobotnews.com",
+"i": "https://cdn.irobotnews.com/news/photo/202611/49830_106033_230.png",
+"d": "2026-11-29T16:23-03:00",
+"c": [
+"ia",
+"agricolas"
+],
+"l": 0,
+"to": "美 MIT, 자체 센서·컴퓨터 탑재한 초소형 비행 로봇 개발",
+"lg": "ko",
+"esp": 1,
+"p": 5.6,
+"cr": 3,
+"cv": "Robot Newspaper",
+"mx": 1,
+"rx": "Uma equipe de pesquisa do MIT, nos EUA, desenvolveu um robô voador ultrapequeno equipado com seus próprios sensores e dispositivo de computação (computador). O robô segue uma trajetória de vôo complexa e pousa precisamente em um girassol."
+},
+{
+"id": "b84345fc3ec7da",
+"t": "Neura Robotics constrói um centro físico de demonstração e treinamento de IA em grande escala na Espanha",
+"r": "A NEURA Robotics, uma empresa alemã de robótica, está trabalhando para construir um ecossistema físico da indústria de IA com o governo local espanhol de Aragão e o Grupo Costa. A NEURA Robotics anunciou no dia 27 (hora local) que assinou um acordo comercial (MOU) para criar uma área especializada de demonstração física de IA com o ‘NEURA Gym Aragón’, um centro de treinamento de robôs em Aragão. O negócio custará dezenas de milhões de euros. Está planejado um investimento em grande escala e a Neura Robotics está liderando o investimento. O centro de treinamento de robôs está programado para ser inaugurado em meados de 2027. Neurorobótica é uma infraestrutura física de IA",
+"u": "https://www.irobotnews.com/news/articleView.html?idxno=49857",
+"f": "Robot Newspaper (Coreia)",
+"s": "irobotnews.com",
+"i": "https://cdn.irobotnews.com/news/photo/202611/49857_106068_718.png",
+"d": "2026-11-29T16:23-03:00",
+"c": [
+"cobots",
+"negocios"
+],
+"l": 0,
+"to": "獨 뉴라로보틱스, 스페인에 대규모 피지컬 AI 실증·훈련센터 구축",
+"lg": "ko",
+"esp": 1,
+"p": 5.6,
+"cr": 3,
+"cv": "Robot Newspaper",
+"mx": 1,
+"rx": "A NEURA Robotics, uma empresa alemã de robótica, começou a construir um ecossistema físico da indústria de IA com o governo local espanhol de Aragão e o Grupo Costa."
+},
+{
+"id": "72ac23e757d878",
+"t": "FRT Robotics exporta 110 unidades do Step Up Neo para os EUA",
+"r": "A FRT Robotics está acelerando sua expansão no mercado global exportando 110 unidades de seu robô industrial vestível 'StepUp NEO' para os EUA. A FRT Robotics é uma empresa especializada em robôs industriais vestíveis que reduzem a carga física dos trabalhadores industriais e aumentam a eficiência do trabalho. Seu produto representativo, Step Up Neo, é um robô exoesqueleto com auxílio de cintura sem energia que pode ser usado sem energia e é usado em ambientes de trabalho onde há muito uso repetitivo das costas, como logística, fabricação e construção. A empresa assinou recentemente contrato com a StaaS US Inc., agente para o mercado norte-americano, para exportar 110 unidades para os Estados Unidos.",
+"u": "https://www.irobotnews.com/news/articleView.html?idxno=49856",
+"f": "Robot Newspaper (Coreia)",
+"s": "irobotnews.com",
+"i": "https://cdn.irobotnews.com/news/photo/202611/49856_106066_5940.png",
+"d": "2026-11-29T16:23-03:00",
+"c": [
+"industriais",
+"logistica",
+"exoesqueletos"
+],
+"l": 0,
+"to": "에프알티로보틱스, 스텝업 네오 미국 수출 110대 달성",
+"lg": "ko",
+"esp": 1,
+"p": 5.6,
+"cr": 3,
+"cv": "Robot Newspaper",
+"mx": 1,
+"rx": "A FRT Robotics está acelerando sua expansão no mercado global exportando 110 unidades de seu robô industrial wearable ‘StepUp NEO’ para os Estados Unidos. Robótica FRT"
+},
+{
+"id": "73260bc5baa930",
+"t": "NTT do Japão desenvolve tecnologia física de IA que prevê o futuro antes das ações dos robôs",
+"r": "A NTT do Japão anunciou que desenvolveu uma tecnologia física de IA que reduz falhas ao prever os resultados do trabalho antes que os robôs realmente se movam. As falhas são reduzidas analisando características físicas como peso, posição, direção e velocidade de movimento dos objetos e implementando um modelo mundial que prevê situações futuras de acordo com as leis da física. Esta tecnologia é caracterizada pela integração do 'Adaptador de Controle Físico' autodesenvolvido no modelo de geração de imagem. Quando o robô analisa vários candidatos a ações, ele cria uma imagem da situação futura que ocorrerá quando cada ação for executada e gera imagens de situações futuras que ocorrerão quando cada ação for executada, como colisão de objetos ou",
+"u": "https://www.irobotnews.com/news/articleView.html?idxno=49831",
+"f": "Robot Newspaper (Coreia)",
+"s": "irobotnews.com",
+"i": "https://cdn.irobotnews.com/news/photo/202611/49831_106035_117.png",
+"d": "2026-11-29T16:23-03:00",
+"c": [
+"negocios"
+],
+"l": 0,
+"to": "日 NTT, 로봇 행동 전에 미래 예측하는 피지컬 AI 기술 개발",
+"lg": "ko",
+"esp": 1,
+"p": 5.6,
+"cr": 3,
+"cv": "Robot Newspaper",
+"mx": 1,
+"rx": "A NTT do Japão anunciou que desenvolveu tecnologia física de IA para reduzir falhas, prevendo os resultados do trabalho antes que o robô realmente se mova. O peso, localização, direção e velocidade de movimento do objeto, etc."
+},
+{
+"id": "5c513ce1c15b4b",
+"t": "Ascentiz da China certifica o desempenho homem-máquina do ‘TUVSUD’ da China com um dispositivo exoesqueleto",
+"r": "A Robotics & Automation News informou no dia 25 (horário local) que a Ascentiz, uma empresa chinesa de robótica vestível, recebeu a certificação de ‘Desempenho Homem-Máquina’ para seu dispositivo de exoesqueleto da TÜV SÜD, uma organização privada líder em testes e certificação na Alemanha. Os sujeitos que receberam a ‘Certificação de Desempenho Homem-Máquina’ foram: Estes são os modelos ‘Pro’ e ‘Ultra’ dos robôs modulares de exoesqueleto de quadril da Ascentiz. Esta certificação é baseada em características importantes como redução da carga física de trabalho, alívio da fadiga, distância operacional e nível de ruído.",
+"u": "https://www.irobotnews.com/news/articleView.html?idxno=49835",
+"f": "Robot Newspaper (Coreia)",
+"s": "irobotnews.com",
+"i": "https://cdn.irobotnews.com/news/photo/202611/49835_106038_4227.jpg",
+"d": "2026-11-29T16:23-03:00",
+"c": [
+"exoesqueletos"
+],
+"l": 0,
+"to": "中 어센티즈, 외골격 장치로 獨 ‘티유브이슈드' 인간-기계 성능 인증",
+"lg": "ko",
+"esp": 1,
+"p": 5.6,
+"cr": 3,
+"cv": "Robot Newspaper",
+"mx": 1,
+"rx": "A Ascentiz, uma empresa chinesa de robótica vestível, recebeu aprovação para dispositivos de exoesqueleto da TÜV SÜD, uma organização privada alemã líder em testes e certificação."
+},
+{
+"id": "fd21f81405a6b6",
+"t": "Bentic se prepara para entrar nos EUA instalando 100 robôs físicos de IA",
+"r": "Robotics & Automation News informou no domingo (horário local) que a bentic da Alemanha, uma empresa do portfólio da Emerald Technology Ventures, está liderando a comercialização de IA física no campo da automação industrial, implantando cerca de 100 robôs em locais de produção de clientes. A Bentic, com sede em Munique, Alemanha, é especializada na mudança da forma de fibra, cabo, fibra de carbono e alimentos. Estamos nos preparando para entrar no mercado dos EUA com tecnologia que permite aos robôs manusear materiais fáceis e não estruturados. Isso tradicionalmente requer destreza humana, então",
+"u": "https://www.irobotnews.com/news/articleView.html?idxno=49841",
+"f": "Robot Newspaper (Coreia)",
+"s": "irobotnews.com",
+"i": "https://cdn.irobotnews.com/news/photo/202611/49841_106046_63.jpg",
+"d": "2026-11-29T16:23-03:00",
+"c": [
+"industriais"
+],
+"l": 0,
+"to": "獨 벤틱, 피지컬 AI 로봇 100대 설치 앞세워 美 진출 채비",
+"lg": "ko",
+"esp": 1,
+"p": 5.6,
+"cr": 3,
+"cv": "Robot Newspaper",
+"mx": 1,
+"rx": "A bentic da Alemanha, uma empresa do portfólio da Emerald Technology Ventures, instalou aproximadamente 100 fornos nas instalações de produção de um cliente."
+},
+{
+"id": "0099a8e27d907c",
+"t": "Daincube selecionada como empresa anfitriã para o projeto nacional de tecnologia central de robôs de IA de próxima geração",
+"r": "A Daincube (CEO Kim Geun-yeon), uma empresa especializada em controle de movimento de robôs e soluções integradas, está consolidando sua liderança em tecnologia de robôs de próxima geração ao ser finalmente selecionada como a principal organização geral de pesquisa e desenvolvimento para o 'Projeto de Desenvolvimento de Tecnologia Central da Indústria de Robôs' organizado pelo Ministério do Comércio, Indústria e Energia. O nome do projeto selecionado desta vez é 'Desenvolvimento de tecnologia de plataforma integrada full-stack de controle de unidade principal para robôs de IA de próxima geração baseados em IA física', e Daincube trabalhará com empresas de robôs nacionais e institutos de pesquisa financiados pelo governo em 2026. Daincube liderará pesquisa e desenvolvimento em grande escala por aproximadamente 3 anos e 5 meses, de agosto a dezembro de 2029. Daincube trabalhará com empresas líderes de robôs nacionais com base em sua tecnologia de software de robô.",
+"u": "https://www.irobotnews.com/news/articleView.html?idxno=49847",
+"f": "Robot Newspaper (Coreia)",
+"s": "irobotnews.com",
+"i": "https://cdn.irobotnews.com/news/photo/202611/49847_106055_2751.jpg",
+"d": "2026-11-29T16:23-03:00",
+"c": [
+"ia"
+],
+"l": 0,
+"to": "다인큐브, 차세대 AI 로봇 핵심 기술 국책과제 주관기업 선정",
+"lg": "ko",
+"esp": 1,
+"p": 5.6,
+"cr": 3,
+"cv": "Robot Newspaper",
+"mx": 1,
+"rx": "Daincube (CEO Kim Geun-yeon), uma empresa especializada em controle de movimento de robôs e soluções integradas, foi finalmente selecionada como a instituição de supervisão geral de pesquisa e desenvolvimento para o 'Projeto de Desenvolvimento de Tecnologia Central da Indústria de Robôs' organizado pelo Ministério do Comércio, Indústria e Energia, e foi selecionado como a próxima geração"
+},
+{
 "id": "dff16fd8f9b147",
 "t": "Robôs podem atingir a vantagem industrial do México",
 "r": "Os robôs colocados em fábricas nos Estados Unidos também seriam operados remotamente a partir de Nuevo León. Para o México, essa observação merece um capítulo separado. Onde é que uma empresa que precisa de cada vez menos horas de trabalho humano para produzir a mesma coisa instalará a sua próxima fábrica? A empresa…",
@@ -231,48 +999,6 @@
 "cv": "El Financiero",
 "mx": 1,
 "rx": "Os robôs colocados em fábricas nos Estados Unidos também seriam operados remotamente a partir de Nuevo León. Para o México, essa observação merece um capítulo separado. Onde é que uma empresa que precisa de cada vez menos horas de trabalho humano para produzir a mesma coisa instalará a sua próxima fábrica? A empresa mantém sua fábrica no México e decide que a próxima linha será instalada nos Estados Unidos.\nO economista Marius Faber estimou que, entre 1990 e 2015, o México teve cerca de 270 mil empregos a menos do que teria sem a expansão dos robôs industriais nos Estados Unidos. Em 2025, o país tinha 64 robôs industriais em operação para cada 10 mil trabalhadores da indústria, em comparação com 323 nos Estados Unidos, segundo a Federação Internacional de Robótica."
-},
-{
-"id": "acb07bc949cbcb",
-"t": "“Nanorrobôs impulsionados pela luz entregam drogas ao cérebro.”",
-"r": "(Ulsan = Yonhap News) Repórter Kim Yong-tae = Foi desenvolvido um nanorrobô que se move sozinho quando exposto à luz e transporta drogas para o tecido cerebral. No dia 29, o Instituto Nacional de Ciência e Tecnologia de Ulsan (UNIST) anunciou que a equipe do Professor Jinmyeong Joo do Departamento de Engenharia…",
-"u": "https://www.yna.co.kr/view/AKR20261129031600057",
-"f": "연합뉴스",
-"s": "yna.co.kr",
-"i": "https://img6.yna.co.kr/etc/inner/KR/2026/11/29/AKR20261129031600057_01_i_P4.jpg",
-"d": "2026-11-29T01:54-03:00",
-"c": [
-"microrrobos"
-],
-"l": 0,
-"to": "\"빛으로 추진력 얻은 나노로봇이 뇌까지 약물 전달한다\"",
-"lg": "ko",
-"p": 4.8,
-"cr": 3,
-"cv": "Yonhap",
-"mx": 1,
-"rx": "(Ulsan = Yonhap News) Repórter Kim Yong-tae = Foi desenvolvido um nanorrobô que se move sozinho quando exposto à luz e transporta drogas para o tecido cerebral. No dia 29, o Instituto Nacional de Ciência e Tecnologia de Ulsan (UNIST) anunciou que a equipe do Professor Jinmyeong Joo do Departamento de Engenharia Biomédica, juntamente com a equipe do Professor Wei Gao do Instituto de Tecnologia da Califórnia (Caltech), desenvolveram um nanorrobô chamado 'BrainBot' que fornece medicamentos além da barreira hematoencefálica ao tecido cerebral usando raios infravermelhos próximos. Impede que substâncias nocivas no sangue entrem no tecido cerebral fora dos vasos sanguíneos, mas também bloqueia a administração de medicamentos anticâncer, dificultando o tratamento do tumor cerebral. Quando o Brainbot recebe luz externa, ele emite gás e pode se mover por conta própria para entregar medicamentos ao tecido canceroso através das células endoteliais vasculares. O Brainbot aumentou a quantidade de medicamentos anticâncer administrados ao tecido cerebral em mais de cinco vezes.\nJeong-Hyeon Yoo, primeiro autor, disse: \"O momento e o local da operação podem ser controlados com luz, para que possamos controlar externamente quando e onde o medicamento é administrado. O Brainbot é um material biodegradável e, três semanas após a administração, os componentes transportadores restantes no cérebro diminuíram para perto do nível antes da administração. \" A estrutura do nanorrobô 'Brainbot' que se move recebendo luz e o princípio de passar pela barreira hematoencefálica. [Fornecido pelo Instituto Ulsan de Ciência e Tecnologia."
-},
-{
-"id": "2befa96bf3022e",
-"t": "A estratégia de IA física da Coreia fica para trás... \"Precisamos investir em robôs que trabalhem ao lado das pessoas\"",
-"r": "Embora a Coreia seja uma potência em robôs industriais, fica atrás da China no mercado humanóide. Assim, o Instituto Coreano de Economia Industrial e Comércio sugeriu que a orientação da política de IA física do governo deveria ser expandida do foco de produção existente para robôs humanóides e de serviços, e que a…",
-"u": "https://www.chosun.com/economy/tech_it/2026/11/29/KMHDBUNWRFG6LIKBD5ZWJ6OZDQ/",
-"f": "조선일보",
-"s": "chosun.com",
-"i": "https://www.chosun.com/resizer/v2/6XKEUJ6STFDSLH6HSTPMAU6HJQ.png?auth=70bad467ae2b54ff465473aea17104442c48f9dba3e96f1b65d01f5ded19419e&width=480&height=252&smart=true",
-"d": "2026-11-29T02:09-03:00",
-"c": [
-"ia"
-],
-"l": 0,
-"to": "韓 피지컬 AI 전략 뒤쳐져...\"사람과 함께 일할 로봇에 투자해야\"",
-"lg": "ko",
-"p": 4.8,
-"cr": 3,
-"cv": "Chosun Ilbo",
-"mx": 1,
-"rx": "Embora a Coreia seja uma potência em robôs industriais, fica atrás da China no mercado humanóide. Assim, o Instituto Coreano de Economia Industrial e Comércio sugeriu que a orientação da política de IA física do governo deveria ser expandida do foco de produção existente para robôs humanóides e de serviços, e que a segurança dos dados de campo e o estabelecimento de padrões de certificação internacionais são essenciais."
 },
 {
 "id": "30b489276330f3",
@@ -303,10 +1029,11 @@
 "u": "https://www.hankyung.com/article/2026112969081",
 "f": "한국경제",
 "s": "hankyung.com",
-"i": "https://static.hankyung.com/img/logo/logo-news-sns.png?v=20201130",
+"i": "",
 "d": "2026-11-29T04:15-03:00",
 "c": [
-"construcao"
+"construcao",
+"servico"
 ],
 "l": 0,
 "to": "호반건설은 조경 특화로 차별화…AI·로봇 기술로 시공 혁신",
@@ -314,7 +1041,7 @@
 "p": 4.8,
 "cr": 3,
 "cv": "Korea Economic Daily",
-"mx": 1,
+"mx": 9,
 "rx": "Você pode ver artigos sobre economia coreana com mais frequência nas pesquisas do Google. A Daewoo Engineering & Construction lidera a indústria de construção coreana desde a sua fundação em 1973. Várias infraestruturas sociais, como estradas, ferrovias, pontes, portos e aeroportos foram construídas. Fundada em 1970, a Bando Construction comprovou o seu design inovador e excelente qualidade tanto no país como no estrangeiro. Está ampliando seu escopo de negócios com o fornecimento de mais de 100 mil residências em todo o país e com a execução de um projeto de reforma de um complexo residencial-comercial em Midtown, Manhattan, Nova York, EUA. O primeiro no Oriente Médio... 'Changhyeon Park Royal Hanyang Lips (nome provisório)', que será construído na área de Hwado-eup, Namyangju-si, Gyeonggi-do, ganhou o grande prêmio da associação de habitação local no '2026 Second Half Hankyung Housing Culture Awards'. Está localizado próximo à Estação Maseok na Linha Gyeongchun e possui um ambiente residencial agradável, incluindo parques ao redor do complexo..."
 },
 {
@@ -348,7 +1075,8 @@
 "i": "https://img.hankyung.com/photo/202611/AA.46581151.1.jpg",
 "d": "2026-11-29T05:32-03:00",
 "c": [
-"industriais"
+"industriais",
+"agricolas"
 ],
 "l": 0,
 "to": "공장에 AI·로봇 도입해 원가율 10%P 낮췄다",
@@ -358,6 +1086,436 @@
 "cv": "Korea Economic Daily",
 "mx": 1,
 "rx": "A Associação Farmacêutica e de Biotecnologia da Coreia acelera o apoio total à expansão internacional de empresas biológicas... Expandindo a rede de cooperação para a Europa, Seul e os Estados Unidos A Associação Farmacêutica e de Biotecnologia da Coreia está acelerando o apoio para empresas nacionais se expandirem no exterior. Depois de apoiar atividades corporativas na Europa este ano, sediaremos a Conferência Global de Bioinvestimento, que será realizada em Seul no próximo ano, e promoveremos negócios direcionados ao mercado dos EUA. Este artigo foi publicado às 10h55 do dia 23 de novembro no ‘Hankyung Premium 9’, a plataforma paga de informações sobre investimentos do Korea Economic Daily. Assine o Hankyung Premium 9 (www.hankyung.com/premium9) para mais... A Aribio planeja solicitar a aprovação de um novo medicamento nos EUA para o ‘AR1001’, um candidato ao tratamento oral da doença de Alzheimer, no segundo semestre do próximo ano. Planejamos discutir o processo de aprovação com a Food and Drug Administration (FDA) dos EUA, combinando dados como os resultados clínicos da fase 3 confirmados no grupo de monoterapia..."
+},
+{
+"id": "f4af6f96c51671",
+"t": "Em fotos: show de drones sobre Victoria Harbour",
+"r": "Shows regulares de luzes de drones em Hong Kong acontecem todas as sextas e sábados às 20h no Victoria Harbour, próximo ao New Hung Hom Harbourfront e Wan Chai Harbourfront, apresentando cerca de 2.000 drones…",
+"u": "https://www.scmp.com/photos/hong-kong/3376180/drone-show-over-victoria-harbour-hong-kong",
+"f": "South China Morning Post",
+"s": "scmp.com",
+"i": "https://cdn.i-scmp.com/sites/default/files/styles/700x400/public/d8/images/canvas/2026/11/29/cb39e910-6256-44db-86f0-5df5cab28c5f_a02fec1f.jpg?itok=AbYjML3G",
+"d": "2026-11-29T05:54-03:00",
+"c": [
+"drones"
+],
+"l": 0,
+"to": "In pictures: drone show over Victoria Harbour",
+"lg": "en",
+"p": 4.8,
+"cr": 3,
+"cv": "South China Morning Post",
+"mx": 1,
+"rx": "Shows regulares de luzes de drones em Hong Kong acontecem todas as sextas e sábados às 20h no Victoria Harbour, próximo ao New Hung Hom Harbourfront e Wan Chai Harbourfront, apresentando cerca de 2.000 drones…"
+},
+{
+"id": "d0cbdce2f2434b",
+"t": "Montar um telefone, escolher peças de carro, transportar uma máquina de lavar... Samsung, Hyundai Motors, LG, o primeiro local de trabalho para robôs é a fábrica",
+"r": "Samsung, Hyundai Motors e LG estão a implementar robôs humanóides nas suas fábricas para responder ao aumento dos custos laborais globais e ao reforço das regulamentações. A Samsung está avançando em sua tecnologia usando robôs na montagem de smartphones, a Hyundai Motors na classificação de peças automotivas e a LG…",
+"u": "https://www.chosun.com/economy/tech_it/2026/11/29/GFU7OX32OJASTKSUUDV7OADS3U/",
+"f": "조선일보",
+"s": "chosun.com",
+"i": "https://www.chosun.com/resizer/v2/UX4RYSLVR5GAPF6X45EF5AMQGQ.png?auth=36d35a714f1355cab09561ecbb57ddbccf2a6d236ec2443cb069cb08a46f92ea&width=1200&height=630&focal=61,229",
+"d": "2026-11-29T06:01-03:00",
+"c": [
+"industriais"
+],
+"l": 0,
+"to": "폰 조립하고, 차 부품 고르고, 세탁기 나르고…삼성·현대차·LG, 로봇의 첫 일터는 공장",
+"lg": "ko",
+"p": 4.8,
+"cr": 3,
+"cv": "Chosun Ilbo",
+"mx": 1,
+"rx": "Samsung, Hyundai Motors e LG estão a implementar robôs humanóides nas suas fábricas para responder ao aumento dos custos laborais globais e ao reforço das regulamentações. A Samsung está avançando em sua tecnologia usando robôs na montagem de smartphones, a Hyundai Motors na classificação de peças automotivas e a LG na montagem de eletrodomésticos. Cada empresa aprende com os dados de fabricação para verificar a produtividade real e planeja expandir o mercado no futuro."
+},
+{
+"id": "1238677d6e2f7d",
+"t": "Um menino da classe 9 de uma escola pública perto de Sivakasi construiu um robô controlado remotamente com papelão descartado",
+"r": "Não venderemos nem compartilharemos suas informações pessoais para informar os anúncios que você vê. Você ainda poderá ver anúncios com base em interesses se suas informações forem vendidas ou compartilhadas por outras empresas ou se tiverem sido vendidas ou compartilhadas anteriormente.",
+"u": "https://timesofindia.indiatimes.com/life-style/people/a-class-9-boy-from-a-government-school-near-sivakasi-built-a-remote-controlled-robot-from-discarded-cardboard-pvc-pipes-and-electronics-lokasurya-has-now-won-a-national-young-scientist-award/amp_articleshow/136261355.cms",
+"f": "The Times of India",
+"s": "timesofindia.indiatimes.com",
+"i": "https://static.toiimg.com/thumb/msid-136261398,width-1280,height-720,imgsize-114495,resizemode-4,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+"d": "2026-11-29T06:31-03:00",
+"c": [
+"educacao"
+],
+"l": 0,
+"to": "A Class 9 boy from a government school near Sivakasi built a remote-controlled robot from discarded cardb",
+"lg": "en",
+"p": 4.8,
+"cr": 3,
+"cv": "The Times of India",
+"mx": 1,
+"rx": "Não venderemos nem compartilharemos suas informações pessoais para informar os anúncios que você vê. Você ainda poderá ver anúncios com base em interesses se suas informações forem vendidas ou compartilhadas por outras empresas ou se tiverem sido vendidas ou compartilhadas anteriormente."
+},
+{
+"id": "998dfe1fe21fee",
+"t": "Samsung, Hyundai e LG implantam robôs em fábricas",
+"r": "Samsung, Hyundai e LG implantam robôs em fábricas Samsung, Hyundai e LG implantam robôs em fábricas como estratégia de sobrevivência",
+"u": "https://www.chosun.com/english/industry-en/2026/11/29/IUNQYAY4ANEEVJJ5QBBTPZTUNA/",
+"f": "조선일보",
+"s": "chosun.com",
+"i": "https://www.chosun.com/resizer/v2/UX4RYSLVR5GAPF6X45EF5AMQGQ.png?auth=36d35a714f1355cab09561ecbb57ddbccf2a6d236ec2443cb069cb08a46f92ea&width=1200&height=630&focal=61,229",
+"d": "2026-11-29T06:46-03:00",
+"c": [
+"industriais"
+],
+"l": 0,
+"to": "Samsung, Hyundai, LG Deploy Robots in Factories",
+"lg": "en",
+"p": 4.8,
+"cr": 3,
+"cv": "Chosun Ilbo",
+"mx": 1,
+"rx": "Samsung, Hyundai e LG implantam robôs em fábricas Samsung, Hyundai e LG implantam robôs em fábricas como estratégia de sobrevivência"
+},
+{
+"id": "f0bba0548a3ce4",
+"t": "A prosperidade da coluna/IA de Ding Xuewen tem rachaduras e a próxima revolução robótica está prestes a começar | Visualizações selecionadas | Coluna",
+"r": "※ Você pode repassar o link do artigo \"repostando\" ou \"compartilhando\"; por favor, não copie e repasse o conteúdo do artigo sem autorização.",
+"u": "https://money.udn.com/money/story/122337/9909463",
+"f": "經濟日報",
+"s": "money.udn.com",
+"i": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/10/05/35392794.jpg&M=1&s=Y&x=0&y=0&sw=1208&sh=805&sl=W&fw=1050&exp=3600",
+"d": "2026-11-29T09:32-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "丁學文專欄／AI 繁榮出現裂縫 下一場機器人革命才正要開始 | 精選觀點 | 專欄",
+"lg": "en",
+"p": 4.8,
+"cr": 3,
+"cv": "United Daily News",
+"mx": 1,
+"rx": "※ Você pode repassar o link do artigo \"repostando\" ou \"compartilhando\"; por favor, não copie e repasse o conteúdo do artigo sem autorização."
+},
+{
+"id": "d5378c6a6cd440",
+"t": "Ótimas notícias para os investidores da Tesla (e por que seu serviço Robotaxi pode aumentar enormemente em 2027)",
+"r": "A administração da Tesla afirmou anteriormente que o lançamento da v15 é uma pré-condição para a mudança para a implantação de robotáxis em grande escala. A divulgação oportuna indica que a empresa está começando a prometer menos e entregar mais em seu robotáxi. A Tesla (NASDAQ:TSLA) decepcionou os investidores com…",
+"u": "https://www.theglobeandmail.com/investing/markets/stocks/TSLA-Q/pressreleases/9048619/great-news-for-tesla-investors-and-why-its-robotaxi-service-could-hugely-scale-up-in-2027/",
+"f": "The Globe and Mail",
+"s": "theglobeandmail.com",
+"i": "https://www.theglobeandmail.com/pf/resources/assets/meta/twitter-summary-240x240.png?d=1002",
+"d": "2026-11-29T10:15-03:00",
+"c": [
+"autonomos"
+],
+"l": 0,
+"to": "Great News for Tesla Investors (and Why Its Robotaxi Service Could Hugely Scale Up in 2027)",
+"lg": "en",
+"p": 4.8,
+"xid": [
+"bd21592502b176"
+],
+"cr": 3,
+"cv": "The Globe and Mail",
+"mx": 1,
+"rx": "A administração da Tesla afirmou anteriormente que o lançamento da v15 é uma pré-condição para a mudança para a implantação de robotáxis em grande escala. A divulgação oportuna indica que a empresa está começando a prometer menos e entregar mais em seu robotáxi. A Tesla (NASDAQ:TSLA) decepcionou os investidores com prazos perdidos nos últimos anos, mas parece estar no caminho certo em 2026. O recente anúncio de que os consumidores começaram a receber a tão esperada grande atualização para seu software totalmente autônomo (FSD), v15, é oportuno e um marco no caminho para expandir seu serviço de robotáxi – um evento que poderia agregar valor significativo para os acionistas.\nComo tal, o lançamento oportuno da v15 indica que a base de software está estabelecida para que a Tesla comece a desenvolver seu robotáxi."
+},
+{
+"id": "914d9b05c705df",
+"t": "Seis devotos feridos após drone cair sobre eles em evento no templo em Ranipet",
+"r": "Benefícios de assinatura de conta junto com histórias premium, editoriais, opiniões e muito mais. Seis devotos, incluindo crianças, ficaram feridos depois que um drone caiu sobre eles na cerimônia de consagração de um Templo do Senhor Murugan na vila de Thenkadapanthangal, perto da cidade de Walajah, em Ranipet, no…",
+"u": "https://www.thehindu.com/news/national/tamil-nadu/six-devotees-injured-after-drone-falls-on-them-at-temple-event-in-ranipet/article71757605.ece",
+"f": "The Hindu",
+"s": "thehindu.com",
+"i": "https://th-i.thgim.com/public/news/national/tamil-nadu/ama0tf/article71758245.ece/alternates/LANDSCAPE_1200/e236cad5-010e-4c3f-acde-93dee31d09d2.jpg",
+"d": "2026-11-29T12:28-03:00",
+"c": [
+"drones"
+],
+"l": 0,
+"to": "Six devotees injured after drone falls on them at temple event in Ranipet",
+"lg": "en",
+"p": 4.8,
+"cr": 3,
+"cv": "The Hindu",
+"mx": 1,
+"rx": "Benefícios de assinatura de conta junto com histórias premium, editoriais, opiniões e muito mais. Seis devotos, incluindo crianças, ficaram feridos depois que um drone caiu sobre eles na cerimônia de consagração de um Templo do Senhor Murugan na vila de Thenkadapanthangal, perto da cidade de Walajah, em Ranipet, no domingo. A polícia identificou alguns dos feridos como K. Purushothaman, S. Annamalai, V. Nagalingam, R. Varalakshmi e N. Selvi.\nDesde que a consagração ocorreu após 20 anos, centenas de devotos das aldeias vizinhas se reuniram no templo. As autoridades do templo alugaram um drone para jogar água benta nos devotos após a cerimônia. No entanto, o drone caiu sobre os devotos por volta das 11h. Os feridos foram internados no Hospital Governamental Taluk, na cidade de Walajah, e estavam estáveis."
+},
+{
+"id": "5c7e3b477b7f73",
+"t": "‘Entrega’ de medicamentos anticâncer ao tecido cerebral usando nanorrobôs",
+"r": "Uma equipe de pesquisa coreana desenvolveu um robô ultrapequeno que fornece medicamentos anticâncer ao tecido cerebral. Como resultado de experimentos com animais, quando este robô foi usado, a quantidade de medicamentos anticancerígenos entregues ao cérebro aumentou mais de cinco vezes, e a taxa de sobrevivência de…",
+"u": "https://biz.chosun.com/science-chosun/science/2026/11/30/MNSGGODDG42DKMBWMUZWCYRZMQ/",
+"f": "Chosunbiz",
+"s": "biz.chosun.com",
+"i": "https://biz.chosun.com/resizer/v2/GRTGKYZUHAZTAMBQGEZDQMJUGU.png?auth=4af5ffb68b3735abb0580c139aec97c081c6c2beb2cfcac08cd674723747f8f4&width=1200&height=630&smart=true",
+"d": "2026-11-29T12:34-03:00",
+"c": [
+"microrrobos"
+],
+"l": 0,
+"to": "나노로봇으로 뇌 조직까지 항암제 ‘배달’",
+"lg": "ko",
+"p": 4.8,
+"cr": 3,
+"cv": "Chosun Ilbo",
+"mx": 1,
+"rx": "Uma equipe de pesquisa coreana desenvolveu um robô ultrapequeno que fornece medicamentos anticâncer ao tecido cerebral. Como resultado de experimentos com animais, quando este robô foi usado, a quantidade de medicamentos anticancerígenos entregues ao cérebro aumentou mais de cinco vezes, e a taxa de sobrevivência de ratos com tumores cerebrais também aumentou. No dia 29, a equipe do professor Jinmyeong Joo do Instituto Nacional de Ciência e Tecnologia de Ulsan (UNIST) anunciou no dia 29 que havia desenvolvido o 'BrainBot', um nanorrobô para distribuição de medicamentos, em conjunto com a equipe do professor Wei Gao do Instituto de Tecnologia da Califórnia (Caltech). Nosso cérebro possui uma barreira hematoencefálica (BHE) que impede a entrada de substâncias nocivas no sangue. As células que constituem os vasos sanguíneos do cérebro unem-se firmemente e atuam como uma barreira de defesa, por isso, mesmo que sejam administrados medicamentos anticâncer, uma quantidade significativa não atinge o tecido cerebral. O Brainbot pode entregar medicamentos ao tecido cerebral sem romper essa barreira. Com tamanho de 250 nanômetros (nm, 1 bilionésimo de metro), é tão pequeno que tem apenas um centésimo da espessura de um fio de cabelo humano."
+},
+{
+"id": "970e42fabd6c4e",
+"t": "Um grande complexo com 2.191 famílias… patrulhamento robótico",
+"r": "BS Hanyang está vendendo Sejong Smart City El Sujaine, o primeiro complexo de apartamentos de grande escala na cidade piloto nacional de cidade inteligente, na área de estar 5-1 em Hapgang-dong, cidade autônoma especial de Sejong. Este complexo, construído com 2.191 domicílios, oferece entrega de robôs e serviços de…",
+"u": "https://www.chosun.com/economy/real_estate/2026/11/30/Z3QYK5UDJFHUVC2WFI46NCINWA/",
+"f": "조선일보",
+"s": "chosun.com",
+"i": "https://www.chosun.com/resizer/v2/5A7S54WHU5GRLKSCD7Y5KUDK4M.jpg?auth=d0f7c38b1f1d1a44871863b972df858674f9d7406b0f8aefb72ebaf7f311f1e9&width=1200&height=630&smart=true",
+"d": "2026-11-29T12:36-03:00",
+"c": [
+"inspecao"
+],
+"l": 0,
+"to": "2191가구 대단지… 로봇이 순찰 돈다",
+"lg": "ko",
+"p": 4.8,
+"cr": 3,
+"cv": "Chosun Ilbo",
+"mx": 1,
+"rx": "BS Hanyang está vendendo Sejong Smart City El Sujaine, o primeiro complexo de apartamentos de grande escala na cidade piloto nacional de cidade inteligente, na área de estar 5-1 em Hapgang-dong, cidade autônoma especial de Sejong. Este complexo, construído com 2.191 domicílios, oferece entrega de robôs e serviços de casa inteligente, e está localizado em um local onde se espera um afluxo de população devido à realocação de órgãos administrativos próximos e à atração de investimentos em complexos industriais."
+},
+{
+"id": "cd4326470e4a9c",
+"t": "“Não tente chegar ao fundo do poço, mas faça investimentos de longo prazo… Preste atenção aos robôs e à biotecnologia.”",
+"r": "Na Korea Investment Expo de 2027, os especialistas recomendaram a diversificação a longo prazo, em vez da previsão do fundo do poço, como resposta à queda do KOSPI. Apesar da volatilidade dos preços das ações de semicondutores, as ações relacionadas com a robótica, a bio e a IA foram apontadas como setores promissores…",
+"u": "https://www.chosun.com/economy/economy_general/2026/11/30/3JP6FYHR7ZGQJJZRAOIHPL5QB4/",
+"f": "조선일보",
+"s": "chosun.com",
+"i": "https://www.chosun.com/resizer/v2/U7WCVUU5LVCZRIJUPCX56CXPAI.jpg?auth=34f681d4a15c906973e9790c2cac1c675a51649525918dc5d4564e50e7b2ff3e&width=1200&height=630&smart=true",
+"d": "2026-11-29T12:37-03:00",
+"c": [
+"negocios"
+],
+"l": 0,
+"to": "\"바닥 맞히려 말고 긴 호흡 투자를… 로봇·바이오 주목\"",
+"lg": "ko",
+"p": 4.8,
+"cr": 3,
+"cv": "Chosun Ilbo",
+"mx": 1,
+"rx": "Na Korea Investment Expo de 2027, os especialistas recomendaram a diversificação a longo prazo, em vez da previsão do fundo do poço, como resposta à queda do KOSPI. Apesar da volatilidade dos preços das ações de semicondutores, as ações relacionadas com a robótica, a bio e a IA foram apontadas como setores promissores e enfatizadas na utilização da volatilidade do mercado como uma oportunidade através de estratégias de alocação de ativos."
+},
+{
+"id": "0497ffeb58139f",
+"t": "Drone, cachorro usado para verificar a saúde de orcas ameaçadas de extinção",
+"r": "Nos últimos anos, todo outono, Deborah Giles começa seu dia de trabalho com uma pergunta em mente: onde estão as orcas? Giles está rastreando as baleias assassinas residentes no sul, uma espécie ameaçada cuja recuperação populacional está vacilante apesar de anos de proteção. Na sua busca pela cada vez menor fonte de…",
+"u": "https://www.taipeitimes.com/News/world/archives/2026/11/30/2003868642",
+"f": "Taipei Times",
+"s": "taipeitimes.com",
+"i": "https://img.taipeitimes.com/images/2026/11/30/P05-261130-309.jpg",
+"d": "2026-11-29T13:00-03:00",
+"c": [
+"drones",
+"medicina"
+],
+"l": 0,
+"to": "Drone, dog used to check health of endangered orcas",
+"lg": "en",
+"p": 4.8,
+"cr": 3,
+"cv": "Taipei Times",
+"mx": 1,
+"rx": "Nos últimos anos, todo outono, Deborah Giles começa seu dia de trabalho com uma pergunta em mente: onde estão as orcas? Giles está rastreando as baleias assassinas residentes no sul, uma espécie ameaçada cuja recuperação populacional está vacilante apesar de anos de proteção. Na sua busca pela cada vez menor fonte de alimento, as baleias passam menos tempo no Mar Salish, o labirinto de águas interiores entre o estado de Washington e a Colúmbia Britânica.\nEles estão usando drones montados com placas de Petri e lâminas de microscópio para coletar gotículas de esguichos de baleias e empregando um cão farejador de cocô para encontrar amostras de fezes, fornecendo verificações de bem-estar tão necessárias para o máximo de 76 baleias restantes que puderem encontrar. E o salmão Chinook agora pesa em média 5,66 kg, disse Giles. Com as orcas à vista, o piloto de drones e cientista sênior da San Diego Zoo Wildlife Alliance, James Sheppard, lança o drone da proa do barco."
+},
+{
+"id": "96bf330cc8f6be",
+"t": "A operação durou 2.000 quilômetros e foi realizada por um robô no Hospital de Pequim | Fax do Continente | Através do Estreito",
+"r": "Não muito tempo atrás, o Hospital Popular de Baoshan, na província de Yunnan, realizou uma cirurgia especial de substituição da válvula mitral cardíaca. Especialistas do Hospital Anzhen de Pequim, a mais de 2 mil quilômetros de distância, prestaram muita atenção a todo o processo e forneceram orientação imediata. O…",
+"u": "https://udn.com/news/story/7332/9909529",
+"f": "UDN",
+"s": "udn.com",
+"i": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/29/35565700.jpg&M=1&s=Y&x=0&y=0&sw=789&sh=526&exp=3600",
+"d": "2026-11-29T15:56-03:00",
+"c": [
+"medicina"
+],
+"l": 0,
+"to": "手術跨兩千公里北京醫院靠機器人辦到了| 大陸傳真| 兩岸",
+"lg": "en",
+"p": 4.8,
+"cr": 3,
+"cv": "United Daily News",
+"mx": 1,
+"rx": "Não muito tempo atrás, o Hospital Popular de Baoshan, na província de Yunnan, realizou uma cirurgia especial de substituição da válvula mitral cardíaca. Especialistas do Hospital Anzhen de Pequim, a mais de 2 mil quilômetros de distância, prestaram muita atenção a todo o processo e forneceram orientação imediata. O robô integra dados de vinte tipos de equipamentos, como monitores, endoscópios e ultrassom intraoperatório, em um fluxo completo de dados criptografados em tempo real, que é transmitido de Yunnan de volta para Pequim por meio da rede privada 5G. Especialistas em Pequim podem ver todo o processo de operação em tempo real, com atraso inferior a 200 milissegundos.\nO robô foi desenvolvido em conjunto pelo Hospital Anzhen de Pequim, pela Universidade de Aeronáutica e Astronáutica de Pequim e outras unidades. Zhang Hongjia, diretor do Hospital Anzhen de Pequim, disse que os pacientes submetidos a cirurgia localmente também podem ter especialistas de Pequim monitorando todo o processo on-line, o que reduz a carga do tratamento médico."
+},
+{
+"id": "6a43662f923e00",
+"t": "A fábrica de automóveis se tornará o palco principal dos humanóides? A Volvo também experimentou",
+"r": "Meta para implantação real em campo em meados do próximo ano... A indústria está experimentando ativamente a substituição de tarefas repetitivas e arriscadas. Recentemente, enquanto as empresas automobilísticas continuaram a buscar a introdução de humanóides em suas fábricas, a Volvo também iniciou a introdução de…",
+"u": "https://zdnet.co.kr/view/?no=20261129012127",
+"f": "지디넷코리아",
+"s": "zdnet.co.kr",
+"i": "https://image.zdnet.co.kr/2026/11/29/9e8e89cf6691e885d9be9f87782104bb.jpg",
+"d": "2026-11-29T01:48-03:00",
+"c": [
+"humanoides",
+"industriais"
+],
+"l": 0,
+"to": "자동차 공장, 휴머노이드 주 무대 되나…볼보도 실험 나서",
+"lg": "ko",
+"p": 4.3,
+"cr": 2,
+"cv": "ZDNet Korea",
+"mx": 1,
+"rx": "Meta para implantação real em campo em meados do próximo ano... A indústria está experimentando ativamente a substituição de tarefas repetitivas e arriscadas. Recentemente, enquanto as empresas automobilísticas continuaram a buscar a introdução de humanóides em suas fábricas, a Volvo também iniciou a introdução de humanóides. Recentemente, a Volvo anunciou que está introduzindo e verificando o humanóide ‘AEON’ da empresa suíça Hexagon em sua fábrica em Ghent, na Bélgica. A Volvo acredita que os equipamentos de automação do tipo fixo são utilizados em fábricas de automóveis há muito tempo e são otimizados para realizar tarefas repetitivas e estáveis ​​em um local fixo. Na indústria automobilística, há muitas demonstrações da introdução de humanóides para substituir o trabalho humano nas fábricas. Tesla pretende usar seu humanóide autodesenvolvido ‘Optimus’ para tarefas repetitivas e perigosas dentro da fábrica.\nO Hyundai Motor Group também planeja introduzir 25.000 unidades do humanóide ‘Atlas’ de sua subsidiária Boston Dynamics em suas fábricas até 2028."
+},
+{
+"id": "f51b3a24b3b16a",
+"t": "Na Bélgica, trabalhadores de uma fábrica da Volvo ensinam o seu ofício a robôs humanóides que um dia poderão substituí-los",
+"r": "Trata-se dos robôs humanóides AEON da empresa sueca Hexagon Robotics que a Volvo está a testar numa fábrica belga que emprega 6.300 pessoas. Foi há poucos dias que a fabricante formalizou a formação dos seus primeiros robôs pelas suas próprias equipas num comunicado de imprensa. Por enquanto, as equipes da Volvo estão…",
+"u": "https://www.lesnumeriques.com/intelligence-artificielle/en-belgique-les-ouvriers-d-une-usine-volvo-apprennent-leur-metier-a-des-robots-humanoides-qui-pourraient-un-jour-les-remplacer-n268899.html",
+"f": "Les Numériques",
+"s": "lesnumeriques.com",
+"i": "https://cdn.lesnumeriques.com/optim/news/26/268899/9caa012d-en-belgique-les-ouvriers-d-une-usine-volvo-apprennent-leur-metier-a-des-robots-humanoides-qui-pourraient-un-jour-les-remplacer__1200_678__0-83-3840-2099.webp",
+"d": "2026-11-29T08:00-03:00",
+"c": [
+"humanoides",
+"industriais"
+],
+"l": 0,
+"to": "En Belgique, les ouvriers d'une usine Volvo apprennent leur métier à des robots humanoïdes qui pourraient un jour les remplacer",
+"lg": "fr",
+"p": 4.3,
+"cr": 2,
+"cv": "Les Numériques",
+"mx": 1,
+"rx": "Trata-se dos robôs humanóides AEON da empresa sueca Hexagon Robotics que a Volvo está a testar numa fábrica belga que emprega 6.300 pessoas. Foi há poucos dias que a fabricante formalizou a formação dos seus primeiros robôs pelas suas próprias equipas num comunicado de imprensa. Por enquanto, as equipes da Volvo estão ensinando robôs a pegar peças automotivas e colocá-las precisamente em dois suportes.\nSe Magnus Nilsson, diretor de produção da Volvo Cars, explica que estes robôs vão aliviar os trabalhadores das tarefas mais exigentes fisicamente, o contexto económico do fabricante merece atenção. Mas se estes robôs aprenderem gradualmente a realizar diversas tarefas anteriormente reservadas aos trabalhadores, surgirá inevitavelmente a questão do número de trabalhadores necessários para a produção de automóveis."
+},
+{
+"id": "8cdaccdf9e0c9d",
+"t": "Cão-robô com traje de combate a incêndios resistiu a um incêndio de 1.832 Fahrenheit em testes – operado por 10 minutos no calor extremo sem danos, o material leve de 6 mm será testado em breve para bombeiros humanos",
+"r": "Engenheiros de robótica chineses desenvolveram um cão robótico à prova de fogo, relata o Science and Technology Daily do país. A primeira prova de fogo do cão-robô não ocorreu sem problemas, reconhece a fonte. Embora o cão-robô tenha ficado no meio de um incêndio de 1.832°F por 10 minutos, a bateria de lítio que o…",
+"u": "https://www.tomshardware.com/tech-industry/robotics/fire-suited-robot-dog-withstood-1-832-fahrenheit-blaze-in-tests-operated-for-10-minutes-in-the-extreme-heat-without-damage-lightweight-6mm-material-will-soon-be-tested-for-human-firefighters",
+"f": "Tom's Hardware",
+"s": "tomshardware.com",
+"i": "https://cdn.mos.cms.futurecdn.net/NQvRJeM7kwYqLBLUq3u7gF-1920-80.png",
+"d": "2026-11-29T09:30-03:00",
+"c": [
+"resgate",
+"quadrupedes",
+"defesa"
+],
+"l": 0,
+"to": "Fire-suited robot dog withstood 1,832 Fahrenheit blaze in tests — operated for 10 minutes in the extreme heat without damage, lightweight 6mm material will soon be tested for human firefighters",
+"lg": "en",
+"p": 4.3,
+"cr": 2,
+"cv": "Tom's Hardware",
+"mx": 1,
+"rx": "Engenheiros de robótica chineses desenvolveram um cão robótico à prova de fogo, relata o Science and Technology Daily do país. A primeira prova de fogo do cão-robô não ocorreu sem problemas, reconhece a fonte. Embora o cão-robô tenha ficado no meio de um incêndio de 1.832°F por 10 minutos, a bateria de lítio que o alimentava atingiu apenas uma temperatura de cerca de 100°F (43°C). Sem esse traje de combate a incêndio, enviar um cão-robô para o incêndio para investigar e avaliar a situação pode ser como enviar uma bomba.\nApós o teste, os pesquisadores estimam que o cão-robô sem nome em seu traje à prova de fogo será útil em aproximadamente 95% dos tipos de incêndio que atingem 1.832F ou menos. Além disso, o material à prova de fogo testado no cão-robô agora será testado em uma roupa anti-fogo para humanos."
+},
+{
+"id": "e0bca14ed84a76",
+"t": "Robô humanóide da Meta – como funcionará e você poderá comprar um?",
+"r": "",
+"u": "https://www.stuff.tv/features/metas-humanoid-robot-how-will-it-work-and-will-you-be-able-to-buy-one/",
+"f": "Stuff",
+"s": "stuff.tv",
+"i": "",
+"d": "2026-11-29T09:49-03:00",
+"c": [
+"humanoides"
+],
+"l": 0,
+"to": "Meta’s humanoid robot – how will it work and will you be able to buy one?",
+"lg": "en",
+"p": 4.3,
+"cr": 3,
+"cv": "Stuff",
+"cur": 1,
+"mx": 1
+},
+{
+"id": "1ba076a241b4bc",
+"t": "Samsung irá revelar seu primeiro robô humanóide na CES",
+"r": "A estreia dará continuidade à recém-criada divisão de robótica da empresa.",
+"u": "https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/",
+"f": "Engadget",
+"s": "engadget.com",
+"i": "https://www.engadget.com/img/gallery/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/l-intro-1795973327.jpg",
+"d": "2026-11-29T14:43-03:00",
+"c": [
+"humanoides",
+"competicoes"
+],
+"l": 0,
+"to": "Samsung will reportedly reveal its first humanoid robot at CES",
+"lg": "en",
+"p": 4.3,
+"cr": 2,
+"cv": "Engadget",
+"mx": 1,
+"rx": "A Samsung pode estar atrasada para a corrida da robótica humanóide, mas espera se separar da concorrência com uma melhor “manipulação manual”, de acordo com os últimos relatórios. A Samsung apresentou recentemente à sua diretoria uma versão protótipo de seu primeiro robô humanóide e planeja revelar esse modelo ao público durante a CES 2027, segundo a Reuters. Não é a primeira vez que ouvimos falar dos planos da Samsung para desenvolver um robô humanóide. De acordo com um relatório anterior, a Samsung planejava começar a fabricar robôs humanóides em 2026.\nO primeiro robô humanóide da Samsung estará muito longe de Ballie, que estreou durante a CES 2024 como um robô assistente caprichoso para o lar, mas acabou sendo “arquivado indefinidamente”."
+},
+{
+"id": "3abb1663c20a14",
+"t": "Relatório: Samsung quer mostrar robô humanóide na CES",
+"r": "Mais uma vez, a Samsung deverá mostrar um novo robô na CES – desta vez a empresa tem planos particularmente grandes.",
+"u": "https://www.heise.de/news/Bericht-Samsung-will-humanoiden-Roboter-auf-der-CES-zeigen-11541880.html",
+"f": "heise online",
+"s": "heise.de",
+"i": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/0/0/7/3/Rainbow-Robot-e805f107976e03f1.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"d": "2026-11-29T15:12-03:00",
+"c": [
+"humanoides",
+"competicoes"
+],
+"l": 0,
+"to": "Bericht: Samsung will humanoiden Roboter auf der CES zeigen",
+"lg": "de",
+"p": 4.3,
+"cr": 2,
+"cv": "heise online",
+"mx": 1,
+"rx": "Mais uma vez, a Samsung deverá mostrar um novo robô na CES – desta vez a empresa tem planos particularmente grandes."
+},
+{
+"id": "9449e10575ba17",
+"t": "Entrega de medicamentos anticâncer usando nanorrobôs... O volume de transporte melhorou 5,2 vezes",
+"r": "Foi desenvolvido um nanorrobô que fornece medicamentos ao tecido cerebral usando raios infravermelhos próximos. A UNIST anunciou no dia 29 que a equipe de pesquisa do Professor Jinmyeong Joo do Departamento de Engenharia Biomédica, juntamente com a equipe de pesquisa do Professor Wei Gao do Instituto de Tecnologia da…",
+"u": "https://zdnet.co.kr/view/?no=20261129121312",
+"f": "지디넷코리아",
+"s": "zdnet.co.kr",
+"i": "https://image.zdnet.co.kr/2026/11/29/dcbdc656f81cd8f95754d8207c643b20.png",
+"d": "2026-11-29T00:13-03:00",
+"c": [
+"microrrobos"
+],
+"l": 0,
+"to": "나노로봇으로 항암제 전달해보니…운송량 5.2배 개선",
+"lg": "ko",
+"p": 3.5,
+"cr": 2,
+"cv": "ZDNet Korea",
+"mx": 1,
+"rx": "Foi desenvolvido um nanorrobô que fornece medicamentos ao tecido cerebral usando raios infravermelhos próximos. A UNIST anunciou no dia 29 que a equipe de pesquisa do Professor Jinmyeong Joo do Departamento de Engenharia Biomédica, juntamente com a equipe de pesquisa do Professor Wei Gao do Instituto de Tecnologia da Califórnia (Caltech), desenvolveram o nanorrobô 'Brainbot'. Quando o Brainbot recebe luz externa, ele emite gás de dentro do robô e se move sozinho. Quando os raios infravermelhos próximos são iluminados, o material absorvente de luz gera calor, derretendo a tampa, decompondo o combustível e gerando gás. Quando o Brainbot com o medicamento anticâncer doxorrubicina foi injetado na veia de um rato e exposto a raios infravermelhos próximos do exterior, a quantidade do medicamento anticâncer no tecido cerebral foi medida. A quantidade da droga anticancerígena foi 5,2 vezes maior que a do grupo Brainbot que não foi exposto à luz. Aos 50 dias, o grupo de controle e o grupo que recebeu apenas medicamentos anticâncer morreram, enquanto 3 dos 6 animais do grupo exposto aos raios infravermelhos próximos no Brainbot carregado com medicamentos anticâncer sobreviveram.\nO professor Joo Jin-myeong disse: “Esperamos poder expandir não apenas para medicamentos anticâncer, mas também para substâncias que têm sido difíceis de entregar ao cérebro, como tratamentos com proteínas e tratamentos genéticos, e expandir o escopo de aplicação à doença de Alzheimer, doença de Parkinson e epilepsia”."
+},
+{
+"id": "c12f7f7764c955",
+"t": "Coluna: Ímãs de terras raras e parafusos de rolo estão no topo da lista de gargalos na cadeia de fornecimento de robôs fora da China",
+"r": "Fora da China, os problemas mais difíceis na cadeia de fornecimento de robôs não são componentes individuais, mas uma combinação de usinagem de alta precisão e rendimentos de produção em massa, integração eletromecânica, calibração de sensores e certificação de clientes...",
+"u": "https://www.digitimes.com/news/a20261127PD208/robot-supply-chain-sensor-capacity-materials.html",
+"f": "digitimes",
+"s": "digitimes.com",
+"i": "https://img.digitimes.com/newsshow/20261127pd208_files/1_2b.jpg",
+"d": "2026-11-29T01:26-03:00",
+"c": [
+"logistica"
+],
+"l": 0,
+"to": "Column: Rare-earth magnets, roller screws top the list of robot supply chain bottlenecks outside China",
+"lg": "en",
+"p": 3.5,
+"cr": 2,
+"cv": "DigiTimes",
+"mx": 1,
+"rx": "Fora da China, os problemas mais difíceis na cadeia de fornecimento de robôs não são componentes individuais, mas uma combinação de usinagem de alta precisão e rendimentos de produção em massa, integração eletromecânica, calibração de sensores e certificação de clientes..."
 },
 {
 "id": "2f3a78b0f776b8",
@@ -377,7 +1535,28 @@
 "p": 3.5,
 "cr": 3,
 "cv": "NDTV",
-"mx": 1
+"mx": 2
+},
+{
+"id": "b0af395af10aa7",
+"t": "[Novo motor de crescimento na era local]〈4〉A taxa de crescimento de Jeonbuk é inferior à metade de todo o país… Concentre o apoio em hidrogênio, robôs e bio",
+"r": "A taxa média anual de crescimento real de Jeonbuk de 2015 a 2024 é de 1,2%, menos da metade da média nacional de 2,5%. O baixo crescimento se repetiu na indústria manufatureira, que ficou isolada da cadeia de abastecimento local, aliado à saída de jovens. No ano passado, a saída líquida de pessoas na faixa dos 20 anos…",
+"u": "https://www.etnews.com/20261129000006",
+"f": "전자신문",
+"s": "etnews.com",
+"i": "https://img.etnews.com/news/article/2026/01/22/news-p.v1.20260122.74a5f357ce0e45cab312b04b76ff14ef_P1.jpg",
+"d": "2026-11-29T02:00-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "[지방시대 新성장엔진]〈4〉성장률 전국 절반 못 미친 전북…수소·로봇·바이오에 지원 집중",
+"lg": "ko",
+"p": 3.5,
+"cr": 2,
+"cv": "ETNews",
+"mx": 1,
+"rx": "A taxa média anual de crescimento real de Jeonbuk de 2015 a 2024 é de 1,2%, menos da metade da média nacional de 2,5%. O baixo crescimento se repetiu na indústria manufatureira, que ficou isolada da cadeia de abastecimento local, aliado à saída de jovens. No ano passado, a saída líquida de pessoas na faixa dos 20 anos foi de 5.439 (taxa de saída líquida -3,1%) e, quando expandida para incluir pessoas na faixa dos 10 aos 30 anos, 6.665 pessoas deixaram a sua cidade natal. Com a suspensão das operações no Estaleiro Gunsan da Hyundai Heavy Industries em julho de 2017 e o fechamento da fábrica de Gunsan da GM Coreia em 2018, a base fabril do Complexo Industrial Nacional de Gunsan foi bastante abalada. As duas empresas representavam 54% da economia do complexo industrial, e o valor acrescentado da indústria transformadora de Gunsan ainda não recuperou ao nível de 2017 antes da retirada da GM Coreia. A direção é transformar-se em uma 'plataforma da indústria de fabricação de IA física e de vida de próxima geração', combinando investimentos em hidrogênio e robôs com energia renovável e biotecnologia agrícola, como o Complexo Industrial de Energia Saemangeum, o Complexo Industrial Nacional Especializado em Hidrogênio de Wanju e o Cluster Nacional de Alimentos de Iksan.\nA Lei da Zona Especial Ultra-Metropolitana foi proposta em 20 de outubro, e o governo pretende avançar no processo para que zonas especiais sejam designadas em todo o país no primeiro semestre de 2027."
 },
 {
 "id": "22aa55eed8afc1",
@@ -397,90 +1576,97 @@
 "p": 3.5,
 "cr": 3,
 "cv": "Ahram Online",
-"mx": 1
+"mx": 2
 },
 {
-"id": "f4af6f96c51671",
-"t": "Em fotos: show de drones sobre Victoria Harbour",
-"r": "",
-"u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcWxQT01RSGdpWG9acURtNklGaXVQTE1nSHN2ZVFJNUtkd2NGOThjeF9UaDU2MzZtZHVzcGtOZTB4aTc0YVlQbkJmNDRzYjYxTnRya1J1U01kU0hoc1JvRGVQaDJhMzNIOWdMQ3M3ZV9PYWVRNTdXdllmZzhzSGI5ak03YjZkR3JwVV85VTBwVjFkQQ?oc=5",
-"f": "South China Morning Post",
-"s": "scmp.com",
-"i": "",
-"d": "2026-11-29T05:54-03:00",
-"c": [
-"drones"
-],
-"l": 0,
-"to": "In pictures: drone show over Victoria Harbour",
-"lg": "en",
-"p": 3.5,
-"cr": 3,
-"cv": "South China Morning Post"
-},
-{
-"id": "d0cbdce2f2434b",
-"t": "Montar um telefone, escolher peças de carro, transportar uma máquina de lavar... Samsung, Hyundai Motors, LG, o primeiro local de trabalho para robôs é a fábrica",
-"r": "",
-"u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTVRVVjhJcnhaVmlwYkFWM3RyWGJhVnNQdnprQlQzak03YVZPcThNNjN2RjNfTVF0emZtRGFCTXhkMFpXNXRNTUlpTUlzMmhtemVpQ0xEenViUUMtb05QNXd4MWJTYkFpa0t3ZmVsbkR5MktXZmNvaHdnbmFSOWJhT2FVcw?oc=5",
-"f": "조선일보",
-"s": "chosun.com",
-"i": "",
-"d": "2026-11-29T06:01-03:00",
+"id": "829f10f8058148",
+"t": "Aragão criará um ginásio para robôs em 2027, onde aprenderão o ofício de operários",
+"r": "Protótipos e invenções podem nos deixar sem palavras, mas o verdadeiro momento da verdade chega com o salto do laboratório para a fábrica. E no caso dos robôs, com todo o sentido do mundo: a corrida aos robôs humanóides visa automatizar tarefas de fabricação até agora destinadas a operadores humanos. A única forma de…",
+"u": "https://www.xataka.com/robotica-e-ia/aragon-montara-gimnasio-para-robots-2027-donde-aprenderan-oficio-operarios-fabricas",
+"f": "Xataka",
+"s": "xataka.com",
+"i": "https://i.blogs.es/b268e3/gemini_generated_image_5fm2j85fm2j85fm2/840_560.jpeg",
+"d": "2026-11-29T05:26-03:00",
 "c": [
 "industriais"
 ],
 "l": 0,
-"to": "폰 조립하고, 차 부품 고르고, 세탁기 나르고…삼성·현대차·LG, 로봇의 첫 일터는 공장",
-"lg": "ko",
+"to": "Aragón montará un gimnasio para robots en 2027 donde aprenderán el oficio de los operarios de las fábricas",
+"lg": "es",
 "p": 3.5,
-"cr": 3,
-"cv": "Chosun Ilbo"
-},
-{
-"id": "1238677d6e2f7d",
-"t": "Um menino da classe 9 de uma escola pública perto de Sivakasi construiu um robô controlado remotamente com papelão descartado",
-"r": "",
-"u": "https://news.google.com/rss/articles/CBMiigNBVV95cUxPUmNDa25RR3VXQTNqaUR0MmdEY3JiS3JxWUhwLWttZ2JMeGcybjFteXlyNE1Sb25fR3JqSGJ4dmRRb2tSUDhxTnVVcWhHRHNLbTY1TlhOMWtkdkFMMm9PS3publpjUzlJdDhGdng5WlZkWDExVGthb3htU0wwXzM4RGhPc3Z6cFVtZ3BtcC1qa3poa2gxU0RsdlMyR21MNFhJOWlTZzREYi1ZZG14clJQbkJjd2RkUnVCb2FlUGdnMXM3Wm80bHRJeVJBaU1nWU9LZ3FNajk4SkpqMFllNi1MOHNNWFFMZ1NsSVNsOFlGRGNxNHNYbm5CXzJfY2NYMVdfZWx3OXU3RW9lUDRCWWFwc0xPQkN1ZXlhUXFLYjdueldNMzh6WHoyWDRMVFVObVF1dWtUbHd0ck1OQ0U4V29QYTdEWnFCVXdhNmJITTJzbHQyV1BSQzVkNHplNTJlTWNndnI0dE5IWjdMT3pTN3d2czRmX1lYODlpWGppeGhyWmg0ZjNJSDl4cEZB0gGKA0FVX3lxTE9SY0NrblFHdVdBM2ppRHQyZ0RjcmJLcnFZSHAta21nYkx4ZzJuMW15eXI0TVJvbl9HcmpIYnh2ZFFva1JQOHFOdVVxaEdEc0ttNjVOWE4xa2R2QUwyb09Lem5uWmNTOUl0OEZ2eDlaVmRYMTFUa2FveG1TTDBfMzhEaE9zdnpwVW1ncG1wLWpremhraDFTRGx2UzJHbUw0WEk5aVNnNERiLVlkbXhyUlBuQmN3ZGRSdUJvYWVQZ2cxczdabzRsdEl5UkFpTWdZT0tncU1qOThKSmowWWU2LUw4c01YUUxnU2xJU2w4WUZEY3E0c1hubkJfMl9jY1gxV19lbHc5dTdFb2VQNEJZYXBzTE9CQ3VleWFRcUtiN256V00zOHpYejJYNExUVU5tUXV1a1Rsd3RyTU5DRThXb1BhN0RacUJVd2E2YkhNMnNsdDJXUFJDNWQ0emU1MmVNY2d2cjR0TkhaN0xPelM3d3ZzNGZfWVg4OWlYaml4aHJaaDRmM0lIOXhwRkE?oc=5",
-"f": "The Times of India",
-"s": "timesofindia.indiatimes.com",
-"i": "",
-"d": "2026-11-29T06:31-03:00",
-"c": [
-"educacao"
-],
-"l": 0,
-"to": "A Class 9 boy from a government school near Sivakasi built a remote-controlled robot from discarded cardb",
-"lg": "en",
-"p": 3.5,
-"cr": 3,
-"cv": "The Times of India"
-},
-{
-"id": "6a43662f923e00",
-"t": "A fábrica de automóveis se tornará o palco principal dos humanóides? A Volvo também experimentou",
-"r": "",
-"u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMNVgzNkFYLWFGSFEwN2JqN1JsWmVSeG9QVFBRSldJRE1odGplQk5FQ01TdTJwWUtBMjdocThuZHVzRFdpYk5CcXdTQ2JLRGVFblRiRG5R?oc=5",
-"f": "지디넷코리아",
-"s": "zdnet.co.kr",
-"i": "",
-"d": "2026-11-29T01:48-03:00",
-"c": [
-"humanoides",
-"industriais"
-],
-"l": 0,
-"to": "자동차 공장, 휴머노이드 주 무대 되나…볼보도 실험 나서",
-"lg": "ko",
-"p": 3.0,
 "cr": 2,
-"cv": "ZDNet Korea"
+"cv": "Xataka",
+"mx": 1,
+"rx": "Protótipos e invenções podem nos deixar sem palavras, mas o verdadeiro momento da verdade chega com o salto do laboratório para a fábrica. E no caso dos robôs, com todo o sentido do mundo: a corrida aos robôs humanóides visa automatizar tarefas de fabricação até agora destinadas a operadores humanos. A única forma de ter sucesso é com um treino exaustivo e em Huesca os robôs terão um lugar: o NEURA Gym Aragón.\nNa sexta-feira, a empresa alemã Neura Robotics juntamente com o governo regional e o Grupo Costa oficializaram em comunicado a abertura de um ginásio para robôs no Parque Tecnológico Walqa, em Huesca, que abrirá portas em meados de 2027."
+},
+{
+"id": "b6895d15761eaf",
+"t": "Automação, robôs, IA: teste a criatividade do seu negócio com a Edição 260 do nosso quiz semanal!",
+"r": "Lateral Sparks, o questionário semanal da YourStory, testa seu conhecimento de domínio, visão de negócios e habilidades de pensamento lateral (veja a edição anterior aqui). Nesta 260ª edição do quiz, apresentamos questões abordadas por empreendedores da vida real em suas jornadas de startups. Fundada por Ronnie…",
+"u": "https://yourstory.com/2026/11/automation-robots-ai-business-creativity-entrepreneur-quiz",
+"f": "YourStory.com",
+"s": "yourstory.com",
+"i": "https://images.yourstory.com/cs/2/28b451402d6a11e9aa979329348d4c3e/Lateralsparks2-1795921458316.jpg",
+"d": "2026-11-29T06:59-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "Automation, robots, AI: test your business creativity with Edition 260 of our weekly quiz!",
+"lg": "en",
+"p": 3.5,
+"cr": 2,
+"cv": "YourStory",
+"mx": 1,
+"rx": "Lateral Sparks, o questionário semanal da YourStory, testa seu conhecimento de domínio, visão de negócios e habilidades de pensamento lateral (veja a edição anterior aqui). Nesta 260ª edição do quiz, apresentamos questões abordadas por empreendedores da vida real em suas jornadas de startups. Fundada por Ronnie Screwvala, a empresa de tecnologia educacional upGrad lançou a upGrad Next, uma empresa de consultoria de força de trabalho.\nCofundada por Rahul Nambiar, a Botsync está aproveitando a oportunidade de conectar robôs, máquinas e sistemas de software para que as instalações melhorem suas operações. “À medida que o ecossistema de produção da Índia evolui, as soluções que combinam robótica, IA e automação inteligente desempenharão um papel crítico na promoção da eficiência e da escala”, explica o investidor Vikram Gupta, sócio-gerente da IvyCap Ventures."
+},
+{
+"id": "620669bb649665",
+"t": "Por ocasião da Black Friday 2026, este aspirador robô Roborock cai abaixo de 500€",
+"r": "Roborock projetou o Saros 10R para limpar os móveis mais baixos e automatizar as tarefas diárias de manutenção. Este aspirador robô combina um modelo fino com uma base completa para limitar a intervenção manual no chão da casa. Por ocasião da Black Friday, o Roborock Saros 10R desce para 499,99€ no Amazon Marketplace…",
+"u": "https://www.lesnumeriques.com/aspirateur-robot/black-friday-2026-l-aspirateur-robot-roborock-saros-10r-a-499-99-29-n268915.html",
+"f": "Les Numériques",
+"s": "lesnumeriques.com",
+"i": "https://cdn.lesnumeriques.com/optim/test/23/236298/f8a2e641-roborock-saros-10r-l-allie-pour-des-sols-impeccables-sans-effort__1200_678__overflow_wtmk.webp",
+"d": "2026-11-29T07:00-03:00",
+"c": [
+"casa"
+],
+"l": 0,
+"to": "À l'occasion du Black Friday 2026, cet aspirateur robot Roborock passe sous les 500 €",
+"lg": "fr",
+"p": 3.5,
+"cr": 2,
+"cv": "Les Numériques",
+"mx": 1,
+"rx": "Roborock projetou o Saros 10R para limpar os móveis mais baixos e automatizar as tarefas diárias de manutenção. Este aspirador robô combina um modelo fino com uma base completa para limitar a intervenção manual no chão da casa. Por ocasião da Black Friday, o Roborock Saros 10R desce para 499,99€ no Amazon Marketplace, ou cerca de 29% menos que o preço médio observado nos últimos 30 dias (699,99€).\nCom espessura contida em 7,98 cm, o Roborock Saros 10R desliza facilmente sob sofás e camas sem a necessidade de uma torre proeminente em seu capô. Como nosso teste completo indica, este modelo atualmente classificado como 4,5/5 combina sucção muito eficaz com lavagem deslizante para remover manchas comuns."
+},
+{
+"id": "e38775c7a6c7f7",
+"t": "Bom plano: O aspirador robô Xiaomi Robot Vacuum X20 Max por 249,99€ (-19%)",
+"r": "O Xiaomi Robot Vacuum X20 Max posiciona-se como uma versão melhorada do Este aspirador robô visa a manutenção automatizada de casas espaçosas e destacou-se durante a sua visita ao nosso laboratório pela sua navegação metódica.",
+"u": "https://www.lesnumeriques.com/aspirateur-robot/bon-plan-l-aspirateur-robot-xiaomi-robot-vacuum-x20-max-a-249-99-19-n268914.html",
+"f": "Les Numériques",
+"s": "lesnumeriques.com",
+"i": "https://cdn.lesnumeriques.com/optim/test/23/236017/d34c98a7-xiaomi-robot-vacuum-x20-max-le-robot-abordable-qui-ne-manque-presque-de-rien__1200_678__overflow_wtmk.webp",
+"d": "2026-11-29T07:00-03:00",
+"c": [
+"casa"
+],
+"l": 0,
+"to": "Bon plan : L'aspirateur robot Xiaomi Robot Vacuum X20 Max à 249,99 € (-19%)",
+"lg": "wo",
+"p": 3.5,
+"cr": 2,
+"cv": "Les Numériques",
+"mx": 1,
+"rx": "O Xiaomi Robot Vacuum X20 Max posiciona-se como uma versão melhorada do Este aspirador robô visa a manutenção automatizada de casas espaçosas e destacou-se durante a sua visita ao nosso laboratório pela sua navegação metódica.\nO robô desce para 249,99€ na Xiaomi, ou cerca de 19% menos que o preço médio observado nos últimos 30 dias fixado em 308,62€. A base multifuncional cuida da maior parte da manutenção de rotina: esvazia automaticamente o coletor de pó, enche o reservatório de água do aparelho e lava os esfregões em água quente após cada uso."
 },
 {
 "id": "5829c7fc3e442c",
 "t": "É relatado que o protótipo do robô humanóide da Samsung foi demonstrado ao conselho de administração e está planejado para ser apresentado publicamente na CES em janeiro do próximo ano.",
-"r": "",
-"u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ISE5qV1F3OWdLbGFyekoyM2c3UFZNX3dfRUJ1d1pxT1VXNjRmS2Y5dkVYUHYzVld6dm9pLU9PS211dWxkWGxDQTgtblg?oc=5",
+"r": "A IT House informou em 29 de novembro que, segundo a Reuters, pessoas familiarizadas com o assunto revelaram que a Samsung Electronics mostrou um protótipo de robô humanóide ao conselho de administração na semana passada e planeja lançar o produto em janeiro do próximo ano. A Samsung planeja exibir o robô no…",
+"u": "https://www.ithome.com/1/034/088.htm",
 "f": "IT之家",
 "s": "ithome.com",
 "i": "",
@@ -492,142 +1678,149 @@
 "l": 0,
 "to": "消息称三星人形机器人原型已向董事会展示，计划明年 1 月 CES 公开亮相",
 "lg": "zh",
-"p": 3.0,
+"p": 3.3,
+"cr": 2,
+"cv": "IT之家 (IThome)",
+"mx": 1,
+"rx": "A IT House informou em 29 de novembro que, segundo a Reuters, pessoas familiarizadas com o assunto revelaram que a Samsung Electronics mostrou um protótipo de robô humanóide ao conselho de administração na semana passada e planeja lançar o produto em janeiro do próximo ano. A Samsung planeja exibir o robô no International Consumer Electronics Show em Las Vegas, disse a pessoa. Já em julho deste ano, a Samsung criou a Robot Experience Division (RX). Este departamento se reporta diretamente ao co-CEO Lu Taiwen (TM Roh) e coordena a pesquisa e desenvolvimento de robôs, estratégia de longo prazo e comercialização. O lançamento deste novo produto é um movimento importante após a criação deste departamento.\nSegundo fontes, a Samsung está atualmente focada nas capacidades de operação manual, o que é uma grande dificuldade técnica para robôs humanóides."
+},
+{
+"id": "7f96aa9685955a",
+"t": "Qiyuan Robot se une a parceiros ecológicos para lançar uma competição de criação de propriedade intelectual para construir conjuntamente um ecossistema aberto para robôs pessoais",
+"r": "Em 28 de novembro, a cerimônia de lançamento do primeiro “Plano Ecológico Qiyuan Star e Competição de Criação de IP de Robô” do Qiyuan Robot foi realizada na Shanghai Longfeng PRSCO Qiyuan Robot Authorized Experience Store. Como o primeiro projeto de implementação do Plano Ecológico Qiyuanxing, esta competição visa…",
+"u": "https://www.ithome.com/1/034/137.htm",
+"f": "IT之家",
+"s": "ithome.com",
+"i": "",
+"d": "2026-11-29T04:32-03:00",
+"c": [
+"competicoes"
+],
+"l": 0,
+"to": "启元机器人携手生态伙伴启动IP创作大赛，共建个人机器人开放生态",
+"lg": "zh",
+"p": 2.5,
+"cr": 2,
+"cv": "IT之家 (IThome)",
+"mx": 1,
+"rx": "Em 28 de novembro, a cerimônia de lançamento do primeiro “Plano Ecológico Qiyuan Star e Competição de Criação de IP de Robô” do Qiyuan Robot foi realizada na Shanghai Longfeng PRSCO Qiyuan Robot Authorized Experience Store. Como o primeiro projeto de implementação do Plano Ecológico Qiyuanxing, esta competição visa usar ferramentas abertas, comunidades de desenvolvedores e mecanismos de competição para promover mais usuários a se transformarem de usuários robôs em co-criadores ecológicos, tornando os robôs mais divertidos, interessantes e úteis.\nA Qiyuan Robotics disse que, no futuro, continuará a contar com ferramentas abertas, comunidades de desenvolvedores e competições de IP para convidar mais criadores a participarem na definição de seus próprios robôs, promover robôs pessoais de \"interessantes\" a \"úteis e amorosos\" e construir em conjunto um ecossistema de IA física de crescimento sustentável."
+},
+{
+"id": "cadf9ece1a8d58",
+"t": "Como líder pela primeira vez, Honor Robot aparece nas finais do Revezamento Gaobai de 2026",
+"r": "Em 29 de novembro, as finais do Revezamento Gaobai de 2026 começaram em Xangai. O evento apresentou um robô humanóide como líder pela primeira vez. O robô de alto desempenho desenvolvido pela Honor, Lightning, levou mais de mil estudantes de mais de 80 universidades em todo o país a completar a competição no grupo…",
+"u": "https://www.ithome.com/1/034/157.htm",
+"f": "IT之家",
+"s": "ithome.com",
+"i": "",
+"d": "2026-11-29T05:44-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "首次担任领跑员 荣耀机器人亮相2026高百接力赛总决赛",
+"lg": "zh",
+"p": 2.5,
+"cr": 2,
+"cv": "IT之家 (IThome)",
+"mx": 1,
+"rx": "Em 29 de novembro, as finais do Revezamento Gaobai de 2026 começaram em Xangai. O evento apresentou um robô humanóide como líder pela primeira vez. O robô de alto desempenho desenvolvido pela Honor, Lightning, levou mais de mil estudantes de mais de 80 universidades em todo o país a completar a competição no grupo final; o robô universal Yuanqizai interagiu com os concorrentes no local e participou da cerimônia de premiação.\nHonor Robot Lightning venceu a 2ª Meia Maratona de Robôs Humanóides Yizhuang de Pequim em 50 minutos e 26 segundos e quebrou o recorde mundial da meia maratona humana. É equipado com um sistema de movimento altamente dinâmico desenvolvido pela própria empresa e possui capacidade autônoma de percepção e navegação; ele também adota gerenciamento de eficiência energética, resfriamento líquido e gerenciamento de calor e estrutura leve que são homólogas aos produtos eletrônicos de consumo Honor para suportar a produção de energia e a vida útil da bateria de longa duração sob condições de alta carga."
+},
+{
+"id": "c35199d3a0e0f8",
+"t": "Preço, especificações, comparação e avaliações do Robot Phone Phone (29 de novembro de 2026)",
+"r": "",
+"u": "https://www.gadgets360.com/robot-phone-price-in-india-137238",
+"f": "Gadgets 360",
+"s": "gadgets360.com",
+"i": "",
+"d": "2026-11-29T07:26-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "Robot Phone Phone Price, Specs, Comparison and Reviews (29th November 2026)",
+"lg": "en",
+"p": 2.2,
+"cr": 2,
+"cv": "Gadgets 360",
+"mx": 1
+},
+{
+"id": "50c966be49ce0b",
+"t": "Os desenvolvedores portaram o jogo \"CS 1.6\" para o AutoCAD para oferecer suporte a Dust 2 e batalhas de robôs",
+"r": "",
+"u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5kQkJPbHlnOUJIWHlfOEMta01DeVpNQzBlSVNIY290YTAyQ2pBUjVEcVhSRktVYjN5NmV1Tkc2VGNBd3JpOGxIZ3Fic0M?oc=5",
+"f": "IT之家",
+"s": "ithome.com",
+"i": "",
+"d": "2026-11-29T08:31-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "开发者将《CS 1.6》游戏移植到 AutoCAD，支持 Dust 2、机器人对战",
+"lg": "zh",
+"p": 2.2,
 "cr": 2,
 "cv": "IT之家 (IThome)"
 },
 {
-"id": "9449e10575ba17",
-"t": "Entrega de medicamentos anticâncer usando nanorrobôs... O volume de transporte melhorou 5,2 vezes",
+"id": "0619bf4a8d6955",
+"t": "iRobot Roomba Mini: o robô aspirador ultracompacto e a sua base esvaziadora perdem 180€",
 "r": "",
-"u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NUHpMWldBdVJYTHdnN3JMLVRfejZfa2VkYzJOcXNNT19TQ1BtVm10UXRQc2Y4WEs2YmtOUjBWNEhzZmYyOFFxNHBrSDRvcmJab1pCQzF3?oc=5",
-"f": "지디넷코리아",
-"s": "zdnet.co.kr",
-"i": "",
-"d": "2026-11-29T00:13-03:00",
-"c": [
-"microrrobos"
-],
-"l": 0,
-"to": "나노로봇으로 항암제 전달해보니…운송량 5.2배 개선",
-"lg": "ko",
-"p": 2.2,
-"cr": 2,
-"cv": "ZDNet Korea"
-},
-{
-"id": "c12f7f7764c955",
-"t": "Coluna: Ímãs de terras raras e parafusos de rolo estão no topo da lista de gargalos na cadeia de fornecimento de robôs fora da China",
-"r": "",
-"u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVHpoN1djU2x4b2hNN1IyT3J4VElYQklsWnNselV1ZTd5M2xKdkhtRWQ0TjlSRzZVWVdrSnIzLVRLdGFpZENRelkycFl4Nks4bVNLbEdSeVVBa0hBb2hsX3hzNGRSR0Q0MTF1M3NXcjg5ZWVLMy1TbU9YakpPZTdHMndVOExKRUFOVGJCU0xpTE42OFQxXzZuQ2FNSQ?oc=5",
-"f": "digitimes",
-"s": "digitimes.com",
-"i": "",
-"d": "2026-11-29T01:26-03:00",
-"c": [
-"logistica"
-],
-"l": 0,
-"to": "Column: Rare-earth magnets, roller screws top the list of robot supply chain bottlenecks outside China",
-"lg": "en",
-"p": 2.2,
-"cr": 2,
-"cv": "DigiTimes"
-},
-{
-"id": "b0af395af10aa7",
-"t": "[Novo motor de crescimento na era local]〈4〉A taxa de crescimento de Jeonbuk é inferior à metade de todo o país… Concentre o apoio em hidrogênio, robôs e bio",
-"r": "",
-"u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAwUXUzZkVOTVcxVzZiTTFWcDhVNkhJekFIM3BqX0gxLWlSdHpnWld0RTdFdS11Y1REdFdQZ3U4dWI1MXNuLWxDOWdSb0VTZw?oc=5",
-"f": "전자신문",
-"s": "etnews.com",
-"i": "",
-"d": "2026-11-29T02:00-03:00",
-"c": [
-"geral"
-],
-"l": 0,
-"to": "[지방시대 新성장엔진]〈4〉성장률 전국 절반 못 미친 전북…수소·로봇·바이오에 지원 집중",
-"lg": "ko",
-"p": 2.2,
-"cr": 2,
-"cv": "ETNews"
-},
-{
-"id": "829f10f8058148",
-"t": "Aragão criará um ginásio para robôs em 2027, onde aprenderão o ofício de operários",
-"r": "",
-"u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUU5SRmYzMkwyZWpPR0pvN3VtMVo0bXoxNExkRUc0ZmxhSHNLNUVzVjZfeDd6VHFKdDVJSHFNWW4zb1hFdkRjdjNMNXVIMUs1bi1iSnU2ZGxVeDJWUjJTX0dLdXlIY0RZbjB6OFlWNnNqRzFaZHhoU25QYlZDV2YzeWF5bnlsZkJ1NncxaUJmNlBoRGdIQmhLREdrMU5RMDE4WndaUHdpUGIxeEhfeVZyY3k2aTdwN2dJNlhhNtIBwgFBVV95cUxPcXM1Y21OcjdwcTFuV2d2VUpCaERBY1NQNzZIX05SWkt1Z2t2eU5aTzJINE1JUElYbzA5UzZobFhDN3MtS3NTS0lza2ZQTXJHeHktUE5UZHZTV0dMQ1hSYlBwOVBMN0NfUUx1WTdsbGxRalFFS3lHY2EyamlJZ2lHVFRXNURKbkNfUk1rOXBVcU45aTJ2RFZSa0I2dVZDVEFBUFl2SnNWa0xWdXNXd09lckl4RmYxaEdkc3VXOElrVlZ1dw?oc=5",
-"f": "Xataka",
-"s": "xataka.com",
-"i": "",
-"d": "2026-11-29T05:26-03:00",
-"c": [
-"industriais"
-],
-"l": 0,
-"to": "Aragón montará un gimnasio para robots en 2027 donde aprenderán el oficio de los operarios de las fábricas",
-"lg": "es",
-"p": 2.2,
-"cr": 2,
-"cv": "Xataka"
-},
-{
-"id": "b6895d15761eaf",
-"t": "Automação, robôs, IA: teste a criatividade do seu negócio com a Edição 260 do nosso quiz semanal!",
-"r": "",
-"u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMU9sOUpwSFhLd0pLeFpUd1ZmLTJGLXpoN0N3eEEwS3otYkJjTE5nMC1zdlhKQVdLdkNRRjFSc2JjeXVnVTNEenZ5WnJHTmQyMTlPMWVCeXdDOWkyUTRMX3BCWlJwTUFqaTNIQjFoV2s5X3prLVZPMnRBUXBZNjAyM1RiQUYyVkxpQjFRY01uMWRzdw?oc=5",
-"f": "YourStory.com",
-"s": "yourstory.com",
-"i": "",
-"d": "2026-11-29T06:59-03:00",
-"c": [
-"geral"
-],
-"l": 0,
-"to": "Automation, robots, AI: test your business creativity with Edition 260 of our weekly quiz!",
-"lg": "en",
-"p": 2.2,
-"cr": 2,
-"cv": "YourStory"
-},
-{
-"id": "620669bb649665",
-"t": "Por ocasião da Black Friday 2026, este aspirador robô Roborock cai abaixo de 500€",
-"r": "",
-"u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQN20tVXlwbWpkMEUxRmJTREc0UDFlNlNfM2ctOHlfNlJrSTNGbFB1cTJkNERfSEdkdjlKbkxUeWlib1NQQXhzNE5ILXAtQXRXN2xNTnpxTXM5cG5BcmgwajZTeU1MLXg2SmJoUFNOWG05cTQ4bm54VlBJTy1nRFl6clg3UGllUWdfZFNlM2lPWDF5VVluSElJMGRsa2pUdG1NNEN0NFRkdUQ3QVNjdlpVQ1ZtdmhoWDY2UkJaRnEyMzdCdEhldHc?oc=5",
+"u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZnVQOGRkM1loQXNESm1GRDlyOTVhRVc5TDVhVkhlTWluNS03MTVNZGRjWGt3d3JoSXFnaTR1bnRCak5qTzhKU3FOVlhVWXZKUGIyRnZsSjFRMHRRbERJLXBUM0RrQ3daTE1KVk5xUkhJaFdZenpIRHltZGkxZ29fcWNfV0lqT0tndV9qckpra3hDMV93VU9yU2N2bURMMGhyWnZLSWdrX2cxNWw0VE81ZGpsX0ZQSEZHWGlPaXlPYlVMSXhzemZydzNqSWQ0QV9yR1h5Sk56R095elpUZ2QyUG94WXFmeDFadHFB?oc=5",
 "f": "Les Numériques",
 "s": "lesnumeriques.com",
 "i": "",
-"d": "2026-11-29T07:00-03:00",
+"d": "2026-11-29T09:01-03:00",
 "c": [
 "casa"
 ],
 "l": 0,
-"to": "À l'occasion du Black Friday 2026, cet aspirateur robot Roborock passe sous les 500 €",
+"to": "iRobot Roomba Mini : le robot aspirateur laveur ultra-compact et sa base de vidage perdent 180 €",
 "lg": "fr",
 "p": 2.2,
 "cr": 2,
 "cv": "Les Numériques"
 },
 {
-"id": "e38775c7a6c7f7",
-"t": "Bom plano: O aspirador robô Xiaomi Robot Vacuum X20 Max por 249,99€ (-19%)",
+"id": "0acc8494b16828",
+"t": "Análise do aspirador do robô Dyson R3 Nurovi: um gigante gentil",
 "r": "",
-"u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWGlBc2QyRmUxX1ktLTZ4TGo2VXlLazJjZ3pKQVRjWVBSa1RXNThWdGJ2YklWV1NYa1JnWU9mdlAyZjMzaGc5Zkp6WnFxNmtzSHg4am11RDlUV09PMUxqMmxlYUEyWlU4aXU4WVBTQmJfMV8tN01kS3FmR0h3TmVERGY2MHFVbHZ5ZnNMVV9DTUhuQXZDN1o4ejRKX0dNM0RkTmVER3lYVHVGYS1xRzY1VzZubGVjeS1DUjBfZm5OWi1xVlRxLXc?oc=5",
-"f": "Les Numériques",
-"s": "lesnumeriques.com",
+"u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9zajk4NHhMREVkanBidjVQV2p1RkJkd3lMaktjTWVxTUJHUHFpVUlvTExBV29TR2E5ZDRGR0JPak9LSk9Fd2RqQkFPanZZUG1Ta0NjcjNjVWFoNE5DRlJUVklrRQ?oc=5",
+"f": "Gizmodo",
+"s": "gizmodo.com",
 "i": "",
-"d": "2026-11-29T07:00-03:00",
+"d": "2026-11-29T10:30-03:00",
 "c": [
 "casa"
 ],
 "l": 0,
-"to": "Bon plan : L'aspirateur robot Xiaomi Robot Vacuum X20 Max à 249,99 € (-19%)",
-"lg": "wo",
+"to": "Dyson R3 Nurovi Robot Vacuum Review: A Gentle Giant",
+"lg": "en",
 "p": 2.2,
 "cr": 2,
-"cv": "Les Numériques"
+"cv": "Gizmodo"
+},
+{
+"id": "662a1ac1537836",
+"t": "Lista comparativa dos 10 principais robôs inteligentes de chamadas outbound em 2026: apenas comparação de taxa de conexão, custo por cliente e serviços de implementação",
+"r": "",
+"u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5YdUxqUlRCdkhLZEJtUGh2U1VLbkExbGFSSjdGOEhrQ1FQWU1wMHk4d1BHTTNESTZJYlI0Ri1qMkphbndCOHk3SXVmNG0?oc=5",
+"f": "IT之家",
+"s": "ithome.com",
+"i": "",
+"d": "2026-11-29T11:15-03:00",
+"c": [
+"ia"
+],
+"l": 0,
+"to": "2026智能外呼机器人10强对照榜:只比接通率、单客成本与落地服务",
+"lg": "zh",
+"p": 2.2,
+"cr": 2,
+"cv": "IT之家 (IThome)"
 }
 ],
 "2026-11-28": [
@@ -1725,6 +2918,25 @@
 "rx": "- Não apenas um subsídio, mas como fazer uso total dos recursos não utilizados do ``Governo Metropolitano de Tóquio, um dos principais locais de testes do mundo''. Este é o ``Projeto de Demonstração de IA Física (2ª fase do ano fiscal de 2020)'', para o qual o Departamento de Planejamento de Políticas do Governo Metropolitano de Tóquio e outros começaram a solicitar inscrições em 16 de novembro de 2026. Neste projeto, o Governo Metropolitano de Tóquio abrirá seu edifício principal, o Edifício do Governo Metropolitano de Tóquio, e o A Praça do Cidadão como local de testes e também apoiará despesas de 20 a 30 milhões de ienes.\nO \"Projeto de Demonstração Física de IA (2ª Fase)\" do Governo Metropolitano de Tóquio tem um prazo urgente de 17h00. em 7 de dezembro."
 },
 {
+"id": "3b61aa4896278a",
+"t": "Esses robôs humanóides trarão clareza a todo o hype",
+"r": "",
+"u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVXJfYThIamNDZkk2UFVJdEd5MVpsbGcyN05fZUlWM2pxRkRFNHdpMk5oQU1rSGVyeUdicTEwbWhXSHpEczRzSnVEVHU0R29zeVhxU1ZZOWRIMVJmSWFDWkt2QVNxY1BzY2FRemVxYWlRVjlRLWJqbmJEekpuSzAtNThicGExWVFkNndPUw?oc=5",
+"f": "The Japan Times",
+"s": "japantimes.co.jp",
+"i": "",
+"d": "2026-11-28T23:06-03:00",
+"c": [
+"humanoides"
+],
+"l": 0,
+"to": "These humanoid robots will bring clarity to all the hype",
+"lg": "en",
+"p": 4.3,
+"cr": 3,
+"cv": "The Japan Times"
+},
+{
 "id": "74b96a1df53949",
 "t": "De fitas cassete a humanóides: TDK persegue demanda por sensores em data centers, robôs",
 "r": "",
@@ -1808,27 +3020,6 @@
 "rx": "A Coreia do Sul pediu à Samsung Electronics em outubro que desenvolvesse uma alternativa doméstica à plataforma de computação robótica Jetson Thor da Nvidia, mas a fabricante de chips expressou reservas sobre a demanda do mercado, informou a emissora sul-coreana MTN, citando um..."
 },
 {
-"id": "a8ee73b15cd182",
-"t": "Black Friday: aspiradores robôs 5 estrelas entram em colapso, aqui estão nossas 4 melhores ofertas de 329",
-"r": "Graças à Black Friday, que na verdade se estende por todo o mês de novembro de 2026, os aspiradores robôs estão disponíveis a preços particularmente vantajosos. O suficiente para cuidar do chão sem sair do sofá, ou mesmo iniciar sessões de aspiração remota, mesmo quando não estiver em casa. As promoções atuais dão…",
-"u": "https://www.lesnumeriques.com/aspirateur-robot/black-friday-des-aspirateurs-robots-5-etoiles-s-effondrent-voici-nos-4-meilleures-offres-des-329-345-n267437.html",
-"f": "Les Numériques",
-"s": "lesnumeriques.com",
-"i": "",
-"d": "2026-11-28T08:07-03:00",
-"c": [
-"geral"
-],
-"l": 0,
-"to": "Black Friday : des aspirateurs-robots 5 étoiles s'effondrent, voici nos 4 meilleures offres dès 329",
-"lg": "fr",
-"p": 3.5,
-"cr": 2,
-"cv": "Les Numériques",
-"mx": 9,
-"rx": "Graças à Black Friday, que na verdade se estende por todo o mês de novembro de 2026, os aspiradores robôs estão disponíveis a preços particularmente vantajosos. O suficiente para cuidar do chão sem sair do sofá, ou mesmo iniciar sessões de aspiração remota, mesmo quando não estiver em casa. As promoções atuais dão acesso a dispositivos que se destacaram em nossos testes de laboratório e receberam pontuação máxima. É o caso do P70 Pro Ultra da Mova, líder em limpeza cujas múltiplas opções de configuração e facilidade de manutenção notamos. O aparelho beneficia de um poder de sucção de 30.000 Pa que atinge a marca, esfregonas cujo sistema de limpeza é igualmente eficiente, tudo servido por uma autonomia de cerca de 3 horas em modo standard."
-},
-{
 "id": "8c7fd4aa02c2de",
 "t": "110 equipes competem na competição de habilidades robóticas de 2026",
 "r": "",
@@ -1846,7 +3037,7 @@
 "p": 3.5,
 "cr": 3,
 "cv": "USA Today",
-"mx": 2
+"mx": 3
 },
 {
 "id": "39aa6328bf6939",
@@ -1869,6 +3060,44 @@
 "mx": 1,
 "rx": "Mais de 200 metros em apenas um segundo: isto é, traduzida em unidades mais comparáveis, a velocidade de 727 km/h que segundo a Quantum Systems atingiu o seu drone Apex Recordhunter, estabelecendo assim um recorde de voo de bateria. A velocidade não é mais apenas uma questão de caças ou mísseis: ela também marca a guerra de drones baratos fabricados em larga escala. A Quantum Systems anunciou este novo recorde mundial de velocidade para um objeto voador elétrico a bateria com mais de 100 metros em ambas as direções.\nMas a Quantum Systems não tem os ovos no mesmo cesto: participa também nesta corrida com a Quantum WIY Industries, empresa que partilha com a ucraniana WIY e que, segundo o Kyiv Post, estabeleceu recentemente um recorde nacional com o interceptador SPYS: até 527,5 km/h e cerca de 520 km/h com uma carga de 500 gramas (uma ogiva simulada).",
 "cur": 1
+},
+{
+"id": "7756cb18dc8b88",
+"t": "Robôs colaborativos também são “loucos”",
+"r": "",
+"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yZHg3ZERLZkt1OVVLTDl4MjNHMnlSQUtDVE84MmJTVEtFUTdacEFmNnc2dGpQbVctOExrd1F2N21pVGZjZm1BcXBMYWU4Ym40bU43NnhwQVFPM0U?oc=5",
+"f": "雷峰网",
+"s": "leiphone.com",
+"i": "",
+"d": "2026-11-28T16:55-03:00",
+"c": [
+"cobots"
+],
+"l": 0,
+"to": "协作机器人也“疯狂”",
+"lg": "zh",
+"p": 3.5,
+"cr": 3,
+"cv": "Leiphone (雷锋网)"
+},
+{
+"id": "bdc65cb8375cb7",
+"t": "[Experiência] Cavar embaixo da mesa, esfregar até os cantos... Aspirador robô Dreame X60, tamanho grande é um fardo",
+"r": "",
+"u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVnBKSnVHMVVrbUJfbzlWOGdqa0hBQ21hSFRwVE1hMzdoaDRfWW1XX2RGSXRwcnh0VmtKV0FfVTZjUEFqZ3hCLUZoMkdhaU5LcGhjQWQ5cUZCaFZfWFpYVTRLYXVjcmdfNFh0T0RHMjZDN25Tb0RKcW9aRTFNYkV2M3NB0gGWAUFVX3lxTE5xWHV5MHh6QlRTYlowc245Y1JNanczVE8wOW8yNzBnRTlUMEhZTXZOc2Y4ejhJOWp6MzdBZlo1V0dRSUJlM1JvNFJ5U2oxSDk2WFI0MTBqaHBuNnV4WEZxSGFBeVIwZG9tY1NjU1JWdWZtOW5ERzhxZnFQQ1RmLVBDdlpyZTFIbUhNX19GbF83NEpuVGZGQQ?oc=5",
+"f": "Chosunbiz",
+"s": "biz.chosun.com",
+"i": "",
+"d": "2026-11-28T20:57-03:00",
+"c": [
+"casa"
+],
+"l": 0,
+"to": "[체험기] 테이블 밑도 파고들고, 물걸레는 구석까지… 로봇청소기 드리미 X60, 큰 덩치는 부담",
+"lg": "ko",
+"p": 3.5,
+"cr": 3,
+"cv": "Chosun Ilbo"
 },
 {
 "id": "9f68507cfa5549",
@@ -1931,7 +3160,7 @@
 "p": 3.3,
 "cr": 2,
 "cv": "IT之家 (IThome)",
-"mx": 2,
+"mx": 3,
 "rx": "A IT House informou em 29 de novembro que a Tesla está planejando adquirir uma empresa alemã que produz equipamentos relacionados a robôs humanóides. A Tesla pediu ao Escritório Federal de Cartel da Alemanha que aprovasse a aquisição da Emag, uma fabricante de máquinas-ferramenta com sede em Salach, perto de Stuttgart, informou o jornal alemão Handelsblatt.\nA Emag produz máquinas-ferramentas e sistemas de produção para a produção em série de peças metálicas, incluindo sistemas de acionamento para robôs humanóides. A meta da Tesla em Fremont é produzir 1 milhão de robôs por ano, e a maior linha de produção Giga Texas em construção tem uma meta de até 10 milhões de unidades."
 },
 {
@@ -1998,6 +3227,103 @@
 "cv": "IT之家 (IThome)",
 "mx": 3,
 "rx": "Durante a conferência, o sistema operacional inteligente RoboOH 2.0 Release, de código aberto, Hongmeng foi lançado oficialmente. Com o conceito central de \"deixar a complexidade para o sistema e entregar a inovação aos desenvolvedores\", o sistema usa dois componentes principais: a base de operação em nível de sistema RoboMaestro e a camada de abstração de ontologia RoboFrame para construir uma arquitetura de sistema aberto que seja compatível com múltiplas rotas técnicas e suporte diferentes ontologias de robôs. Fornece à indústria nacional de inteligência incorporada uma base de sistema que é controlável de forma independente e ecologicamente aberta.\nSistema operacional inteligente incorporado Hongmeng de código aberto RoboOH2.0Site de cerimônia de lançamento O lançamento da solução de sistema operacional RoboOH é um progresso importante no aprofundamento da exploração de tecnologia de código aberto Hongmeng no campo da inteligência incorporada."
+},
+{
+"id": "a8ee73b15cd182",
+"t": "Black Friday: aspiradores robôs 5 estrelas entram em colapso, aqui estão nossas 4 melhores ofertas de 329",
+"r": "Graças à Black Friday, que na verdade se estende por todo o mês de novembro de 2026, os aspiradores robôs estão disponíveis a preços particularmente vantajosos. O suficiente para cuidar do chão sem sair do sofá, ou mesmo iniciar sessões de aspiração remota, mesmo quando não estiver em casa. As promoções atuais dão…",
+"u": "https://www.lesnumeriques.com/aspirateur-robot/black-friday-des-aspirateurs-robots-5-etoiles-s-effondrent-voici-nos-4-meilleures-offres-des-329-345-n267437.html",
+"f": "Les Numériques",
+"s": "lesnumeriques.com",
+"i": "",
+"d": "2026-11-28T08:07-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "Black Friday : des aspirateurs-robots 5 étoiles s'effondrent, voici nos 4 meilleures offres dès 329",
+"lg": "fr",
+"p": 2.5,
+"cr": 2,
+"cv": "Les Numériques",
+"mx": 9,
+"rx": "Graças à Black Friday, que na verdade se estende por todo o mês de novembro de 2026, os aspiradores robôs estão disponíveis a preços particularmente vantajosos. O suficiente para cuidar do chão sem sair do sofá, ou mesmo iniciar sessões de aspiração remota, mesmo quando não estiver em casa. As promoções atuais dão acesso a dispositivos que se destacaram em nossos testes de laboratório e receberam pontuação máxima. É o caso do P70 Pro Ultra da Mova, líder em limpeza cujas múltiplas opções de configuração e facilidade de manutenção notamos. O aparelho beneficia de um poder de sucção de 30.000 Pa que atinge a marca, esfregonas cujo sistema de limpeza é igualmente eficiente, tudo servido por uma autonomia de cerca de 3 horas em modo standard."
+},
+{
+"id": "610f14800b91ef",
+"t": "ZERITH (robô de potência zero)",
+"r": "",
+"u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DYnJfOTVZalQ0OXRfMF9kU2lQYURibEFyT0JxQUxXWnRwQTVIcFQtY1dVbnZfSGZKeHhWUjRweFFIMC1BTUN1ejB4dnpZbzlzYVNOeXd3?oc=5",
+"f": "Tech in Asia",
+"s": "techinasia.com",
+"i": "",
+"d": "2026-11-28T15:22-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "ZERITH (零次方机器人)",
+"lg": "zh",
+"p": 2.2,
+"cr": 2,
+"cv": "Tech in Asia"
+},
+{
+"id": "a6b6eaf8286358",
+"t": "[NÓS. tarifas sobre superprodução] Os EUA apontam sua espada para IA, robôs e clusters de semicondutores",
+"r": "",
+"u": "https://news.google.com/rss/articles/CBMi1gZBVV95cUxQUEJGQzQtX2I2U29pTzlLQllvMl82VHFMb200cnZidE5CUGI5ZlRMTVZERC1VSlpIYy1hU1ZPOHVTZ1hFUlduRUZfVnJJTTRWWFNoUU92NHk1OTBDdDN5WXEwbzdXSTk0UWVaVldXeTBmUUlRaDJ6MkRGSWZQQUVTWnJQYWluOGNPZ19OT2dhTFYyRFIxTlVDejdRQ3JYWHdiLVNiTFJZdlMtMWZibHRJNl8yLXNQR2RtUnJTd0VvWnlvRVd3MWRwX3VIdEQ2bWl4RWI3dEtkM3dINENfamUzaHNHQVNWTFV3aUFLSGo3Z3Q1YjYxbFdGTWZQTVRNYmt5alVmTGNuTEVRNVd5UV9FajBwSjRwcURXVWViS0NlYXpqLU1hN3pTYV9rR1JLX2lBRmUxaGxLdS1xZng3UTdkUW5aUDd3TUJKYm5PWTVmWXdYQ3RmTklibjZsQW1UTDhVV0RLbzZZS0RHWjJDTVBCcXJJZnI3ZkpIVkg4c3RsODFFdElXNEJwUVpDNmRDWWVXdENDazNkZHJpY1JCTW5GVTcwYkVMbDljU0htWWhwbE5pUDJLdUlPRTQyejgxbEk0RkwyYU9RMDI5RkJDZDAyeVFLLWV5TVV1aXJKMjMwUF9Kci1iY2NEZzByTHdMaFNwSi1NOHFPdnQtcWNXZTE5RExSd2o2ME13QWsycEVUaXBaX1ZsdWlwY0pjR3lxZEoyWFpfVE80SzlTUXl6QVZRQWJIZ3M3RFY5bTVicmU3eWNkQ3BDeUxIblVQR2NvUGE1M05XeDlKd2UyVEJyNjBIanhZN0tHa3FSLTJlQTEwaUowS3NTMnNDcXFuTHNycnRQekdkTF92TnJRYkhwS1otWkJ2ZmZFWDZuNHNFMW9WeWxkVVJEZllGVXROUW9wWWU5QlFOMVFQS1cwbTh4bnVkYlBnN0JGU3dfU0ZlZ3dCcE1SbWZOM082RUY5VU9UdjBCdzNmcldDN1FYNGppV1lUOV9hMW1obDJxQ2pza0xfQVVTdnRpb29ZMDJaSGF4Y0dSdzNVRENhZEhLZFk2RHhnTE1FSW9nTlY5OUNnYUN3MTNzNU1WdHlpTGZMbi1OdGs2Q0d5eW1KUjVLcEZubzFzMWlVTjFUZw?oc=5",
+"f": "전자신문",
+"s": "etnews.com",
+"i": "",
+"d": "2026-11-28T22:26-03:00",
+"c": [
+"negocios"
+],
+"l": 0,
+"to": "[美 과잉생산 관세]美 칼끝, AI·로봇·반도체 클러스터까지 겨눴다",
+"lg": "ko",
+"p": 2.2,
+"cr": 2,
+"cv": "ETNews"
+},
+{
+"id": "fa70992ffdcd3b",
+"t": "Estrutura organizacional da equipe de promoção do Future Robot da Samsung Electronics. Jornal eletrônico DB",
+"r": "",
+"u": "https://news.google.com/rss/articles/CBMi5AVBVV95cUxOQWNDRzNsVV9LbEY4ZTJWZzdyYV9FVzRZcGZlZHhfVnlOVVM4WUtlbXJzR0F1UW9vV2h3a2JraTBnZDZTUUhlYWtoQVlQQmdtSXg3aFhVUTd2UzNUZHp1N0RoSlV2akNSbHdnOU1OeDljOHYtTW9jZjVvQ05JWWs3Y2FlalhmZ0o3aXhfTi1pSE5RMjU3dWM5ZVktaFA1YWlSbzI0d3d5amhsZVItbHN2V2x6MG5zcWZ0SmM2OE5FYlltQUV0WlJfRTkzS0NKOEFrMHlpcldxMWJfMFhwVy1lQzh3TmNkWnVBYnY1SHJpeUN1Q2lxblI1RklQRnJFem9iSnJreHJEUWNoTldkXzFHN1V6QWllSmxLMTVlaVIybnhGVW0yd19FZ0xielBsYWFVZHNxb3hyelZKN1pTTldweHc5eVc3S0xxXzFOeDBuLXg5ZDlVZjFEcWFtd2RyVHhaQXFPTHRSOVF1YXdmU0taQmtWdW44TExjSWNLUXRzQUxGUzZCbzdBcG5EbWlXeENneUttSGpGdEEwVThOY1IxU2c3OUpNRC1DbUNWN2ZZeHdMRWFmUFQweWFyaVNxNGZmSlZJMlYwbTdhNm9pc29GMHIxanZWVktNdE9obFR4X2dHdUl4UjJ5VlBJR3FYS2JObXpkSTVqek5tTDdVUTdyM25fampwWEZrZ2VGUWo2M0RrT0lRUEZwWEJHNXVaSktJbXFXZFdXN3BlczJmMjVONUFqWFJqMUYzRklRUi1FZ3RqcFRhMUNieVVzOHlDQ3BPQ3JYam1NMTNweDNKTm1jTEZiMjRuanpEZ2RsYnUwcFNiY0dvQ1ZYYjFlbjVSOHl4QVFCeTFxMjE3V05VNmFHb3pKOVhOdUlvQUhUZENWdWRXMnU2dFB0S1V0NzlMNENoaHYtMEpRX3JDZzBFN2c3ZFZsOGlya2tGbnEwS3dwcjFTNFIzQldaX0c4OHRONG83MXF6Mw?oc=5",
+"f": "전자신문",
+"s": "etnews.com",
+"i": "",
+"d": "2026-11-28T22:30-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "삼성전자 미래로봇추진단 조직 구조. 전자신문 DB",
+"lg": "ko",
+"p": 2.2,
+"cr": 2,
+"cv": "ETNews"
+},
+{
+"id": "c3aa7c47242ac1",
+"t": "Imagem do conceito de pesquisa conjunta internacional hospedada pela Clobot (imagem AI)",
+"r": "",
+"u": "https://news.google.com/rss/articles/CBMi5AVBVV95cUxPaGcyUDkta1Vlc1FsdVo1dll6MTRkbkFjMnpYWUNxZUJ5ZlEtOVBKZHZncXZRRlREMnc1Y1R5aTZoM2d1M0xHTGt1dHd1RUdRaTBDeXFxUWU5eDJLS2xnRWZWcFdpZjNZTjBBOGJ2NVc1a0R1QTI0M3lHZDVMWEFzVUtfSkw1WEtiWUluY0pMUGNHTDNnNEJySlVpRkhtbk9BX1BkT3NIc0czdjVQaF9Haks1dU5yN1JPWVl6a3VxRGxjZTlKWktiRGFBU1VDUExwSUpmbG5NMXZTSlgzbG9mVXVFeGtERXA1cVVMZnk1UmJ6U0U2Z2l0VnFXRy02dnQtUDF0d1JmMDVENUV5VlU4SFRGb0dpYWRSdzViTUU5ME9PYm1pQlQ1VlBKNW9lR2ZRb19GUGJOT2tBUWw0Wks0R193ZGcwZEdJN25RbDlhUGpHNVAzVk1Nb3o3Q0oxWE1WZXktdUwtS05kZmRJRDRza3p5NnU2eS1IU0dmVDhOYjZRTDVQRG1URFM4SUxIZ2hYQXVTNXBOOFgxaE5ueWhnWTRTbk16OG03UHNFQ3p6aDhKLTRKMkFCNElhMF8yTXVabThzX2paUks5U01VU3BaSmJWR21jbzBRS3lOeVVPVzQ1aVJ1NzdidFhuM2VnRnNzYUIwcGdsZ0F4SmlOU2JGb3ZvdlZjbF9ZWnhiYnNBaXd5QzNTT2szdVgtR3hlSWs3bHIyem80WVUybzdGN0gxZkxYdlVIVkNORHBiMTVpSHRlcFlYVGQ0MU1rVkRwTWtRNlFtM2g2SlRVOS1UZkV3MVVnMmlpSUFmYjAyZzdIdF8yRlQyUjFkeWc1T2lPMUVocHUxc2JSdGp2WEIwb0RGNnNxTDZSV0h4QzBTblJBc3JnR3dIbTRnUVRRRW53SFh5Z1dpRU9PY0VJeGVYSkhFandubjBPSTNoalBDYmNUNWNsMGtCLTFhSWw2VC1jNlVuajJhVg?oc=5",
+"f": "전자신문",
+"s": "etnews.com",
+"i": "",
+"d": "2026-11-28T23:33-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "클로봇 주관 국제공동연구 개념 이미지(AI이미지)",
+"lg": "ko",
+"p": 2.2,
+"cr": 2,
+"cv": "ETNews"
 }
 ],
 "2026-11-27": [
@@ -2493,6 +3819,36 @@
 "rx": "KINGSTON, Washington (AP) – Todo outono nos últimos anos, Deborah Giles começa seu dia de trabalho com uma pergunta em mente: Onde estão as orcas? Giles está rastreando as baleias assassinas residentes no sul, uma espécie ameaçada cuja recuperação populacional está vacilante apesar de anos de proteção. Eles estão usando drones montados com placas de Petri e lâminas de microscópio para coletar gotículas de esguichos de baleias e empregando um cão farejador de cocô para encontrar amostras de fezes, fornecendo verificações de bem-estar tão necessárias para o máximo possível das 76 baleias restantes.\nAntes da colonização do noroeste do Pacífico, a principal presa da orca – o salmão Chinook – pesava mais de 45,36 quilogramas cada e os seus números eram abundantes ao longo da costa oeste, disse Giles. Com as orcas à vista, o piloto de drones e cientista sênior da San Diego Zoo Wildlife Alliance, James Sheppard, lança o drone da proa do barco."
 },
 {
+"id": "a3c30185199478",
+"t": "Passei um dia usando apenas serviços de robô. Veja como eu os classificaria.",
+"r": "Lloyd Lee, do Business Insider, usou todos os serviços de robôs que encontrou em São Francisco, desde robotáxis até serviços de limpeza humanóides.",
+"u": "https://www.businessinsider.com/robot-services-ranking-list-costs-humanoids-robotaxis-2026-11",
+"f": "Business Insider",
+"s": "businessinsider.com",
+"i": "https://i.insider.com/6b0715a473f126f9eccba818?width=1200&format=jpeg",
+"d": "2026-11-27T09:00-03:00",
+"c": [
+"humanoides",
+"autonomos"
+],
+"l": 0,
+"to": "I spent a day only using robot services. Here's how I'd rank them.",
+"lg": "en",
+"p": 7.1,
+"cr": 3,
+"cv": "Business Insider",
+"mx": 1,
+"rx": "Lloyd Lee, do Business Insider, usou todos os serviços de robôs que encontrou em São Francisco, desde robotáxis até serviços de limpeza humanóides.",
+"o": [
+{
+"f": "Business Insider Africa",
+"u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMDBKcjE0ZjVlS3A5aENkSmdybk0yUl9XNGFZRjJZelNNMXFHbEI3VlkwYVFobmx6bHl5eGRQaEJSS0E2R1JDYlB3Y2pZaWgzNE00dUd0OGR2MnhuNzd0bmVDV3prRHk5Nm9aZ2x1NUE0NTdxVkhiQkktYlc1YUFKcUdHWUlkMDFfUUJxUUhfY0JzSjFza1JDRU5Kc1VfdTJYanZqbkk0cm4yaTVfV2tB?oc=5",
+"s": "africa.businessinsider.com",
+"id": "8b8cfa0d37ca44"
+}
+]
+},
+{
 "id": "25804cc85309da",
 "t": "Volvo treina robôs humanóides para lidar com tarefas de fábrica e visa produção em 2027",
 "r": "A Volvo está treinando robôs humanóides AEON da Hexagon em sua fábrica em Ghent, com lançamento de produção previsto para meados de 2027.",
@@ -2724,6 +4080,36 @@
 "rx": "(Central News Service 20261127 15:16:48) O 11º \"2026 TEL Robot\" organizado pela Tokyo Electron (TEL), um fabricante global de equipamentos de fabricação de semicondutores Combat Robot Competition \"realizou suas finais em 21 de novembro. A equipe de P&D\" Kunlun III \", liderada por alunos do Departamento de Engenharia Elétrica da Universidade de Ciência e Tecnologia de Kunshan, liderada pelos professores Zou Chongguang e Li Weizheng, ficou para trás na primeira metade da qualificação, mas fez uma forte recuperação na competição PK da tarde. Finalmente, se destacou entre as 28 equipes classificatórias e ganhou o campeonato e um bônus de NT$ 120.000. Chegou ao topo com grande força e demonstrou sua excelente P&D e força competitiva."
 },
 {
+"id": "2c9b75e1945708",
+"t": "Do Waymo ao Prometheus de Jeff Bezos, conheça os maiores arrecadadores de fundos em robótica e IA física",
+"r": "O financiamento da robótica e da IA ​​física atingiu US$ 97,3 bilhões até agora em 2026, mais que o dobro do total de 2025.",
+"u": "https://www.businessinsider.com/meet-10-robotics-companies-that-raised-most-money-2026-far-2026-11",
+"f": "Business Insider",
+"s": "businessinsider.com",
+"i": "https://i.insider.com/6b076ef30b69407d788a6c76?width=1200&format=jpeg",
+"d": "2026-11-27T07:00-03:00",
+"c": [
+"autonomos",
+"ia"
+],
+"l": 0,
+"to": "From Waymo to Jeff Bezos' Prometheus, meet the biggest fundraisers in robotics and physical AI",
+"lg": "en",
+"p": 6.3,
+"cr": 3,
+"cv": "Business Insider",
+"mx": 1,
+"rx": "O financiamento da robótica e da IA ​​física atingiu US$ 97,3 bilhões até agora em 2026, mais que o dobro do total de 2025.",
+"o": [
+{
+"f": "Business Insider Africa",
+"u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSjBFWnk2T1ppalB5d25UODJuZ3NfbVpNdVZQQS1BREVpalBERFEyNFBTSF84Z2x5bWVJbjk2UXZYVzlER3RrdXQzU0VGemh4eG9LWkxwVlNzQmJpczN5WFVDR09UUWp5Yk5mWmVQR0xMSm9lZFBxbHI2T1pqdzdTVjBsaWV5bXMzMU81ZVp6LTNvcjJNVVQ2RktWNi1MRDJHbE1QN1g2N2dtYmgxajJNR21PQzljajNZRTVJd1VhVndJSF9fbjY4?oc=5",
+"s": "africa.businessinsider.com",
+"id": "f29de362af22cc"
+}
+]
+},
+{
 "id": "b9809b148e2038",
 "t": "Jatos da OTAN dispararam após drone entrar brevemente no espaço aéreo da Letônia",
 "r": "O exército da Letónia não disse de onde veio o drone e alerta que são prováveis ​​mais incursões.",
@@ -2752,6 +4138,35 @@
 ],
 "mx": 1,
 "rx": "O exército da Letónia não disse de onde veio o drone e alerta que são prováveis ​​mais incursões."
+},
+{
+"id": "73c1f987364dda",
+"t": "Comunicado de imprensa: 12/5 Instrutores lindos! Máquina real do robô AI em exibição! “Seminário de utilização/correspondência de IA” realizado! (PR TEMPOS)",
+"r": "■ Visão geral Em Hokkaido, em colaboração com a cidade de Sapporo e outros, realizaremos um seminário onde você poderá aprender sobre as últimas tendências em IA e exemplos de uso avançado, bem como interagir com empresas relacionadas à IA e trocar informações! Palestras de especialistas, consultoria técnica em…",
+"u": "https://mainichi.jp/articles/20261128/pr2/00m/020/033000c",
+"f": "毎日新聞",
+"s": "mainichi.jp",
+"i": "https://www.asahi.com/and/ogp/ogp_and.png",
+"d": "2026-11-27T18:10-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "プレスリリース：12/5 豪華講師陣！AIロボット実機展示あり！「AI利活用・マッチングセミナー」開催！（PR TIMES）",
+"lg": "ja",
+"p": 6.3,
+"cr": 3,
+"cv": "Mainichi",
+"o": [
+{
+"f": "朝日新聞",
+"u": "https://www.asahi.com/and/pressrelease/17086771",
+"s": "asahi.com",
+"id": "b07ab8fd7ef742"
+}
+],
+"mx": 2,
+"rx": "■ Visão geral Em Hokkaido, em colaboração com a cidade de Sapporo e outros, realizaremos um seminário onde você poderá aprender sobre as últimas tendências em IA e exemplos de uso avançado, bem como interagir com empresas relacionadas à IA e trocar informações! Palestras de especialistas, consultoria técnica em diversas áreas, como controle de danos aos animais, indústria primária, manutenção e gestão de infraestrutura..."
 },
 {
 "id": "3cde9b8f0273b2",
@@ -3156,28 +4571,6 @@
 "cv": "Robot Newspaper",
 "mx": 1,
 "rx": "A Dexory do Reino Unido lançou o ‘DexoryView Inspect’, um módulo integrado para segurança de armazéns e conformidade regulatória, que fornece informações sobre o ambiente de armazenamento."
-},
-{
-"id": "a3c30185199478",
-"t": "Passei um dia usando apenas serviços de robô. Veja como eu os classificaria.",
-"r": "Lloyd Lee, do Business Insider, usou todos os serviços de robôs que encontrou em São Francisco, desde robotáxis até serviços de limpeza humanóides.",
-"u": "https://www.businessinsider.com/robot-services-ranking-list-costs-humanoids-robotaxis-2026-11",
-"f": "Business Insider",
-"s": "businessinsider.com",
-"i": "https://i.insider.com/6b0715a473f126f9eccba818?width=1200&format=jpeg",
-"d": "2026-11-27T09:00-03:00",
-"c": [
-"humanoides",
-"autonomos"
-],
-"l": 0,
-"to": "I spent a day only using robot services. Here's how I'd rank them.",
-"lg": "en",
-"p": 5.6,
-"cr": 3,
-"cv": "Business Insider",
-"mx": 1,
-"rx": "Lloyd Lee, do Business Insider, usou todos os serviços de robôs que encontrou em São Francisco, desde robotáxis até serviços de limpeza humanóides."
 },
 {
 "id": "2b3448ef698f5d",
@@ -3700,7 +5093,7 @@
 ],
 "cr": 2,
 "cv": "36Kr",
-"mx": 2,
+"mx": 3,
 "rx": "Para garantir a segurança do seu acesso, o sistema está detectando o ambiente de rede atual. Este processo geralmente leva alguns segundos, aguarde pacientemente."
 },
 {
@@ -3764,35 +5157,6 @@
 "cr": 3,
 "cv": "Robot Newspaper",
 "mx": 3
-},
-{
-"id": "73c1f987364dda",
-"t": "Comunicado de imprensa: 12/5 Instrutores lindos! Máquina real do robô AI em exibição! “Seminário de utilização/correspondência de IA” realizado! (PR TEMPOS)",
-"r": "■ Visão geral Em Hokkaido, em colaboração com a cidade de Sapporo e outros, realizaremos um seminário onde você poderá aprender sobre as últimas tendências em IA e exemplos de uso avançado, bem como interagir com empresas relacionadas à IA e trocar informações! Palestras de especialistas, consultoria técnica em…",
-"u": "https://mainichi.jp/articles/20261128/pr2/00m/020/033000c",
-"f": "毎日新聞",
-"s": "mainichi.jp",
-"i": "",
-"d": "2026-11-27T18:10-03:00",
-"c": [
-"geral"
-],
-"l": 0,
-"to": "プレスリリース：12/5 豪華講師陣！AIロボット実機展示あり！「AI利活用・マッチングセミナー」開催！（PR TIMES）",
-"lg": "ja",
-"p": 5.3,
-"cr": 3,
-"cv": "Mainichi",
-"o": [
-{
-"f": "朝日新聞",
-"u": "https://www.asahi.com/and/pressrelease/17086771",
-"s": "asahi.com",
-"id": "b07ab8fd7ef742"
-}
-],
-"mx": 1,
-"rx": "■ Visão geral Em Hokkaido, em colaboração com a cidade de Sapporo e outros, realizaremos um seminário onde você poderá aprender sobre as últimas tendências em IA e exemplos de uso avançado, bem como interagir com empresas relacionadas à IA e trocar informações! Palestras de especialistas, consultoria técnica em diversas áreas, como controle de danos aos animais, indústria primária, manutenção e gestão de infraestrutura..."
 },
 {
 "id": "c4fb8d6be81359",
@@ -4252,28 +5616,6 @@
 "rx": "Veja notícias e artigos com a tag \"drone+forensics+india\" sobre fabricação."
 },
 {
-"id": "2c9b75e1945708",
-"t": "Do Waymo ao Prometheus de Jeff Bezos, conheça os maiores arrecadadores de fundos em robótica e IA física",
-"r": "O financiamento da robótica e da IA ​​física atingiu US$ 97,3 bilhões até agora em 2026, mais que o dobro do total de 2025.",
-"u": "https://www.businessinsider.com/meet-10-robotics-companies-that-raised-most-money-2026-far-2026-11",
-"f": "Business Insider",
-"s": "businessinsider.com",
-"i": "https://i.insider.com/6b076ef30b69407d788a6c76?width=1200&format=jpeg",
-"d": "2026-11-27T07:00-03:00",
-"c": [
-"autonomos",
-"ia"
-],
-"l": 0,
-"to": "From Waymo to Jeff Bezos' Prometheus, meet the biggest fundraisers in robotics and physical AI",
-"lg": "en",
-"p": 4.8,
-"cr": 3,
-"cv": "Business Insider",
-"mx": 1,
-"rx": "O financiamento da robótica e da IA ​​física atingiu US$ 97,3 bilhões até agora em 2026, mais que o dobro do total de 2025."
-},
-{
 "id": "8771e23ebfc85d",
 "t": "Transforme a fábrica em um centro de aprendizagem de robôs... Greenetta reduz a capacidade de dados 3D em 98%",
 "r": "Você pode ver artigos sobre economia coreana com mais frequência nas pesquisas do Google. A Sociedade Coreana de Empreendedorismo (Presidente Kim Young-tae) anunciou que, em colaboração com a Federação Coreana de Pequenas e Médias Empresas, a Conferência Acadêmica de Outono de 2026 foi realizada no 2º andar da…",
@@ -4502,7 +5844,7 @@
 "p": 4.3,
 "cr": 3,
 "cv": "Les Echos",
-"mx": 2
+"mx": 3
 },
 {
 "id": "7312ad8daf76e9",
@@ -4708,7 +6050,7 @@
 "p": 3.5,
 "cr": 3,
 "cv": "Mainichi",
-"mx": 2
+"mx": 3
 },
 {
 "id": "ba1c23fd644320",
@@ -4729,7 +6071,7 @@
 "p": 3.5,
 "cr": 3,
 "cv": "L'Usine Nouvelle",
-"mx": 2
+"mx": 3
 },
 {
 "id": "f5d4fd23ea8880",
@@ -4788,7 +6130,7 @@
 "p": 3.5,
 "cr": 3,
 "cv": "Reuters",
-"mx": 2
+"mx": 3
 },
 {
 "id": "e0005b30c2c5ae",
@@ -5583,6 +6925,26 @@
 "p": 3.0,
 "cr": 2,
 "cv": "01net"
+},
+{
+"id": "8bb10c3a7a1d6a",
+"t": "A equipe Robit Humanoid da Universidade de Kwangwoon ganhou o primeiro lugar (Prêmio do Presidente) e o segundo lugar (Prêmio do Ministro do Comércio, Indústria e Energia) na categoria de inteligência humanóide.",
+"r": "",
+"u": "https://news.google.com/rss/articles/CBMi3AhBVV95cUxNYWkyTWg0cUVaQml4cGoyVGN0MktWSFRndW9JaTE3WTU5cVJWU0VUQy1LZWoxUFVyOFRNSEk2YTZDck9aUHRRLUJmYmF4NkNJOW8xM2dxajRjZk1FTHVBcE9wVmhpTVcyWTlpSE1VUkZkRUwxS04tZEVIb01sRFQzU0hBSk8xSmEzN1RyQUxkMHpYUjJ4YklkV1FyVHNTS3IyeFRsMUZnQmlJMnZ5UVMyNGt3NEs5NGJ0a1VLQXFCZ0NtemVnWUVFeTZ3U3lXblpVU2Zja285SXd3dlh4cmJBMUdMa0hKQkVZNG9fbU5HaS16UXUtWVBpT0lwVU9WVGVyTjlwdjNBWFQ4X19kaF83czVmem9NYlJEVkJhR01heG5rRkJwSFk3TmM5NjJ1YkxKM3lfRzhzLUZpWnJCZ0lSQVcxeE5DVXR2N1FaZllrS0xaWEQyQTBkbGpLcTQ3Vm5vTEpIa1VRYnM5cHZ4SGJlTFBmRVBOZ0RiUHlzbzE5VWxLZUZHcDNJNE9GZHN3TlVrZlU1anViZjRjZ2Q3QnNXTVJkU1FwMDVWUS0wVTdBYmM3R3IySFNoczNNTXVYeURRd1NpVDVWNlUwa0dGeG5Ca0VoMXNyaDdSbnp5UUg3cUZKRVpKeFYwQ1BUdl9CTl8zclJJY0hsMllDNl9WMXozREhEWTZRekVXYU53STJMRzBFbEhGbGRVZ3A2YVRlaEdfVTAxRzhaSjhjd21UTVNsRHQ1SzI1SDRFNC1VRE12WFJFV3VKdTdlOUUtNUdyS2hjdlVZd29rRkZaVzFuVks2blU2R0xLc1NxMHV4MUItenIzTVpCLWlaZHYtS2tCcVlZenlhSFgyUHpNaTAtdEZ2SEt5eEJvT1lDWTIyUGk1VVZMWU5MazkzMS03M3VfWEdVSmFIT3Q0U0x4NEx6Tko1Vl9sSGFNVFkyQy0xeE8tOU9JaEZscHA1RHBoVlNpc2JXR3E5QVc5MlV3bDB0MWhuTlJKUm1UQkZKRFNrVENMaWZ4bHdPVzBsbk03TTlsTVhqRW5TMTdJUTNscF80ZXRtUENvdkk3Q3JJcDdIRldlRUp5b3pQdFF2RS1EU3ctakFpNlBRQm9pelY3Z1ZLYThxaERTazhOR0xDX0txQVlWcXJxSTY3c2dMbzZZWnZCYWtWaGwxNkFIRzVBUEMzU1ViZnhvaDQyWk4zQ1lJMzlnUFdjcHFOblh6aU1MVTMzSUtFUE1yLUx2M1hsZDVyN1g3V2VGUzh6VkltWVY1dDBqakNCRzNIcE4wd051Sy02eGN4b2tiTGFIa0pJVkVqNGpMMjRTN3hJSDJaNEN4aGYzMUVFaUxCRVNITzZlUWc2Y1RjUi1TMHFtM3BhXzFsWldkQmNiUHA0R1VGbnlxdHdkNDZCQkJER184X3BpNzVHNG1EV3UxX0FXdy1pZURIYm9nQ0wwY3VxaEJmZnNBYlp3WmpMWjlDeUVwOEdJSkU?oc=5",
+"f": "전자신문",
+"s": "etnews.com",
+"i": "",
+"d": "2026-11-27T09:44-03:00",
+"c": [
+"humanoides",
+"ia"
+],
+"l": 0,
+"to": "광운대 로빛 휴머노이드팀이 휴머노이드 지능형 부문에서 1위(대통령상)와 2위(산업통상부장관상)를 수상했다.",
+"lg": "ko",
+"p": 3.0,
+"cr": 2,
+"cv": "ETNews"
 },
 {
 "id": "c5e1006ffb7a7e",
@@ -6983,7 +8345,7 @@
 "u": "https://www.straitstimes.com/paid-press-releases/robotera-puts-45-humanoid-robots-into-large-scale-fleet-operations-at-china-post-20261126",
 "f": "The Straits Times",
 "s": "straitstimes.com",
-"i": "https://www.roboticstomorrow.com/images/facebooknews.jpg",
+"i": "https://www.straitstimes.com/og/st-bg-1200x630.jpg",
 "d": "2026-11-26T08:23-03:00",
 "c": [
 "humanoides"
@@ -10986,6 +12348,26 @@
 "cv": "01net"
 },
 {
+"id": "a7a860a8c82a29",
+"t": "Mercado de robôs industriais baseados em IA – (Dados = Global Market Insight)",
+"r": "",
+"u": "https://news.google.com/rss/articles/CBMi5AVBVV95cUxNOS05Zm1BOE52VzVlNTRYX0ZCbTh6ZWc2N29KeHFjRHNHTUZGemV0WE9HTlNrTXBpaUoycjBlSTVuaVJFMC1FYmxFcmFLeF94WEMtVFFLNFB6LVJzcGJBX2Q5amVRM04xaW9lYXhaTXloWkx2dHg4TGNWVW5jZFlmcHhzYWFuX3VDcjJuMEZHXzZpekkzcExYYzJQSzU2WGlFYmJ0Q2ZqV0dILUpPX3JnQ1dCREtna2U2TlNlbWNnSUhPQ1FJNFRER0kxS3NJUmpwdXpEMzJQby1NbWF2WC1JY3RyYXpuSVpLNE56ZVNmRHUtZXhJOUtxT19Vb0ZyQTdOdGxhY1dTMVFnWmZQUndhbXJ2NDFQV0JmcnVkREFRci1JcUVEWFY4NmpzcTJnQjVBV3lTTS03VmRYT0FqdjRWTFZ6YnV0QWpRSURQMlF0MnBBclN0YWxYNjcyN1ZkdU9wWjdtSlhSX0xjTkJyN3ExZ2lSeFJYbkE3NW52NF9TT210Nkkwa1lSX0JvSl9zX1JQRGtVelg3N1FrUnZyc180T21ub1RqaEhyMTVZTlNUSWI2WWx6clZ4Zk9UUjZzRDNyZU5QYVBCS0paSWlGT2tqUnFxaWJMdk1KTE10SVFDenVVZFhmYkJKbDNBN2Z3OHh3cDNmTjRCN1lfc1NLZUY0T0x0bS1rNzdxQXN6cVdsZFliWXlqUXBpQS1IS2ROM3RNRkJ0RXdvWDlUVW1qYjZpUGdNSmhvTE9MbW5wUE14cjJ1ZUtPUmgxZEVMNnY2YjRibW15MmdFLVBYaUszdnh3VkhqajAyVmdPdnJyVTMzYkpEVFFMbFpHT1BDZzRNZWVyRGE2UHkyNzNSVndoUkR0Y0ZhVXd5N1kzRlQ0OFhZeVkwbURGMzBYZl9Mc3N5U3dKR3N2UThEekFUQ1lpVnJ1SlUwem52NERnd2hBQmR3Q3VHRllGNHNkbTZVZy1XNmhPRDlKMA?oc=5",
+"f": "전자신문",
+"s": "etnews.com",
+"i": "",
+"d": "2026-11-26T20:40-03:00",
+"c": [
+"industriais",
+"negocios"
+],
+"l": 0,
+"to": "AI 기반 산업용 로봇 시장 - (자료=글로벌마켓인사이트)",
+"lg": "ko",
+"p": 2.2,
+"cr": 2,
+"cv": "ETNews"
+},
+{
 "id": "fe163d96e6fd33",
 "t": "O robô limpador de água de 28 cm de diâmetro está com 20% de desconto! 5 novos produtos SwitchBot estão disponíveis nas ofertas da Amazon Black Friday",
 "r": "",
@@ -11079,6 +12461,25 @@
 "p": 2.2,
 "cr": 2,
 "cv": "ITmedia"
+},
+{
+"id": "02bc1ec5773ff9",
+"t": "Os funcionários da LG U+ estão demonstrando a comunicação 5G SA usando o robô de entrega Dal-i.",
+"r": "",
+"u": "https://news.google.com/rss/articles/CBMi-gZBVV95cUxOdkZvMl9Nb0VBX205WXd5UTZCWlVoZkJUWms0YnBQdlVMUW9MaGtiVmlseV9kQUozbFU0SFFDWHRkNlhKeVczY1N3cHhCVWZZMnlWY0FDVHZkOUw5UXJTazFHY3RFX3R3M3FjbnpKMHNLTk1PZFlqaWt6d1czSUNCWV9memlsb0RZZmFVbER3dzJ3NHRRYVh6SlBZXzFDSkhNaXp6ZE1SN0RtRmNTZlJTM0NtcWNJejBiNzRydkxPa0NwWWU3dGI0NTc4T0otUzNadTdySlh4SnJQSEFrNW5iVGUwRjYyVHJQY3N5c1pZRnZ3dkhCQUJwSnRDT0lybWxEbkFUSXdObzktNVM5UEVOWEZwTUViYnRtZ3NIbkREUEszMzlDTUlRSmpKeEpsWjl0bzVjSEFSb1lwWE1OTkdpdEo1M2pOaFoxS2NMdmVSSnk5bXpZYk44aFlQalhKb0g3RkFCdUg2U2xfdUl3eGJlXzF1ZFdaRTRxRVlnZEIyUzJtc2ZCbHhjRkZHbl8zVFY5cXk3WjVCamtXWGZ3OFBPck1SWHdjOXY2NEdsMFd0QVVwNkV1am0zNkJkcjNwc2ZWS3YzbHR5SHI4M2d6YXI1ck1KS2RtSW9tS1JGZDlaQXB0M284ZHZKa2UxRERuT2ZrWUVTOFFMc2Y2d0o3azc5bmhXajlkRlBKZ0w4RVdDLWl1X0d1YnJRZWsyOEVXcG5sbVhrWVZMR3otRjAwSF9fMXF1UjFvcGc4SFhXU09mblRaQ2ZKaV9jX2JvWWRKcV80elRVcnVocERTMmpmQnZXZXN6cE1NcG5jNXlDbTlwaS1oOG0zUmd6MVJGRVhESTBtR3ZLMTJ3TFN6MHo2VGwydFdYZnVEcFR5NEVqZmhka2JpSXlKZ3dTalJ4Wm01Uzg2YjBNb0pkR1pRbVZkTjkxc3VMZVhMM21HbWN2ZEpRRDgyX3ItWFdtcjhrNHdQMFBjNnFvc0EzZTh3b2djWk1VTXhWNjF3TzhLOVFVbVZPaFAtQlRJWkpCcGVsdi1NTFFLR294RHVVNGo4WFgyMmc2WjY0SklaZjVxOWp2QldJR3dEQlFmd2V6NnpZYjN1Zkw5MG83NFZHOU1KYUhJcTVFOFpJbUhBVUREajhEVlhlVi00UTczS0NqUHo4WlhhazRXRlZZUjhxRml4dw?oc=5",
+"f": "전자신문",
+"s": "etnews.com",
+"i": "",
+"d": "2026-11-26T22:02-03:00",
+"c": [
+"entrega"
+],
+"l": 0,
+"to": "LG유플러스 직원이 달이 딜리버리 로봇을 활용해 5G SA 통신을 실증하고 있다.",
+"lg": "ko",
+"p": 2.2,
+"cr": 2,
+"cv": "ETNews"
 },
 {
 "id": "9ac26c1f9d5bae",
@@ -11724,6 +13125,42 @@
 ]
 },
 {
+"id": "fb980c1736705d",
+"t": "Assam CM estabelece bases para unidade de fabricação de drones e anti-drones no distrito de Kamrup",
+"r": "Não venderemos nem compartilharemos suas informações pessoais para informar os anúncios que você vê. Você ainda poderá ver anúncios com base em interesses se suas informações forem vendidas ou compartilhadas por outras empresas ou se tiverem sido vendidas ou compartilhadas anteriormente. O ministro-chefe de Assam…",
+"u": "https://government.economictimes.indiatimes.com/amp/news/defence/assam-cm-lays-foundation-for-drone-anti-drone-manufacturing-unit-in-kamrup-district/136159257",
+"f": "ET Government",
+"s": "government.economictimes.indiatimes.com",
+"i": "https://etimg.etb2bimg.com/thumb/msid-136159257,imgsize-376463,width-1200,height=627,overlay-etgovernment,resizemode-75/news/defence/assam-cm-lays-foundation-for-drone-anti-drone-manufacturing-unit-in-kamrup-district.jpg",
+"d": "2026-11-25T08:18-03:00",
+"c": [
+"drones",
+"industriais"
+],
+"l": 0,
+"to": "Assam CM lays foundation for drone, anti-drone manufacturing unit in Kamrup district",
+"lg": "en",
+"p": 7.8,
+"cr": 3,
+"cv": "The Economic Times",
+"mx": 1,
+"rx": "Não venderemos nem compartilharemos suas informações pessoais para informar os anúncios que você vê. Você ainda poderá ver anúncios com base em interesses se suas informações forem vendidas ou compartilhadas por outras empresas ou se tiverem sido vendidas ou compartilhadas anteriormente. O ministro-chefe de Assam, Himanta Biswa Sarma, lançou as bases para uma instalação de fabricação de defesa da Speed4Defence Systems. Esta instalação produzirá drones, sistemas anti-drones e estruturas pré-fabricadas para as forças armadas.",
+"o": [
+{
+"f": "ET Manufacturing",
+"u": "https://manufacturing.economictimes.indiatimes.com/news/aerospace-defence/assam-cm-lays-foundation-for-drone-anti-drone-manufacturing-unit-in-kamrup-district/136162286",
+"s": "manufacturing.economictimes.indiatimes.com",
+"id": "2a5679cd49c028"
+},
+{
+"f": "ETGovernment",
+"u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVjl5MWcxVlJqNEhDWGVzSDdJNDJwS2VQdjh3TXVja1A4OU5KOTVzYzVVV2dRYjAxS05SeC1jU3NLVmZDYTNNbmxFeWxmcnBWd3FRRVNKOFFYY1ktVGd4MGhTTl9RLUpKQVZ0Z3BCd29DUVJXODJSalVSLUJocmpQSHFobU9seWdoNl9lUk9uMkRkMUJDUndlbkdaWTJ4dHFvSEZOUWRFXzdzekFDMGphcTZsUkVCVlhBQk5UT2ZOSVkyNFdtUDE2Y19haG12dlpObDFaYmFHUTdTMm1NWGVocmM0eWJaQTVDMmfSAe8BQVVfeXFMUHg3a2wxYjM1RzJ5OURlZS1UWFMtbFAyTVBqbFdDQUhwWmdRR0xReEVvd0J3WUpPRE84Z1FFZG1Qdkp5UVIybk5XUFVSYUdYYjVMa1N1RnpDZDJ3MURSRVV0VUNKd2JVU054R1RhNzB0dllYOUhMaHJkZGtldWxMdGg2V3kxZG1kNVRFWUk0RnhWWnltOTBmTTNBMTduQXZrLUZ2TGtuNHkxdzNGZ2RMRkxqRkNxWkg0QlMwS3Vrckh2RmVUcmZjRC1OdkN4YzU3YWhuUk9qWk4yUVBvc2NER3FfV2JtdkpFYko5SFlmZzQ?oc=5",
+"s": "government.economictimes.indiatimes.com",
+"id": "1c33b5a9a4bced"
+}
+]
+},
+{
 "id": "553bea15b7e6bf",
 "t": "O robô de entrega de Baemin, 'Dilly', leva o elevador do apartamento até a porta da frente",
 "r": "Baedal Minjok (Baemin) está introduzindo um serviço de entrega robótica que recebe comida de um restaurante e a entrega na porta da frente através do elevador do apartamento. A operadora Baemin Woowa Brothers anunciou no dia 25 que assinou um 'acordo comercial para a expansão dos serviços de entrega de robôs' contendo…",
@@ -12060,6 +13497,36 @@
 ]
 },
 {
+"id": "5b5840a87d36b6",
+"t": "Comunicado de imprensa: [Universidade Kyoto Tachibana] O artesanato pode ser herdado pela IA? - O desafio da robótica de IA para conectar indústrias tradicionais, habilidades qualificadas e cultura ao futuro - palestra especial RoboNext2026 realizada (PR TIMES)",
+"r": "A Universidade Kyoto Tachibana dará uma palestra especial no \"RoboNext2026\" (patrocinado pela Japan Robot Association, Nikkan Kogyo Shimbun) a ser realizada na Intex Osaka na sexta-feira, 4 de dezembro de 2026, \"O artesanato pode ser passado para a IA? - Robôs de IA que conectam indústrias tradicionais, habilidades…",
+"u": "https://mainichi.jp/articles/20261125/pr2/00m/020/840000c",
+"f": "毎日新聞",
+"s": "mainichi.jp",
+"i": "https://www.asahi.com/and/ogp/ogp_and.png",
+"d": "2026-11-25T05:23-03:00",
+"c": [
+"ia",
+"competicoes"
+],
+"l": 0,
+"to": "プレスリリース：［京都橘大学］匠の技はAIに受け継げるのか-伝統産業・熟練技能・文化を未来へつなぐAIロボティクスの挑戦-RoboNext2026 特別講演開催（PR TIMES）",
+"lg": "ja",
+"p": 6.3,
+"cr": 3,
+"cv": "Mainichi",
+"mx": 2,
+"o": [
+{
+"f": "朝日新聞",
+"u": "https://www.asahi.com/and/pressrelease/17079265",
+"s": "asahi.com",
+"id": "375ef3ad43b012"
+}
+],
+"rx": "A Universidade Kyoto Tachibana dará uma palestra especial no \"RoboNext2026\" (patrocinado pela Japan Robot Association, Nikkan Kogyo Shimbun) a ser realizada na Intex Osaka na sexta-feira, 4 de dezembro de 2026, \"O artesanato pode ser passado para a IA? - Robôs de IA que conectam indústrias tradicionais, habilidades qualificadas e cultura ao futuro..."
+},
+{
 "id": "3dc3f79566d3d4",
 "t": "O alarme de incêndio na fábrica Changhua Hemei causou explosões. O corpo de bombeiros despachou robôs para resgatar os animais durante 2 horas.",
 "r": "Um incêndio ocorreu em uma fábrica de processamento de metal na Xinzhong Road, cidade de Hemei, condado de Changhua, ao meio-dia de hoje. Devido ao armazenamento de gás e gás acetileno no segundo andar, ocorreu uma explosão no local. O Corpo de Bombeiros do condado de Changhua recebeu a denúncia e foi ao resgate…",
@@ -12088,36 +13555,6 @@
 "cv": "United Daily News",
 "mx": 1,
 "rx": "Um incêndio ocorreu em uma fábrica de processamento de metal na Xinzhong Road, cidade de Hemei, condado de Changhua, ao meio-dia de hoje. Devido ao armazenamento de gás e gás acetileno no segundo andar, ocorreu uma explosão no local. O Corpo de Bombeiros do condado de Changhua recebeu a denúncia e foi ao resgate. Robôs de combate a incêndio foram usados ​​para entrar e demoraram 2 horas para apagar o fogo. A causa do incêndio está sendo investigada pelo Corpo de Bombeiros. O Corpo de Bombeiros do Condado de Changhua recebeu um relatório por volta das 12h08 de hoje. O repórter disse que havia fumaça e fogo vindo do segundo andar da fábrica de processamento de metal. Ele disse ainda que gás e gás acetileno estavam armazenados no segundo andar. Houve uma explosão no local e havia risco de queimaduras.\nThe fire department immediately dispatched 8 fire engines of various types, 1 ambulance, and 19 firefighters to the scene, and also deployed fire-fighting robots to the scene."
-},
-{
-"id": "fb980c1736705d",
-"t": "Assam CM estabelece bases para unidade de fabricação de drones e anti-drones no distrito de Kamrup",
-"r": "Não venderemos nem compartilharemos suas informações pessoais para informar os anúncios que você vê. Você ainda poderá ver anúncios com base em interesses se suas informações forem vendidas ou compartilhadas por outras empresas ou se tiverem sido vendidas ou compartilhadas anteriormente. O ministro-chefe de Assam…",
-"u": "https://government.economictimes.indiatimes.com/amp/news/defence/assam-cm-lays-foundation-for-drone-anti-drone-manufacturing-unit-in-kamrup-district/136159257",
-"f": "ET Government",
-"s": "government.economictimes.indiatimes.com",
-"i": "https://etimg.etb2bimg.com/thumb/msid-136159257,imgsize-376463,width-1200,height=627,overlay-etgovernment,resizemode-75/news/defence/assam-cm-lays-foundation-for-drone-anti-drone-manufacturing-unit-in-kamrup-district.jpg",
-"d": "2026-11-25T08:18-03:00",
-"c": [
-"drones",
-"industriais"
-],
-"l": 0,
-"to": "Assam CM lays foundation for drone, anti-drone manufacturing unit in Kamrup district",
-"lg": "en",
-"p": 6.3,
-"cr": 3,
-"cv": "The Economic Times",
-"mx": 1,
-"rx": "Não venderemos nem compartilharemos suas informações pessoais para informar os anúncios que você vê. Você ainda poderá ver anúncios com base em interesses se suas informações forem vendidas ou compartilhadas por outras empresas ou se tiverem sido vendidas ou compartilhadas anteriormente. O ministro-chefe de Assam, Himanta Biswa Sarma, lançou as bases para uma instalação de fabricação de defesa da Speed4Defence Systems. Esta instalação produzirá drones, sistemas anti-drones e estruturas pré-fabricadas para as forças armadas.",
-"o": [
-{
-"f": "ET Manufacturing",
-"u": "https://manufacturing.economictimes.indiatimes.com/news/aerospace-defence/assam-cm-lays-foundation-for-drone-anti-drone-manufacturing-unit-in-kamrup-district/136162286",
-"s": "manufacturing.economictimes.indiatimes.com",
-"id": "2a5679cd49c028"
-}
-]
 },
 {
 "id": "26e3bab3a813b7",
@@ -13417,36 +14854,6 @@
 "cr": 3,
 "cv": "Robot Newspaper",
 "mx": 3
-},
-{
-"id": "5b5840a87d36b6",
-"t": "Comunicado de imprensa: [Universidade Kyoto Tachibana] O artesanato pode ser herdado pela IA? - O desafio da robótica de IA para conectar indústrias tradicionais, habilidades qualificadas e cultura ao futuro - palestra especial RoboNext2026 realizada (PR TIMES)",
-"r": "A Universidade Kyoto Tachibana dará uma palestra especial no \"RoboNext2026\" (patrocinado pela Japan Robot Association, Nikkan Kogyo Shimbun) a ser realizada na Intex Osaka na sexta-feira, 4 de dezembro de 2026, \"O artesanato pode ser passado para a IA? - Robôs de IA que conectam indústrias tradicionais, habilidades…",
-"u": "https://mainichi.jp/articles/20261125/pr2/00m/020/840000c",
-"f": "毎日新聞",
-"s": "mainichi.jp",
-"i": "",
-"d": "2026-11-25T05:23-03:00",
-"c": [
-"ia",
-"competicoes"
-],
-"l": 0,
-"to": "プレスリリース：［京都橘大学］匠の技はAIに受け継げるのか-伝統産業・熟練技能・文化を未来へつなぐAIロボティクスの挑戦-RoboNext2026 特別講演開催（PR TIMES）",
-"lg": "ja",
-"p": 5.3,
-"cr": 3,
-"cv": "Mainichi",
-"mx": 1,
-"o": [
-{
-"f": "朝日新聞",
-"u": "https://www.asahi.com/and/pressrelease/17079265",
-"s": "asahi.com",
-"id": "375ef3ad43b012"
-}
-],
-"rx": "A Universidade Kyoto Tachibana dará uma palestra especial no \"RoboNext2026\" (patrocinado pela Japan Robot Association, Nikkan Kogyo Shimbun) a ser realizada na Intex Osaka na sexta-feira, 4 de dezembro de 2026, \"O artesanato pode ser passado para a IA? - Robôs de IA que conectam indústrias tradicionais, habilidades qualificadas e cultura ao futuro..."
 },
 {
 "id": "6b62276066c71d",
@@ -17769,7 +19176,7 @@
 "u": "https://udn.com/news/story/7240/9898449",
 "f": "UDN",
 "s": "udn.com",
-"i": "https://money.udn.com/SSI/ednvip/default_logo/logo_1280.png",
+"i": "https://udn.com/static/img/UDN_BABY.png",
 "d": "2026-11-24T01:56-03:00",
 "c": [
 "negocios",
@@ -17857,7 +19264,7 @@
 "u": "https://money.udn.com/money/story/11074/9899462",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://money.udn.com/static/img/moneyudn.jpg",
+"i": "https://udn.com/static/img/UDN_BABY.png",
 "d": "2026-11-24T13:30-03:00",
 "c": [
 "competicoes"
@@ -19915,29 +21322,6 @@
 "rx": "Sargento John White, da RCMP da Nova Escócia, fala sobre o uso da tecnologia drone."
 },
 {
-"id": "a458ab4b643683",
-"t": "Robôs de limpeza comercial e comodidades ecológicas serão exibidos na 1ª Hospitality Tech EXPO",
-"r": "~Equipe dedicada estará disponível no dia para propor soluções ideais para resolver a escassez de mão de obra e diferenciar instalações~ iGoods Co., Ltd. (Sede: Shibuya-ku, Tóquio), que vende robôs de limpeza comercial e produz comodidades e equipamentos ecológicos, realizará um evento de 2 de dezembro (quarta-feira)…",
-"u": "https://www.asahi.com/and/pressrelease/17077129",
-"f": "朝日新聞",
-"s": "asahi.com",
-"i": "",
-"d": "2026-11-24T20:00-03:00",
-"c": [
-"servico",
-"competicoes",
-"medicina"
-],
-"l": 0,
-"to": "業務用清掃ロボットとエコなアメニティを一挙に展示「第1回 ホスピタリティテックEXPO」に出展",
-"lg": "ja",
-"p": 4.8,
-"cr": 3,
-"cv": "Asahi Shimbun",
-"mx": 9,
-"rx": "~Equipe dedicada estará disponível no dia para propor soluções ideais para resolver a escassez de mão de obra e diferenciar instalações~ iGoods Co., Ltd. (Sede: Shibuya-ku, Tóquio), que vende robôs de limpeza comercial e produz comodidades e equipamentos ecológicos, realizará um evento de 2 de dezembro (quarta-feira) a 4 de dezembro (sexta-feira) de 2026 em Ariake…"
-},
-{
 "id": "dd028fd539848f",
 "t": "‘Dependemos deles mais do que costumávamos’: o uso de drones RCMP continua a crescer",
 "r": "À medida que a tecnologia dos drones continua a crescer e a avançar, a RCMP nas Marítimas está a utilizá-la mais para uma variedade de casos.",
@@ -20774,6 +22158,29 @@
 "cv": "The Globe and Mail",
 "mx": 9,
 "rx": "A Northrop Grumman NOC está fortalecendo sua posição no mercado de sistemas de combate a aeronaves não tripuladas (C-UAS), à medida que os clientes militares buscam soluções móveis e eficazes para enfrentar as crescentes ameaças de drones. A crescente procura de capacidades integradas de defesa aérea poderá criar oportunidades para os prestadores de serviços de defesa com tecnologias avançadas de sensores, armas e munições.\nEm 17 de outubro de 2026, a Northrop Grumman demonstrou uma solução integrada de combate a drones móveis durante um exercício de tiro real. A crescente procura de soluções anti-drones, combinada com investimentos para expandir as capacidades de produção, poderia apoiar o negócio de defesa da Northrop Grumman. Os seus sensores, interceptores e sistemas de defesa integrados posicionam-na para beneficiar da crescente procura de soluções para detectar e combater ameaças aéreas não tripuladas."
+},
+{
+"id": "a458ab4b643683",
+"t": "Robôs de limpeza comercial e comodidades ecológicas serão exibidos na 1ª Hospitality Tech EXPO",
+"r": "~Equipe dedicada estará disponível no dia para propor soluções ideais para resolver a escassez de mão de obra e diferenciar instalações~ iGoods Co., Ltd. (Sede: Shibuya-ku, Tóquio), que vende robôs de limpeza comercial e produz comodidades e equipamentos ecológicos, realizará um evento de 2 de dezembro (quarta-feira)…",
+"u": "https://www.asahi.com/and/pressrelease/17077129",
+"f": "朝日新聞",
+"s": "asahi.com",
+"i": "",
+"d": "2026-11-24T20:00-03:00",
+"c": [
+"servico",
+"competicoes",
+"medicina"
+],
+"l": 0,
+"to": "業務用清掃ロボットとエコなアメニティを一挙に展示「第1回 ホスピタリティテックEXPO」に出展",
+"lg": "ja",
+"p": 3.8,
+"cr": 3,
+"cv": "Asahi Shimbun",
+"mx": 9,
+"rx": "~Equipe dedicada estará disponível no dia para propor soluções ideais para resolver a escassez de mão de obra e diferenciar instalações~ iGoods Co., Ltd. (Sede: Shibuya-ku, Tóquio), que vende robôs de limpeza comercial e produz comodidades e equipamentos ecológicos, realizará um evento de 2 de dezembro (quarta-feira) a 4 de dezembro (sexta-feira) de 2026 em Ariake…"
 },
 {
 "id": "9a7d0882aa1783",
@@ -26946,6 +28353,25 @@
 "cv": "Les Numériques",
 "mx": 1,
 "rx": "A Dyson busca se reposicionar no setor de robôs de limpeza com o Dyson R2 Nurovi Wash+Dry, um dispositivo multifuncional projetado para a limpeza diária de pisos duros. Este modelo se destacou durante a visita ao nosso laboratório pela eficiência de sucção e pela estação sem saco que reduz custos de manutenção. Por ocasião da Black Friday, este aspirador robot desce para 469,00€ na Amazon, ou cerca de 30% menos que o preço médio observado nos últimos 30 dias (671,67€).\nNo banco de testes, o Dyson R2 Nurovi Wash+Dry garante uma recolha cuidadosa do pó em superfícies duras e em fissuras no pavimento em parquet, ao mesmo tempo que mantém um nível de ruído contido na potência máxima. Suas habilidades motoras permitem superar soleiras ou obstáculos de até 4 cm, o que evita bloqueios recorrentes entre duas partes."
+},
+{
+"id": "b1e9e0462a28e0",
+"t": "Drones da Amazon sobrevoam o Monte. Julieta com Nashville ainda “chegando em breve”",
+"r": "",
+"u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbUctQ05EbnFkOHE2cVZHSGJzRzA0REVRazU1UVJEaGlHUFNhSUh6ZEpzRUI1a19XMjctek1TWXZGZ3lRVUVDdG95NkE3X1hZSHNXaUxHeDFlN2lIelJyWjJ2dVFlN3ZkNk1tYTcteEVId2QwaEwzdXdQVTdtUnhuTFhDZERmZEFKZGpWNklhYl84RWRzLXBBM3hxN2c?oc=5",
+"f": "DroneXL",
+"s": "dronexl.co",
+"i": "",
+"d": "2026-11-23T12:08-03:00",
+"c": [
+"drones"
+],
+"l": 0,
+"to": "Amazon Drones Fly Over Mt. Juliet With Nashville Still 'Coming Soon'",
+"lg": "en",
+"p": 3.5,
+"cr": 3,
+"cv": "DroneXL"
 },
 {
 "id": "a6be308b1fe4bc",
@@ -37672,36 +39098,6 @@
 ]
 },
 {
-"id": "07bfb6103d754b",
-"t": "Logistics Reply expande atendimento assistido por robô no Quality Group",
-"r": "O projeto baseia-se em uma colaboração existente entre as duas empresas. No início de 2024, a TQG já havia implantado a plataforma de gerenciamento de armazéns LEA Reply™ em cinco locais de armazenamento, apoiando sua rede logística mais ampla.",
-"u": "http://www.afp.com/en/infos/logistics-reply-expands-robot-assisted-fulfilment-quality-group",
-"f": "AFP.com",
-"s": "afp.com",
-"i": "https://www.roboticstomorrow.com/images/facebooknews.jpg",
-"d": "2026-11-19T06:00-03:00",
-"c": [
-"logistica"
-],
-"l": 0,
-"to": "Logistics Reply Expands Robot-Assisted Fulfilment at The Quality Group",
-"lg": "en",
-"p": 7.1,
-"cr": 3,
-"cv": "AFP",
-"mx": 2,
-"o": [
-{
-"f": "Robotics Tomorrow",
-"u": "http://www.RoboticsTomorrow.com/news/2026/11/19/logistics-reply-expands-robot-assisted-fulfilment-at-the-quality-group/27416",
-"s": "roboticstomorrow.com",
-"id": "4ff85e0a20bcda"
-}
-],
-"esp": 1,
-"rx": "No início de 2024, a TQG já havia implantado a plataforma de gerenciamento de armazéns LEA Reply™ em cinco locais de armazenamento, apoiando sua rede logística mais ampla. Logistics Reply, empresa do Grupo Reply especializada em soluções de software para execução da cadeia de suprimentos e gestão de armazéns, aprofundou sua colaboração com o The Quality Group (TQG) implementando um sistema ágil de intralogística para o novo centro de distribuição da empresa em Elsdorf, perto de Bremen. A robótica por si só não resolve os desafios de escala; a orquestração inteligente é o que permite que as operações intralogísticas permaneçam ágeis, mesmo sob flutuações extremas de demanda.\" Logistics Reply Logistics Reply é a empresa do Grupo Reply especializada em soluções de software para execução da cadeia de suprimentos e gerenciamento de armazéns."
-},
-{
 "id": "b8afc9a9b09a44",
 "t": "Robôs dançantes, máquinas servindo: Shenzhen mostra sua força tecnológica na cúpula da APEC",
 "r": "Cúpula da APEC, Shenzhen se transforma em uma vitrine da alta tecnologia chinesa. Robôs humanóides entretêm jornalistas cantando e dançando.",
@@ -37926,6 +39322,36 @@
 "id": "317cb08331f2e9"
 }
 ]
+},
+{
+"id": "07bfb6103d754b",
+"t": "Logistics Reply expande atendimento assistido por robô no Quality Group",
+"r": "O projeto baseia-se em uma colaboração existente entre as duas empresas. No início de 2024, a TQG já havia implantado a plataforma de gerenciamento de armazéns LEA Reply™ em cinco locais de armazenamento, apoiando sua rede logística mais ampla.",
+"u": "http://www.afp.com/en/infos/logistics-reply-expands-robot-assisted-fulfilment-quality-group",
+"f": "AFP.com",
+"s": "afp.com",
+"i": "",
+"d": "2026-11-19T06:00-03:00",
+"c": [
+"logistica"
+],
+"l": 0,
+"to": "Logistics Reply Expands Robot-Assisted Fulfilment at The Quality Group",
+"lg": "en",
+"p": 6.1,
+"cr": 3,
+"cv": "AFP",
+"mx": 1,
+"o": [
+{
+"f": "Robotics Tomorrow",
+"u": "http://www.RoboticsTomorrow.com/news/2026/11/19/logistics-reply-expands-robot-assisted-fulfilment-at-the-quality-group/27416",
+"s": "roboticstomorrow.com",
+"id": "4ff85e0a20bcda"
+}
+],
+"esp": 1,
+"rx": "No início de 2024, a TQG já havia implantado a plataforma de gerenciamento de armazéns LEA Reply™ em cinco locais de armazenamento, apoiando sua rede logística mais ampla. Logistics Reply, empresa do Grupo Reply especializada em soluções de software para execução da cadeia de suprimentos e gestão de armazéns, aprofundou sua colaboração com o The Quality Group (TQG) implementando um sistema ágil de intralogística para o novo centro de distribuição da empresa em Elsdorf, perto de Bremen. A robótica por si só não resolve os desafios de escala; a orquestração inteligente é o que permite que as operações intralogísticas permaneçam ágeis, mesmo sob flutuações extremas de demanda.\" Logistics Reply Logistics Reply é a empresa do Grupo Reply especializada em soluções de software para execução da cadeia de suprimentos e gerenciamento de armazéns."
 },
 {
 "id": "31d24e91b986a1",
@@ -39227,7 +40653,7 @@
 "u": "https://www.hankyung.com/article/2026111981431",
 "f": "한국경제",
 "s": "hankyung.com",
-"i": "https://static.hankyung.com/img/logo/logo-news-sns.png?v=20201130",
+"i": "",
 "d": "2026-11-19T06:35-03:00",
 "c": [
 "drones"
@@ -39238,7 +40664,7 @@
 "p": 4.8,
 "cr": 3,
 "cv": "Korea Economic Daily",
-"mx": 1,
+"mx": 9,
 "rx": "Você pode ver artigos sobre economia coreana com mais frequência nas pesquisas do Google. A província de Gyeongnam realizou o ‘Simpósio de Drones 2026’ e o Conselho de Trabalho do Conselho de Drones em Changwon no dia 18. 23 empresas de drones da província participaram para compartilhar o status dos projetos de apoio e uso de drones, e discutir as dificuldades encontradas no campo e na melhoria do sistema... A Gyeongsangbuk-do Development Corporation (CEO Jae-hyuk Lee) anunciou no dia 18 que recebeu o grande prêmio na categoria institucional no 9º Korea Housing Welfare Culture Awards. A corporação forneceu a primeira 'habitação de 1.000 won do tipo Gyeongbuk' de Gyeongbuk para Yeongcheon e moradias públicas para aluguel em Ulleungdo... Uma exposição onde você pode dar uma olhada nas mais recentes tecnologias em futuras indústrias estratégicas, como semicondutores, indústrias de defesa e baterias secundárias, bem como a tendência de conversão de inteligência artificial (AX) em locais de fabricação, inaugurada em Daegu. A cidade de Daegu foi inaugurada no dia 17 com o Machinery, Advanced Materials & Mid..."
 },
 {
@@ -43062,7 +44488,7 @@
 "u": "https://money.udn.com/money/story/5710/9887349",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://money.udn.com/static/img/moneyudn.jpg",
+"i": "https://udn.com/static/img/UDN_BABY.png",
 "d": "2026-11-18T13:21-03:00",
 "c": [
 "geral"
@@ -48377,7 +49803,7 @@
 "u": "https://udn.com/news/story/7252/9885053",
 "f": "UDN",
 "s": "udn.com",
-"i": "https://money.udn.com/SSI/ednvip/default_logo/logo_1280.png",
+"i": "https://udn.com/static/img/UDN_BABY.png",
 "d": "2026-11-17T11:03-03:00",
 "c": [
 "competicoes"
@@ -54196,27 +55622,6 @@
 "mx": 3
 },
 {
-"id": "af101cb2187ea8",
-"t": "Black Friday: testamos mais de 70 aspiradores robôs, aqui estão as 4 ofertas para lembrar",
-"r": "Graças à Black Friday, que na verdade se estende por todo o mês de novembro de 2026, os aspiradores robôs estão disponíveis a preços particularmente vantajosos. O suficiente para cuidar do chão sem sair do sofá, ou mesmo iniciar sessões de aspiração remota, mesmo quando não estiver em casa. As promoções atuais dão…",
-"u": "https://www.lesnumeriques.com/aspirateur-robot/black-friday-on-a-teste-plus-de-70-aspirateurs-robots-voici-les-4-offres-qu-il-faut-retenir-280-n267437.html",
-"f": "Les Numériques",
-"s": "lesnumeriques.com",
-"i": "",
-"d": "2026-11-17T12:04-03:00",
-"c": [
-"geral"
-],
-"l": 0,
-"to": "Black Friday : on a testé plus de 70 aspirateurs robots, voici les 4 offres qu'il faut retenir",
-"lg": "fr",
-"p": 3.5,
-"cr": 2,
-"cv": "Les Numériques",
-"mx": 9,
-"rx": "Graças à Black Friday, que na verdade se estende por todo o mês de novembro de 2026, os aspiradores robôs estão disponíveis a preços particularmente vantajosos. O suficiente para cuidar do chão sem sair do sofá, ou mesmo iniciar sessões de aspiração remota, mesmo quando não estiver em casa. As promoções atuais dão acesso a dispositivos que se destacaram em nossos testes de laboratório e receberam pontuação máxima. É o caso do P70 Pro Ultra da Mova, líder em limpeza cujas múltiplas opções de configuração e facilidade de manutenção notamos. O aparelho beneficia de um poder de sucção de 30.000 Pa que atinge a marca, esfregonas cujo sistema de limpeza é igualmente eficiente, tudo servido por uma autonomia de cerca de 3 horas em modo standard."
-},
-{
 "id": "2977d419e4338e",
 "t": "Contando com robôs para aliviar a pressão de custos, a General Motors planeja aumentar a escala da automação fabril na América do Norte em 20% até 2028",
 "r": "IT House News, 17 de novembro, a Reuters citou duas pessoas familiarizadas com o assunto hoje (17) dizendo que diante do aumento dos custos trabalhistas e das pressões de custos causadas pelo retorno da manufatura aos Estados Unidos, a General Motors planeja aumentar a aplicação de robôs e outras tecnologias de…",
@@ -54768,6 +56173,27 @@
 "cv": "36Kr",
 "mx": 9,
 "rx": "Anthropic venceu a OpenAI no maior IPO da história, mas irritou metade do Vale do Silício"
+},
+{
+"id": "af101cb2187ea8",
+"t": "Black Friday: testamos mais de 70 aspiradores robôs, aqui estão as 4 ofertas para lembrar",
+"r": "Graças à Black Friday, que na verdade se estende por todo o mês de novembro de 2026, os aspiradores robôs estão disponíveis a preços particularmente vantajosos. O suficiente para cuidar do chão sem sair do sofá, ou mesmo iniciar sessões de aspiração remota, mesmo quando não estiver em casa. As promoções atuais dão…",
+"u": "https://www.lesnumeriques.com/aspirateur-robot/black-friday-on-a-teste-plus-de-70-aspirateurs-robots-voici-les-4-offres-qu-il-faut-retenir-280-n267437.html",
+"f": "Les Numériques",
+"s": "lesnumeriques.com",
+"i": "",
+"d": "2026-11-17T12:04-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "Black Friday : on a testé plus de 70 aspirateurs robots, voici les 4 offres qu'il faut retenir",
+"lg": "fr",
+"p": 2.5,
+"cr": 2,
+"cv": "Les Numériques",
+"mx": 9,
+"rx": "Graças à Black Friday, que na verdade se estende por todo o mês de novembro de 2026, os aspiradores robôs estão disponíveis a preços particularmente vantajosos. O suficiente para cuidar do chão sem sair do sofá, ou mesmo iniciar sessões de aspiração remota, mesmo quando não estiver em casa. As promoções atuais dão acesso a dispositivos que se destacaram em nossos testes de laboratório e receberam pontuação máxima. É o caso do P70 Pro Ultra da Mova, líder em limpeza cujas múltiplas opções de configuração e facilidade de manutenção notamos. O aparelho beneficia de um poder de sucção de 30.000 Pa que atinge a marca, esfregonas cujo sistema de limpeza é igualmente eficiente, tudo servido por uma autonomia de cerca de 3 horas em modo standard."
 },
 {
 "id": "7d7681dfbe6637",
@@ -55444,7 +56870,7 @@
 "u": "https://www.straitstimes.com/paid-press-releases/elite-robots-expands-global-mobile-automation-offering-with-ce-compliant-mobile-manipulators-20261116",
 "f": "The Straits Times",
 "s": "straitstimes.com",
-"i": "https://www.roboticstomorrow.com/images/facebooknews.jpg",
+"i": "https://www.straitstimes.com/og/st-bg-1200x630.jpg",
 "d": "2026-11-16T06:00-03:00",
 "c": [
 "geral"
@@ -55474,7 +56900,7 @@
 "u": "https://www.straitstimes.com/paid-press-releases/robotera-launches-xhand-1-pro-u-featured-in-nvidias-gr00t-2-dexumi-demonstration-20261116",
 "f": "The Straits Times",
 "s": "straitstimes.com",
-"i": "https://www.roboticstomorrow.com/images/facebooknews.jpg",
+"i": "https://www.straitstimes.com/og/st-bg-1200x630.jpg",
 "d": "2026-11-16T07:10-03:00",
 "c": [
 "ia",
@@ -57235,7 +58661,7 @@
 "u": "https://www.hankyung.com/article/2026111699671",
 "f": "한국경제",
 "s": "hankyung.com",
-"i": "https://static.hankyung.com/img/logo/logo-news-sns.png?v=20201130",
+"i": "",
 "d": "2026-11-16T05:19-03:00",
 "c": [
 "logistica"
@@ -57246,7 +58672,7 @@
 "p": 4.8,
 "cr": 3,
 "cv": "Korea Economic Daily",
-"mx": 1,
+"mx": 9,
 "rx": "Você pode ver artigos sobre economia coreana com mais frequência nas pesquisas do Google. Mesmo em apartamentos públicos, poderá desfrutar de uma qualidade de habitação comparável à das marcas privadas. Os moradores podem escolher a cor interior e a planta baixa e usar instalações de conveniência, como um armazém sazonal. LH (Korea Land and Housing Corporation) anunciou que até o final do ano, Goyang Changneung e Namyangju Wangsuk na província de Gyeonggi... O sentimento de compra de habitação em Seul e o sentimento do consumidor no mercado jeonse diminuíram um pouco. Embora os preços das casas e dos aluguéis ainda estejam em alta, há uma análise de que a psicologia dos compradores e locatários está desacelerando à medida que a carga de preços aumenta. Coreia Terreno, Infraestrutura e Transporte... A Woomi Construction lançará 'Guri Galmae Station Area Woomirin The Signature' (desenho em perspectiva) no próximo mês no distrito habitacional público próximo à Estação Guri Galmae em Guri-si, Gyeonggi-do."
 },
 {
@@ -69554,27 +70980,6 @@
 "rx": "O aspirador robô da NARWAL está à venda por um preço especial na Amazon. Os produtos direcionados incluem aspiradores de pó robóticos, como o ``Freo Z Ultra'', que suporta limpeza de rodapé e operações de toque, o ``Freo X Ultra'', que pode ser usado para sucção e limpeza úmida, e o ``Freo Z10'', um modelo de sucção e limpeza úmida de dupla finalidade equipado com um esfregão móvel, bem como o aspirador de limpeza úmida sem fio ``S20 Pro'', que possui uma poderosa força de sucção de 20.000 Pa e está equipado com função de limpeza automática."
 },
 {
-"id": "5ea8d395449e02",
-"t": "Durante a Black Friday 2026, nossa seleção de 3 aspiradores robôs ultraeficientes a preços incríveis",
-"r": "Graças à Black Friday, que na verdade se estende por todo o mês de novembro de 2026, os aspiradores robôs estão disponíveis a preços particularmente vantajosos. O suficiente para cuidar do chão sem sair do sofá, ou mesmo iniciar sessões de aspiração remota, mesmo quando não estiver em casa. As promoções atuais dão…",
-"u": "https://www.lesnumeriques.com/aspirateur-robot/pendant-le-black-friday-2026-notre-selection-de-3-robots-aspirateurs-ultra-efficaces-a-prix-casse-n267437.html",
-"f": "Les Numériques",
-"s": "lesnumeriques.com",
-"i": "",
-"d": "2026-11-13T12:16-03:00",
-"c": [
-"geral"
-],
-"l": 0,
-"to": "Pendant le Black Friday 2026, notre sélection de 3 robots-aspirateurs ultra efficaces à prix cassé",
-"lg": "fr",
-"p": 3.5,
-"cr": 2,
-"cv": "Les Numériques",
-"mx": 9,
-"rx": "Graças à Black Friday, que na verdade se estende por todo o mês de novembro de 2026, os aspiradores robôs estão disponíveis a preços particularmente vantajosos. O suficiente para cuidar do chão sem sair do sofá, ou mesmo iniciar sessões de aspiração remota, mesmo quando não estiver em casa. As promoções atuais dão acesso aos dispositivos que se destacaram em nossos testes de laboratório e receberam pontuação máxima. É o caso do P70 Pro Ultra da Mova, líder em limpeza cujas múltiplas opções de configuração e facilidade de manutenção notamos. O aparelho beneficia de um poder de sucção de 30.000 Pa que atinge a marca, esfregonas cujo sistema de limpeza é igualmente eficiente, tudo servido por uma autonomia de cerca de 3 horas em modo standard."
-},
-{
 "id": "9d8a297d77dadc",
 "t": "iRobot Roomba Max 875 Combo, análise: se você tem tapetes, este é o robô que vai alegrar sua vida",
 "r": "A iRobot inventou o Roomba, conseguiu metonímia com o aspirador robô e agora está em mãos chinesas e isso fica evidente porque por baixo do capô se assemelha cada vez mais aos modelos rivais e cuidado, nem sempre isso é uma má notícia. Este Roomba Max 875 Combo é o atual carro-chefe da iRobot e, além de vir carregado…",
@@ -69947,6 +71352,27 @@
 "cv": "IT之家 (IThome)",
 "mx": 3,
 "rx": "Dentro de um orçamento de 10.000 yuans, robôs exoesqueletos de consumo equipados com sistemas de detecção de terreno foram incluídos na linha opcional. Tome π6 como exemplo. É vendido por 6.899 yuans. É equipado com uma IMU e um chip single-core. Ele pode identificar três tipos de tendências de terreno para ajudar a acompanhar após dar um passo. Ele oferece dois modos: padrão e fitness, com assistência máxima de 10 N·m e potência de pico de 300 W. Se é a primeira vez que você compra um robô exoesqueleto para cenários diários como deslocamento urbano, caminhadas no parque, compras em supermercados, auxílio para caminhada de idosos e passeios de lazer nos finais de semana, esta configuração não desperdiçará seu orçamento.\nO robô exoesqueleto de consumo é um dispositivo de assistência à caminhada que melhora a resistência do corpo humano e proporciona exercícios cardiopulmonares e musculares mais equilibrados. Não é um dispositivo médico, não possui capacidade de suporte corporal e não tem efeito terapêutico."
+},
+{
+"id": "5ea8d395449e02",
+"t": "Durante a Black Friday 2026, nossa seleção de 3 aspiradores robôs ultraeficientes a preços incríveis",
+"r": "Graças à Black Friday, que na verdade se estende por todo o mês de novembro de 2026, os aspiradores robôs estão disponíveis a preços particularmente vantajosos. O suficiente para cuidar do chão sem sair do sofá, ou mesmo iniciar sessões de aspiração remota, mesmo quando não estiver em casa. As promoções atuais dão…",
+"u": "https://www.lesnumeriques.com/aspirateur-robot/pendant-le-black-friday-2026-notre-selection-de-3-robots-aspirateurs-ultra-efficaces-a-prix-casse-n267437.html",
+"f": "Les Numériques",
+"s": "lesnumeriques.com",
+"i": "",
+"d": "2026-11-13T12:16-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "Pendant le Black Friday 2026, notre sélection de 3 robots-aspirateurs ultra efficaces à prix cassé",
+"lg": "fr",
+"p": 2.5,
+"cr": 2,
+"cv": "Les Numériques",
+"mx": 9,
+"rx": "Graças à Black Friday, que na verdade se estende por todo o mês de novembro de 2026, os aspiradores robôs estão disponíveis a preços particularmente vantajosos. O suficiente para cuidar do chão sem sair do sofá, ou mesmo iniciar sessões de aspiração remota, mesmo quando não estiver em casa. As promoções atuais dão acesso aos dispositivos que se destacaram em nossos testes de laboratório e receberam pontuação máxima. É o caso do P70 Pro Ultra da Mova, líder em limpeza cujas múltiplas opções de configuração e facilidade de manutenção notamos. O aparelho beneficia de um poder de sucção de 30.000 Pa que atinge a marca, esfregonas cujo sistema de limpeza é igualmente eficiente, tudo servido por uma autonomia de cerca de 3 horas em modo standard."
 },
 {
 "id": "f44f3ce47aa58e",
@@ -70822,7 +72248,7 @@
 "u": "https://udn.com/news/story/7240/9874747",
 "f": "UDN",
 "s": "udn.com",
-"i": "https://money.udn.com/static/img/moneyudn.jpg",
+"i": "https://udn.com/static/img/UDN_BABY.png",
 "d": "2026-11-12T05:28-03:00",
 "c": [
 "geral"
@@ -76343,7 +77769,7 @@
 "u": "https://udn.com/news/story/7240/9873068",
 "f": "udn",
 "s": "udn.com",
-"i": "https://money.udn.com/SSI/ednvip/default_logo/logo_1280.png",
+"i": "https://udn.com/static/img/UDN_BABY.png",
 "d": "2026-11-11T13:20-03:00",
 "c": [
 "ia",
@@ -76711,7 +78137,7 @@
 "u": "https://udn.com/news/story/7240/9873567",
 "f": "udn",
 "s": "udn.com",
-"i": "https://money.udn.com/static/img/moneyudn.jpg",
+"i": "https://udn.com/static/img/UDN_BABY.png",
 "d": "2026-11-11T23:41-03:00",
 "c": [
 "geral"
@@ -92799,7 +94225,7 @@
 "u": "https://money.udn.com/money/story/5612/9867939?from=edn_next_story",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://money.udn.com/static/img/moneyudn.jpg",
+"i": "https://udn.com/static/img/UDN_BABY.png",
 "d": "2026-11-08T05:00-03:00",
 "c": [
 "humanoides"
@@ -92828,7 +94254,7 @@
 "u": "https://money.udn.com/money/story/5612/9867940",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://money.udn.com/static/img/moneyudn.jpg",
+"i": "https://udn.com/static/img/UDN_BABY.png",
 "d": "2026-11-08T05:00-03:00",
 "c": [
 "humanoides"
@@ -96153,7 +97579,7 @@
 "u": "http://www.RoboticsTomorrow.com/news/2026/11/06/embodied-ai-unveils-air-a-physically-safe-humanoid-robot-that-learns-on-the-job/27353",
 "f": "RoboticsTomorrow.com News",
 "s": "roboticstomorrow.com",
-"i": "https://www.roboticstomorrow.com/images/facebooknews.jpg",
+"i": "",
 "d": "2026-11-06T05:00-03:00",
 "c": [
 "humanoides",
@@ -96163,9 +97589,9 @@
 "l": 1,
 "to": "Embodied AI Unveils AIR, a Physically Safe Humanoid Robot That Learns on the Job",
 "lg": "en",
-"p": 13.9,
+"p": 12.9,
 "esp": 1,
-"mx": 2,
+"mx": 1,
 "cr": 3,
 "cv": "Robotics Tomorrow",
 "o": [
