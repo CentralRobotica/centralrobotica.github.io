@@ -1205,23 +1205,32 @@
         if (estado.p === "hoje") { estado.d = diaAtual; render(); }
       }
     }, 60 * 1000);
-    // chegaram notícias novas? (confere o índice a cada 5 minutos)
-    setInterval(() => {
-      const antes = (window.CR_INDICE || {}).atualizado;
+    // chegaram notícias novas? Confere o índice direto no servidor (sem usar a cópia que o
+    // navegador guarda por até 10 minutos): logo ao abrir a página e depois a cada 5 minutos.
+    const conferir = (aoAbrir) => {
       const s = document.createElement("script");
       s.src = `dados/indice.js?t=${Date.now()}`;
       s.onload = () => {
         s.remove();
         const depois = (window.CR_INDICE || {}).atualizado;
-        if (depois && depois !== INDICE.atualizado) {
-          $("#novidades").hidden = false;
-          // se a página estiver parada (sem interação) há 10 min, recarrega sozinha
-          if (Date.now() - ultimaInteracao > 10 * 60 * 1000) location.reload();
+        if (!depois || depois === INDICE.atualizado) return;
+        if (aoAbrir) {
+          // a página abriu com dados antigos guardados pelo navegador: busca os novos sozinha.
+          // Só uma vez por coleta, para nunca ficar recarregando em círculo.
+          const chave = "cr_auto_" + depois;
+          let jaTentou = true;
+          try { jaTentou = !!sessionStorage.getItem(chave); sessionStorage.setItem(chave, "1"); } catch (e) { /* sem sessionStorage: só mostra o aviso */ }
+          if (!jaTentou) { atualizarSite(); return; }
         }
+        $("#novidades").hidden = false;
+        // se a página estiver parada (sem interação) há 10 min, atualiza sozinha
+        if (Date.now() - ultimaInteracao > 10 * 60 * 1000) atualizarSite();
       };
       s.onerror = () => s.remove();
       document.head.appendChild(s);
-    }, 5 * 60 * 1000);
+    };
+    if (location.protocol.startsWith("http")) conferir(true);
+    setInterval(() => conferir(false), 5 * 60 * 1000);
   }
   let ultimaInteracao = Date.now();
   ["click", "keydown", "scroll", "mousemove", "touchstart"].forEach((ev) => window.addEventListener(ev, () => (ultimaInteracao = Date.now()), { passive: true }));
