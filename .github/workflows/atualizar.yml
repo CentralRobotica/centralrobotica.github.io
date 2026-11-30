@@ -2,7 +2,9 @@ name: Atualizar notícias
 
 on:
   schedule:
-    - cron: "17 * * * *"     # de hora em hora
+    # Duas tentativas por hora: o GitHub atrasa ou descarta parte dos disparos agendados,
+    # então o segundo horário aumenta a chance de a coleta sair pelo menos de hora em hora.
+    - cron: "17,47 * * * *"
   workflow_dispatch:          # botão "Run workflow" para atualizar na hora
 
 permissions:
