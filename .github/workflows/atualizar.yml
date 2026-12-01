@@ -1,23 +1,55 @@
 name: Atualizar notícias
 
+# Quem mantém o ritmo de hora em hora é a CORRENTE: cada rodada, ao terminar, espera 50 minutos
+# (temporizador do ambiente "espera") e dispara a rodada seguinte — veja coletor/corrente.py.
+# O agendamento do GitHub falha demais para ser o relógio do robô (chegou a disparar só 2 ou 3
+# vezes por dia), então ele ficou só como vigia: religa a corrente se ela parar.
+
 on:
+  workflow_dispatch:          # a própria corrente e o botão "Run workflow"
   schedule:
-    # Duas tentativas por hora: o GitHub atrasa ou descarta parte dos disparos agendados,
-    # então o segundo horário aumenta a chance de a coleta sair pelo menos de hora em hora.
-    - cron: "17,47 * * * *"
-  workflow_dispatch:          # botão "Run workflow" para atualizar na hora
+    - cron: "17,47 * * * *"   # vigia: só coleta se não houver nenhuma rodada em andamento
+  push:                       # mudou o robô: roda na hora, já com a versão nova
+    branches: [main]
+    paths:
+      - ".github/workflows/atualizar.yml"
+      - "coletor/**"
 
 permissions:
-  contents: write
-
-concurrency:
-  group: atualizar-noticias
-  cancel-in-progress: false
+  contents: read
 
 jobs:
+  # 1) Esta rodada precisa coletar? (o agendamento não coleta se a corrente estiver viva)
+  vigia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      actions: read
+      contents: read
+    outputs:
+      coletar: ${{ steps.decidir.outputs.coletar }}
+      inicio: ${{ steps.decidir.outputs.inicio }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: coletor
+      - id: decidir
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 coletor/corrente.py vigia
+
+  # 2) A coleta em si. Se o vigia falhar, coleta assim mesmo.
   coletar:
+    needs: vigia
+    if: ${{ !cancelled() && needs.vigia.outputs.coletar != 'nao' }}
     runs-on: ubuntu-latest
     timeout-minutes: 50
+    permissions:
+      contents: write
+    concurrency:              # nunca duas coletas ao mesmo tempo
+      group: atualizar-noticias
+      cancel-in-progress: false
     steps:
       # sempre a versão mais nova do site (mesmo num "Re-run" de rodada antiga)
       - uses: actions/checkout@v4
@@ -34,3 +66,24 @@ jobs:
         run: |
           python coletor/gerenciador.py
           tail -60 logs/*.log
+
+  # 3) Elo da corrente: espera 50 minutos (ambiente "espera") e dispara a próxima rodada,
+  #    mesmo que a coleta tenha falhado. Sem o temporizador no ambiente, não dispara nada.
+  proxima:
+    needs: [vigia, coletar]
+    if: ${{ always() && needs.vigia.outputs.coletar != 'nao' }}
+    environment: espera       # Settings → Environments → espera → Wait timer = 50
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      actions: write
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: coletor
+      - env:
+          GITHUB_TOKEN: ${{ github.token }}
+          INICIO: ${{ needs.vigia.outputs.inicio }}
+        run: python3 coletor/corrente.py proxima
