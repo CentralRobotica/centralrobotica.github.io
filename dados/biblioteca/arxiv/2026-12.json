@@ -245,7 +245,7 @@
 "au": "Guangyu Huang, Ye Lin, Mingyu Liu, Yue Hu, Haokai Zhang, Jinze Lu, Hengyu Zhao, Liyang Li, Jing Liu, Hao Chen, Chunhua Shen",
 "d": "2026-12-01T02:00-03:00",
 "t": "Compartilhando correções entre tarefas: um estudo de edição de ações generalizáveis ​​para políticas de robôs pré-treinados",
-"r": "Os métodos de edição de ações refinam as políticas de robôs congelados por meio de aprendizagem por reforço on-line, normalmente uma tarefa por vez. Testamos se um único editor compartilhado é transferido para tarefas suspensas pelo editor, nas quais a política base foi ajustada, mas nenhum editor foi treinado. No LIBERO-130, editores treinados em 112 tarefas originais sob três receitas aumentam o sucesso médio mantido de 23,3% para 50,0-57,6% sem nenhuma atualização nessas tarefas. Cada…",
+"r": "Os métodos de edição de ações refinam as políticas de robôs congelados por meio de aprendizagem por reforço on-line, normalmente uma tarefa por vez. Testamos se um único editor compartilhado é transferido para tarefas mantidas pelo editor, nas quais a política base foi ajustada, mas nenhum editor foi treinado. No LIBERO-130, editores treinados em 112 tarefas originais sob três receitas aumentam o sucesso médio mantido de 23,3% para 50,0-57,6% sem nenhuma atualização nessas tarefas. Cada…",
 "c": [
 "ia",
 "negocios"
@@ -455,7 +455,7 @@
 "au": "Qiuyi Gu, Zhipeng Hu, Jinyang Xiao, Feng Gao, Shu'ang Yu, Zhihao Liu, Wenhao Tang, Pengcheng Xia, Yuanfan Xu, Xiaodan Liang, Jincheng Yu, Yu Wang, Chao Yu…",
 "d": "2026-12-01T02:00-03:00",
 "t": "ProgressFlip: Aprendendo o progresso relativo em nível de estrutura para tarefas de longo horizonte a partir de intervenções humanas",
-"r": "O pós-treinamento de modelos básicos de robôs depende cada vez mais de dados de interação de qualidade mista, que intercalam implementações autônomas, comportamentos propensos a falhas e recuperações manuais em trajetórias únicas. A exploração de tais dados requer uma atribuição de crédito refinada, mas avaliar com precisão os estados de falha reais continua a ser um desafio, especialmente para tarefas de longo horizonte, onde podem surgir falhas em qualquer subtarefa...",
+"r": "O pós-treinamento de modelos básicos de robôs depende cada vez mais de dados de interação de qualidade mista, que intercalam implementações autônomas, comportamentos propensos a falhas e recuperações manuais em trajetórias únicas. A exploração de tais dados requer uma atribuição de crédito refinada, mas avaliar com precisão os estados reais de falha continua a ser um desafio, especialmente para tarefas de longo horizonte, onde podem surgir falhas em qualquer subtarefa…",
 "c": [
 "ia"
 ]
@@ -718,7 +718,7 @@
 "au": "Artur Wolek, Dipankar Maity, Alexander Von Moll, Satyanarayana Manyam, Thomas Chapman, David Casbeer, Isaac Weintraub",
 "d": "2026-12-01T02:00-03:00",
 "t": "Planejamento de caminho sequencial com uma equipe de vários veículos em regiões de risco incerto",
-"r": "Este artigo considera o problema de planejar um caminho para uma grande equipe multi-veículo (isto é, um enxame) de veículos de baixo custo para alcançar um local objetivo na presença de regiões de risco incertas. As regiões de risco têm um raio circular conhecido, mas a sua posição num ambiente delimitado, bidimensional e retangular não é conhecida pelo enxame. Os agentes do Swarm são liberados sequencialmente desde o início até o objetivo, mas quando entram…",
+"r": "Este artigo considera o problema de planejar um caminho para uma grande equipe multi-veículo (ou seja, um enxame) de veículos de baixo custo para alcançar um local objetivo na presença de regiões de risco incertas. As regiões de risco têm um raio circular conhecido, mas a sua posição num ambiente delimitado, bidimensional e retangular não é conhecida pelo enxame. Os agentes do Swarm são liberados sequencialmente desde o início até o objetivo, mas quando entram…",
 "c": [
 "microrrobos"
 ]
@@ -731,7 +731,7 @@
 "au": "Ahmet Berke Gokmen, Atakan Topcu, Fiona Ryan, Yutong Bai, Sergey Levine, Trevor Darrell",
 "d": "2026-12-01T02:00-03:00",
 "t": "Desbloqueando habilidades ocultas de políticas generalistas de robôs, direcionando-as na direção certa",
-"r": "As políticas generalistas de robôs aprendem habilidades de manipulação em muitas cenas, mas podem produzir repetidamente o movimento errado quando uma tarefa exige alcançar um objeto ou destino diferente. Muitas vezes a política pode produzir o movimento necessário, mas não o escolhe. A direção ajusta uma política em direção a um resultado desejado no momento do teste, de forma interativa ou autônoma, mas os métodos anteriores atuam no ruído inicial do amostrador da política...",
+"r": "As políticas generalistas de robôs aprendem habilidades de manipulação em muitas cenas, mas podem produzir repetidamente o movimento errado quando uma tarefa exige alcançar um objeto ou destino diferente. Muitas vezes a política pode produzir o movimento necessário, mas não o escolhe. A direção ajusta uma política em direção a um resultado desejado no momento do teste, de forma interativa ou autônoma, mas os métodos anteriores atuam no ruído inicial do amostrador da política…",
 "c": [
 "geral"
 ]
@@ -796,7 +796,7 @@
 "au": "Han Yang, Jielin Wu, Liang Heng, Xiangrui Jiang, Siqiao Huang, Yide Liu, Guanqi He, Xiaohan Liu",
 "d": "2026-12-01T02:00-03:00",
 "t": "DexMimicAnything: Aprendendo habilidades generalizáveis ​​de manipulação manual a partir de demonstrações humanas",
-"r": "Os humanos usam habilmente diversas ferramentas, fazendo a transição perfeita entre habilidades de manipulação manual, como rotação, translação e reajuste. No entanto, aprender uma política de manipulação hábil que rastreie diversas referências de objetos manuais entre objetos e habilidades manuais permanece um desafio. Apresentamos DexMimicAnything (DMA), até onde sabemos, o primeiro controlador de co-rastreamento mão-objeto que aprende habilidades manuais…",
+"r": "Os humanos usam habilmente diversas ferramentas, fazendo a transição perfeita entre habilidades de manipulação manual, como rotação, translação e recolocação. No entanto, aprender uma política de manipulação hábil que rastreie diversas referências de objetos manuais entre objetos e habilidades manuais permanece um desafio. Apresentamos DexMimicAnything (DMA), até onde sabemos, o primeiro controlador de co-rastreamento mão-objeto que aprende habilidades manuais…",
 "c": [
 "geral"
 ]
@@ -809,7 +809,7 @@
 "au": "Zeying Gong, Heting Ying, Peng Liu, Yangyi Zhong, Rong Li, Tiancheng Zhao, Junwei Liang",
 "d": "2026-12-01T02:00-03:00",
 "t": "TrackWAM: Aprendendo Dinâmica Preditiva para Rastreamento Visual Incorporado",
-"r": "O rastreamento visual incorporado requer que um robô siga um alvo em movimento a partir de observações egocêntricas. Distratores e oclusões visualmente semelhantes criam ambiguidade perceptiva, enquanto a incerteza no movimento do alvo complica o planejamento. A latência de inferência limita ainda mais a rapidez com que o robô pode se adaptar. Propomos TrackWAM, uma estrutura de rastreamento leve que combina supervisão espacial com controle condicionado por previsão…",
+"r": "O rastreamento visual incorporado requer que um robô siga um alvo em movimento a partir de observações egocêntricas. Distratores e oclusões visualmente semelhantes criam ambiguidade perceptual, enquanto a incerteza no movimento do alvo complica o planejamento. A latência de inferência limita ainda mais a rapidez com que o robô pode se adaptar. Propomos TrackWAM, uma estrutura de rastreamento leve que combina supervisão espacial com controle condicionado por previsão…",
 "c": [
 "geral"
 ]
@@ -849,7 +849,7 @@
 "au": "Zhewen He, Junyi Hu, Jiazhao Liang, Haomian Huang, Zhenhua Li, Shuaihang Yuan, Yi Fang",
 "d": "2026-12-01T02:00-03:00",
 "t": "Automodelos recursivos para planejamento JEPA eficiente e de longo horizonte",
-"r": "Os modelos mundiais latentes planeiam através da procura de acções cujo resultado imaginado se aproxima de um objectivo, mas este sinal é fiável apenas alguns passos à frente. Os planejadores hierárquicos ampliam o alcance propondo subobjetivos com um modelo de mundo mais grosseiro, mas o planejador de nível inferior muitas vezes não consegue alcançar esses subobjetivos. Argumentamos que o nível superior deveria modelar onde seu próprio planejador de nível inferior chega ao perseguir um subobjetivo, em vez de como o…",
+"r": "Os modelos mundiais latentes planeiam através da procura de acções cujo resultado imaginado se aproxima de um objectivo, mas este sinal é fiável apenas alguns passos à frente. Os planejadores hierárquicos ampliam o alcance propondo subobjetivos com um modelo de mundo mais grosseiro, mas o planejador de nível inferior muitas vezes não consegue alcançar esses subobjetivos. Argumentamos que o nível superior deveria modelar onde seu planejador de nível inferior chega ao perseguir um subobjetivo, em vez de como o…",
 "c": [
 "ia"
 ]
@@ -1021,7 +1021,7 @@
 "au": "Penghao Jiang",
 "d": "2026-12-01T02:00-03:00",
 "t": "Recompensando o sucesso como risco: auditando a revisão de um avaliador em um quadro de classificação de segurança VLA incorporado",
-"r": "Os placares de segurança para modelos de visão-linguagem-ação (VLA) classificam as políticas por custo cumulativo de segurança, tratando o avaliador como fixo, mesmo que o código mude entre as versões. Auditamos a tabela de classificação do VLA-Arena e descobrimos um defeito sistemático no predicado Fall de seu avaliador lançado, que faz com que o custo de segurança aumente com o sucesso da tarefa. Sob uma política nula que nunca move o robô, o avaliador liberado julga…",
+"r": "Os placares de segurança para modelos de visão-linguagem-ação (VLA) classificam as políticas por custo cumulativo de segurança, tratando o avaliador como fixo, mesmo que o código mude entre as versões. Auditamos a tabela de classificação do VLA-Arena e descobrimos um defeito sistemático no predicado Fall de seu avaliador lançado que faz com que o custo de segurança aumente com o sucesso da tarefa. Sob uma política nula que nunca move o robô, o avaliador liberado julga…",
 "c": [
 "ia"
 ]
@@ -1034,7 +1034,7 @@
 "au": "Zijian Xiao, Jinkun Hao, Yibin Liu, Zipeng Ye, Zilin Zhou, Zihan Gao, Yuchen Xie, Ran Yi",
 "d": "2026-12-01T02:00-03:00",
 "t": "Demo2Skill: equipando agentes de uso robótico com habilidades hábeis por meio de demonstração e simulação",
-"r": "Os agentes que usam robôs podem acumular habilidades reutilizáveis, mas aprender a manipulação hábil do zero é caro. Vídeos humanos egocêntricos oferecem interações prévias cuja transferência requer reconstrução de cena interativa e adaptação de movimento de incorporação cruzada. Apresentamos Demo2Skill, uma estrutura Real-to-sim-to-real que converte demonstrações em trajetórias executáveis ​​e habilidades exigíveis. Real2Sim baseado em código agente…",
+"r": "Os agentes que usam robôs podem acumular habilidades reutilizáveis, mas aprender a manipulação hábil do zero custa caro. Vídeos humanos egocêntricos oferecem interações prévias cuja transferência requer reconstrução de cena interativa e adaptação de movimento de incorporação cruzada. Apresentamos Demo2Skill, uma estrutura Real-to-sim-to-real que converte demonstrações em trajetórias executáveis ​​e habilidades exigíveis. Real2Sim baseado em código agente…",
 "c": [
 "ia"
 ]
@@ -1332,7 +1332,7 @@
 "ro": "Arm-mediated pushing lets a mobile manipulator reposition large or geometrically complex objects without first acquiring a grasp. Learning this behavior is difficult because rewards based on object motion provide little guidance for establishing a useful robot-object contact. We present a hierarchical reinforcement-learning system for goal-conditioned non-prehensile pushing with a quadrupedal mobile manipulator. A…",
 "au": "Ebasa Temesgen, Minghao Zou, Maria Gini, Karthik Desingh",
 "d": "2026-12-01T02:00-03:00",
-"t": "Um currículo Reach-to-Push para aprender manipulação loco-não preênsil em famílias de objetos",
+"t": "Um currículo Reach-to-Push para aprender a manipulação loco-não preênsil em famílias de objetos",
 "r": "O empurrão mediado pelo braço permite que um manipulador móvel reposicione objetos grandes ou geometricamente complexos sem primeiro adquirir uma compreensão. Aprender esse comportamento é difícil porque as recompensas baseadas no movimento do objeto fornecem pouca orientação para estabelecer um contato robô-objeto útil. Apresentamos um sistema hierárquico de aprendizagem por reforço para empurrar não preênsil condicionado por objetivos com um manipulador móvel quadrúpede. UM…",
 "c": [
 "quadrupedes"
@@ -1411,7 +1411,7 @@
 "au": "Yucheng Wang, Zhizhong Su",
 "d": "2026-12-01T02:00-03:00",
 "t": "HoloMotion-1.5: Treinamento de um transformador MoE de 0,4B para rastreamento de movimento humanóide em mais de 10.000 horas de dados em 100 horas de GPU",
-"r": "O HoloMotion-1 demonstrou rastreamento humanóide de tiro zero com um transformador MoE esparso de parâmetro 0,4B treinado em cerca de 9.200 horas de GPU. O HoloMotion-1.5 mantém essa arquitetura para controle em tempo real, executando um especialista generalista compartilhado e apenas dois dos 1.024 especialistas residuais por etapa de controle. Atualizações imaginadas ajudam a treinar rastreadores MLP, mas um grande banco de Transformers torna a avaliação de especialistas densa cara a cada momento imaginado…",
+"r": "O HoloMotion-1 demonstrou rastreamento humanóide de disparo zero com um transformador MoE esparso de parâmetro 0,4B treinado em cerca de 9.200 horas de GPU. O HoloMotion-1.5 mantém essa arquitetura para controle em tempo real, executando um especialista generalista compartilhado e apenas dois dos 1.024 especialistas residuais por etapa de controle. Atualizações imaginadas ajudam a treinar rastreadores MLP, mas um grande banco de Transformers torna a avaliação de especialistas densa cara a cada momento imaginado…",
 "c": [
 "humanoides"
 ]
@@ -1424,7 +1424,7 @@
 "au": "Junyi Hu, Zhewen He, Shuaihang Yuan, Haomian Huang, Jiazhao Liang, Zhenhua Li, Yi Fang",
 "d": "2026-12-01T02:00-03:00",
 "t": "Planejamento como avaliação de probabilidade: uma teoria baseada em pontuação de modelos mundiais de incorporação conjunta",
-"r": "Modelos mundiais de incorporação conjunta prevêem o futuro no espaço de representação, e um robô planeja com eles, pontuando resultados imaginados em relação a um objetivo. O placar é escrito à mão: uma distância entre o latente desenrolado no horizonte e o gol latente. Ele trata uma meta implausível como provável, vê a meta em uma escala fixa, aceita apenas metas de imagem e custa uma implementação por candidato. Tomamos uma atitude diferente…",
+"r": "Modelos mundiais de incorporação conjunta prevêem o futuro no espaço de representação, e um robô planeja com eles, pontuando resultados imaginados em relação a um objetivo. O placar é escrito à mão: uma distância entre o latente desenrolado no horizonte e o gol latente. Ele trata uma meta implausível como provável, vê a meta em uma escala fixa, aceita apenas metas de imagem e custa uma implementação por candidato. Tomamos uma abordagem diferente…",
 "c": [
 "ia"
 ]
@@ -1478,7 +1478,7 @@
 "au": "Yue Cao, Ruo-Syuan Mei, Yujing Yang, Jeffrey A. Abell, Chenhui Shao",
 "d": "2026-12-01T02:00-03:00",
 "t": "Planejamento de varredura em circuito fechado para inspeção robótica a laser 3D com um modelo de defeito generativo",
-"r": "Células robóticas de inspeção de linha a laser verificam as peças fabricadas em relação aos seus modelos de projeto auxiliado por computador (CAD). Eles geralmente escaneiam a peça inteira ao longo de um caminho ensinado, embora a célula só precise decidir se um defeito está presente e se seu tamanho está dentro da tolerância. Este artigo apresenta um método de inspeção em circuito fechado que verifica apenas o que esta decisão exige, de modo que o tempo de inspeção por peça seja…",
+"r": "Células robóticas de inspeção de linha a laser verificam as peças fabricadas em relação aos seus modelos de projeto auxiliado por computador (CAD). Eles geralmente examinam a peça inteira ao longo de um caminho ensinado, embora a célula só precise decidir se um defeito está presente e se seu tamanho está dentro da tolerância. Este artigo apresenta um método de inspeção em circuito fechado que verifica apenas o que esta decisão exige, de modo que o tempo de inspeção por peça seja…",
 "c": [
 "inspecao",
 "industriais"
@@ -1573,7 +1573,7 @@
 "au": "Julie Stephany Berrio-Perez, Eduardo Nebot, Javier Ibanez-Guzman, Nick Reed, Miguel Angel Sotelo, Cristina Olaverri-Monreal, Zuduo Zheng, Prathyush P Menon…",
 "d": "2026-12-01T02:00-03:00",
 "t": "Condução supervisionada de ponta a ponta em vias públicas: dados, validação reproduzível e supervisão humana",
-"r": "Os sistemas de condução supervisionada ponta a ponta (E2E) podem agora realizar a maior parte da tarefa de condução dinâmica em veículos de produção em vias públicas, tanto no trânsito pela esquerda como pela direita. Embora estes sistemas possam controlar o veículo durante a maior parte da viagem, o condutor humano permanece legalmente responsável e deve supervisionar a sua operação. Este artigo de perspectiva argumenta que esta transição altera as evidências necessárias para demonstrar…",
+"r": "Os sistemas de condução supervisionada de ponta a ponta (E2E) podem agora realizar a maior parte da tarefa de condução dinâmica em veículos de produção em vias públicas, tanto no trânsito pela esquerda como pela direita. Embora estes sistemas possam controlar o veículo durante a maior parte da viagem, o condutor humano permanece legalmente responsável e deve supervisionar a sua operação. Este artigo de perspectiva argumenta que esta transição altera as evidências necessárias para demonstrar…",
 "c": [
 "geral"
 ]
@@ -1654,7 +1654,7 @@
 "au": "Imran Kabir, Yaoyu He, Md Alimoor Reza, Syed M. Billah",
 "d": "2026-12-01T02:00-03:00",
 "t": "WorldAug: Aumentando as Demonstrações de Robôs por meio da Randomização do Mundo Físico e Perturbações Controladas",
-"r": "Aprender com a demonstração requer dados que cubram as condições visuais e físicas que um robô encontrará. Coletar essa variação manualmente exige muito trabalho, enquanto o aumento deve preservar a consistência entre as observações e as ações executáveis. Apresentamos o WorldAug, um sistema que transforma uma demonstração de sementes verificadas em um processo repetível de geração de dados físicos. Para cada variante de tarefa, o sistema…",
+"r": "Aprender com a demonstração requer dados que cubram as condições visuais e físicas que um robô encontrará. Coletar essa variação manualmente é trabalhoso, enquanto o aumento deve preservar a consistência entre as observações e as ações executáveis. Apresentamos o WorldAug, um sistema que transforma uma demonstração de sementes verificadas em um processo repetível de geração de dados físicos. Para cada variante de tarefa, o sistema…",
 "c": [
 "geral"
 ]
@@ -1706,7 +1706,7 @@
 "au": "AmirAli Fakhari Zavareh, Jianming Ma, Zhenzhe Sun, Yue Gao",
 "d": "2026-12-01T02:00-03:00",
 "t": "Agrupamento dinâmico de incorporação suave para aprendizado de reforço off-line de incorporação cruzada",
-"r": "O aprendizado por reforço off-line de incorporação cruzada oferece uma maneira potencial de lidar com a disponibilidade limitada de dados de interação do robô. O objetivo é aprender uma política compartilhada a partir de conjuntos de dados coletados entre robôs com diferentes configurações físicas. No entanto, estas diferenças podem levar a atualizações conflitantes durante o treinamento compartilhado de atores. O Agrupamento de Modalidades Existente (EG) usa grupos fixos com base na morfologia do robô e…",
+"r": "A aprendizagem por reforço off-line de incorporação cruzada oferece uma maneira potencial de lidar com a disponibilidade limitada de dados de interação do robô. O objetivo é aprender uma política compartilhada a partir de conjuntos de dados coletados entre robôs com diferentes configurações físicas. No entanto, estas diferenças podem levar a atualizações conflitantes durante o treinamento compartilhado de atores. O Agrupamento de Modalidades Existente (EG) usa grupos fixos com base na morfologia do robô e…",
 "c": [
 "ia"
 ]
@@ -1719,7 +1719,7 @@
 "au": "Jian Deng, Yuandong Wang, Yangfu Zhu, Tao Feng, Tianyu Wo, Zhenzhou Shao",
 "d": "2026-12-01T02:00-03:00",
 "t": "Eq.Bot: Canonização Agnóstica de Modelo para Manipulação Robótica Equivariante",
-"r": "A manipulação robótica está mudando do aprendizado específico de tarefas para modelos de visão-linguagem-ação (VLA) de propósito geral. Apesar da sua forte generalização semântica, estes modelos permanecem sensíveis a transformações geométricas, como rotações. As abordagens existentes introduzem equivariância através de arquiteturas especializadas ou simetrização, muitas vezes exigindo modificações de rede ou avaliações repetidas de políticas…",
+"r": "A manipulação robótica está mudando da aprendizagem específica de tarefas para modelos de visão-linguagem-ação (VLA) de uso geral. Apesar da sua forte generalização semântica, estes modelos permanecem sensíveis a transformações geométricas, como rotações. As abordagens existentes introduzem equivariância através de arquiteturas especializadas ou simetrização, muitas vezes exigindo modificações de rede ou avaliações repetidas de políticas…",
 "c": [
 "ia"
 ]
@@ -1890,7 +1890,7 @@
 "au": "Pianran Huang, Ziyi Liu, Zhaoxin Luo, Qichen Tan, Jiajie Xu, He Huang, Min Zhang, Zhijun Li",
 "d": "2026-12-01T02:00-03:00",
 "t": "CaAP: Código como Políticas Adaptativas para Manipulação de Robôs Cold-Start",
-"r": "Os métodos de código como política permitem a manipulação do robô sem treinamento específico para a tarefa, mas geralmente alcançam baixo sucesso de disparo zero e exigem ampla interação para se adaptarem a novas tarefas. Apresentamos o CaAP, uma estrutura que melhora tanto o desempenho de disparo zero quanto a eficiência de adaptação de poucos ensaios. Dentro de uma avaliação, o monitoramento autoadaptativo de processos permite que o agente especifique quando e como observar a execução, enquanto o monitoramento hereditário…",
+"r": "Os métodos de código como política permitem a manipulação do robô sem treinamento específico para a tarefa, mas geralmente alcançam baixo sucesso de disparo zero e exigem ampla interação para se adaptarem a novas tarefas. Apresentamos o CaAP, uma estrutura que melhora tanto o desempenho de disparo zero quanto a eficiência de adaptação de poucos testes. Dentro de uma avaliação, o monitoramento autoadaptativo de processos permite que o agente especifique quando e como observar a execução, enquanto o monitoramento hereditário…",
 "c": [
 "geral"
 ]
@@ -1941,7 +1941,7 @@
 "ro": "In the perimeter defense problem, a team of defenders must intercept intruders approaching a protected region before any of them crosses its boundary. Decentralized solutions generally decide which defender engages which intruder by communicating, through a consensus-based auction or a partition of the perimeter that the team maintains jointly, so team performance inherits the reliability of the communication…",
 "au": "Prajwal Vijay, Vignesh Gurumurthy, Varad Vaidya, Shubham Singhal, Shridhar Velhal, Kumaran Karthik, Jishnu Keshavan, Suresh Sundaram",
 "d": "2026-12-01T02:00-03:00",
-"t": "CARE: Planejamento sem comunicação usando regiões adaptativas de engajamento para defesa perimetral",
+"t": "CARE: Planejamento Livre de Comunicação usando Regiões Adaptativas de Engajamento para Defesa de Perímetro",
 "r": "No problema de defesa perimetral, uma equipe de defensores deve interceptar intrusos que se aproximam de uma região protegida antes que qualquer um deles cruze seus limites. As soluções descentralizadas geralmente decidem qual defensor enfrenta qual intruso através da comunicação, através de um leilão baseado em consenso ou de uma partição do perímetro que a equipe mantém em conjunto, de modo que o desempenho da equipe herda a confiabilidade da comunicação…",
 "c": [
 "defesa"
@@ -1968,7 +1968,7 @@
 "au": "Zhaoyuan Gu",
 "d": "2026-12-01T02:00-03:00",
 "t": "Rumo à loco-manipulação humanóide robusta, com reconhecimento de contato e autônoma",
-"r": "A robótica humanóide está a avançar a um ritmo sem precedentes, aumentando as expectativas do público de que os robôs poderão em breve operar em ambientes centrados no ser humano e aliviar as pessoas de tarefas enfadonhas, sujas e perigosas. No entanto, esta promessa permanece limitada por uma lacuna persistente entre as demonstrações laboratoriais e a fiabilidade necessária para a implantação no mundo real. Para operar além dos ambientes controlados, os robôs humanóides devem resistir…",
+"r": "A robótica humanóide está a avançar a um ritmo sem precedentes, aumentando as expectativas do público de que os robôs poderão em breve operar em ambientes centrados no ser humano e libertar as pessoas de tarefas enfadonhas, sujas e perigosas. No entanto, esta promessa permanece limitada por uma lacuna persistente entre as demonstrações laboratoriais e a fiabilidade necessária para a implantação no mundo real. Para operar além dos ambientes controlados, os robôs humanóides devem resistir…",
 "c": [
 "humanoides"
 ]
@@ -2033,7 +2033,7 @@
 "au": "Lorenzo Vignoli, Ittirath Wiwatwanont, Kyle L. Walker, Fulvio Forni, Josie Hughes",
 "d": "2026-12-01T02:00-03:00",
 "t": "Controle de postura, trajetória e rigidez de braços moles modelados por PCC com controle de modelo virtual",
-"r": "A forma como um braço macio e contínuo interage com o seu ambiente depende da configuração de todo o seu corpo e de como ele responde ao contato. Os modelos de curvatura constante por partes (PCC) descrevem essa configuração de forma compacta, mas são usados ​​principalmente para controlar a ponta por meio de cinemática inversa, enquanto os controladores de configuração completa exigem um formato de alvo completo, e aqueles que moldam a interação atuam na ponta ou dentro de um…",
+"r": "A maneira como um braço macio e contínuo interage com seu ambiente depende da configuração de todo o seu corpo e de como ele responde ao contato. Os modelos de curvatura constante por partes (PCC) descrevem essa configuração de forma compacta, mas são usados ​​principalmente para controlar a ponta por meio de cinemática inversa, enquanto os controladores de configuração completa exigem um formato de alvo completo, e aqueles que moldam a interação atuam na ponta ou dentro de um…",
 "c": [
 "geral"
 ]
@@ -2046,7 +2046,7 @@
 "au": "Angyuan Ma, Boyuan Wang, Bingyao Yu, Chaojun Ni, Fengnian Zhang, Guan Huang, Guo Li, Guosheng Zhao, Hao Huang, Haoyun Li, Jiwen Lu, Jiangnan Shao, Lingfeng…",
 "d": "2026-12-01T02:00-03:00",
 "t": "GigaWorld-Policy-0.6: Aprendendo a manipulação hábil a partir de vídeos humanos",
-"r": "A manipulação hábil é essencial para muitas tarefas do mundo real, mas os robôs ainda lutam para alcançar a agilidade humana sob oclusão e interações complexas entre mãos e objetos. Os modelos de ação mundial (WAMs) oferecem uma abordagem promissora ao aprenderem conjuntamente a geração de ações e a dinâmica visual. No entanto, as demonstrações de robôs são caras e limitadas em diversidade. Comparada com a manipulação baseada em pinças, a manipulação hábil…",
+"r": "A manipulação hábil é essencial para muitas tarefas do mundo real, mas os robôs ainda lutam para alcançar a agilidade humana sob oclusão e interações complexas entre mãos e objetos. Os modelos de ação mundial (WAMs) oferecem uma abordagem promissora ao aprenderem conjuntamente a geração de ação e a dinâmica visual. No entanto, as demonstrações de robôs são caras e limitadas em diversidade. Comparada com a manipulação baseada em pinças, a manipulação hábil…",
 "c": [
 "geral"
 ]
@@ -2215,7 +2215,7 @@
 "au": "Shicheng Yin, Hao Li, Kaixuan Yin, Yang Liu",
 "d": "2026-12-01T02:00-03:00",
 "t": "Lendo a incerteza dos modelos do mundo congelado para planejamento visual",
-"r": "Um modelo de mundo visual congelado faz uma previsão determinística para cada ação candidata, e essa previsão é imperfeita. Dois candidatos podem, portanto, parecer igualmente bem-sucedidos na previsão, mas um deles pode falhar. Um custo que pontua apenas o resultado previsto não pode diferenciá-los. Por exemplo, um custo de ponto-chave coordenado pode classificar uma garra que deixa um bloco na mesa acima de outra que o levanta. Treinamos uma leitura ...",
+"r": "Um modelo de mundo visual congelado faz uma previsão determinística para cada ação candidata, e essa previsão é imperfeita. Dois candidatos podem, portanto, parecer igualmente bem-sucedidos na previsão, mas um pode falhar. Um custo que pontua apenas o resultado previsto não pode diferenciá-los. Por exemplo, um custo de ponto-chave coordenado pode classificar uma garra que deixa um bloco na mesa acima de outra que o levanta. Treinamos uma leitura ...",
 "c": [
 "ia"
 ]
@@ -2475,7 +2475,7 @@
 "au": "Yuxuan Chen, Yihao Shen, Xuantong Liu, Weijian Luo, Tianyang Hu, Yuan Yao",
 "d": "2026-12-01T02:00-03:00",
 "t": "VRBench: Avaliação offline da capacidade de manipulação robótica de VLMs",
-"r": "Os modelos de linguagem de visão (VLMs) tomam cada vez mais decisões em nível de ação na manipulação robótica, exigindo que traduzam a compreensão da tarefa em movimento que um robô específico pode seguir. Embora as implementações de circuito fechado testem essa capacidade diretamente com custos elevados de API e simulação, os benchmarks off-line existentes avaliam apenas subconjuntos de aterramento de objetos e peças, seleção de interação, aterramento de objetivo espacial, ação...",
+"r": "Os modelos de linguagem de visão (VLMs) tomam cada vez mais decisões em nível de ação na manipulação robótica, exigindo que traduzam a compreensão da tarefa em movimento que um robô específico pode seguir. Embora as implementações de circuito fechado testem essa capacidade diretamente com custos elevados de API e simulação, os benchmarks off-line existentes avaliam apenas subconjuntos de aterramento de objetos e peças, seleção de interação, aterramento de objetivo espacial, ação…",
 "c": [
 "ia"
 ]
@@ -2762,7 +2762,7 @@
 "ro": "In autonomous racing, vehicle dynamics models are usually developed and fitted on track data. Afterwards, they are used on the same track or on another one. The latter case is more complex, especially when the type of the track changes. We test three different models, fitted on a road course, on a banked oval: a single-track physics model, the Deep Dynamics Model and a re-implementation of DynSSM. On the road…",
 "au": "Niklas Holle",
 "d": "2026-12-01T02:00-03:00",
-"t": "DELTA: Aprendizagem on-line de perturbações para previsão de dinâmica de veículos em pistas autônomas",
+"t": "DELTA: Aprendizagem on-line de perturbações para previsão da dinâmica de veículos em pistas cruzadas em corridas autônomas",
 "r": "Nas corridas autônomas, os modelos de dinâmica de veículos são geralmente desenvolvidos e ajustados aos dados da pista. Depois, são utilizados na mesma pista ou em outra. Este último caso é mais complexo, especialmente quando o tipo de pista muda. Testamos três modelos diferentes, montados em um percurso rodoviário, em um oval inclinado: um modelo físico de pista única, o Deep Dynamics Model e uma reimplementação do DynSSM. Na estrada…",
 "c": [
 "geral"
@@ -2856,7 +2856,7 @@
 "au": "Chengzhi Wang, Yuke Zhao, Zanyang Huang, Zeyu Zhang, Shiyuan Zhang, Weijie Wang, Akide Liu, Jiasheng Tang, Yinghao Yu, Bohan Zhuang",
 "d": "2026-12-01T02:00-03:00",
 "t": "WorldOlympiad 2.0: Avaliando modelos mundiais incorporados com um agente autoevolutivo e avaliação de ação contínua",
-"r": "A avaliação de modelos de mundo incorporados requer a avaliação da plausibilidade física, da geometria 3D e do comportamento alinhado às instruções em diversos simuladores, modalidades e modos de implementação. Os benchmarks existentes dependem de conjuntos de tarefas fixas ou juízes de vídeo passivos, que não podem gerar novas tarefas verificadas fisicamente ou adaptá-las de forma confiável através de interfaces de modelos incompatíveis - onde erros sutis de configuração ou conversão podem distorcer a avaliação...",
+"r": "A avaliação de modelos de mundo incorporados requer a avaliação da plausibilidade física, da geometria 3D e do comportamento alinhado às instruções em diversos simuladores, modalidades e modos de implementação. Os benchmarks existentes dependem de conjuntos de tarefas fixas ou juízes de vídeo passivos, que não podem gerar novas tarefas com verificação física ou adaptá-las de forma confiável através de interfaces de modelos incompatíveis - onde erros sutis de configuração ou conversão podem distorcer a avaliação...",
 "c": [
 "ia"
 ]
@@ -2935,7 +2935,7 @@
 "au": "Xueyi Liu, Haozhe Cui, Xizhe Feng, He Wang, Li Yi",
 "d": "2026-12-01T02:00-03:00",
 "t": "RoboPSer: rotação de caneta robótica confiável e diversificada por meio de refinamento guiado de modelo para política",
-"r": "Políticas treinadas em simulação podem falhar totalmente em robôs reais quando a manipulação hábil requer forças cronometradas com precisão e transições de contato, mesmo após a calibração do atuador, do atraso e do contato. Apresentamos uma estrutura de três estágios que avança essas políticas de sucesso zero para execução confiável em dez tarefas de giro de caneta, abrangendo movimento rápido, mudança de contatos de fricção e restrições geométricas…",
+"r": "Políticas treinadas em simulação podem falhar totalmente em robôs reais quando a manipulação hábil requer forças cronometradas com precisão e transições de contato, mesmo após a calibração do atuador, do atraso e do contato. Apresentamos uma estrutura de três estágios que avança essas políticas de sucesso zero para execução confiável em dez tarefas de rotação de caneta, abrangendo movimento rápido, mudança de contatos de fricção e restrições geométricas…",
 "c": [
 "ia"
 ]
