@@ -37,13 +37,23 @@ desligado no horário, roda assim que ligar. Para remover: `remover_gerenciador.
 Para atualizar na hora: `atualizar_noticias.bat`. Os registros ficam em `logs/`.
 
 ### Na internet (GitHub Pages) — funciona mesmo com o PC desligado
-`.github/workflows/atualizar.yml` roda o gerenciador de hora em hora nos servidores do GitHub
-e publica as notícias novas.
+`.github/workflows/atualizar.yml` roda o gerenciador nos servidores do GitHub, mais ou menos de
+hora em hora, e publica as notícias novas.
+
+O agendamento do GitHub ("cron") falha muito: chegou a disparar o robô só 2 ou 3 vezes por dia.
+Por isso quem marca o ritmo é uma **corrente**: cada rodada, ao terminar, espera 50 minutos e
+dispara a seguinte (`coletor/corrente.py`). O agendamento ficou só como vigia: se a corrente
+parar, ele a religa na próxima vez que disparar. Para religar na hora, use o botão
+**Run workflow** em *Actions → Atualizar notícias* (só aparece para quem está logado no GitHub
+com a conta do site).
 
 1. Crie um repositório no GitHub (ex.: `central-robotica`) e envie esta pasta.
 2. *Settings → Pages*: *Deploy from a branch* → `main` / raiz.
 3. *Settings → Actions → General*: marque *Read and write permissions*.
-4. O site fica em `https://SEU-USUARIO.github.io/central-robotica/` e se atualiza sozinho.
+4. *Settings → Environments → New environment*: nome `espera`; marque *Wait timer*, digite `50`
+   e clique em *Save protection rules*. É esse temporizador que faz a espera entre uma rodada e
+   a seguinte. Sem ele a corrente não anda e o robô volta a depender só do agendamento.
+5. O site fica em `https://SEU-USUARIO.github.io/central-robotica/` e se atualiza sozinho.
 
 ## Editar conteúdo
 - Fontes de notícias: lista `FONTES` em `coletor/atualizar.py`.
