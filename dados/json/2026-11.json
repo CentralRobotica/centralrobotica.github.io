@@ -1323,7 +1323,7 @@
 "u": "https://money.udn.com/money/story/5618/9911708",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-11-30T13:18-03:00",
 "c": [
 "negocios"
@@ -6409,7 +6409,7 @@
 "u": "https://udn.com/news/story/7252/9909417",
 "f": "UDN",
 "s": "udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-11-29T14:14-03:00",
 "c": [
 "geral"
@@ -7634,6 +7634,25 @@
 "rx": "Mais uma vez, a Samsung deverá mostrar um novo robô na CES – desta vez a empresa tem planos particularmente grandes."
 },
 {
+"id": "c1df9af559db9e",
+"t": "5 livros, incluindo \"ZTE da China e China Mobile inspecionam redes de comunicação com cães-robôs\" (2ª página)",
+"r": "",
+"u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMGp0ZkdsT2FjWGdvWkJqTmdvN2pFQTFqTElNUmdGMHhKRzFGMllyVko3dE95OW10RVloeEYwdlpJT0FwV2lvUWp4dTQtbVpHSmJIamlBRVNnMU9JRGtWLWJlWFUxcm5XUy1vakQ5V1hFQUJvejZUdml5UzVYS2FNVlo0dFgxeVVOQTk2MG43MjBQQklHdkRRQ0R3?oc=5",
+"f": "日経クロステック",
+"s": "xtech.nikkei.com",
+"i": "",
+"d": "2026-11-29T17:00-03:00",
+"c": [
+"quadrupedes"
+],
+"l": 0,
+"to": "「中国ZTEとチャイナモバイル、ロボット犬で通信網点検」など5本（2ページ目）",
+"lg": "ja",
+"p": 4.3,
+"cr": 3,
+"cv": "Nikkei Asia"
+},
+{
 "id": "04fc6b07697365",
 "t": "Qual é a aparência do robô humanóide Antártico Neuville?",
 "r": "",
@@ -8167,6 +8186,25 @@
 "cr": 3,
 "cv": "Mainichi",
 "mx": 3
+},
+{
+"id": "80018d896e878a",
+"t": "Eleitores suíços facilitam a exportação de armas vendidas com um drone Swiss-Cross",
+"r": "",
+"u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hdzB1UU9oSktKVkl1djNaTWVPZkVWeWdCMDdibjNqbGdmZk4tV2RWZzZhUzVsdGdKVmRPY1hlNHZ1ampKXzhhTEN3ZWlQZkVOVXlLdmY2dHdXT2lXeXJKZ05OME1wYmhuenZueUlxNWhxbU1HYldqUW4wSEZsZGs?oc=5",
+"f": "DroneXL",
+"s": "dronexl.co",
+"i": "",
+"d": "2026-11-29T17:13-03:00",
+"c": [
+"drones"
+],
+"l": 0,
+"to": "Swiss Voters Ease Arms Exports Sold With a Swiss-Cross Drone",
+"lg": "en",
+"p": 3.5,
+"cr": 3,
+"cv": "DroneXL"
 },
 {
 "id": "5ea8e978d6fb40",
@@ -9259,6 +9297,37 @@
 "rx": "A IT House informou em 28 de novembro que o robô exoesqueleto LaiKu da Lenovo, Walker ONE, está oficialmente à venda hoje, ao preço de 6.999 yuans. Este produto é um auxiliar de caminhada vestível para idosos em viagens, caminhadas ao ar livre e exercícios para subir e descer escadas. Ele usa um corpo em liga de magnésio de 1,8 kg para ajudar a aliviar o peso de caminhar nos membros inferiores.\nEm termos de potência, o Laiku Walker ONE adota um design de acionamento independente de quadril duplo, com uma saída unilateral de 19N·m, um torque de pico bilateral total de 38N·m, uma potência de pico de 900W e uma eficiência de assistência à caminhada de ≥45%, o que pode reduzir o consumo de energia física em cenários como subir escadas e montanhismo ao ar livre. Sites de propriedade da Soft Media: IT Home Best Buy - Cupom de desconto e reembolso iPhone Home Win7 Home Win10 Home Win11 Home"
 },
 {
+"id": "182b3b93feccb5",
+"t": "Um cão-robô chinês sobreviveu a chamas de 1.000 graus por 10 minutos... “Resgate de incêndio - colocado em busca”",
+"r": "Um cão-robô foi capaz de suportar altas temperaturas de até 1.000 graus Celsius por 10 minutos usando um traje de proteção contra incêndio de última geração desenvolvido na China. Este traje de combate a incêndio está programado para ser produzido em massa em breve, e espera-se que cães-robôs que o usem sejam…",
+"u": "https://www.donga.com/news/Inter/article/all/20261128/135107509/2",
+"f": "동아일보",
+"s": "donga.com",
+"i": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/11/28/135107507.3.jpg",
+"d": "2026-11-28T03:18-03:00",
+"c": [
+"resgate",
+"quadrupedes",
+"defesa"
+],
+"l": 0,
+"to": "1000도 화염에서 10분 버틴 中 로봇개…“화재 구조-수색에 투입”",
+"lg": "ko",
+"p": 7.1,
+"o": [
+{
+"f": "스포츠동아",
+"u": "https://sports.donga.com/inter/article/all/20261128/135107509/2",
+"s": "sports.donga.com",
+"id": "f07ca1ac4906dc"
+}
+],
+"cr": 3,
+"cv": "Dong-A Ilbo",
+"mx": 2,
+"rx": "Um cão-robô foi capaz de suportar altas temperaturas de até 1.000 graus Celsius por 10 minutos usando um traje de proteção contra incêndio de última geração desenvolvido na China. Este traje de combate a incêndio está programado para ser produzido em massa em breve, e espera-se que cães-robôs que o usem sejam implantados em locais de incêndio reais. No dia 27 (hora local), o South China Morning Post (SCMP) de Hong Kong e o China Science Daily..."
+},
+{
 "id": "0c78f423bd7eef",
 "t": "Humanóide com rodas ROKAE conclui testes de laboratório CNPC com TermiTech",
 "r": "ROKAE Robotics e TermiTech concluíram testes de um humanóide com rodas que manuseia amostras químicas perigosas no Instituto de Pesquisa de Inteligência Digital de Pequim da CNPC, de acordo com Gasgoo. Os parceiros combinaram o robô Zhuxing série H da ROKAE com o modelo GCWM1 da TermiTech para um fluxo de trabalho de laboratório cobrindo amostras…",
@@ -9280,37 +9349,6 @@
 "cv": "Humanoid.guide",
 "mx": 1,
 "rx": "ROKAE Robotics e TermiTech concluíram testes de um humanóide com rodas que manuseia amostras químicas perigosas no Instituto de Pesquisa de Inteligência Digital de Pequim da CNPC, de acordo com Gasgoo. Os parceiros combinaram o robô Zhuxing série H da ROKAE com o modelo GCWM1 da TermiTech para um fluxo de trabalho de laboratório que abrange identificação de amostras, manipulação de recipientes, distribuição de líquidos e entrega entre estações de inspeção.\nO humanóide com rodas ROKAE possui 23 graus de liberdade, um chassi móvel omnidirecional e dois braços de controle de força de 7 eixos. Na arquitetura dos parceiros, a TermiTech fornece compreensão ambiental de nível superior, raciocínio causal e tomada de decisão por meio do GCWM1, enquanto a ROKAE cuida do planejamento de movimento, coordenação e execução de todo o corpo."
-},
-{
-"id": "182b3b93feccb5",
-"t": "Um cão-robô chinês sobreviveu a chamas de 1.000 graus por 10 minutos... “Resgate de incêndio - colocado em busca”",
-"r": "Um cão-robô foi capaz de suportar altas temperaturas de até 1.000 graus Celsius por 10 minutos usando um traje de proteção contra incêndio de última geração desenvolvido na China. Este traje de combate a incêndio está programado para ser produzido em massa em breve, e espera-se que cães-robôs que o usem sejam…",
-"u": "https://www.donga.com/news/Inter/article/all/20261128/135107509/2",
-"f": "동아일보",
-"s": "donga.com",
-"i": "",
-"d": "2026-11-28T03:18-03:00",
-"c": [
-"resgate",
-"quadrupedes",
-"defesa"
-],
-"l": 0,
-"to": "1000도 화염에서 10분 버틴 中 로봇개…“화재 구조-수색에 투입”",
-"lg": "ko",
-"p": 6.1,
-"o": [
-{
-"f": "스포츠동아",
-"u": "https://sports.donga.com/inter/article/all/20261128/135107509/2",
-"s": "sports.donga.com",
-"id": "f07ca1ac4906dc"
-}
-],
-"cr": 3,
-"cv": "Dong-A Ilbo",
-"mx": 1,
-"rx": "Um cão-robô foi capaz de suportar altas temperaturas de até 1.000 graus Celsius por 10 minutos usando um traje de proteção contra incêndio de última geração desenvolvido na China. Este traje de combate a incêndio está programado para ser produzido em massa em breve, e espera-se que cães-robôs que o usem sejam implantados em locais de incêndio reais. No dia 27 (hora local), o South China Morning Post (SCMP) de Hong Kong e o China Science Daily..."
 },
 {
 "id": "840de98f4658d7",
@@ -10316,6 +10354,25 @@
 "p": 3.5,
 "cr": 3,
 "cv": "South China Morning Post"
+},
+{
+"id": "a3873432fcc6a9",
+"t": "Ruko F11PRO 2 Plus Drone adiciona controlador touchscreen de 5,5 polegadas",
+"r": "",
+"u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPM1pNMWFaeU5zOGtTQXpIclVHT3pmQUFkZDhYSlpaSUY1NzNTVFVtTHBsQjhyTk9qdTRwbm5oZnREbDZmMG1nV3ViSWVzYnR2akhZVFk0UEJIMVlXa1A1eHhmS0taUHlDWlM0R3B3Vko3SVlrTzY0cHgySFFKbTJrNmRIazNLZw?oc=5",
+"f": "DroneXL",
+"s": "dronexl.co",
+"i": "",
+"d": "2026-11-28T09:59-03:00",
+"c": [
+"drones"
+],
+"l": 0,
+"to": "Ruko F11PRO 2 Plus Drone Adds 5.5-Inch Touchscreen Controller",
+"lg": "en",
+"p": 3.5,
+"cr": 3,
+"cv": "DroneXL"
 },
 {
 "id": "b79f50fca1ad39",
@@ -15900,7 +15957,7 @@
 "u": "https://www.straitstimes.com/paid-press-releases/robotera-puts-45-humanoid-robots-into-large-scale-fleet-operations-at-china-post-20261126",
 "f": "The Straits Times",
 "s": "straitstimes.com",
-"i": "https://www.straitstimes.com/og/st-bg-1200x630.jpg",
+"i": "https://www.roboticstomorrow.com/images/facebooknews.jpg",
 "d": "2026-11-26T08:23-03:00",
 "c": [
 "humanoides"
@@ -18684,6 +18741,66 @@
 "p": 3.5,
 "cr": 3,
 "cv": "Electrek"
+},
+{
+"id": "3f8b565310512a",
+"t": "NIOA obtém A$ 15 milhões para peças de drones de impressão 3D na fábrica australiana Shell",
+"r": "",
+"u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOVBqYnR6QVJxc3pDVnpNeFBqX3BrMVczRmhNRmhXYklXQThSSzdBUnkxMnVXTEQ0LUF5cE1ab0RzMU9qSnpuTVQ4b3lLVGxJay1TU05ZVEVjTVloSGNqY2ZWUi13ekZoTGtqZUl2QVhzN0VYVTZPMnNQZXZNQ3NaaFJGMnR1dV9qaThad01YZlIwSjVOZ3NTTVpGa3g?oc=5",
+"f": "DroneXL",
+"s": "dronexl.co",
+"i": "",
+"d": "2026-11-26T11:42-03:00",
+"c": [
+"industriais",
+"drones",
+"negocios"
+],
+"l": 0,
+"to": "NIOA Gets A$15M to 3D Print Drone Parts in Australian Shell Factory",
+"lg": "en",
+"p": 3.5,
+"cr": 3,
+"cv": "DroneXL"
+},
+{
+"id": "e50f2fb68ebbb6",
+"t": "A concessão de drones de US$ 512.168 de Michigan enviou correspondência para cargueiros dos Grandes Lagos",
+"r": "",
+"u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcXg1X3JRU3VMMkNGMUtuaUVtTWNwN0owUVpUdks0QlVURXg5Nkh4UTJJR2IwXzI5ZUc4dTJZbDVYM25NeDNfTkpwVTB0UFVPMTVWR0hvWnFxdHNPakFNNVdSQ1RFeEZFRlZNakFwQkk0N3oxMXktMXUtczNjRV9CNjNuanZrZmQ3d004bFg3QllBYnlVX1VrbFl2VWx5U1RWMUE?oc=5",
+"f": "DroneXL",
+"s": "dronexl.co",
+"i": "",
+"d": "2026-11-26T11:54-03:00",
+"c": [
+"drones"
+],
+"l": 0,
+"to": "Michigan's $512,168 Drone Grant Flew Mail to Great Lakes Freighters",
+"lg": "en",
+"p": 3.5,
+"cr": 3,
+"cv": "DroneXL"
+},
+{
+"id": "699f0f702738cb",
+"t": "Drone encontra e inspeciona postes de energia sem coordenadas ou mapa",
+"r": "",
+"u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMEItY0V5ODVkLTFoaDR4SElBamoxV3dkNnhZd0dON28weDZmazFEQkhsa2ZJYlhNdlhMVmNDNG9GRnAxY1RsSl84enNFUHM5VzNqcFR1OV9FYmZlWXBWR3B0bS1jYjJfbE1tckhuVGZyMEI1eHhvd0hlWFl4cmZ2X1F1cnVxZ2lEbnl3U1JySDY?oc=5",
+"f": "DroneXL",
+"s": "dronexl.co",
+"i": "",
+"d": "2026-11-26T12:40-03:00",
+"c": [
+"drones",
+"inspecao"
+],
+"l": 0,
+"to": "Drone Finds and Inspects Power Poles With No Coordinates or Map",
+"lg": "en",
+"p": 3.5,
+"cr": 3,
+"cv": "DroneXL"
 },
 {
 "id": "01aece5a5b6d47",
@@ -24807,6 +24924,25 @@
 "cv": "A3 — Association for Advancing Automation"
 },
 {
+"id": "b33b4c900591c0",
+"t": "Drones da Amazon chegam à área de Nashville e a polícia não sabia a data",
+"r": "",
+"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQakVfTWtBX3BhWUJaR2hsaEFUR2FsU3Y0THJYdEk2cWlEUTBGOVhHMkpoYkdlT2NLNjhUdHlTeF9aM19PektySmZUQ290UzJmMm1VeU5sdDc3RGpOOVhaQzJ2N1NpYkk5NWd5djRIaTk0Z3NLSzNwUnp3bFJpVW1LZHpPZ1AtdUkxcUwzTGo3emgweHc?oc=5",
+"f": "DroneXL",
+"s": "dronexl.co",
+"i": "",
+"d": "2026-11-25T12:16-03:00",
+"c": [
+"drones"
+],
+"l": 0,
+"to": "Amazon Drones Reach Nashville Area, and Police Didn't Know the Date",
+"lg": "en",
+"p": 3.5,
+"cr": 3,
+"cv": "DroneXL"
+},
+{
 "id": "67057e80a37759",
 "t": "Drones de carga elevam 2.030 painéis solares até o teto Crewe da Bentley",
 "r": "",
@@ -25555,7 +25691,7 @@
 "u": "https://sifted.eu/tag/lute-robotics",
 "f": "Sifted",
 "s": "sifted.eu",
-"i": "https://images.sifted.eu/wp-content/uploads/2019/02/25140415/sifted-on-pink.png?w=1200&h=628&q=75&fit=crop&auto=compress,format",
+"i": "",
 "d": "2026-11-25T12:00-03:00",
 "c": [
 "negocios"
@@ -25566,7 +25702,7 @@
 "p": 3.2,
 "cr": 2,
 "cv": "Sifted",
-"mx": 3
+"mx": 9
 },
 {
 "id": "4469b23ee14f00",
@@ -26891,7 +27027,7 @@
 "u": "https://udn.com/news/story/7240/9898449",
 "f": "UDN",
 "s": "udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/SSI/ednvip/default_logo/logo_1280.png",
 "d": "2026-11-24T01:56-03:00",
 "c": [
 "negocios",
@@ -26979,7 +27115,7 @@
 "u": "https://money.udn.com/money/story/11074/9899462",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-11-24T13:30-03:00",
 "c": [
 "competicoes"
@@ -52242,7 +52378,7 @@
 "u": "https://money.udn.com/money/story/5710/9887349",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-11-18T13:21-03:00",
 "c": [
 "geral"
@@ -57557,7 +57693,7 @@
 "u": "https://udn.com/news/story/7252/9885053",
 "f": "UDN",
 "s": "udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/SSI/ednvip/default_logo/logo_1280.png",
 "d": "2026-11-17T11:03-03:00",
 "c": [
 "competicoes"
@@ -64624,7 +64760,7 @@
 "u": "https://www.straitstimes.com/paid-press-releases/elite-robots-expands-global-mobile-automation-offering-with-ce-compliant-mobile-manipulators-20261116",
 "f": "The Straits Times",
 "s": "straitstimes.com",
-"i": "https://www.straitstimes.com/og/st-bg-1200x630.jpg",
+"i": "https://www.roboticstomorrow.com/images/facebooknews.jpg",
 "d": "2026-11-16T06:00-03:00",
 "c": [
 "geral"
@@ -64654,7 +64790,7 @@
 "u": "https://www.straitstimes.com/paid-press-releases/robotera-launches-xhand-1-pro-u-featured-in-nvidias-gr00t-2-dexumi-demonstration-20261116",
 "f": "The Straits Times",
 "s": "straitstimes.com",
-"i": "https://www.straitstimes.com/og/st-bg-1200x630.jpg",
+"i": "https://www.roboticstomorrow.com/images/facebooknews.jpg",
 "d": "2026-11-16T07:10-03:00",
 "c": [
 "ia",
@@ -65097,6 +65233,35 @@
 "cv": "CTV News",
 "mx": 1,
 "rx": "Robôs assassinos e drones serão avaliados esta semana, enquanto os enviados do governo aceleram a discussão e podem decidir se iniciam negociações para estabelecer regras para o uso das máquinas mortais – ou não."
+},
+{
+"id": "f781569455abf9",
+"t": "Huawei aprimora inteligência artificial incorporada para entrar no campo de robôs de limpeza | Através do Estreito",
+"r": "(Agência Central de Notícias, Taipei, 16) Huawei Cloud, uma marca da chinesa Huawei, anunciou hoje que lançou pré-vendas para uma nova geração de robôs de limpeza inteligentes desenvolvidos em conjunto com a Fulongma, uma empresa de equipamentos de limpeza ecologicamente corretos. A Huawei Cloud também lançou…",
+"u": "https://www.cna.com.tw/news/acn/202611160296.aspx",
+"f": "中央社 CNA",
+"s": "cna.com.tw",
+"i": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
+"d": "2026-11-16T11:47-03:00",
+"c": [
+"servico"
+],
+"l": 0,
+"to": "華為加碼具身人工智慧切入清掃機器人領域| 兩岸",
+"lg": "en",
+"p": 6.3,
+"cr": 3,
+"cv": "CNA Taiwan",
+"mx": 2,
+"rx": "(Agência Central de Notícias, Taipei, 16) Huawei Cloud, uma marca da chinesa Huawei, anunciou hoje que lançou pré-vendas para uma nova geração de robôs de limpeza inteligentes desenvolvidos em conjunto com a Fulongma, uma empresa de equipamentos de limpeza ecologicamente corretos. A Huawei Cloud também lançou oficialmente e abriu o código-fonte do modelo mundial incorporado nativo da Ascend, CloudRobo-WM1.2, estendendo-se à cadeia da indústria de robôs.\nO China Business News informou que a Huawei Cloud fornecerá ao produto a cadeia de ferramentas de desenvolvimento CloudRobo, modelo de percepção e planejamento, plataforma operacional de agente e poder de computação em nuvem Shengteng. O CloudRobo-WM1.2 lançado desta vez se concentra em permitir que os robôs passem da identificação do ambiente atual para a previsão de mudanças no mundo físico.",
+"o": [
+{
+"f": "經濟日報",
+"u": "https://money.udn.com/money/story/5604/9882670",
+"s": "money.udn.com",
+"id": "e45f2c0a51edd1"
+}
+]
 },
 {
 "id": "c2c227441508f0",
@@ -66159,35 +66324,6 @@
 "cr": 3,
 "cv": "Robot Newspaper",
 "mx": 3
-},
-{
-"id": "f781569455abf9",
-"t": "Huawei aprimora inteligência artificial incorporada para entrar no campo de robôs de limpeza | Através do Estreito",
-"r": "(Agência Central de Notícias, Taipei, 16) Huawei Cloud, uma marca da chinesa Huawei, anunciou hoje que lançou pré-vendas para uma nova geração de robôs de limpeza inteligentes desenvolvidos em conjunto com a Fulongma, uma empresa de equipamentos de limpeza ecologicamente corretos. A Huawei Cloud também lançou…",
-"u": "https://www.cna.com.tw/news/acn/202611160296.aspx",
-"f": "中央社 CNA",
-"s": "cna.com.tw",
-"i": "",
-"d": "2026-11-16T11:47-03:00",
-"c": [
-"servico"
-],
-"l": 0,
-"to": "華為加碼具身人工智慧切入清掃機器人領域| 兩岸",
-"lg": "en",
-"p": 5.3,
-"cr": 3,
-"cv": "CNA Taiwan",
-"mx": 1,
-"rx": "(Agência Central de Notícias, Taipei, 16) Huawei Cloud, uma marca da chinesa Huawei, anunciou hoje que lançou pré-vendas para uma nova geração de robôs de limpeza inteligentes desenvolvidos em conjunto com a Fulongma, uma empresa de equipamentos de limpeza ecologicamente corretos. A Huawei Cloud também lançou oficialmente e abriu o código-fonte do modelo mundial incorporado nativo da Ascend, CloudRobo-WM1.2, estendendo-se à cadeia da indústria de robôs.\nO China Business News informou que a Huawei Cloud fornecerá ao produto a cadeia de ferramentas de desenvolvimento CloudRobo, modelo de percepção e planejamento, plataforma operacional de agente e poder de computação em nuvem Shengteng. O CloudRobo-WM1.2 lançado desta vez se concentra em permitir que os robôs passem da identificação do ambiente atual para a previsão de mudanças no mundo físico.",
-"o": [
-{
-"f": "經濟日報",
-"u": "https://money.udn.com/money/story/5604/9882670",
-"s": "money.udn.com",
-"id": "e45f2c0a51edd1"
-}
-]
 },
 {
 "id": "81d8db1566a076",
@@ -80002,7 +80138,7 @@
 "u": "https://udn.com/news/story/7240/9874747",
 "f": "UDN",
 "s": "udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-11-12T05:28-03:00",
 "c": [
 "geral"
@@ -85488,7 +85624,7 @@
 "u": "https://www.cna.com.tw/news/aopl/202611110231.aspx",
 "f": "中央社 CNA",
 "s": "cna.com.tw",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
 "d": "2026-11-11T05:49-03:00",
 "c": [
 "defesa"
@@ -85523,7 +85659,7 @@
 "u": "https://udn.com/news/story/7240/9873068",
 "f": "udn",
 "s": "udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/SSI/ednvip/default_logo/logo_1280.png",
 "d": "2026-11-11T13:20-03:00",
 "c": [
 "ia",
@@ -85891,7 +86027,7 @@
 "u": "https://udn.com/news/story/7240/9873567",
 "f": "udn",
 "s": "udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-11-11T23:41-03:00",
 "c": [
 "geral"
@@ -101979,7 +102115,7 @@
 "u": "https://money.udn.com/money/story/5612/9867939?from=edn_next_story",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-11-08T05:00-03:00",
 "c": [
 "humanoides"
@@ -102008,7 +102144,7 @@
 "u": "https://money.udn.com/money/story/5612/9867940",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-11-08T05:00-03:00",
 "c": [
 "humanoides"
@@ -107054,7 +107190,7 @@
 "u": "https://sifted.eu/tag/titan-robotics/",
 "f": "Sifted",
 "s": "sifted.eu",
-"i": "https://images.sifted.eu/wp-content/uploads/2019/02/25140415/sifted-on-pink.png?w=1200&h=628&q=75&fit=crop&auto=compress,format",
+"i": "",
 "d": "2026-11-06T03:00-03:00",
 "c": [
 "negocios"
@@ -107065,7 +107201,7 @@
 "p": 3.2,
 "cr": 2,
 "cv": "Sifted",
-"mx": 3
+"mx": 9
 },
 {
 "id": "03455296784e67",
