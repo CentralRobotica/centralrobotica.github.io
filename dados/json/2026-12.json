@@ -16,7 +16,7 @@
 "l": 0,
 "to": "Iranian drone that killed 6 soldiers in Kuwait evaded US defenses, Army inquiry says",
 "lg": "en",
-"p": 12.3,
+"p": 13.8,
 "o": [
 {
 "f": "Toronto Star",
@@ -47,6 +47,12 @@
 "u": "https://www.euronews.com/2026/12/02/iranian-drone-that-killed-six-soldiers-in-kuwait-evaded-us-defences-army-inquiry-says",
 "s": "euronews.com",
 "id": "d1a7c97f563473"
+},
+{
+"f": "The Times of India",
+"u": "https://timesofindia.indiatimes.com/world/us/iranian-shahed-drone-breached-defences-at-kuwait-outpost-killing-6-us-soldiers-army-inquiry/articleshow/136379463.cms",
+"s": "timesofindia.indiatimes.com",
+"id": "119e59ea12711f"
 }
 ],
 "cr": 3,
@@ -122,8 +128,8 @@
 },
 {
 "id": "b0a510353bf749",
-"t": "Kauvery Hospital unveils advanced ortho robot for joint replacement surgery",
-"r": "",
+"t": "Hospital Kauvery revela robô ortopédico avançado para cirurgia de substituição articular",
+"r": "O Hospital Kauvery daqui, como parte da sua campanha ‘Odi Vilaiyaadu Thaatha’ que visa promover a mobilidade sem complicações e criar consciência sobre a substituição do joelho assistida por robótica entre pessoas com 55 anos ou mais, introduziu uma tecnologia robótica avançada para cirurgias de substituição de…",
 "u": "https://www.thehindu.com/news/cities/Madurai/kauvery-hospital-unveils-advanced-ortho-robot-for-joint-replacement-surgery/article71769786.ece",
 "f": "The Hindu",
 "s": "thehindu.com",
@@ -134,12 +140,12 @@
 ],
 "l": 1,
 "to": "Kauvery Hospital unveils advanced ortho robot for joint replacement surgery",
-"lg": "?",
-"nt": 1,
-"p": 10.5,
+"lg": "en",
+"p": 10.8,
 "cr": 3,
 "cv": "The Hindu",
-"mx": 0
+"mx": 1,
+"rx": "O Hospital Kauvery daqui, como parte da sua campanha ‘Odi Vilaiyaadu Thaatha’ que visa promover a mobilidade sem complicações e criar consciência sobre a substituição do joelho assistida por robótica entre pessoas com 55 anos ou mais, introduziu uma tecnologia robótica avançada para cirurgias de substituição de articulações. Pela primeira vez, o Kauvery Hospital apresentou o VELYS da DePuy Synthes, uma tecnologia robótica avançada para cirurgias de substituição de articulações.\nA iniciativa ‘Odi Vilaiyaadu Thaaththaa’ ‘Padi Eru Paatti’, lançada aqui na quarta-feira, reúne uma equipe multidisciplinar de especialistas ortopédicos para identificar as causas subjacentes da dor no joelho e limitações de mobilidade entre os participantes e orientá-los sobre as opções de tratamento adequadas, incluindo procedimentos avançados de substituição articular quando clinicamente indicado."
 },
 {
 "id": "2800b6973937d0",
@@ -224,7 +230,28 @@
 "p": 9.5,
 "cr": 3,
 "cv": "Forbes",
-"mx": 2
+"mx": 3
+},
+{
+"id": "d9e34a0ca7a36e",
+"t": "Os clientes do Uber têm um novo robotáxi em Las Vegas.",
+"r": "A Uber pode estar tendo alguns problemas com seus parceiros de autonomia de alto valor, mas os players de médio porte ainda estão a bordo. Os veículos são Hyunai Ioniq 5s sem motorista, operados pela Motional, apoiada pela Hyundai, e estarão disponíveis no aplicativo Uber para passageiros que viajam para destinos na…",
+"u": "https://www.theverge.com/transportation/1048232/uber-customers-have-a-new-robotaxi-in-las-vegas",
+"f": "The Verge",
+"s": "theverge.com",
+"i": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Image-1.jpg?quality=90&strip=all&crop=0%2C10.723395278369%2C100%2C78.553209443262&w=1200",
+"d": "2026-12-02T10:00-03:00",
+"c": [
+"autonomos"
+],
+"l": 1,
+"to": "Uber customers have a new robotaxi in Las Vegas.",
+"lg": "en",
+"p": 9.5,
+"cr": 2,
+"cv": "The Verge",
+"mx": 1,
+"rx": "A Uber pode estar tendo alguns problemas com seus parceiros de autonomia de alto valor, mas os players de médio porte ainda estão a bordo. Os veículos são Hyunai Ioniq 5s sem motorista, operados pela Motional, apoiada pela Hyundai, e estarão disponíveis no aplicativo Uber para passageiros que viajam para destinos na Las Vegas Strip, Downtown e áreas adjacentes. O acordo é semelhante ao de outros parceiros AV do Uber: os passageiros que indicarem interesse em robotáxis podem ser combinados com um dos veículos da Motional."
 },
 {
 "id": "01dfe2aa24df3a",
@@ -284,6 +311,36 @@
 "cv": "Liberty Times",
 "mx": 1,
 "rx": "O fabricante de computadores industriais IEI (3022) explicou hoje suas perspectivas para 2027 em uma conferência. Beneficiando-se da demanda por segurança da informação da Netcom, vídeo de alta qualidade e outros produtos, os clientes apresentaram antecipadamente estimativas de demanda para o próximo ano e até mesmo para um prazo mais longo. A visibilidade geral dos pedidos é alta e a administração espera um crescimento constante nas operações no próximo ano. Além dos negócios existentes, também está trabalhando com a Advanced Micro Devices (AMD) para aproveitar oportunidades de negócios em robôs humanóides. Atualmente, contatou clientes nos Estados Unidos, Japão e Itália e se esforça para começar a enviar amostras em 2027."
+},
+{
+"id": "b21ece677b41e9",
+"t": "Speria e Apelie Robotics fazem parceria para explorar automação inteligente na avicultura",
+"r": "A parceria de pesquisa e desenvolvimento avaliará inicialmente a tecnologia que circula pelos aviários sob supervisão humana para incentivar a movimentação dos rebanhos e o acesso a ração e água.",
+"u": "http://www.RoboticsTomorrow.com/news/2026/12/02/speria-and-apelie-robotics-partner-to-explore-intelligent-automation-in-poultry-farming/27463",
+"f": "Robotics Tomorrow",
+"s": "roboticstomorrow.com",
+"i": "https://www.roboticstomorrow.com/images/facebooknews.jpg",
+"d": "2026-12-02T10:17-03:00",
+"c": [
+"agricolas"
+],
+"l": 0,
+"to": "Speria and Apelie Robotics Partner to Explore Intelligent Automation in Poultry Farming",
+"lg": "en",
+"esp": 1,
+"p": 7.1,
+"o": [
+{
+"f": "AFP.com",
+"u": "https://www.afp.com/en/external-communications/speria-and-apelie-robotics-partner-explore-intelligent-automation-poultry",
+"s": "afp.com",
+"id": "d96bf5df04d58a"
+}
+],
+"cr": 3,
+"cv": "Robotics Tomorrow",
+"mx": 1,
+"rx": "A parceria de pesquisa e desenvolvimento avaliará inicialmente a tecnologia que circula pelos aviários sob supervisão humana para incentivar a movimentação dos rebanhos e o acesso a ração e água. A Speria e a Apelie Robotics, uma empresa de pesquisa e desenvolvimento e controladora da AviRobots, estão formando uma parceria para explorar como a automação inteligente e a robótica poderiam ser implementadas em granjas avícolas, ajudando agricultores e integradores a lidar com a escassez de mão de obra, melhorar as operações diárias e apoiar o bem-estar animal. “Esta parceria nos dá a oportunidade de aprofundar nossa compreensão das operações agrícolas e da saúde animal e explorar como a automação inteligente pode apoiar os agricultores em seu trabalho diário”, disse Pia Brantgärde Linder, presidente global da Speria e vice-presidente do grupo (GVP) do Munters Group."
 },
 {
 "id": "937a81fa81ff7a",
@@ -353,6 +410,35 @@
 "rx": "O humanóide da Samsung está sendo projetado com duas baterias e a capacidade de substituí-las de forma autônoma, de acordo com o The Elec. Citando fontes da indústria, a agência informa uma capacidade combinada de bateria de aproximadamente 1,4 a 1,6 kWh, acrescentando detalhes do sistema de energia ao projeto relatado anteriormente. A Samsung SDI fornecerá 2.170 células cilíndricas, medindo 21 mm de diâmetro e 70 mm de altura. O Elec descreve as células como destinadas a aplicações como ferramentas elétricas e aspiradores sem fio, e identifica o modelo 50S da Samsung SDI como adequado para uso de alta potência.\nO relatório estima o tempo de operação em aproximadamente duas a quatro horas e a substituição da bateria em cerca de 10 minutos quando uma estação de carregamento está próxima. O Elec também relata que a Samsung planeja iniciar testes humanóides em um pequeno data center a ser estabelecido em sua fábrica em Gumi no próximo ano."
 },
 {
+"id": "8e2a4feff1b1f3",
+"t": "As ações de Taiwan abriram em alta, mas fecharam em queda de 288 pontos, as ações do conceito de robô se fortaleceram | Títulos",
+"r": "As principais ações de valor foram mistas. TSMC subiu 30 yuans para fechar em 2.310 yuans, ou 1,32%; MediaTek caiu 235 yuans, para fechar em 3.925 yuans, ou 5,65%; A Delta Electronics caiu. 40 yuans, fechando em 1.125 yuans, uma queda de 3,43%, Hon Hai caiu 2,5 yuans, fechando em 224 yuans, uma queda de 1,1%, Quanta…",
+"u": "https://www.cna.com.tw/news/afe/202612020165.aspx",
+"f": "中央社 CNA",
+"s": "cna.com.tw",
+"i": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
+"d": "2026-12-02T03:13-03:00",
+"c": [
+"negocios"
+],
+"l": 0,
+"to": "台股開高走低收跌288點機器人概念股走強| 證券",
+"lg": "en",
+"p": 6.3,
+"cr": 3,
+"cv": "CNA Taiwan",
+"mx": 2,
+"rx": "As principais ações de valor foram mistas. TSMC subiu 30 yuans para fechar em 2.310 yuans, ou 1,32%; MediaTek caiu 235 yuans, para fechar em 3.925 yuans, ou 5,65%; A Delta Electronics caiu. 40 yuans, fechando em 1.125 yuans, uma queda de 3,43%, Hon Hai caiu 2,5 yuans, fechando em 224 yuans, uma queda de 1,1%, Quanta caiu 3 yuans, fechando em 273,5 yuans, uma queda de 1,08%.\nAlgumas ações de conceitos de robôs tiveram um forte desempenho, com Bintai e Gongzhun fechando em seu limite diário de 30,9 yuans e 71 yuans, respectivamente; A Dayin Microsystems atingiu seu limite diário de 231 yuans e fechou em 223 yuans, um aumento de 6,19%. Mengli subiu 7,5 yuans, fechando em 170,5 yuans, um aumento de 4,6%.",
+"o": [
+{
+"f": "經濟日報",
+"u": "https://money.udn.com/money/amp/story/5607/9915631",
+"s": "money.udn.com",
+"id": "0c8ba2ed7edd10"
+}
+]
+},
+{
 "id": "fa8d3be7e195b7",
 "t": "Batalha feroz global no mercado de robôs: Associação de Máquinas: Transformação em direção a alto valor agregado | Sankei",
 "r": "Observando o impacto dos resultados da investigação tarifária 301 dos EUA na indústria de máquinas, Zhuang Dali disse que as tarifas são relativas. Se a taxa de imposto de Taiwan for a mesma dos países rivais e o ponto de partida da concorrência for o mesmo, será acompanhado para ver se a taxa tarifária é repassada…",
@@ -411,34 +497,33 @@
 ]
 },
 {
-"id": "b21ece677b41e9",
-"t": "Speria and Apelie Robotics Partner to Explore Intelligent Automation in Poultry Farming",
-"r": "The research and development partnership will initially evaluate technology that moves through poultry houses under human oversight to encourage flock movement and access to feed and water.",
-"u": "http://www.RoboticsTomorrow.com/news/2026/12/02/speria-and-apelie-robotics-partner-to-explore-intelligent-automation-in-poultry-farming/27463",
-"f": "Robotics Tomorrow",
-"s": "roboticstomorrow.com",
-"i": "",
-"d": "2026-12-02T10:17-03:00",
+"id": "96b21794afe088",
+"t": "Dois russos são presos após pilotar um drone sobre Les Invalides, em Paris",
+"r": "O dispositivo foi detectado por um dispositivo da sede da polícia antes de ser confiscado. Os dois homens foram posteriormente expulsos da França após serem multados. Dois russos foram presos e expulsos depois de sobrevoarem um drone sobre Les Invalides, em Paris, que abriga locais sensíveis, apurou a AFP junto a uma…",
+"u": "https://www.lefigaro.fr/international/deux-russes-interpelles-apres-avoir-fait-voler-un-drone-au-dessus-des-invalides-a-paris-20261202",
+"f": "Le Figaro",
+"s": "lefigaro.fr",
+"i": "https://i.f1g.fr/media/cms/1200x630_crop/2026/12/02/319d5b19ded76c169b6ff7278109bde06437ddf4e4db862f3bd8fc4fac0d6f49.jpg",
+"d": "2026-12-02T11:45-03:00",
 "c": [
-"agricolas"
+"drones"
 ],
 "l": 0,
-"to": "Speria and Apelie Robotics Partner to Explore Intelligent Automation in Poultry Farming",
-"lg": "?",
-"nt": 1,
-"esp": 1,
-"p": 6.1,
+"to": "Deux Russes interpellés après avoir fait voler un drone au-dessus des Invalides, à Paris",
+"lg": "fr",
+"p": 6.3,
+"cr": 3,
+"cv": "Le Figaro",
+"mx": 1,
 "o": [
 {
-"f": "AFP.com",
-"u": "https://www.afp.com/en/external-communications/speria-and-apelie-robotics-partner-explore-intelligent-automation-poultry",
-"s": "afp.com",
-"id": "d96bf5df04d58a"
+"f": "Le Figaro TV",
+"u": "https://video.lefigaro.fr/figaro/international/paris-deux-russes-interpelles-puis-expulses-apres-avoir-fait-voler-un-drone-au-dessus-des-invalides-20261202",
+"s": "video.lefigaro.fr",
+"id": "f89a004acdc0b8"
 }
 ],
-"cr": 3,
-"cv": "Robotics Tomorrow",
-"mx": 0
+"rx": "O dispositivo foi detectado por um dispositivo da sede da polícia antes de ser confiscado. Os dois homens foram posteriormente expulsos da França após serem multados. Dois russos foram presos e expulsos depois de sobrevoarem um drone sobre Les Invalides, em Paris, que abriga locais sensíveis, apurou a AFP junto a uma fonte com conhecimento do assunto, confirmando informações do La Tribune. O drone foi rapidamente detectado por um dispositivo da sede da polícia instalado no local, antes de ser confiscado, explicou a fonte à AFP.\nSegundo o La Tribune, que não especifica quando ocorreu o incidente, os dois operadores foram rapidamente detidos nas proximidades, num jardim, e expulsos de França após receberem uma multa."
 },
 {
 "id": "e0a0ea5c46fb5f",
@@ -927,28 +1012,6 @@
 "rx": "A empresa global de courier está implementando soluções de monitoramento de IA para impedir que um único pacote preso atrapalhe centenas de tempos de envio. O que pode perturbar um centro de triagem concebido para processar mais de seis milhões de encomendas por dia? A empresa é responsável pelo envio em média de mais de 100 milhões de encomendas diariamente, um aumento de 24,8% em relação ao ano anterior, com o pico de compras de fim de ano potencialmente aumentando ainda mais a demanda por envio.\nDurante o festival de compras Double 11 da China, em novembro, a J&T colocou à prova o seu sistema de monitorização de inteligência artificial (IA) nos seus centros de Zhengzhou e Chongqing. Com mais de 292 centros de triagem e 20.300 pontos de venda, o tempo economizado evitando interrupções nas linhas aumenta, resultando em um impacto significativo nos custos e nos prazos de envio."
 },
 {
-"id": "9c8243c73e4dee",
-"t": "AAEON Introduces its First NVIDIA Jetson Thor Edge AI Computer for Advanced Robotics now available from Impulse Embedded",
-"r": "Robotics applications demand more from the hardware powering them. When processing multiple streams of sensor data, interpreting surroundings, running complex AI models and supporting autonomous decision-making, significant performance is required, particularly where these tasks are required to be performed locally.",
-"u": "http://www.RoboticsTomorrow.com/news/2026/12/02/aaeon-introduces-its-first-nvidia-jetson-thor-edge-ai-computer-for-advanced-robotics-now-available-from-impulse-embedded/27461",
-"f": "Robotics Tomorrow",
-"s": "roboticstomorrow.com",
-"i": "",
-"d": "2026-12-02T09:58-03:00",
-"c": [
-"ia"
-],
-"l": 0,
-"to": "AAEON Introduces its First NVIDIA Jetson Thor Edge AI Computer for Advanced Robotics now available from Impulse Embedded",
-"lg": "?",
-"nt": 1,
-"esp": 1,
-"p": 5.6,
-"cr": 3,
-"cv": "Robotics Tomorrow",
-"mx": 9
-},
-{
 "id": "638f0c0d62eb0e",
 "t": "Vídeo: Bicicleta robô conquista trilhas acidentadas nas montanhas e atinge velocidades acima de 11 mph",
 "r": "O RAI Institute desenvolveu um sistema de IA que permite que robôs de duas rodas naveguem de forma autônoma em trilhas externas acidentadas.",
@@ -971,34 +1034,9 @@
 "rx": "O RAI Institute desenvolveu um sistema de IA que permite que robôs de duas rodas naveguem de forma autônoma em trilhas externas acidentadas."
 },
 {
-"id": "e8a8b6e48a7da9",
-"t": "SiMa.ai Showcases Real-World Physical AI at CES 2027",
-"r": "Company transforms its hospitality suite into a Physical AI showcase, where visitors can interact with AI that sees, understands, and reasons without the cloud.",
-"u": "http://www.RoboticsTomorrow.com/news/2026/12/02/simaai-showcases-real-world-physical-ai-at-ces-2027/27462",
-"f": "Robotics Tomorrow",
-"s": "roboticstomorrow.com",
-"i": "",
-"d": "2026-12-02T10:15-03:00",
-"c": [
-"ia",
-"competicoes",
-"medicina",
-"servico"
-],
-"l": 0,
-"to": "SiMa.ai Showcases Real-World Physical AI at CES 2027",
-"lg": "?",
-"nt": 1,
-"esp": 1,
-"p": 5.6,
-"cr": 3,
-"cv": "Robotics Tomorrow",
-"mx": 9
-},
-{
 "id": "e334f163fc12eb",
-"t": "Cordless Concrete Vibrators Supporting Greater Mobility Across Demanding Job Sites",
-"r": "Concrete needs a well-mixed, evenly compacted pour to reach consistent strength, and construction teams need reliable tools to get it there. Cordless equipment makes vibration work simpler because there’s no need for a constant electrical connection. Workers can move from one area to the next without losing…",
+"t": "Vibradores de concreto sem fio que proporcionam maior mobilidade em locais de trabalho exigentes",
+"r": "O concreto precisa de uma concretagem bem misturada e compactada uniformemente para atingir uma resistência consistente, e as equipes de construção precisam de ferramentas confiáveis ​​para chegar lá. Equipamentos sem fio simplificam o trabalho com vibração porque não há necessidade de uma conexão elétrica constante. Os trabalhadores podem mover-se de uma área para outra sem perder…",
 "u": "https://roboticsandautomationnews.com/2026/12/02/cordless-concrete-vibrators-supporting-greater-mobility-across-demanding-job-sites/107937/",
 "f": "Robotics & Automation News",
 "s": "roboticsandautomationnews.com",
@@ -1009,18 +1047,88 @@
 ],
 "l": 0,
 "to": "Cordless Concrete Vibrators Supporting Greater Mobility Across Demanding Job Sites",
-"lg": "?",
-"nt": 1,
+"lg": "en",
 "esp": 1,
 "p": 5.6,
 "cr": 3,
 "cv": "Robotics & Automation News",
-"mx": 0
+"mx": 1,
+"rx": "O concreto precisa de uma concretagem bem misturada e compactada uniformemente para atingir uma resistência consistente, e as equipes de construção precisam de ferramentas confiáveis ​​para chegar lá. Equipamentos sem fio simplificam o trabalho com vibração porque não há necessidade de uma conexão elétrica constante. Com o equipamento certo e bons hábitos de manuseio, as equipes podem fazer mais a cada dia. Bons hábitos de carregamento também mantêm o equipamento confiável durante muitas sessões de trabalho.\nQuando o equipamento é fácil de transportar, as equipas podem organizar o seu trabalho de forma mais eficaz ao longo do dia. Os equipamentos sem fio proporcionam às equipes de construção mais controle sobre o trabalho diário, eliminando os limites das conexões fixas de energia. Com um manuseio adequado e uma seleção cuidadosa de equipamentos, os empreiteiros podem coordenar as tarefas com mais facilidade e manter a qualidade da compactação consistente em diferentes atividades de construção."
+},
+{
+"id": "30460c9d237dc7",
+"t": "Robôs no atendimento ao cliente? Muitos os acham assustadores – a menos que seja uma interação embaraçosa",
+"r": "O uso de robôs semelhantes aos humanos para atendimento ao cliente está crescendo rapidamente e espera-se que se torne mais difundido. Um novo estudo indica que os robôs apresentam uma desvantagem significativa: as pessoas os consideram assustadores e desanimadores.",
+"u": "https://techxplore.com/news/2026-12-robots-customer-creepy-theyre-buying.html",
+"f": "Tech Xplore",
+"s": "techxplore.com",
+"i": "https://scx1.b-cdn.net/csz/news/tmb/2026/robots-in-customer-ser.jpg",
+"d": "2026-12-02T11:14-03:00",
+"c": [
+"ia"
+],
+"l": 0,
+"to": "Robots in customer service? Many find them creepy – unless it’s an embarrassing interaction",
+"lg": "en",
+"p": 5.6,
+"esp": 1,
+"xid": [
+"b904d3cec5e519"
+],
+"cr": 3,
+"cv": "Tech Xplore",
+"mx": 1
+},
+{
+"id": "88f553aab650d2",
+"t": "PDKINEMATICS e Siralab entregam o primeiro ISTAR integrado da Europa, engajamento de precisão e capacidade BDA em um UAV tático",
+"r": "A PDKINEMATICS e a Siralab Robotics integraram o sistema de orientação de precisão Gannet no UAV de asa fixa RADON-X VTOL, entregando o primeiro ISTAR unificado da Europa, engajamento de precisão e capacidade BDA em um drone tático. Testado sob TFX-CentMed com governança NATO ACT, o sistema alcançou 92% de envolvimento…",
+"u": "https://www.suasnews.com/2026/12/pdkinematics-and-siralab-deliver-europes-first-integrated-istar-precision-engagement-and-bda-capability-on-a-tactical-uav/",
+"f": "sUAS News",
+"s": "suasnews.com",
+"i": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/pdkinematics-thing.webp?fit=613%2C410&ssl=1",
+"d": "2026-12-02T11:21-03:00",
+"c": [
+"drones"
+],
+"l": 0,
+"to": "PDKINEMATICS and Siralab deliver Europe’s first integrated ISTAR, precision engagement and BDA capability on a tactical UAV",
+"lg": "en",
+"esp": 1,
+"p": 5.6,
+"cr": 3,
+"cv": "sUAS News",
+"mx": 1,
+"rx": "PDKINEMATICS, uma empresa lituana de sistemas de orientação de precisão, revelou a integração de seu sistema de orientação de precisão Gannet no RADON-X, a plataforma de aeronaves não tripuladas para vigilância de longo alcance, monitoramento de fronteiras e patrulha marítima, construída pelo fabricante italiano de UAV Siralab Robotics. A integração expande as capacidades de missão das plataformas UAS da Siralab além do ISR/ISTAR, permitindo uma arquitetura de sensor-efeito mais flexível. Para os utilizadores finais, isto significa a possibilidade de combinar inteligência, vigilância, aquisição de alvos e envolvimento de precisão dentro do mesmo ecossistema tático de UAS, contribuindo para ciclos mais curtos de sensor-efeito, maior flexibilidade operacional e redução da dependência de múltiplas plataformas."
+},
+{
+"id": "7ff65b9c2c7df8",
+"t": "WEFLO abre centro de serviços na Califórnia para fornecer suporte local aos fabricantes de drones de defesa dos EUA",
+"r": "WEFLO abriu o SIGNAL X, um centro de serviços em Yorba Linda, Califórnia, fornecendo aos fabricantes de drones de defesa e UAV dos EUA suporte de engenharia no local, demonstrações de diagnóstico DRQC ao vivo e serviço pós-venda. Desenvolvido pelo FloONE AI Suite e verti-Pit, a detecção precoce de falhas do WEFLO ajuda os fabricantes a escalar…",
+"u": "https://www.suasnews.com/2026/12/weflo-opens-california-service-hub-to-provide-local-support-for-u-s-defense-drone-manufacturers/",
+"f": "sUAS News",
+"s": "suasnews.com",
+"i": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/WEFLO.webp?fit=600%2C334&ssl=1",
+"d": "2026-12-02T11:40-03:00",
+"c": [
+"drones",
+"defesa",
+"industriais"
+],
+"l": 0,
+"to": "WEFLO Opens California Service Hub to Provide Local Support for U.S. Defense Drone Manufacturers",
+"lg": "en",
+"esp": 1,
+"p": 5.6,
+"cr": 3,
+"cv": "sUAS News",
+"mx": 1,
+"rx": "O novo centro oferece suporte técnico no local, demonstrações de DRQC ao vivo e serviço pós-venda à medida que a WEFLO expande seu envolvimento com fabricantes de drones de defesa e UAV dos EUA. WEFLO, uma empresa sul-coreana especializada em diagnósticos de drones alimentados por IA, inaugurou hoje o SIGNAL X, um novo centro de serviços em Yorba Linda, Califórnia. O centro dá aos fabricantes de drones de defesa e veículos aéreos não tripulados (UAV) dos EUA acesso direto e local ao suporte técnico da WEFLO à medida que a empresa expande suas operações nos Estados Unidos.\nA inauguração segue o crescente envolvimento da WEFLO com os fabricantes de drones de defesa dos EUA. “Estabelecer um centro de serviços local foi o próximo passo natural, à medida que nosso envolvimento com os fabricantes de drones de defesa e UAV dos EUA continua a crescer”, disse Yeejung Kim, CEO da WEFLO."
 },
 {
 "id": "63705e993542fb",
-"t": "Trained on a million virtual robots, an AI can control real arms it has never seen",
-"r": "Many robots developed over the past decades have manipulators that allow them to pick up objects, open containers or move items between different locations. A robot's movements are planned by controllers, systems that essentially act as a brain, processing data collected by sensors, calculating possible paths and…",
+"t": "Treinada em um milhão de robôs virtuais, uma IA pode controlar armas reais que nunca viu",
+"r": "Muitos robôs desenvolvidos nas últimas décadas possuem manipuladores que lhes permitem pegar objetos, abrir recipientes ou mover itens entre diferentes locais. Os movimentos de um robô são planejados por controladores, sistemas que funcionam essencialmente como um cérebro, processando dados coletados por sensores, calculando possíveis caminhos e…",
 "u": "https://techxplore.com/news/2026-12-million-virtual-robots-ai-real.html",
 "f": "Tech Xplore",
 "s": "techxplore.com",
@@ -1031,42 +1139,100 @@
 ],
 "l": 0,
 "to": "Trained on a million virtual robots, an AI can control real arms it has never seen",
-"lg": "?",
-"nt": 1,
+"lg": "en",
 "esp": 1,
 "p": 5.6,
 "cr": 3,
 "cv": "Tech Xplore",
-"mx": 1
+"mx": 2
 },
 {
-"id": "8e2a4feff1b1f3",
-"t": "As ações de Taiwan abriram em alta, mas fecharam em queda de 288 pontos, as ações do conceito de robô se fortaleceram | Títulos",
-"r": "As principais ações de valor foram mistas. TSMC subiu 30 yuans para fechar em 2.310 yuans, ou 1,32%; MediaTek caiu 235 yuans, para fechar em 3.925 yuans, ou 5,65%; A Delta Electronics caiu. 40 yuans, fechando em 1.125 yuans, uma queda de 3,43%, Hon Hai caiu 2,5 yuans, fechando em 224 yuans, uma queda de 1,1%, Quanta…",
-"u": "https://www.cna.com.tw/news/afe/202612020165.aspx",
-"f": "中央社 CNA",
-"s": "cna.com.tw",
-"i": "",
-"d": "2026-12-02T03:13-03:00",
+"id": "1b2ff1cb82fa07",
+"t": "Corrija o vídeo, pule a refilmagem: edição AI para filmagens de fábrica",
+"r": "Por Aleksei Babkin, fundador da Aisma Industrial, as empresas filmam mais do que antes. Há demonstrações de produtos para a equipe de vendas, orientações sobre células para clientes, clipes de treinamento para operadores, atualizações de segurança, loops de feiras comerciais e vídeos de recrutamento. A maior parte dessas filmagens é filmada uma vez, em uma linha de trabalho, com pessoas…",
+"u": "https://roboticsandautomationnews.com/2026/12/02/fix-the-video-skip-the-reshoot-ai-editing-for-factory-footage/107942/",
+"f": "Robotics & Automation News",
+"s": "roboticsandautomationnews.com",
+"i": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/aisma-ai-video-2.jpg",
+"d": "2026-12-02T12:09-03:00",
 "c": [
-"negocios"
+"industriais"
 ],
 "l": 0,
-"to": "台股開高走低收跌288點機器人概念股走強| 證券",
+"to": "Fix the Video, Skip the Reshoot: AI Editing for Factory Footage",
 "lg": "en",
-"p": 5.3,
+"esp": 1,
+"p": 5.6,
 "cr": 3,
-"cv": "CNA Taiwan",
+"cv": "Robotics & Automation News",
 "mx": 1,
-"rx": "As principais ações de valor foram mistas. TSMC subiu 30 yuans para fechar em 2.310 yuans, ou 1,32%; MediaTek caiu 235 yuans, para fechar em 3.925 yuans, ou 5,65%; A Delta Electronics caiu. 40 yuans, fechando em 1.125 yuans, uma queda de 3,43%, Hon Hai caiu 2,5 yuans, fechando em 224 yuans, uma queda de 1,1%, Quanta caiu 3 yuans, fechando em 273,5 yuans, uma queda de 1,08%.\nAlgumas ações de conceitos de robôs tiveram um forte desempenho, com Bintai e Gongzhun fechando em seu limite diário de 30,9 yuans e 71 yuans, respectivamente; A Dayin Microsystems atingiu seu limite diário de 231 yuans e fechou em 223 yuans, um aumento de 6,19%. Mengli subiu 7,5 yuans, fechando em 170,5 yuans, um aumento de 4,6%.",
-"o": [
+"rx": "Há demonstrações de produtos para a equipe de vendas, orientações sobre células para clientes, clipes de treinamento para operadores, atualizações de segurança, loops de feiras comerciais e vídeos de recrutamento. A maior parte dessas filmagens é filmada uma vez, em uma linha de trabalho, com pessoas e máquinas que têm trabalhos reais a cumprir. A demonstração foi filmada com o produto do ano passado na esteira ou com uma peça do cliente visível em um palete ao fundo. A solução usual é outra filmagem, o que significa parar uma cela, contratar uma equipe e reunir as mesmas pessoas novamente.\nCom o Aisma, o editor que minha equipe constrói, você carrega um clipe de até 60 segundos, descreve a mudança em palavras simples e, se a aparência exata for importante, anexa fotos de referência. Editá-lo por descrição mantém a linha funcionando e o vídeo atualizado."
+},
 {
-"f": "經濟日報",
-"u": "https://money.udn.com/money/amp/story/5607/9915631",
-"s": "money.udn.com",
-"id": "0c8ba2ed7edd10"
-}
-]
+"id": "59cc01106cf6e9",
+"t": "China restringe exportações de robôs com pernas e tecnologias civis e militares de dupla utilização",
+"r": "A partir de 29 de dezembro, Pequim exigirá licenças adicionais para remessas de robótica e dispositivos usados ​​em humanóides. Enquanto isso, acelere as aplicações…",
+"u": "https://www.repubblica.it/tecnologia/2026/12/02/news/cina_stretta_export_robot_legged_tecnologie_dual_use-425766573/?rss",
+"f": "la Repubblica",
+"s": "repubblica.it",
+"i": "https://www.repstatic.it/content/contenthub/img/2026/12/02/161018378-883140d5-7c60-487e-98c3-1e3f2992404a.jpg",
+"d": "2026-12-02T12:10-03:00",
+"c": [
+"defesa",
+"quadrupedes"
+],
+"l": 0,
+"to": "Cina, stretta sull'export di robot a gambe e tecnologie a duplice uso civile e militare",
+"lg": "it",
+"p": 5.6,
+"cr": 3,
+"cv": "La Repubblica",
+"mx": 1,
+"rx": "A partir de 29 de dezembro, Pequim exigirá licenças adicionais para remessas de robótica e dispositivos usados ​​em humanóides. Enquanto isso, acelere as aplicações…"
+},
+{
+"id": "ef1435b70afe4e",
+"t": "Como é a automação de front-office para uma pequena empresa de encanamento",
+"r": "Principais conclusões Comece com a tarefa que vaza mais dinheiro, não aquela com a demonstração mais chamativa. Mantenha os preços e as emergências com uma pessoa, mesmo quando o software puder lidar com eles tecnicamente. Julgue o resultado após 30 dias com base em alguns números que você rastreou antes da mudança. Em uma empresa de encanamento com um para ...",
+"u": "https://roboticsandautomationnews.com/2026/12/02/front-office-automation-small-plumbing-company/107946/",
+"f": "Robotics & Automation News",
+"s": "roboticsandautomationnews.com",
+"i": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/byvoice-plumbing-1.jpeg",
+"d": "2026-12-02T12:24-03:00",
+"c": [
+"resgate"
+],
+"l": 0,
+"to": "What Front-Office Automation Looks Like for a Small Plumbing Company",
+"lg": "en",
+"esp": 1,
+"p": 5.6,
+"cr": 3,
+"cv": "Robotics & Automation News",
+"mx": 1,
+"rx": "Para muitas lojas pequenas, o primeiro é o telefone, já que uma chamada que ninguém atende pode facilmente se transformar em um trabalho para um concorrente, e é aí que geralmente entram ferramentas como o atendimento de chamadas de IA para empresas de encanamento. Para uma pequena oficina de encanamento, essas etapas são mais ou menos assim: agendar o trabalho, confirmar o compromisso, avisar ao cliente quando o técnico está a caminho, buscar um orçamento que não foi feito, enviar e buscar a fatura e pedir uma avaliação a um cliente satisfeito.\nNo front office de uma empresa de encanamento, isso geralmente significa as mensagens que seguem uma reserva ou um trabalho concluído. Para a maioria das pequenas oficinas de encanamento, a base é um aplicativo de gerenciamento de trabalho ou serviço de campo que contém calendário, clientes, orçamentos e faturas."
+},
+{
+"id": "a4070099a02a71",
+"t": "JM Robotics une-se à Seoul Hyundai Education Foundation para formar especialistas em IA física",
+"r": "JM Robotics (CEO Kim Dong-jin), uma empresa especializada em design de serviços de robôs de IA, anunciou no dia 2 que assinou um acordo comercial (MOU) com a Seoul Hyundai Education Foundation no dia 26 do mês passado para promover especialistas em IA física. Este acordo foi promovido para promover talentos práticos focados em empregos de serviços que compõem o ecossistema da indústria robótica, como operação, manutenção e design de serviços de robôs. Ambas as organizações pretendem responder preventivamente à crescente demanda por especialistas em operação e manutenção de robôs por meio de cursos de formação vinculados a exames nacionais de qualificação técnica, como engenheiros industriais, técnicos e técnicos. O treinamento de robôs existente inclui projeto e controle de hardware.",
+"u": "https://www.irobotnews.com/news/articleView.html?idxno=49918",
+"f": "Robot Newspaper (Coreia)",
+"s": "irobotnews.com",
+"i": "https://cdn.irobotnews.com/news/photo/202612/49918_106157_5736.png",
+"d": "2026-12-02T12:46-03:00",
+"c": [
+"ia"
+],
+"l": 0,
+"to": "제이엠로보틱스, 서울현대교육재단과 피지컬 AI 전문인력 양성 ‘맞손’",
+"lg": "ko",
+"esp": 1,
+"p": 5.6,
+"cr": 3,
+"cv": "Robot Newspaper",
+"mx": 1,
+"rx": "JM Robotics (CEO Kim Dong-jin), uma empresa especializada em design de serviços de robôs de IA, assinou um acordo comercial com a Seoul Hyundai Education Foundation no dia 26 do mês passado para promover especialistas em IA física."
 },
 {
 "id": "2745c94b1f4c77",
@@ -1151,6 +1317,48 @@
 "cv": "Yonhap",
 "mx": 1,
 "rx": "(Seul = Yonhap News) Repórter Kim Mi-jeong = O governo abriu uma oportunidade para fortalecer o ecossistema de inteligência artificial (IA) baseado em código aberto. O Ministério da Ciência e TIC e a Agência Nacional de Promoção da Indústria de TI (NIPA) realizaram o '2026 Open Source Festival' no COEX em Seul no dia 2. O evento deste ano marcou o 20º aniversário da competição de desenvolvedores de código aberto e foi realizado na seguinte ordem: uma cerimônia de premiação, uma conferência de tecnologia e uma cerimônia de acordo do setor. O grande prêmio na categoria estudante foi para a equipe da ferramenta de desenvolvimento Python, que preserva o status e os resultados do trabalho mesmo quando a conexão com a Internet é perdida. Neste dia, a NIPA assinou acordos com Hyundai Motors, Kia, Hyundai Mobis e Hyundai Autoever. Decidimos verificar o cumprimento dos termos de uso de software de código aberto e cooperar na gestão da cadeia de fornecimento de software e no treinamento de desenvolvedores nas áreas automotiva e robótica. Lee Do-gyu, diretor do Departamento de Política de Informação e Comunicação do Ministério da Ciência e TIC, disse: “Continuaremos a expandir o apoio para promover a inovação tecnológica baseada em código aberto e gerenciar sistematicamente licenças e vulnerabilidades de segurança”."
+},
+{
+"id": "7864139c7f0957",
+"t": "Ministério da Ciência e Tecnologia, NIPA, festival de código aberto... Discussão sobre ecossistema agente/robô",
+"r": "(Seul = Yonhap News) Repórter Kim Mi-jeong = O governo abriu uma oportunidade para fortalecer o ecossistema de inteligência artificial (IA) baseado em código aberto. O Ministério da Ciência e TIC e a Agência Nacional de Promoção da Indústria de TI (NIPA) realizaram o '2026 Open Source Festival' no COEX em Seul no dia…",
+"u": "https://www.yna.co.kr/amp/view/AKR20261202065900017",
+"f": "연합뉴스",
+"s": "yna.co.kr",
+"i": "https://img0.yna.co.kr/etc/inner/KR/2026/12/02/AKR20261202065900017_01_i_P4.jpg",
+"d": "2026-12-02T01:00-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "과기부·NIPA, 오픈소스 페스티벌…에이전트·로봇 생태계 논의",
+"lg": "ko",
+"p": 4.8,
+"cr": 3,
+"cv": "Yonhap",
+"mx": 1,
+"rx": "(Seul = Yonhap News) Repórter Kim Mi-jeong = O governo abriu uma oportunidade para fortalecer o ecossistema de inteligência artificial (IA) baseado em código aberto. O Ministério da Ciência e TIC e a Agência Nacional de Promoção da Indústria de TI (NIPA) realizaram o '2026 Open Source Festival' no COEX em Seul no dia 2. O evento deste ano celebrou o 20º aniversário da competição de desenvolvedores de código aberto e foi realizado na seguinte ordem: uma cerimônia de premiação, uma conferência de tecnologia e uma cerimônia de acordo do setor. O grande prêmio na categoria estudante foi para a equipe da ferramenta de desenvolvimento Python, que preserva o status e os resultados do trabalho mesmo quando a conexão com a Internet é perdida. Neste dia, a NIPA assinou acordos com Hyundai Motors, Kia, Hyundai Mobis e Hyundai Autoever. Decidimos verificar o cumprimento dos termos de uso de software de código aberto e cooperar na gestão da cadeia de fornecimento de software e no treinamento de desenvolvedores nas áreas automotiva e robótica. Lee Do-gyu, diretor do Departamento de Política de Informação e Comunicação do Ministério da Ciência e TIC, disse: “Continuaremos a expandir o apoio para promover a inovação tecnológica baseada em código aberto e gerenciar sistematicamente licenças e vulnerabilidades de segurança”."
+},
+{
+"id": "29a5eecc4fdb7e",
+"t": "VLAI Robotics Future Power conclui três rodadas consecutivas de financiamento; Produção em massa de áreas de base para manipulação física de IA, cobrindo mais de 70% dos clientes do setor",
+"r": "01, 2026 (GLOBE NEWSWIRE) – VLAI Robotics Future Power anunciou oficialmente que completou três rodadas de financiamento consecutivas em um curto período: uma rodada Angel, uma rodada Angel+ e uma rodada Angel++. Como fornecedora de tecnologia de ecossistema completo focada na manipulação hábil da parte superior do…",
+"u": "https://markets.businessinsider.com/news/stocks/vlai-robotics-future-power-completes-three-consecutive-financing-rounds-mass-production-of-physical-ai-manipulation-foundation-lands-covering-over-70-of-industry-clients-1036815228",
+"f": "markets.businessinsider.com",
+"s": "markets.businessinsider.com",
+"i": "https://ml.globenewswire.com/Resource/Download/4c458ea6-c284-491f-8858-7c391e1250dc/vlai-robotics1.png",
+"d": "2026-12-02T01:00-03:00",
+"c": [
+"ia"
+],
+"l": 0,
+"to": "VLAI Robotics Future Power Completes Three Consecutive Financing Rounds; Mass Production of Physical AI Manipulation Foundation Lands, Covering Over 70% of Industry Clients",
+"lg": "en",
+"p": 4.8,
+"cr": 3,
+"cv": "Business Insider",
+"mx": 1,
+"rx": "01, 2026 (GLOBE NEWSWIRE) – VLAI Robotics Future Power anunciou oficialmente que completou três rodadas de financiamento consecutivas em um curto período: uma rodada Angel, uma rodada Angel+ e uma rodada Angel++. Como fornecedora de tecnologia de ecossistema completo focada na manipulação hábil da parte superior do corpo, a VLAI Robotics Future Power conquistou profundo reconhecimento em toda a cadeia da indústria.\nNum cenário industrial em que os robôs físicos de manipulação de braço duplo com IA geralmente custam centenas de milhares a milhões de yuans, a VLAI Robotics Future Power entra no mercado como um \"disruptor de preços\". Através de produtos de alto desempenho e baixo custo e entrega padronizada, ela reduz a barreira do hardware para a inteligência incorporada e move a indústria de P&D de alto investimento para aplicações mais amplas no mundo real."
 },
 {
 "id": "b1e19d35fab209",
@@ -1494,6 +1702,27 @@
 "rx": "Um aluno do oitavo ano de Karimnagar, Telangana, garantiu o primeiro lugar numa exposição de ciências a nível distrital com um projeto que explora a intersecção entre robótica, matemática e aprendizagem personalizada. B Aneesh Mittu, aluno da Alphores School of GenNext em Vavilalapalli, conquistou a primeira posição para seu modelo…"
 },
 {
+"id": "ab0b8c50886cc9",
+"t": "O IEI terá alta visibilidade de pedidos no próximo ano e está trabalhando com a AMD para atingir robôs humanóides",
+"r": "Jiang Chongliang, gerente geral do IEI, disse que o principal impulso de crescimento operacional este ano virá dos produtos de segurança e vídeo de alta qualidade da China Netcom. Olhando para o próximo ano, não se espera que a situação geral da cadeia de abastecimento mude muito, incluindo PCB (placa de circuito…",
+"u": "https://ec.ltn.com.tw/amp/article/breakingnews/5660843",
+"f": "自由財經",
+"s": "ec.ltn.com.tw",
+"i": "https://img.ltn.com.tw/Upload/business/page/800/2026/12/02/5660843_1.jpg",
+"d": "2026-12-02T04:49-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "威強電明年訂單能見度高 攜手AMD鎖定人形機器人",
+"lg": "en",
+"p": 4.8,
+"cr": 3,
+"cv": "Liberty Times",
+"mx": 1,
+"rx": "Jiang Chongliang, gerente geral do IEI, disse que o principal impulso de crescimento operacional este ano virá dos produtos de segurança e vídeo de alta qualidade da China Netcom. Olhando para o próximo ano, não se espera que a situação geral da cadeia de abastecimento mude muito, incluindo PCB (placa de circuito impresso), memória e outros componentes importantes. O prazo de entrega ainda será longo. Porém, os clientes também fizeram pedidos com antecedência nessa expectativa, o que ajudará a empresa a preparar os materiais com antecedência. Embora a atual visibilidade das encomendas seja elevada, ainda assim será possível lidar com os desafios da cadeia de abastecimento de forma prudente.\nEm termos de segurança da informação Netcom, o IEI observou que devido ao aumento dos ataques à rede gerados pela IA, o mercado não só ampliou a procura por equipamentos de segurança da informação, mas também continuou a aumentar os requisitos para especificações de produtos. A IA baseada em agentes também dará origem a uma nova geração de arquitetura de segurança da informação, impulsionando a demanda por poder computacional de hardware. A empresa está buscando ativamente oportunidades de negócios para firewalls 400G de ponta em data centers, e a produção em massa deverá começar de 2027 a 2028."
+},
+{
 "id": "f3a62b9396a759",
 "t": "Agência de G-Dragon, vendas de 298,8 bilhões de won... Expandindo negócios por meio de performances de robôs",
 "r": "A Galaxy Corporation registrou vendas de 298,8 bilhões de won no ano passado e foi listada como uma “empresa de risco de 100 bilhões”. A empresa, que cresceu com base nos direitos de propriedade intelectual (PI) de seus artistas como G-Dragon, planeja expandir seu negócio de desempenho usando robôs de inteligência…",
@@ -1513,6 +1742,28 @@
 "cv": "Chosun Ilbo",
 "mx": 1,
 "rx": "A Galaxy Corporation registrou vendas de 298,8 bilhões de won no ano passado e foi listada como uma “empresa de risco de 100 bilhões”. A empresa, que cresceu com base nos direitos de propriedade intelectual (PI) de seus artistas como G-Dragon, planeja expandir seu negócio de desempenho usando robôs de inteligência artificial (IA). A Galaxy Corporation anunciou no dia 2 que foi incluída na lista de 100 bilhões de empresas de risco anunciada pelo Ministério de PMEs e Startups e pela Venture Business Association. Empresas de risco com vendas anuais superiores a 100 bilhões de won são elegíveis para seleção. Este ano, a empresa abriu um ‘Galaxy Robot Park’ medindo aproximadamente 5.000 pyeong em Seul e apresentou performances de robôs em Nova York, Dubai e Hong Kong. No primeiro semestre de 2027, os ídolos robôs estão programados para serem lançados com base no sistema operacional de IA emocional autodesenvolvido ‘Soulware’. Na segunda metade do ano, a turnê internacional começará para valer e as cidades de atuação serão expandidas para incluir Tóquio, Cingapura e Las Vegas."
+},
+{
+"id": "1a364d70440080",
+"t": "Chefe da IAF sinaliza guerra liderada por drones e diz que a Índia deve ficar à frente do ciclo de decisão do adversário",
+"r": "‘Vou ficar quieto’: O que Warren Buffett deixou para trás em 48 cartas, e a linha que ele escolheu para terminar com Ouro em queda é apenas metade da história para os estoques de empréstimos de ouro. A outra metade é uma regra que mudou em abril",
+"u": "https://economictimes.indiatimes.com/news/defence/iaf-chief-flags-drone-led-warfare-says-india-must-stay-ahead-of-adversarys-decision-cycle/articleshow/136366016.cms",
+"f": "The Economic Times",
+"s": "economictimes.indiatimes.com",
+"i": "https://img.etimg.com/thumb/msid-136366161,width-1200,height-900,imgsize-81148,overlay-etdefence/articleshow.jpg",
+"d": "2026-12-02T05:36-03:00",
+"c": [
+"drones",
+"defesa"
+],
+"l": 0,
+"to": "IAF chief flags drone-led warfare, says India must stay ahead of adversary's decision cycle",
+"lg": "en",
+"p": 4.8,
+"cr": 3,
+"cv": "The Economic Times",
+"mx": 1,
+"rx": "‘Vou ficar quieto’: O que Warren Buffett deixou para trás em 48 cartas, e a linha que ele escolheu para terminar com Ouro em queda é apenas metade da história para os estoques de empréstimos de ouro. A outra metade é uma regra que mudou em abril"
 },
 {
 "id": "b80297a5c0e6d2",
@@ -1599,6 +1850,28 @@
 "rx": "O CEO da marca Netcom D-Network (2332), Zhang Jiarui, disse que, devido ao forte aumento nos preços dos componentes e da memória e à fraca demanda global de eletrônicos de consumo, as operações comerciais da Netcom deverão manter um tom \"plano\" no próximo ano; no entanto, sob a onda de transmissão de alta velocidade e novas aplicações impulsionadas pela IA, a D-Network está realizando ativamente uma transformação diversificada. Não só tem como alvo equipamentos terrestres de clientes (CPE) de satélite de baixa órbita para verificação técnica, mas também se espera que o seu negócio de robótica comece a contribuir em Janeiro do próximo ano."
 },
 {
+"id": "1d0dd676e0b192",
+"t": "Denunciante fala sobre como o drone iraniano ultrapassou as defesas dos EUA e matou 6 soldados no Kuwait",
+"r": "Seis soldados americanos foram mortos e dezenas de outros ficaram feridos quando um drone iraniano atingiu um posto avançado dos EUA em Port Shuaiba, Kuwait, em 1º de março. A investigação do Exército determinou agora que o drone evitou os sistemas de defesa, disse uma autoridade dos EUA na terça-feira. Todos os…",
+"u": "https://www.independent.co.uk/news/world/middle-east/us-army-iran-drone-kuwait-b3095262.html",
+"f": "The Independent",
+"s": "independent.co.uk",
+"i": "https://static.independent.co.uk/2026/12/02/05/Iran_US_Port_Shuaiba_Attack_23441.jpg?width=1200&height=800&crop=1200:800",
+"d": "2026-12-02T07:25-03:00",
+"c": [
+"defesa",
+"drones"
+],
+"l": 0,
+"to": "Whistleblower speaks out on how Iranian drone slipped past U.S. defenses and killed 6 soldiers in Kuwait",
+"lg": "en",
+"p": 4.8,
+"cr": 3,
+"cv": "The Independent",
+"mx": 1,
+"rx": "Seis soldados americanos foram mortos e dezenas de outros ficaram feridos quando um drone iraniano atingiu um posto avançado dos EUA em Port Shuaiba, Kuwait, em 1º de março. A investigação do Exército determinou agora que o drone evitou os sistemas de defesa, disse uma autoridade dos EUA na terça-feira. Todos os soldados mortos e muitos dos feridos foram designados para o 103º Comando Expedicionário de Sustentação, uma unidade da Reserva do Exército com sede em Iowa, enviada para o Kuwait.\nA investigação descobriu que seis militares treinados e uniformizados estavam no porto do Kuwait, equipados para resolver problemas médicos de rotina e prestar cuidados de trauma aos 165 soldados designados para o local, disse a autoridade norte-americana. Stephen Ramsbottom, um dos soldados feridos no ataque, apresentou uma denúncia ao Congresso este mês, dizendo que concluiu que o Exército não estava levando a sério as preocupações levantadas sobre Port Shuaiba o suficiente para investigar a si mesmo."
+},
+{
 "id": "f1c342b166a3d7",
 "t": "Lawson adiciona ramen a produtos cozidos por robôs, oferecendo ramen feito na hora",
 "r": "Lawson anunciou no dia 2 que venderá cinco pratos de ramen preparados na loja por robôs de cozinha em algumas lojas em Tóquio e na província de Kanagawa a partir do dia 3. Após receber o pedido, a comida é preparada na cozinha do restaurante e servida fresca. Cinco itens serão vendidos um após o outro, incluindo ``Soy…",
@@ -1642,6 +1915,27 @@
 "rx": "Supostos ataques incendiários danificaram duas mesquitas no sul do Texas, desencadeando exigências para uma investigação urgente sobre possíveis crimes de ódio. O porta-voz do Kremlin, Dmitri Peskov, alertou que a decisão da Estónia de fechar todas as passagens fronteiriças restantes com a Rússia causaria problemas para as pessoas de ambos os lados da fronteira - não apenas para a Rússia - falando a jornalistas em Moscovo na segunda-feira. Peskov acrescentou também que, apesar da ausência de contactos diplomáticos e da retórica \"hostil\" e da \"política hostil\" da Estónia em relação à Rússia, Moscovo aproveitaria todas as oportunidades para transmitir a Tallinn uma posição de não-confronto. Em 15 de Novembro, o Ministro dos Negócios Estrangeiros da Estónia, Margus Tsahkna, anunciou a intenção de Tallinn de encerrar pontos de passagem fronteiriços com a Rússia devido ao que chamaram de alegado \"ataque de sabotagem por parte dos serviços de inteligência russos\" contra a empresa de defesa Threod Systems."
 },
 {
+"id": "5b7145e4677ab7",
+"t": "Ucrânia, drone abatido por laser antiaéreo",
+"r": "É a primeira vez que isso acontece, a defesa aérea por laser ainda está em fase preliminar. Pela primeira vez, a Ucrânia abateu um drone russo Shahed a jato com uma arma laser. O sistema, identificado pela mídia ucraniana como Blysk (“brilho”), foi desenvolvido pela empresa Carmine Sky como parte do programa estatal…",
+"u": "https://video.corriere.it/esteri/ucraina-drone-abbattuto-dalla-contraerea-con-il-laser/7e8347c7-58bc-4ea4-a3f8-be4f493f3xlk",
+"f": "Corriere della Sera",
+"s": "video.corriere.it",
+"i": "https://dimages2.corriereobjects.it/files/image_1200_675/uploads/2026/12/02/6b0fffc8424da.jpeg",
+"d": "2026-12-02T08:36-03:00",
+"c": [
+"drones"
+],
+"l": 0,
+"to": "Ucraina, drone abbattuto dalla contraerea con il laser",
+"lg": "it",
+"p": 4.8,
+"cr": 3,
+"cv": "Corriere della Sera",
+"mx": 1,
+"rx": "É a primeira vez que isso acontece, a defesa aérea por laser ainda está em fase preliminar. Pela primeira vez, a Ucrânia abateu um drone russo Shahed a jato com uma arma laser. O sistema, identificado pela mídia ucraniana como Blysk (“brilho”), foi desenvolvido pela empresa Carmine Sky como parte do programa estatal “Defesa Aérea Privada”. O alvo era um Geran, a versão russa do Shahed, projetado pelo Irã: um dos drones de ataque mais difíceis de serem combatidos pela antiaérea ucraniana. A confirmação chegou à Agence France-Presse da Brave1, enquanto o conselheiro presidencial para tecnologias de defesa, Serhii Beskrestnov, divulgou imagens da interceptação."
+},
+{
 "id": "d90faf76585eaa",
 "t": "Robomobbing: Por que os funcionários sabotam a IA da empresa",
 "r": "Não está aí por acaso: um funcionário colocou lá. A Suécia é psicóloga industrial no Instituto de Design de Trabalho e Desenvolvimento Organizacional em Hamburgo e define “robomobbing” como “ações humanas que contribuem para que a máquina não seja capaz de desempenhar a sua função legalmente ou de acordo com o seu…",
@@ -1661,6 +1955,111 @@
 "cv": "FAZ",
 "mx": 1,
 "rx": "Não está aí por acaso: um funcionário colocou lá. A Suécia é psicóloga industrial no Instituto de Design de Trabalho e Desenvolvimento Organizacional em Hamburgo e define “robomobbing” como “ações humanas que contribuem para que a máquina não seja capaz de desempenhar a sua função legalmente ou de acordo com o seu mandato”. Por que os funcionários sabotam a inteligência artificial ou as máquinas de seus empregadores em vez de trabalhar com elas?\nO facto de os funcionários terem sido autorizados a expressar as suas necessidades durante o processo foi crucial, diz Thiel: “As próprias pessoas têm de fazer parte da solução”. Caso ocorra um incidente semelhante ao de um palete no caminho de um robô, uma conversa esclarecedora com um gerente pode ajudar."
+},
+{
+"id": "92f4ae492d1f5d",
+"t": "Nexscient amplia seu programa de coleta de dados em casa para treinar robôs de próxima geração",
+"r": "LOS ANGELES, CA / ACCESS Newswire / 2 de dezembro de 2026 / Nexscient, Inc. (OTCQB:NXNT) (\"Nexscient\" ou a \"Empresa\"), uma empresa de engenharia de dados focada em IA física e inteligência incorporada, anunciou hoje que sua subsidiária integral, Flipside Digital Content Company, Inc. Cliente de IA de robótica dos EUA.",
+"u": "https://www.theglobeandmail.com/investing/markets/markets-news/ACCESS%20Newswire/9099062/nexscient-scales-its-in-home-data-collection-program-to-train-next-generation-robots/",
+"f": "The Globe and Mail",
+"s": "theglobeandmail.com",
+"i": "https://www.theglobeandmail.com/pf/resources/assets/meta/twitter-summary-240x240.png?d=1003",
+"d": "2026-12-02T10:58-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "Nexscient Scales Its In-Home Data Collection Program to Train Next-Generation Robots",
+"lg": "en",
+"p": 4.8,
+"cr": 3,
+"cv": "The Globe and Mail",
+"mx": 1,
+"rx": "LOS ANGELES, CA / ACCESS Newswire / 2 de dezembro de 2026 / Nexscient, Inc. (OTCQB:NXNT) (\"Nexscient\" ou a \"Empresa\"), uma empresa de engenharia de dados focada em IA física e inteligência incorporada, anunciou hoje que sua subsidiária integral, Flipside Digital Content Company, Inc. Cliente de IA de robótica dos EUA.\nAs imagens capturam as atividades domésticas diárias em centenas de casas reais, fornecendo dados de treinamento autênticos para o desenvolvimento de sistemas robóticos inteligentes. Ao combinar a coleta distribuída de vídeos em primeira pessoa com anotações especializadas e garantia de qualidade, a Nexscient está atendendo a um requisito crítico no desenvolvimento de IA física e incorporada: acesso a dados de treinamento do mundo real autênticos, diversos e escaláveis."
+},
+{
+"id": "7161bab4e9b070",
+"t": "Orio al Serio, a Polícia encontra um drone entre os resíduos, consegue ativá-lo e rastrear o proprietário",
+"r": "Ele havia sido roubado de um carro estacionado no cinema nos dias anteriores: através do rádio controle, o proprietário foi localizado. A Polícia Estadual encontrou um estojo de imitação de couro abandonado no meio do lixo, verificou seu conteúdo e encontrou um drone completo com controle de rádio completo com display…",
+"u": "https://bergamo.corriere.it/notizie/26_dicembre_02/orio-al-serio-la-polizia-trova-un-drone-tra-i-rifiuti-riesce-ad-attivarlo-e-rintraccia-il-proprietario-e7293620-0043-4f8e-8485-18decb76cxlk.shtml",
+"f": "Corriere Bergamo",
+"s": "bergamo.corriere.it",
+"i": "https://dimages2.corriereobjects.it/files/og_thumbnail/uploads/2026/12/02/6b1026f32f09c.jpeg",
+"d": "2026-12-02T11:12-03:00",
+"c": [
+"drones"
+],
+"l": 0,
+"to": "Orio al Serio, la Polizia trova un drone tra i rifiuti, riesce ad attivarlo e rintraccia il proprietario",
+"lg": "it",
+"p": 4.8,
+"cr": 3,
+"cv": "Corriere della Sera",
+"mx": 1,
+"rx": "Ele havia sido roubado de um carro estacionado no cinema nos dias anteriores: através do rádio controle, o proprietário foi localizado. A Polícia Estadual encontrou um estojo de imitação de couro abandonado no meio do lixo, verificou seu conteúdo e encontrou um drone completo com controle de rádio completo com display touch, três baterias e carregador. Uma ferramenta tecnológica com um valor estimado em cerca de mil euros, que tinha sido roubada poucos dias antes da mala de um carro estacionado nos Cinemas UCI de Orio al Serio.\nQuando os agentes da Volante foram atraídos pelo invólucro inusitado, abandonado entre resíduos, iniciaram investigações para verificar a origem do drone: ao acionar o rádio controle, os operadores conseguiram acionar o sistema e acessar as informações úteis para identificar os dados de contato do proprietário."
+},
+{
+"id": "d61ff4e43e0c5f",
+"t": "Os robotáxis Motional da Hyundai ficam sem motorista no Uber em Las Vegas enquanto Waymo segue sozinho",
+"r": "A Motional retirou o motorista de segurança de seu robotáxi Ioniq 5 no Uber em Las Vegas, enquanto Waymo se prepara para levar suas cidades Uber para seu próprio aplicativo.",
+"u": "https://electrek.co/2026/12/02/motional-driverless-robotaxi-uber-las-vegas/",
+"f": "Electrek",
+"s": "electrek.co",
+"i": "https://electrek.co/wp-content/uploads/sites/3/2026/12/motional-driverless-robotaxi-uber-las-vegas.jpg?quality=82&strip=all&resize=1200,628",
+"d": "2026-12-02T11:17-03:00",
+"c": [
+"autonomos"
+],
+"l": 0,
+"to": "Hyundai’s Motional robotaxis go driverless on Uber in Vegas as Waymo goes solo",
+"lg": "en",
+"p": 4.8,
+"cr": 3,
+"cv": "Electrek",
+"mx": 1,
+"rx": "A Motional retirou o motorista de segurança de seu robotáxi Ioniq 5 no Uber em Las Vegas, enquanto Waymo se prepara para levar suas cidades Uber para seu próprio aplicativo."
+},
+{
+"id": "485f89f933035e",
+"t": "Um drone russo cai em frente à embaixada alemã em Kiev",
+"r": "Um drone russo caiu perto da embaixada alemã durante um ataque à capital ucraniana, Kiev. Segundo testemunhas oculares, a força da explosão fez com que várias janelas da embaixada se quebrassem. (LIDAR). (LIDAR)",
+"u": "https://www.ansa.it/sito/notizie/mondo/2026/12/02/un-drone-russo-precipita-davanti-allambasciata-tedesca-a-kiev_d170d317-cb91-404f-b532-b0471f9cc796.html",
+"f": "ANSA",
+"s": "ansa.it",
+"i": "https://www.ansa.it/webimages/img_1280x720/2026/12/1/949afc9f14757d6e9215f56461be1ba2.jpg",
+"d": "2026-12-02T12:06-03:00",
+"c": [
+"drones"
+],
+"l": 0,
+"to": "Un drone russo precipita davanti all'ambasciata tedesca a Kiev",
+"lg": "it",
+"p": 4.8,
+"cr": 3,
+"cv": "ANSA",
+"mx": 1,
+"rx": "Um drone russo caiu perto da embaixada alemã durante um ataque à capital ucraniana, Kiev. Segundo testemunhas oculares, a força da explosão fez com que várias janelas da embaixada se quebrassem. (LIDAR). (LIDAR)"
+},
+{
+"id": "38c9569a40e683",
+"t": "Primeira venda no distrito de Seondo da cidade piloto nacional de Sejong… Introdução em fases de entrega de robôs, estacionamento inteligente, etc.",
+"r": "Esta é uma notícia sobre a venda de apartamentos de grande porte no distrito de Seondo, uma cidade piloto nacional de cidade inteligente, fornecidos para a área residencial 5-1 em Hapgang-dong, cidade de Sejong. Serão introduzidos serviços inteligentes, como entrega de robôs e estacionamento inteligente, e a ocupação…",
+"u": "https://www.chosun.com/special/special_section/2026/12/03/RZ4PHJJHNBAU5NDWOZXVI4GHG4/",
+"f": "조선일보",
+"s": "chosun.com",
+"i": "https://www.chosun.com/resizer/v2/XDH2ONSX6JFRDKJQ5PKKE4YMUM.jpg?auth=bc9e77e44f1bd735b74e1ec2e3c130b6cfe9c6a606962469e0550aac2cea2f70&width=1200&height=630&smart=true",
+"d": "2026-12-02T12:30-03:00",
+"c": [
+"entrega"
+],
+"l": 0,
+"to": "세종 국가시범도시 선도지구 첫 분양… 로봇 배송·스마트주차 등 단계적 도입",
+"lg": "ko",
+"p": 4.8,
+"cr": 3,
+"cv": "Chosun Ilbo",
+"mx": 1,
+"rx": "Esta é uma notícia sobre a venda de apartamentos de grande porte no distrito de Seondo, uma cidade piloto nacional de cidade inteligente, fornecidos para a área residencial 5-1 em Hapgang-dong, cidade de Sejong. Serão introduzidos serviços inteligentes, como entrega de robôs e estacionamento inteligente, e a ocupação está programada para prosseguir sequencialmente a partir de maio de 2029, com base em fatores favoráveis ​​no desenvolvimento da infraestrutura circundante, como a relocalização de agências administrativas centrais e o investimento na Samsung Electro-Mechanics."
 },
 {
 "id": "a9ba0d8d16759f",
@@ -1707,136 +2106,53 @@
 "cur": 1
 },
 {
-"id": "7864139c7f0957",
-"t": "과기부·NIPA, 오픈소스 페스티벌…에이전트·로봇 생태계 논의",
-"r": "",
-"u": "https://www.yna.co.kr/amp/view/AKR20261202065900017",
-"f": "연합뉴스",
-"s": "yna.co.kr",
-"i": "https://img0.yna.co.kr/etc/inner/KR/2026/12/02/AKR20261202065900017_01_i_P4.jpg",
-"d": "2026-12-02T01:00-03:00",
-"c": [
-"geral"
-],
-"l": 0,
-"to": "과기부·NIPA, 오픈소스 페스티벌…에이전트·로봇 생태계 논의",
-"lg": "?",
-"nt": 1,
-"p": 4.5,
-"cr": 3,
-"cv": "Yonhap",
-"mx": 0
-},
-{
-"id": "29a5eecc4fdb7e",
-"t": "VLAI Robotics Future Power Completes Three Consecutive Financing Rounds; Mass Production of Physical AI Manipulation Foundation Lands, Covering Over 70% of Industry Clients",
-"r": "",
-"u": "https://markets.businessinsider.com/news/stocks/vlai-robotics-future-power-completes-three-consecutive-financing-rounds-mass-production-of-physical-ai-manipulation-foundation-lands-covering-over-70-of-industry-clients-1036815228",
-"f": "markets.businessinsider.com",
-"s": "markets.businessinsider.com",
-"i": "https://ml.globenewswire.com/Resource/Download/4c458ea6-c284-491f-8858-7c391e1250dc/vlai-robotics1.png",
-"d": "2026-12-02T01:00-03:00",
+"id": "9c8243c73e4dee",
+"t": "AAEON apresenta seu primeiro computador NVIDIA Jetson Thor Edge AI para robótica avançada agora disponível na Impulse Embedded",
+"r": "As aplicações robóticas exigem mais do hardware que as alimenta. Ao processar múltiplos fluxos de dados de sensores, interpretar o ambiente, executar modelos complexos de IA e apoiar a tomada de decisões autônoma, é necessário um desempenho significativo, especialmente quando essas tarefas precisam ser executadas localmente.",
+"u": "http://www.RoboticsTomorrow.com/news/2026/12/02/aaeon-introduces-its-first-nvidia-jetson-thor-edge-ai-computer-for-advanced-robotics-now-available-from-impulse-embedded/27461",
+"f": "Robotics Tomorrow",
+"s": "roboticstomorrow.com",
+"i": "",
+"d": "2026-12-02T09:58-03:00",
 "c": [
 "ia"
 ],
 "l": 0,
-"to": "VLAI Robotics Future Power Completes Three Consecutive Financing Rounds; Mass Production of Physical AI Manipulation Foundation Lands, Covering Over 70% of Industry Clients",
-"lg": "?",
-"nt": 1,
-"p": 4.5,
+"to": "AAEON Introduces its First NVIDIA Jetson Thor Edge AI Computer for Advanced Robotics now available from Impulse Embedded",
+"lg": "en",
+"esp": 1,
+"p": 4.6,
 "cr": 3,
-"cv": "Business Insider",
-"mx": 0
+"cv": "Robotics Tomorrow",
+"mx": 9
 },
 {
-"id": "ab0b8c50886cc9",
-"t": "威強電明年訂單能見度高 攜手AMD鎖定人形機器人",
-"r": "",
-"u": "https://ec.ltn.com.tw/amp/article/breakingnews/5660843",
-"f": "自由財經",
-"s": "ec.ltn.com.tw",
-"i": "https://img.ltn.com.tw/Upload/business/page/800/2026/12/02/5660843_1.jpg",
-"d": "2026-12-02T04:49-03:00",
+"id": "e8a8b6e48a7da9",
+"t": "SiMa.ai apresenta IA física do mundo real na CES 2027",
+"r": "A empresa transforma seu pacote de hospitalidade em uma vitrine de IA física, onde os visitantes podem interagir com a IA que vê, entende e raciocina sem a nuvem.",
+"u": "http://www.RoboticsTomorrow.com/news/2026/12/02/simaai-showcases-real-world-physical-ai-at-ces-2027/27462",
+"f": "Robotics Tomorrow",
+"s": "roboticstomorrow.com",
+"i": "",
+"d": "2026-12-02T10:15-03:00",
 "c": [
-"geral"
+"ia",
+"competicoes",
+"medicina",
+"servico"
 ],
 "l": 0,
-"to": "威強電明年訂單能見度高 攜手AMD鎖定人形機器人",
-"lg": "?",
-"nt": 1,
-"p": 4.5,
+"to": "SiMa.ai Showcases Real-World Physical AI at CES 2027",
+"lg": "en",
+"esp": 1,
+"p": 4.6,
 "cr": 3,
-"cv": "Liberty Times",
-"mx": 0
-},
-{
-"id": "1a364d70440080",
-"t": "IAF chief flags drone-led warfare, says India must stay ahead of adversary's decision cycle",
-"r": "",
-"u": "https://economictimes.indiatimes.com/news/defence/iaf-chief-flags-drone-led-warfare-says-india-must-stay-ahead-of-adversarys-decision-cycle/articleshow/136366016.cms",
-"f": "The Economic Times",
-"s": "economictimes.indiatimes.com",
-"i": "https://img.etimg.com/thumb/msid-136366161,width-1200,height-900,imgsize-81148,overlay-etdefence/articleshow.jpg",
-"d": "2026-12-02T05:36-03:00",
-"c": [
-"drones",
-"defesa"
-],
-"l": 0,
-"to": "IAF chief flags drone-led warfare, says India must stay ahead of adversary's decision cycle",
-"lg": "?",
-"nt": 1,
-"p": 4.5,
-"cr": 3,
-"cv": "The Economic Times",
-"mx": 0
-},
-{
-"id": "1d0dd676e0b192",
-"t": "Whistleblower speaks out on how Iranian drone slipped past U.S. defenses and killed 6 soldiers in Kuwait",
-"r": "",
-"u": "https://www.independent.co.uk/news/world/middle-east/us-army-iran-drone-kuwait-b3095262.html",
-"f": "The Independent",
-"s": "independent.co.uk",
-"i": "https://static.independent.co.uk/2026/12/02/05/Iran_US_Port_Shuaiba_Attack_23441.jpg?width=1200&height=800&crop=1200:800",
-"d": "2026-12-02T07:25-03:00",
-"c": [
-"defesa",
-"drones"
-],
-"l": 0,
-"to": "Whistleblower speaks out on how Iranian drone slipped past U.S. defenses and killed 6 soldiers in Kuwait",
-"lg": "?",
-"nt": 1,
-"p": 4.5,
-"cr": 3,
-"cv": "The Independent",
-"mx": 0
-},
-{
-"id": "5b7145e4677ab7",
-"t": "Ucraina, drone abbattuto dalla contraerea con il laser",
-"r": "",
-"u": "https://video.corriere.it/esteri/ucraina-drone-abbattuto-dalla-contraerea-con-il-laser/7e8347c7-58bc-4ea4-a3f8-be4f493f3xlk",
-"f": "Corriere della Sera",
-"s": "video.corriere.it",
-"i": "https://dimages2.corriereobjects.it/files/image_1200_675/uploads/2026/12/02/6b0fffc8424da.jpeg",
-"d": "2026-12-02T08:36-03:00",
-"c": [
-"drones"
-],
-"l": 0,
-"to": "Ucraina, drone abbattuto dalla contraerea con il laser",
-"lg": "?",
-"nt": 1,
-"p": 4.5,
-"cr": 3,
-"cv": "Corriere della Sera",
-"mx": 0
+"cv": "Robotics Tomorrow",
+"mx": 9
 },
 {
 "id": "8ddcd715c6c2bc",
-"t": "Ucraina, drone russo abbattuto con un raggio laser: le immagini diffuse dall'esercito di Kiev",
+"t": "Ucrânia, drone russo abatido com raio laser: as imagens divulgadas pelo exército de Kiev",
 "r": "",
 "u": "https://www.repubblica.it/esteri/2026/12/02/video/ucraina_drone_russo_abbattuto_con_un_raggio_laser_le_immagini_diffuse_dallesercito_di_kiev-425766075/",
 "f": "la Repubblica",
@@ -1848,75 +2164,11 @@
 ],
 "l": 0,
 "to": "Ucraina, drone russo abbattuto con un raggio laser: le immagini diffuse dall'esercito di Kiev",
-"lg": "?",
-"nt": 1,
+"lg": "it",
 "p": 4.5,
 "cr": 3,
 "cv": "La Repubblica",
-"mx": 1
-},
-{
-"id": "92f4ae492d1f5d",
-"t": "Nexscient Scales Its In-Home Data Collection Program to Train Next-Generation Robots",
-"r": "",
-"u": "https://www.theglobeandmail.com/investing/markets/markets-news/ACCESS%20Newswire/9099062/nexscient-scales-its-in-home-data-collection-program-to-train-next-generation-robots/",
-"f": "The Globe and Mail",
-"s": "theglobeandmail.com",
-"i": "https://www.theglobeandmail.com/pf/resources/assets/meta/twitter-summary-240x240.png?d=1003",
-"d": "2026-12-02T10:58-03:00",
-"c": [
-"geral"
-],
-"l": 0,
-"to": "Nexscient Scales Its In-Home Data Collection Program to Train Next-Generation Robots",
-"lg": "?",
-"nt": 1,
-"p": 4.5,
-"cr": 3,
-"cv": "The Globe and Mail",
-"mx": 0
-},
-{
-"id": "7161bab4e9b070",
-"t": "Orio al Serio, la Polizia trova un drone tra i rifiuti, riesce ad attivarlo e rintraccia il proprietario",
-"r": "",
-"u": "https://bergamo.corriere.it/notizie/26_dicembre_02/orio-al-serio-la-polizia-trova-un-drone-tra-i-rifiuti-riesce-ad-attivarlo-e-rintraccia-il-proprietario-e7293620-0043-4f8e-8485-18decb76cxlk.shtml",
-"f": "Corriere Bergamo",
-"s": "bergamo.corriere.it",
-"i": "https://dimages2.corriereobjects.it/files/og_thumbnail/uploads/2026/12/02/6b1026f32f09c.jpeg",
-"d": "2026-12-02T11:12-03:00",
-"c": [
-"drones"
-],
-"l": 0,
-"to": "Orio al Serio, la Polizia trova un drone tra i rifiuti, riesce ad attivarlo e rintraccia il proprietario",
-"lg": "?",
-"nt": 1,
-"p": 4.5,
-"cr": 3,
-"cv": "Corriere della Sera",
-"mx": 0
-},
-{
-"id": "96b21794afe088",
-"t": "Deux Russes interpellés après avoir fait voler un drone au-dessus des Invalides, à Paris",
-"r": "",
-"u": "https://www.lefigaro.fr/international/deux-russes-interpelles-apres-avoir-fait-voler-un-drone-au-dessus-des-invalides-a-paris-20261202",
-"f": "Le Figaro",
-"s": "lefigaro.fr",
-"i": "https://i.f1g.fr/media/cms/1200x630_crop/2026/12/02/319d5b19ded76c169b6ff7278109bde06437ddf4e4db862f3bd8fc4fac0d6f49.jpg",
-"d": "2026-12-02T11:45-03:00",
-"c": [
-"drones"
-],
-"l": 0,
-"to": "Deux Russes interpellés après avoir fait voler un drone au-dessus des Invalides, à Paris",
-"lg": "?",
-"nt": 1,
-"p": 4.5,
-"cr": 3,
-"cv": "Le Figaro",
-"mx": 0
+"mx": 2
 },
 {
 "id": "3a5219ac1203f9",
@@ -2768,6 +3020,28 @@
 "rx": "Vendido pela Roborock na Amazon, o Q7 L5+ branco com a sua estação custa 169,99€ face aos 389,99€ do preço recomendado, um desconto de 56%, ou uma poupança de 220€. É classificado como 3,9/5 na Amazon, com base em mais de 3.200 avaliações. Este robô anuncia um poder de sucção de 8.000 Pa para remover sujeira, detritos e pelos de animais, tanto em carpetes quanto em pisos duros. Ele se orienta usando um sensor LiDAR que varre o ambiente em 360° para mapear a casa e pode memorizar até três plantas baixas.\nRoborock anuncia até 150 minutos de autonomia, e o robô ultrapassa limites de até 2 cm. Sua estação de esvaziamento automático coleta poeira em um saco de 2,7 litros, que a Roborock anuncia por até sete semanas sem intervenção."
 },
 {
+"id": "aced174038430d",
+"t": "Os Stretch Robots da Boston Dynamics descarregaram autonomamente 50 milhões de caixas",
+"r": "",
+"u": "https://www.afp.com/en/infos/boston-dynamics-stretch-robots-have-autonomously-unloaded-50-million-boxes",
+"f": "AFP.com",
+"s": "afp.com",
+"i": "",
+"d": "2026-12-02T12:00-03:00",
+"c": [
+"logistica",
+"negocios",
+"competicoes"
+],
+"l": 0,
+"to": "Boston Dynamics’ Stretch Robots Have Autonomously Unloaded 50 Million Boxes",
+"lg": "en",
+"p": 3.5,
+"cr": 3,
+"cv": "AFP",
+"mx": 1
+},
+{
 "id": "30996cd936751c",
 "t": "Pequim: Acelerar a implementação de negócios inteligentes incorporados e construir um campo de treinamento de dados de robôs humanóides de nível nacional e uma plataforma de código aberto de dados incorporados-36氪",
 "r": "36Kr soube que o Departamento Municipal de Economia e Informação de Pequim emitiu recentemente o \"Plano de Ação de Desenvolvimento de Alta Qualidade de Pequim para Dados Industriais de Alta Precisão (2026-2028)\", que propõe que, até 2028, a cidade construirá 200 conjuntos de dados de alta qualidade para indústrias de…",
@@ -2809,6 +3083,27 @@
 "cv": "IT之家 (IThome)",
 "mx": 3,
 "rx": "A IT House informou em 2 de dezembro que, de acordo com a mídia coreana The Elec informou hoje, especialistas da indústria revelaram que o robô humanóide que a Samsung Electronics planeja lançar no próximo ano usará um design de bateria dupla, e as células da bateria serão fornecidas pela Samsung SDI. A IT House aprendeu com o relatório original que o robô pode usar baterias cilíndricas 2170 com diâmetro de 21 mm e altura de 70 mm. Cada bateria contém aproximadamente 40 células. A capacidade de uma única célula de bateria é de 5000mAh e a energia de cada bateria é de aproximadamente 700 a 800Wh.\nConsiderando que o robô humanóide tem bateria com duração de cerca de 2 a 4 horas e usa um design de bateria dupla, ele deve ser capaz de lidar melhor com as necessidades de trabalho de longo prazo."
+},
+{
+"id": "af607295025b18",
+"t": "meu país planeja formular padrões para regular os requisitos éticos de design de robôs humanóides: informar continuamente a identidade do robô quando ele for ligado, limitar o companheirismo emocional excessivo, etc.",
+"r": "A IT House informou em 2 de dezembro que, de acordo com a CCTV News, o Ministério da Indústria e Tecnologia da Informação emitiu um anúncio em 2 de dezembro de que solicitaria publicamente opiniões sobre o projeto de plano de revisão e formulação de padrões nacionais obrigatórios \"Requisitos de Design Ético para Robôs…",
+"u": "https://www.ithome.com/1/036/037.htm",
+"f": "IT之家",
+"s": "ithome.com",
+"i": "",
+"d": "2026-12-02T12:02-03:00",
+"c": [
+"humanoides"
+],
+"l": 0,
+"to": "我国拟制定标准规范人形机器人伦理设计要求：开机持续提示机器人身份、限制过度情感陪伴等",
+"lg": "zh",
+"p": 3.3,
+"cr": 2,
+"cv": "IT之家 (IThome)",
+"mx": 1,
+"rx": "A IT House informou em 2 de dezembro que, de acordo com a CCTV News, o Ministério da Indústria e Tecnologia da Informação emitiu um anúncio em 2 de dezembro de que solicitaria publicamente opiniões sobre o projeto de plano de revisão e formulação de padrões nacionais obrigatórios \"Requisitos de Design Ético para Robôs Humanóides\". Os padrões a serem formulados desta vez visam estabelecer um resultado final de design ético unificado e um sistema de controle técnico cobrindo todo o ciclo de vida dos robôs humanóides, e preencher a lacuna nos padrões nacionais obrigatórios no campo da ética dos robôs humanóides.\nAlém disso, pareceres sobre oito projetos obrigatórios de formulação e revisão de padrões nacionais, incluindo \"Requisitos de Segurança Elétrica para Robôs Humanóides\" e \"Requisitos de Segurança Mecânica para Robôs Humanóides\" também serão solicitados publicamente. Sites de propriedade da Soft Media: IT Home Best Buy - Cupom de desconto e reembolso iPhone Home Win7 Home Win10 Home Win11 Home"
 },
 {
 "id": "873d91e87692e2",
@@ -2870,7 +3165,7 @@
 "p": 2.5,
 "cr": 2,
 "cv": "IT之家 (IThome)",
-"mx": 2,
+"mx": 3,
 "rx": "O limpador de piso Water Guard, 1kg * 2 garrafas, custa 36,9 yuans. Utiliza fator de limpeza APG e é adequado para bebês e animais de estimação. Obtenha um desconto instantâneo de 9,22 yuans hoje e receba um cupom de 15 yuans. As páginas de detalhes da maioria dos usuários aparecerão automaticamente com um envelope vermelho de 9,6% de desconto por tempo limitado, com um desconto imediato de 0,88 yuan. Após clicar no cartão abaixo para receber o cupom → clique em “…” no canto superior direito do produto → clique em “Moeda de Ouro” no canto inferior direito da página pop-up para fazer um pedido.\nEle pode ser usado em lavadoras de piso, robôs de varrer e esfregar e em ferramentas de limpeza manual. Basta diluir na proporção de 1:300 e despejar na caixa d’água. Piso de mármore/terrazzo, piso de madeira maciça/piso de madeira laminada, piso de cerâmica, placa de borracha/piso de mosaico podem ser usados."
 },
 {
@@ -2911,7 +3206,7 @@
 "p": 2.2,
 "cr": 2,
 "cv": "ETNews",
-"mx": 2
+"mx": 3
 },
 {
 "id": "5594ed32203963",
@@ -2935,7 +3230,7 @@
 },
 {
 "id": "00dd55034707bd",
-"t": "[포토] 자동차용 연마 로봇",
+"t": "[Foto] Robô de polimento automotivo",
 "r": "",
 "u": "https://www.etnews.com/tools/image_popup.html?v=bjQ5VkNYY2dLZTZMZFBUbmNzandvWmpGcjBTK1pHYm1CUVRXR0pTMldlYVZkdE5JeGJVUFVVNURJN04rbmhKTXRhcE9WVExnNkI4Y2RVNkprRFI2eUIyZmxGdEF3RHFxVmNpU1JOKzZ3a2tpNVEvM3hhRWVBd2lFdVh5MHRRNXRzZW5udTV4aFZuVXFpMVUzWXZIcFJmTTJpOTFIeTRGd3lTdXdtQUdmK0hRcDJTMEJKczZBZjE3eXZEU0dPc2llcXc0d1BMS0VOQ3dHZi9zZktXNWEzclZlc0hDVUFZbTFCYTBnUlRDdFp2YkJFMk9JR3k2WUhSZ1l5M0ZjckFKNFBGclVpa2VQMG41cG9UVW9hV1hkUnc9PQ",
 "f": "전자신문",
@@ -2947,12 +3242,11 @@
 ],
 "l": 0,
 "to": "[포토] 자동차용 연마 로봇",
-"lg": "?",
-"nt": 1,
+"lg": "ko",
 "p": 2.2,
 "cr": 2,
 "cv": "ETNews",
-"mx": 1
+"mx": 2
 }
 ],
 "2026-12-01": [
@@ -3872,13 +4166,43 @@
 "rx": "O Silicon Valley Humanoids Summit será realizado de 01/12 a 02/12. Além da estreia confirmada do robô humanóide Optimus da Tesla, os principais fabricantes de componentes relacionados a robôs também estão participando do evento, o que inspirou ações globais de conceitos de robôs humanóides e ações de componentes a se recuperarem fortemente nos últimos dias, e também impulsionou a recuperação do desempenho dos três principais índices de robôs do mundo.\nEntre eles, segundo as estatísticas, em 30/11, o índice japonês AI Robot subiu 10,32% na semana passada. Zhuang Weixiang, gerente do ETF Taishin Japan AI Robot (009837), disse que os robôs estão entrando na era da \"produção em massa\". Não importa o quanto as marcas globais de robôs concorram, elas acabarão por ser altamente dependentes do fornecimento japonês de componentes de precisão de alta qualidade, o que contribui para o bom desempenho do preço das ações de médio a longo prazo do ETF Japonês de Robôs."
 },
 {
+"id": "69a941a84d5644",
+"t": "China impõe controles de exportação para alguns robôs com pernas, o preço das ações da Yushu Technology cai | Através do Estreito",
+"r": "(Agência Central de Notícias, Taipei, 1º) O Ministério do Comércio e a Administração Geral das Alfândegas da China anunciaram ontem que implementarão controles de exportação em alguns itens relacionados a robôs com pernas. A Yushu Technology, listada em Xangai e que desenvolve e produz robôs, caiu hoje, fechando em…",
+"u": "https://www.cna.com.tw/news/acn/202612010238.aspx",
+"f": "中央社 CNA",
+"s": "cna.com.tw",
+"i": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
+"d": "2026-12-01T06:05-03:00",
+"c": [
+"quadrupedes",
+"negocios"
+],
+"l": 0,
+"to": "中國對部分腿式機器人實施出口管制宇樹科技股價下挫| 兩岸",
+"lg": "en",
+"p": 7.1,
+"o": [
+{
+"f": "經濟日報",
+"u": "https://money.udn.com/money/story/5603/9913604",
+"s": "money.udn.com",
+"id": "af62cc70599268"
+}
+],
+"cr": 3,
+"cv": "CNA Taiwan",
+"mx": 2,
+"rx": "(Agência Central de Notícias, Taipei, 1º) O Ministério do Comércio e a Administração Geral das Alfândegas da China anunciaram ontem que implementarão controles de exportação em alguns itens relacionados a robôs com pernas. A Yushu Technology, listada em Xangai e que desenvolve e produz robôs, caiu hoje, fechando em queda de 8,04%. O Ministério do Comércio e a Administração Geral das Alfândegas da China emitiram ontem um anúncio, dizendo que, para salvaguardar a segurança e os interesses nacionais, decidiram implementar controlos de exportação em alguns itens relacionados com robôs com pernas.\nUm porta-voz do Ministério do Comércio chinês disse ontem que as medidas envolvem itens que podem ser usados ​​em campos militares, como reconhecimento e eliminação de explosivos (ou eliminação de bombas). São obviamente produtos de dupla utilização e a China implementou controlos de exportação sobre eles de acordo com leis e regulamentos, o que está em linha com as práticas internacionais comuns. O objetivo é salvaguardar a segurança e os interesses nacionais e cumprir obrigações internacionais, como a não proliferação."
+},
+{
 "id": "427fbd3fcf1929",
 "t": "China regula exportações de robôs, ADLINK, NEXCOM e Advantech aproveitam oportunidades de negócios",
 "r": "Sem aviso prévio, o continente introduziu um novo sistema de controlo de exportação para \"robôs com pernas\", estabelecendo restrições aos sistemas operativos e software de simulação ao mesmo tempo, dando aos fabricantes taiwaneses como ADLINK (6166), NEXCOM, Advantech e Lingqun, que estão envolvidos em áreas…",
 "u": "https://money.udn.com/money/story/5612/9914212",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-12-01T16:25-03:00",
 "c": [
 "quadrupedes"
@@ -3907,7 +4231,7 @@
 "u": "https://udn.com/news/story/7240/9914208",
 "f": "UDN",
 "s": "udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-12-01T16:25-03:00",
 "c": [
 "quadrupedes"
@@ -4276,36 +4600,6 @@
 ]
 },
 {
-"id": "69a941a84d5644",
-"t": "China impõe controles de exportação para alguns robôs com pernas, o preço das ações da Yushu Technology cai | Através do Estreito",
-"r": "(Agência Central de Notícias, Taipei, 1º) O Ministério do Comércio e a Administração Geral das Alfândegas da China anunciaram ontem que implementarão controles de exportação em alguns itens relacionados a robôs com pernas. A Yushu Technology, listada em Xangai e que desenvolve e produz robôs, caiu hoje, fechando em…",
-"u": "https://www.cna.com.tw/news/acn/202612010238.aspx",
-"f": "中央社 CNA",
-"s": "cna.com.tw",
-"i": "",
-"d": "2026-12-01T06:05-03:00",
-"c": [
-"quadrupedes",
-"negocios"
-],
-"l": 0,
-"to": "中國對部分腿式機器人實施出口管制宇樹科技股價下挫| 兩岸",
-"lg": "en",
-"p": 6.1,
-"o": [
-{
-"f": "經濟日報",
-"u": "https://money.udn.com/money/story/5603/9913604",
-"s": "money.udn.com",
-"id": "af62cc70599268"
-}
-],
-"cr": 3,
-"cv": "CNA Taiwan",
-"mx": 1,
-"rx": "(Agência Central de Notícias, Taipei, 1º) O Ministério do Comércio e a Administração Geral das Alfândegas da China anunciaram ontem que implementarão controles de exportação em alguns itens relacionados a robôs com pernas. A Yushu Technology, listada em Xangai e que desenvolve e produz robôs, caiu hoje, fechando em queda de 8,04%. O Ministério do Comércio e a Administração Geral das Alfândegas da China emitiram ontem um anúncio, dizendo que, para salvaguardar a segurança e os interesses nacionais, decidiram implementar controlos de exportação em alguns itens relacionados com robôs com pernas.\nUm porta-voz do Ministério do Comércio chinês disse ontem que as medidas envolvem itens que podem ser usados ​​em campos militares, como reconhecimento e eliminação de explosivos (ou eliminação de bombas). São obviamente produtos de dupla utilização e a China implementou controlos de exportação sobre eles de acordo com leis e regulamentos, o que está em linha com as práticas internacionais comuns. O objetivo é salvaguardar a segurança e os interesses nacionais e cumprir obrigações internacionais, como a não proliferação."
-},
-{
 "id": "9e768fed228283",
 "t": "O avanço dos robôs humanóides: da Itália aos hospitais americanos",
 "r": "Assim, as instalações de saúde dos Estados Unidos se preparam para receber robôs com coração tricolor. A sua jornada começa no coração de Brianza com a Oversonic Robotics, uma empresa italiana de robótica cognitiva fundada há seis anos e que deu vida ao RoBee, um robô humanóide italiano de investigação e produção…",
@@ -4477,6 +4771,28 @@
 "cv": "Chosun Ilbo",
 "mx": 1,
 "rx": "A indústria da distribuição está a expandir o seu âmbito de utilização para além da automação logística, através da implantação de humanóides e robôs de dois braços em locais de trabalho reais. A forma dos robôs também está se tornando mais avançada, desde simples equipamentos de transporte até humanóides e robôs de braços duplos para trabalhos de precisão. Nos processos de logística e produção, robôs de dois braços, humanóides e instalações de multiautomação estão entrando nas linhas de embalagem, separação e classificação. A CJ Logistics implantou oficialmente dois robôs humanóides de dois braços na linha de embalagem do Olive Young Logistics Center em Yangji, Yongin, província de Gyeonggi, em setembro, após verificar o Gunpo Fulfillment Center no segundo semestre de 2025. Em junho passado, Coupang pilotou o robô de dois braços 'RB-Y1' da subsidiária da Samsung Electronics, Rainbow Robotics, em um centro de logística para verificar sua estabilidade de direção e eficiência de trabalho para ver se ele poderia ser usado para classificação e transporte de produtos.\nBenson, uma marca de sorvete operada pela Bare's Scoop Creamery, uma subsidiária da Hanwha Galleria, instalou robôs colaborativos e instalações de automação da Hanwha Robotics em seu centro de produção de Pocheon, na província de Gyeonggi, no ano passado, para automatizar os processos de enchimento, embalagem e carregamento. A bhc Chicken lançou o 'Twibot', um robô de fritura desenvolvido em conjunto com a Bear Robotics, subsidiária da LG Electronics, em 2024 e expandiu suas operações para 40 lojas em todo o país a partir de janeiro deste ano. Por exemplo, a AmorePacific conduziu uma prova de conceito (PoC) ao implantar o humanóide de dois braços 'Alice M1' da A-Robot na linha de embalagem em sua fábrica em Osan no final do ano passado."
+},
+{
+"id": "e75f3dc1dc3c59",
+"t": "China controla exportação de cães-robôs e humanóides... Reuters “Intenção de fortalecer influência”",
+"r": "A China anunciou controlos de exportação de robôs ambulantes de última geração, como robôs de quatro patas chamados “cães-robôs” e humanóides (robôs humanóides), citando a possibilidade de que possam ser desviados para uso militar. À medida que a competição pela hegemonia da alta tecnologia com os Estados Unidos se…",
+"u": "https://www.donga.com/news/amp/all/20261201/135122373/1",
+"f": "동아일보",
+"s": "donga.com",
+"i": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/11/28/135107507.3.jpg",
+"d": "2026-12-01T04:01-03:00",
+"c": [
+"humanoides",
+"quadrupedes"
+],
+"l": 0,
+"to": "中, 로봇개·휴머노이드 수출 통제…로이터 “영향력 강화 의도”",
+"lg": "ko",
+"p": 5.6,
+"cr": 3,
+"cv": "Dong-A Ilbo",
+"mx": 1,
+"rx": "A China anunciou controlos de exportação de robôs ambulantes de última geração, como robôs de quatro patas chamados “cães-robôs” e humanóides (robôs humanóides), citando a possibilidade de que possam ser desviados para uso militar. À medida que a competição pela hegemonia da alta tecnologia com os Estados Unidos se intensifica, interpreta-se que a China pretende reforçar o controlo da cadeia de abastecimento relacionada com robôs. passado …"
 },
 {
 "id": "1df01bb1b09189",
@@ -5387,8 +5703,8 @@
 },
 {
 "id": "0fe6f88b728870",
-"t": "Welcome, Edge FHR 2!",
-"r": "Edge FHR 2 is YOUIBOT’s wheeled industrial humanoid, combining a humanoid upper body, two arms and an omnidirectional mobile base. Designed for factory environments, it supports obstacle avoidance, sorting goods and assembling products. Its base allows sideways movement and turns in place, providing mobility suited to…",
+"t": "Bem-vindo, Edge FHR 2!",
+"r": "Edge FHR 2 é o humanóide industrial com rodas do YOUIBOT, combinando uma parte superior do corpo humanóide, dois braços e uma base móvel omnidirecional. Projetado para ambientes de fábrica, ele suporta evitar obstáculos, classificar mercadorias e montar produtos. A sua base permite movimentos laterais e giros no lugar, proporcionando mobilidade adequada para…",
 "u": "https://humanoid.guide/welcome-edge-fhr-2/",
 "f": "Humanoid.guide",
 "s": "humanoid.guide",
@@ -5400,39 +5716,17 @@
 ],
 "l": 0,
 "to": "Welcome, Edge FHR 2!",
-"lg": "?",
-"nt": 1,
+"lg": "en",
 "esp": 1,
 "p": 5.4,
 "cr": 3,
 "cv": "Humanoid.guide",
-"mx": 0
-},
-{
-"id": "e75f3dc1dc3c59",
-"t": "中, 로봇개·휴머노이드 수출 통제…로이터 “영향력 강화 의도”",
-"r": "",
-"u": "https://www.donga.com/news/amp/all/20261201/135122373/1",
-"f": "동아일보",
-"s": "donga.com",
-"i": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/11/28/135107507.3.jpg",
-"d": "2026-12-01T04:01-03:00",
-"c": [
-"humanoides",
-"quadrupedes"
-],
-"l": 0,
-"to": "中, 로봇개·휴머노이드 수출 통제…로이터 “영향력 강화 의도”",
-"lg": "?",
-"nt": 1,
-"p": 5.3,
-"cr": 3,
-"cv": "Dong-A Ilbo",
-"mx": 0
+"mx": 1,
+"rx": "Edge FHR 2 é o humanóide industrial com rodas do YOUIBOT, combinando uma parte superior do corpo humanóide, dois braços e uma base móvel omnidirecional. Projetado para ambientes de fábrica, ele suporta evitar obstáculos, classificar mercadorias e montar produtos. Sua base permite movimentos laterais e giros no local, proporcionando mobilidade adequada a corredores industriais restritos, sem depender de caminhada com pernas. A navegação é classificada como 1 em 5 e a manipulação em 2 em 5, refletindo uma plataforma industrial cujas capacidades avaliadas permanecem em desenvolvimento e não no nível líder.\nSeu significado mais amplo reside em trazer a parte superior do corpo humanóide para uma plataforma industrial com rodas, conectando a robótica móvel com a manipulação de dois braços para tarefas de fábrica."
 },
 {
 "id": "8c5225eb1894e3",
-"t": "오늘의 로봇 기업 주식 시세(2026-12-01)",
+"t": "Preço atual das ações da empresa de robôs (01/12/2026)",
 "r": "",
 "u": "https://www.irobotnews.com/news/articleView.html?idxno=49887",
 "f": "Robot Newspaper (Coreia)",
@@ -5444,13 +5738,12 @@
 ],
 "l": 0,
 "to": "오늘의 로봇 기업 주식 시세(2026-12-01)",
-"lg": "?",
-"nt": 1,
+"lg": "ko",
 "esp": 1,
 "p": 5.3,
 "cr": 3,
 "cv": "Robot Newspaper",
-"mx": 1
+"mx": 2
 },
 {
 "id": "41cf13d392a151",
@@ -5586,6 +5879,27 @@
 "rx": "Em 2025, a Sra. Jeanes se tornou a primeira paciente a ser submetida a uma cirurgia cardíaca robótica em Sunnybrook. “A cirurgia robótica da válvula mitral reduz o trauma cirúrgico no corpo, ao mesmo tempo que nos dá um nível de precisão que simplesmente não é possível apenas com a mão humana”, diz o Dr. Derrick Tam, cirurgião cardíaco robótico líder do Schulich Heart Program de Sunnybrook. A cirurgia robótica da válvula mitral também muda a forma como a equipe cirúrgica trabalha em conjunto.\nO maior e mais abrangente programa de cirurgia cardíaca robótica de Ontário já realizou mais de 70 procedimentos para regurgitação mitral, batimentos cardíacos irregulares e tumores cardíacos. “O avanço da cirurgia cardíaca robótica exige mais do que tecnologia. “O avanço da cirurgia cardíaca robótica exige mais do que tecnologia. Este GivingTuesday será a razão pela qual mais pacientes como a Sra. Jeanes podem se beneficiar da cirurgia robótica em Sunnybrook."
 },
 {
+"id": "e33279634d50da",
+"t": "A razão pela qual a Suzuki vende “pernas de robô” em vez de “produtos acabados”… Um negócio de 5 bilhões de ienes que enfrenta o desafio da cocriação com outras indústrias",
+"r": "No dia 30 de novembro, a Suzuki realizou uma conferência para anunciar a comercialização de seu carrinho elétrico multifuncional ``MITRA''. O transporte começará em fevereiro de 2027 e será implantado como uma \"perna robótica\" que pode ser usada em uma ampla variedade de campos, incluindo logística, agricultura…",
+"u": "https://robotstart.info/article/2026/12/01/382688.html",
+"f": "ロボスタ",
+"s": "robotstart.info",
+"i": "https://robotstart.info/imgs/ogp_f/110134.jpg",
+"d": "2026-12-01T02:15-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "スズキが「完成品」ではなく「ロボットの足」を売る理由…異業種との共創で挑む50億円事業",
+"lg": "ja",
+"p": 4.8,
+"cr": 3,
+"cv": "Robotstart",
+"mx": 1,
+"rx": "No dia 30 de novembro, a Suzuki realizou uma conferência para anunciar a comercialização de seu carrinho elétrico multifuncional ``MITRA''. O transporte começará em fevereiro de 2027 e será implantado como uma \"perna robótica\" que pode ser usada em uma ampla variedade de campos, incluindo logística, agricultura, manufatura e construção. Na apresentação, o presidente Toshihiro Suzuki falou sobre sua opinião sobre o novo negócio, e empresas parceiras subiram ao palco para apresentar os cases de desenvolvimento e demonstração de robôs utilizando MITRA.\nO MITRA, que foi anunciado desta vez, aplica esta tecnologia ao movimento de robôs em funcionamento e não de pessoas. O que é único nos negócios da MITRA é que a Suzuki não desenvolve todos os seus robôs."
+},
+{
 "id": "4fb030aa537e8b",
 "t": "Xpeng diz que seu próprio chip agora alimenta todos os carros que vende – e visa vendas para robôs rivais, fabricantes de EV",
 "r": "A Xpeng está abrindo seus chips Turing, modelos de IA e sistemas de direção autônoma para parceiros externos, incluindo montadoras e empresas de robótica.",
@@ -5648,6 +5962,48 @@
 "cv": "Yonhap",
 "mx": 1,
 "rx": "(Daejeon = Yonhap News) Repórter Jae-rim Lee = O Instituto Coreano de Tecnologia Industrial (KIST) anunciou no dia 1º que, por meio de pesquisa conjunta com o Instituto de Pesquisa em Eletrônica e Telecomunicações (ETRI), criou o 'PEPE', um gato robô companheiro que pode distinguir toques humanos e ler expressões faciais e gestos. A chave é a pele artificial tátil que cobre o corpo do robô e a tecnologia de inteligência artificial (IA) que reconhece as expressões faciais e ações das pessoas. A equipe de pesquisa se concentrou em combinar tecnologia de reconhecimento tátil e visual com funções de expressão emocional para que os animais de estimação pudessem se comunicar naturalmente por meio de contato físico e gestos em vez de palavras, assim como animais de estimação reais. O sensor tátil do tipo fibra desenvolvido pela equipe de pesquisa de Jaehoon Ko, pesquisador sênior da Saengkangwon, foi instalado em um invólucro elástico destacável para melhorar a conveniência de manutenção e reparo, e foi projetado para reconhecer toques em um total de 36 locais, incluindo a cabeça e o corpo.\nA equipe de pesquisa disse que, com isso, Pepe conseguiu detectar o contato em cerca de 75% da área do corpo e distinguir cinco ações, incluindo acariciar, dar tapinhas e abraçar, com 95% de precisão. A câmera foi usada para identificar sete tipos de expressões faciais, incluindo felicidade, tristeza e raiva, bem como diversas ações, como contato visual, balançar a cabeça e cruzar os braços. “Nós nos concentramos em criar um robô que se comunique naturalmente com as pessoas por meio do toque humano e de gestos como um animal de estimação”, disse Lee Dong-wook, pesquisador sênior da Saengkangwon. “Ao avançar nas tecnologias táteis, de reconhecimento visual e de expressão emocional, iremos desenvolvê-lo em uma forma que ajude no cuidado emocional e na vida diária de crianças e idosos.”"
+},
+{
+"id": "0688375eeeeefc",
+"t": "A China também tem medo da saída de tecnologia? As exportações de robôs aumentaram repentinamente, Pequim apontou um grande risco",
+"r": "[Canal Financeiro/Relatório Abrangente] China começa a controlar a exportação de robôs e cães! De acordo com relatos da imprensa estrangeira, a China anunciou a implementação de controlos de exportação de robôs humanóides e outros robôs com pernas que possam ter aplicações militares, expandindo ainda mais o âmbito dos…",
+"u": "https://ec.ltn.com.tw/amp/article/breakingnews/5659402",
+"f": "自由財經",
+"s": "ec.ltn.com.tw",
+"i": "https://img.ltn.com.tw/Upload/business/page/800/2026/12/01/phpH5VPXO.jpg",
+"d": "2026-12-01T03:07-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "中國也怕技術外流？機器人出口突然收緊 北京點出一大風險",
+"lg": "en",
+"p": 4.8,
+"cr": 3,
+"cv": "Liberty Times",
+"mx": 1,
+"rx": "[Canal Financeiro/Relatório Abrangente] China começa a controlar a exportação de robôs e cães! De acordo com relatos da imprensa estrangeira, a China anunciou a implementação de controlos de exportação de robôs humanóides e outros robôs com pernas que possam ter aplicações militares, expandindo ainda mais o âmbito dos controlos para campos tecnológicos de ponta. Esta medida visa robôs avançados com características de dupla utilização, e os exportadores terão de obter uma licença no futuro antes de poderem enviar produtos que cumpram especificações específicas para o estrangeiro.\nO Ministério do Comércio e a Administração Geral das Alfândegas da China emitiram conjuntamente o \"Anúncio nº 63 de 2026\" em 30 de novembro de 2026, que estipulou claramente a implementação de controles de exportação em alguns robôs com pernas, robôs com rodas e componentes, software e tecnologias relacionados. Os regulamentos relevantes estão programados para entrar em vigor em 29 de dezembro, refletindo a crescente confiança de Pequim nas vantagens tecnológicas da China no campo dos robôs quadrúpedes e humanóides."
+},
+{
+"id": "fa52c95984914e",
+"t": "Huida: Os modelos de inferência aceleram a evolução da direção autônoma e dos robôs, e as fábricas verão um grande número de robôs humanóides",
+"r": "Norm Marks, vice-presidente global da indústria automotiva da NVIDIA, um importante fabricante de chips de inteligência artificial (IA), destacou hoje no simpósio da conferência AWS re:Invent que carros autônomos e robôs humanóides estão compartilhando um conjunto de lógica tecnológica acelerada. O núcleo comum por…",
+"u": "https://money.udn.com/money/story/5599/9913103",
+"f": "經濟日報",
+"s": "money.udn.com",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
+"d": "2026-12-01T03:13-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "輝達：推理模型加速自駕與機器人演進 工廠將見大量人形機器人",
+"lg": "en",
+"p": 4.8,
+"cr": 3,
+"cv": "United Daily News",
+"mx": 1,
+"rx": "Norm Marks, vice-presidente global da indústria automotiva da NVIDIA, um importante fabricante de chips de inteligência artificial (IA), destacou hoje no simpósio da conferência AWS re:Invent que carros autônomos e robôs humanóides estão compartilhando um conjunto de lógica tecnológica acelerada. O núcleo comum por trás disso é o avanço dos “modelos de inferência”. No futuro, as fábricas darão início à implantação em larga escala de robôs humanóides.\nFalando sobre a principal evolução da IA ​​física nos próximos 1 a 2 anos, Max disse sem rodeios que a principal força motriz para levar a tecnologia de direção autônoma além do ponto de inflexão são os \"modelos de raciocínio\", permitindo que os sistemas de direção autônoma passem da \"detecção\" e \"previsão\" precoces para um novo estágio que é interpretável e pode aprender com os comportamentos de empilhamento de software."
 },
 {
 "id": "3d7b910000731c",
@@ -5756,6 +6112,27 @@
 "rx": "Uma equipe de pesquisa doméstica desenvolveu um robô companheiro do tipo gato que reconhece toques humanos, expressões faciais e ações e responde com gestos. O Instituto Coreano de Tecnologia Industrial (KIST) anunciou que a equipe de pesquisa dos pesquisadores seniores Lee Dong-wook e Ko Jae-hoon e a equipe do Instituto de Pesquisa de Eletrônica e Telecomunicações (ETRI) do pesquisador sênior Kim Do-hyeong desenvolveram em conjunto o 'PEPE', um robô de estimação que aplica tecnologia de reconhecimento tátil e visual. Os pesquisadores combinaram sensores táteis e tecnologia de reconhecimento de comportamento baseada em inteligência artificial (IA) para permitir que o animal se comunicasse com as pessoas por meio de contato físico e gestos, como um animal de estimação real. Como resultado da verificação do desempenho, constatou-se que cinco tipos de ações de contato, incluindo carícias, tapinhas e abraços, foram distinguidos com 95% de precisão. Usando câmeras e tecnologia de reconhecimento de IA, conseguimos identificar sete expressões faciais, incluindo felicidade, tristeza e raiva, bem como ações como contato visual, balançar a cabeça e cruzar os braços.\nAqui, implementamos dez movimentos de expressão emocional aplicando tecnologia de geração automática de movimentos baseada em modelo de linguagem em larga escala (LLM). O pesquisador sênior Lee Dong-wook disse: \"Nós nos concentramos na implementação de um robô que se comunique naturalmente por meio do toque e gestos humanos, como um animal de estimação\", e acrescentou: \"Planejamos desenvolver um robô companheiro que forneça ajuda prática no cuidado emocional e na vida diária de crianças e idosos, avançando tecnologias táteis, de reconhecimento visual e de expressão emocional\"."
 },
 {
+"id": "7048daf8bc02a6",
+"t": "China controla a exportação de 'robôs com pernas'... Preocupações com o uso militar (abrangente)",
+"r": "(Seul · Xangai = Yonhap News) Repórter Lee Seong-han Correspondente Cha Byeong-seop = O governo chinês anunciou que controlará a exportação de humanóides e robôs com pernas (robôs ambulantes) que podem ser usados ​​para fins militares. É interpretado como uma intenção de mostrar confiança de que a China tem uma…",
+"u": "https://www.yna.co.kr/view/AKR20261201041851009",
+"f": "연합뉴스",
+"s": "yna.co.kr",
+"i": "https://img4.yna.co.kr/photo/reuters/2026/11/27/PRU20261127243601009_P4.jpg",
+"d": "2026-12-01T05:31-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "中, '다리 달린 로봇' 수출 통제…군사 전용 우려(종합)",
+"lg": "ko",
+"p": 4.8,
+"cr": 3,
+"cv": "Yonhap",
+"mx": 1,
+"rx": "(Seul · Xangai = Yonhap News) Repórter Lee Seong-han Correspondente Cha Byeong-seop = O governo chinês anunciou que controlará a exportação de humanóides e robôs com pernas (robôs ambulantes) que podem ser usados ​​para fins militares. É interpretado como uma intenção de mostrar confiança de que a China tem uma vantagem tecnológica no domínio dos robôs ambulantes e humanóides, ao mesmo tempo que fortalece o controlo da cadeia de abastecimento global em domínios de alta tecnologia. De acordo com anúncio do Ministério do Comércio e da Administração Geral das Alfândegas da China no dia 1º, os exportadores devem obter permissão das autoridades ao exportar produtos que excedam uma determinada especificação entre robôs ambulantes que podem ser utilizados tanto para fins civis como militares. No caso de um robô acabado com múltiplas pernas, ele estará sujeito a controle se atender a alguma das seguintes condições: peso igual ou superior a 80 kg, incluindo baterias, velocidade máxima de 20 km/h ou mais, distância máxima de salto de 60 cm ou mais e operabilidade em temperaturas altas ou extremas abaixo de zero.\nEmbora seja usado principalmente para exposições, educação, pesquisa e treinamento, as principais empresas chinesas de robôs, como Unitree e Ubitech, estão tentando expandir sua distribuição para indústrias de manufatura e serviços em grande escala. Após o anúncio do controle de exportação, os preços das ações das principais empresas chinesas de robôs caíram significativamente neste dia. A Bloomberg News previu que as empresas chinesas de robótica já estão a sofrer com as sanções dos EUA e com a cautela em relação à IA chinesa, e que esta medida pode dificultar a sua expansão no exterior."
+},
+{
 "id": "bc14c2d8fc151f",
 "t": "SeAH Besteel, a ofensiva de preços baixos da China… “Foco em aço de alto valor agregado para defesa e robótica”",
 "r": "Você pode ver artigos sobre economia coreana com mais frequência nas pesquisas do Google. Ao contrário da Coreia, o aço de perfis gerais da China está praticamente indisponível no Japão. O rigoroso sistema de verificação da qualidade dos materiais e as práticas de aquisição de aço são considerados fatores que…",
@@ -5775,6 +6152,27 @@
 "cv": "Korea Economic Daily",
 "mx": 1,
 "rx": "Você pode ver artigos sobre economia coreana com mais frequência nas pesquisas do Google. Ao contrário da Coreia, o aço de perfis gerais da China está praticamente indisponível no Japão. O rigoroso sistema de verificação da qualidade dos materiais e as práticas de aquisição de aço são considerados fatores que dificultam a entrada de produtos chineses no mercado. De acordo com a indústria siderúrgica no dia 29, este ano... “Os fabricantes nacionais estão fechando suas fábricas uma por uma devido ao baixo preço do aço de perfis gerais vindo da China. A, executivo do departamento de aço de seção geral de uma grande empresa nacional que conheci no dia 24, disse que o antidumping contra o aço de seção geral chinês... O aço de seção geral chinês que não atende aos padrões de qualidade está sendo exportado para áreas domésticas e outras, como construção naval e construção. Estamos investigando o campo industrial. Alguns salientam que isto se deve ao facto de, ao contrário dos principais produtos siderúrgicos, como vergalhões e vigas H, não estar sujeito a regulamentações como certificação de qualidade ou direitos anti-dumping."
+},
+{
+"id": "79ebc57fc1ee86",
+"t": "China impõe controles de exportação a alguns robôs com pernas, preço das ações da Yushu Technology cai",
+"r": "O Ministério do Comércio e a Administração Geral das Alfândegas da China anunciaram ontem que iriam implementar controles de exportação em alguns itens relacionados a robôs com pernas. A Yushu Technology, listada em Xangai e que desenvolve e produz robôs, caiu hoje, fechando em queda de 8,04%. O Ministério do Comércio…",
+"u": "https://money.udn.com/money/story/5604/9913604",
+"f": "經濟日報",
+"s": "money.udn.com",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
+"d": "2026-12-01T06:13-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "中國對部分腿式機器人實施出口管制 宇樹科技股價下挫",
+"lg": "en",
+"p": 4.8,
+"cr": 3,
+"cv": "United Daily News",
+"mx": 1,
+"rx": "O Ministério do Comércio e a Administração Geral das Alfândegas da China anunciaram ontem que iriam implementar controles de exportação em alguns itens relacionados a robôs com pernas. A Yushu Technology, listada em Xangai e que desenvolve e produz robôs, caiu hoje, fechando em queda de 8,04%. O Ministério do Comércio e a Administração Geral das Alfândegas da China emitiram ontem um anúncio, dizendo que, para salvaguardar a segurança e os interesses nacionais, decidiram implementar controlos de exportação em alguns itens relacionados com robôs com pernas.\nUm porta-voz do Ministério do Comércio chinês disse ontem que as medidas envolvem itens que podem ser usados ​​em campos militares, como reconhecimento e eliminação de explosivos (ou eliminação de bombas). São obviamente produtos de dupla utilização e a China implementou controlos de exportação sobre eles de acordo com leis e regulamentos, o que está em linha com as práticas internacionais comuns. O objetivo é salvaguardar a segurança e os interesses nacionais e cumprir obrigações internacionais, como a não proliferação."
 },
 {
 "id": "f20dc63b4a988e",
@@ -5994,6 +6392,48 @@
 "rx": "As empresas de tecnologia ocidentais ainda dependem fortemente de hardware e software robótico chinês. Analistas dizem que os novos e abrangentes controlos de exportação de robótica de alto desempenho de Pequim deverão desferir um golpe na inovação ocidental, dificultando a investigação e o desenvolvimento num sector ainda fortemente dependente de hardware e software chinês, dizem os analistas. As restrições ocorrem poucas semanas depois de a China ter apresentado os seus avanços em robótica na cimeira da Apec em Shenzhen, um centro global para o sector que atraiu até os principais concorrentes dos EUA, como a Boston Dynamics, para observar o progresso local, segundo fontes."
 },
 {
+"id": "f1f5e439c6adc4",
+"t": "‘Muita burocracia’: por que os novos controles de exportação de robótica da China prejudicarão a tecnologia dos EUA",
+"r": "As empresas de tecnologia ocidentais ainda dependem fortemente de hardware e software robótico chinês. Analistas dizem que os novos e abrangentes controlos de exportação de robótica de alto desempenho de Pequim deverão desferir um golpe na inovação ocidental, dificultando a investigação e o desenvolvimento num sector…",
+"u": "https://www.scmp.com/tech/tech-war/article/3376470/chinas-new-robotics-export-controls-will-harm-us-innovation-analysts-warn",
+"f": "South China Morning Post",
+"s": "scmp.com",
+"i": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/01/4d489d8d-3a0e-4c2b-9e3e-c6cae2cf3d9c_088e0e63.jpg?itok=9dQCIAJq&v=1796131132",
+"d": "2026-12-01T11:00-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "‘A lot of red tape’: why China’s new robotics export controls will hurt US tech",
+"lg": "en",
+"p": 4.8,
+"cr": 3,
+"cv": "South China Morning Post",
+"mx": 1,
+"rx": "As empresas de tecnologia ocidentais ainda dependem fortemente de hardware e software robótico chinês. Analistas dizem que os novos e abrangentes controlos de exportação de robótica de alto desempenho de Pequim deverão desferir um golpe na inovação ocidental, dificultando a investigação e o desenvolvimento num sector ainda fortemente dependente de hardware e software chinês, dizem os analistas. As restrições ocorrem poucas semanas depois de a China ter apresentado os seus avanços em robótica na cimeira da Apec em Shenzhen, um centro global para o sector que atraiu até os principais concorrentes dos EUA, como a Boston Dynamics, para observar o progresso local, segundo fontes."
+},
+{
+"id": "90eb3bde06de64",
+"t": "Yushu Wang Xingxing: Espera-se que os robôs domésticos superem outras indústrias no futuro",
+"r": "A indústria robótica do continente está acelerando a busca por cenários de comercialização. Wang Xingxing, fundador da Yushu Technology, declarou recentemente que está otimista em relação aos robôs domésticos e acredita que o espaço de implementação deverá ultrapassar outras indústrias nos próximos anos. No entanto…",
+"u": "https://money.udn.com/money/amp/story/5604/9914074",
+"f": "經濟日報",
+"s": "money.udn.com",
+"i": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/01/35572832.jpg&M=1&s=Y&x=0&y=0&sw=930&sh=620&sl=W&fw=1200&exp=3600",
+"d": "2026-12-01T11:05-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "宇樹王興興：家庭機器人未來可望超越其他產業",
+"lg": "en",
+"p": 4.8,
+"cr": 3,
+"cv": "United Daily News",
+"mx": 1,
+"rx": "A indústria robótica do continente está acelerando a busca por cenários de comercialização. Wang Xingxing, fundador da Yushu Technology, declarou recentemente que está otimista em relação aos robôs domésticos e acredita que o espaço de implementação deverá ultrapassar outras indústrias nos próximos anos. No entanto, as capacidades de generalização do modelo e o poder computacional ainda são gargalos importantes. Por outro lado, Yushu foi recentemente aprovado para estabelecer uma joint venture com uma subsidiária da PetroChina para desenvolver aplicações de robôs industriais.\nO Conselho de Inovação em Ciência e Tecnologia Daily destacou que Wang Xingxing participou do 9º Fórum Empresarial da China em 30 de novembro e disse que nos próximos anos, o espaço e a velocidade de desenvolvimento de robôs no cenário doméstico podem exceder outras indústrias. Em termos de poder de computação, Wang Xingxing destacou que a cadeia industrial upstream e downstream de poder de computação será uma importante área de desenvolvimento nas próximas décadas, abrangendo semicondutores, empresas de energia de computação e aplicações de computação de terminais robóticos."
+},
+{
 "id": "e548cad2e3de75",
 "t": "Robótica: Cenotian quer avançar na automação em empresas de médio porte",
 "r": "As médias empresas na Alemanha muitas vezes ficam para trás quando se trata de automatizar processos. Isto porque a utilização de robôs industriais e a procura de soluções requerem tempo e conhecimento, mas também custam muito dinheiro. É exatamente aqui que a start-up Cenotian quer ganhar pontos com um novo modelo de…",
@@ -6013,6 +6453,28 @@
 "cv": "Handelsblatt",
 "mx": 1,
 "rx": "As médias empresas na Alemanha muitas vezes ficam para trás quando se trata de automatizar processos. Isto porque a utilização de robôs industriais e a procura de soluções requerem tempo e conhecimento, mas também custam muito dinheiro. É exatamente aqui que a start-up Cenotian quer ganhar pontos com um novo modelo de financiamento. Depois do Software como Serviço, em que os fornecedores alugam software, a Cenotian está agora trazendo a Robótica como Serviço (RaaS) para o mercado. “Ajudamos as médias empresas na Europa a planear e financiar a sua automação”, afirma Patric Hellermann ao Handelsblatt. O ex-gerente de materiais da Thyssenkrupp e Heidelberg fundou a Cenotian este ano junto com Shub Bhattacharya em Dublin.\nAgora, a empresa que em breve terá 20 anos está a arrecadar 43 milhões de euros de investidores internacionais."
+},
+{
+"id": "ca3317ba79e079",
+"t": "O tanque Ajax tem seus problemas, mas é especialmente adequado para a guerra com drones",
+"r": "Apesar de todas as falhas do programa Ajax – e foram muitas – há um ponto fundamental que parece estar a perder-se nas críticas intermináveis: o Ajax é precisamente o tipo de plataforma que o Exército Britânico precisa para lutar e vencer nos campos de batalha de hoje e de amanhã. A guerra na Ucrânia está a reescrever…",
+"u": "https://www.telegraph.co.uk/news/2026/12/01/ajax-armour-tank-drones-army-ukraine-war-colonel-flint/",
+"f": "The Telegraph",
+"s": "telegraph.co.uk",
+"i": "https://www.telegraph.co.uk/content/dam/news/2026/12/01/TELEMMGLPICT000513618780_17961348773000_trans_NvBQzQNjv4BqpVlberWd9EgFPZtcLiMQf0Rf_Wk3V23H2268P_XkPxc.jpeg?impolicy=OG-Comment",
+"d": "2026-12-01T11:47-03:00",
+"c": [
+"drones",
+"defesa"
+],
+"l": 0,
+"to": "The Ajax tank has its problems, but it is uniquely suited to drone warfare",
+"lg": "en",
+"p": 4.8,
+"cr": 3,
+"cv": "The Telegraph",
+"mx": 1,
+"rx": "Apesar de todas as falhas do programa Ajax – e foram muitas – há um ponto fundamental que parece estar a perder-se nas críticas intermináveis: o Ajax é precisamente o tipo de plataforma que o Exército Britânico precisa para lutar e vencer nos campos de batalha de hoje e de amanhã. A guerra na Ucrânia está a reescrever o manual da guerra blindada todos os dias. A lição é clara: a guerra digital está rapidamente a ultrapassar o campo de batalha analógico.\nO Coronel Flint está na vanguarda da nova forma de guerra blindada. A sua opinião foi agradavelmente directa: \"Se o Exército Britânico não quiser este tanque digital Ajax, vou utilizá-lo num campo de batalha real. Como o coronel Flint, um dos homens que efectivamente escreveu o novo manual de guerra blindada, me disse: \"Dê-me o Ajax."
 },
 {
 "id": "69ac710661ed6b",
@@ -6100,6 +6562,48 @@
 "rx": "Quando um guindaste em forma de sino, que tinha duas ou três vezes o tamanho do cais de carga de um caminhão basculante, abriu a porta do piso de um prédio de apartamentos de 10 andares, cerca de 100 toneladas de sucata prensada em formato quadrado foram despejadas na tigela com um barulho alto. Um eletrodo (uma haste que derrete sucata ao passar eletricidade) apareceu imediatamente onde o guindaste havia saído…"
 },
 {
+"id": "b0c09c82a107b5",
+"t": "Um robô inspeciona áreas perigosas em canteiros de obras... Capacidade de transporte de material de 500 kg",
+"r": "Na tarde do dia 12 do mês passado, o Complexo de Pesquisa Mabuk do HMG Construction Technology Research Institute em Yongin-si, Gyeonggi-do. Na sala de máquinas deste instituto de pesquisa, a organização de pesquisa e desenvolvimento (P&D) da Hyundai Engineering & Construction e da Hyundai Engineering, o robô de…",
+"u": "https://www.donga.com/news/It/article/all/20261201/135125010/2",
+"f": "동아일보",
+"s": "donga.com",
+"i": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/01/135124430.4.jpg",
+"d": "2026-12-01T12:30-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "공사장 위험구역 로봇이 점검… 500kg 자재 운반도",
+"lg": "ko",
+"p": 4.8,
+"cr": 3,
+"cv": "Dong-A Ilbo",
+"mx": 1,
+"rx": "Na tarde do dia 12 do mês passado, o Complexo de Pesquisa Mabuk do HMG Construction Technology Research Institute em Yongin-si, Gyeonggi-do. Na sala de máquinas deste instituto de pesquisa, a organização de pesquisa e desenvolvimento (P&D) da Hyundai Engineering & Construction e da Hyundai Engineering, o robô de quatro patas ‘Spot’ começou a andar pela sala de máquinas sob a operação de controle remoto do pesquisador sênior Jeong Nam-cheol. Comprimento 110cm, altura…"
+},
+{
+"id": "45df8bfe7b508b",
+"t": "‘Robô de orientação de estacionamento’ vai funcionar pela primeira vez",
+"r": "No dia 1º, um humanóide dá orientação de estacionamento aos motoristas no estacionamento subterrâneo da Lotte World Tower em Songpa-gu, Seul. A Lotte C&T planeja testar a orientação de estacionamento usando humanóides até 18 de janeiro do próximo ano e verificar se os humanóides podem realizar tarefas de orientação em…",
+"u": "https://www.donga.com/news/article/all/20261201/135124405/2",
+"f": "동아일보",
+"s": "donga.com",
+"i": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/01/135126259.1.jpg",
+"d": "2026-12-01T12:30-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "‘주차 안내 로봇’ 첫 출근",
+"lg": "ko",
+"p": 4.8,
+"cr": 3,
+"cv": "Dong-A Ilbo",
+"mx": 1,
+"rx": "No dia 1º, um humanóide dá orientação de estacionamento aos motoristas no estacionamento subterrâneo da Lotte World Tower em Songpa-gu, Seul. A Lotte C&T planeja testar a orientação de estacionamento usando humanóides até 18 de janeiro do próximo ano e verificar se os humanóides podem realizar tarefas de orientação em locais de gerenciamento de edifícios."
+},
+{
 "id": "4720d308f7465b",
 "t": "O robô faz ‘estacionamento com manobrista’… Reduz significativamente o espaço e o tempo de estacionamento",
 "r": "O robô de estacionamento autônomo da HL Robotics, Paki, iniciou operação experimental no Aeroporto de Gimpo. O robô detecta sua localização usando um sensor LiDAR e estaciona veículos densamente para aumentar a eficiência do espaço. A Hyundai Wia também está fazendo experiências com robôs de estacionamento baseados em…",
@@ -6182,6 +6686,90 @@
 "cv": "Corriere della Sera",
 "mx": 1,
 "rx": "Entrevistas do Festival Beautiful Minds. Giuseppe Perrone, Technology Consulting AI & Data Leader da EY Italia O que significa inovar que seja bom para todos quando os robôs trabalham ao lado das pessoas? Na Beautiful Minds, Giuseppe Perrone, Technology Consulting AI & Data Leader da EY Italia, fala sobre como a inteligência artificial e a IA física estão transformando o mundo da produção. Desde humanóides em linhas industriais até veículos autónomos para inspeções, as novas tecnologias abrem novos cenários para empresas e trabalhadores. O desafio é gerar valor, sustentabilidade e competitividade sem aumentar as desigualdades, preservando ao mesmo tempo os direitos das pessoas.\nMichael Caine como Alfred, o mordomo: a cena do filme de Nolan «O Cavaleiro das Trevas Ressurge»"
+},
+{
+"id": "1fadaab6eb231e",
+"t": "Exportação de robôs controlados na China continental traz vantagens para Shangyin, Dayinwei e Futian | Pontos críticos da indústria | Indústria",
+"r": "A China continental anunciou controlos sobre a exportação de alguns robôs com pernas e componentes-chave, e a cadeia global de fornecimento de robôs está a enfrentar uma reestruturação. Espera-se que os três principais fabricantes taiwaneses, Shanghai Banking (2049), Dayin Micro e Futian, aproveitem as oportunidades…",
+"u": "https://money.udn.com/money/story/5612/9914208?from=edn_subcatelist_cate",
+"f": "經濟日報",
+"s": "money.udn.com",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
+"d": "2026-12-01T16:25-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "陸管制機器人出口 上銀、大銀微、富田有優勢 | 產業熱點 | 產業",
+"lg": "en",
+"p": 4.8,
+"cr": 3,
+"cv": "United Daily News",
+"mx": 1,
+"rx": "A China continental anunciou controlos sobre a exportação de alguns robôs com pernas e componentes-chave, e a cadeia global de fornecimento de robôs está a enfrentar uma reestruturação. Espera-se que os três principais fabricantes taiwaneses, Shanghai Banking (2049), Dayin Micro e Futian, aproveitem as oportunidades de negócios de ordens de transferência. Entre eles, Shanghai Silver recebeu um pedido de componentes de cinco dígitos de um grande fabricante americano de robôs humanóides, e Tomita também receberá uma inspeção de fábrica de um grande fabricante norte-americano de cães-robôs em um futuro próximo, e a fábrica taiwanesa tem uma vantagem em sua posição.\nZhuo Wenheng, presidente do Shanghai Banking Group, revelou anteriormente que pequenos parafusos de esferas e corrediças lineares usados ​​nos membros inferiores de robôs humanóides começaram a ser enviados em lotes para os principais fabricantes americanos de robôs humanóides, e o número total de pedidos atualmente atinge cinco dígitos. Nos últimos anos, SIBO e Dayinwei têm desenvolvido ativamente o mercado de robôs humanóides e cães-robôs quadrúpedes. Seus produtos incluem fusos de esferas, parafusos de rolos planetários, redutores harmônicos, corrediças lineares, drivers, módulos de junta e sistemas de controle de movimento de precisão, com um layout de produto completo."
+},
+{
+"id": "66e303f8c9aefb",
+"t": "A China controla a exportação de robôs. Shanghai Banking Corporation, Dayin Micro e Futian têm vantagens.",
+"r": "A China continental anunciou controlos sobre a exportação de alguns robôs com pernas e componentes-chave, e a cadeia global de fornecimento de robôs está a enfrentar uma reestruturação. Espera-se que os três principais fabricantes taiwaneses, Shanghai Banking (2049), Dayin Micro e Futian, aproveitem as oportunidades…",
+"u": "https://money.udn.com/money/story/5612/9914208?form=udn_ch2_common3_cate",
+"f": "經濟日報",
+"s": "money.udn.com",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
+"d": "2026-12-01T16:25-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "陸管制機器人出口 上銀、大銀微、富田有優勢",
+"lg": "en",
+"p": 4.8,
+"cr": 3,
+"cv": "United Daily News",
+"mx": 1,
+"rx": "A China continental anunciou controlos sobre a exportação de alguns robôs com pernas e componentes-chave, e a cadeia global de fornecimento de robôs está a enfrentar uma reestruturação. Espera-se que os três principais fabricantes taiwaneses, Shanghai Banking (2049), Dayin Micro e Futian, aproveitem as oportunidades de negócios de ordens de transferência. Entre eles, Shanghai Silver recebeu um pedido de componentes de cinco dígitos de um grande fabricante americano de robôs humanóides, e Tomita também receberá uma inspeção de fábrica de um grande fabricante norte-americano de cães-robôs em um futuro próximo, e a fábrica taiwanesa tem uma vantagem em sua posição.\nZhuo Wenheng, presidente do Shanghai Banking Group, revelou anteriormente que pequenos parafusos de esferas e corrediças lineares usados ​​nos membros inferiores de robôs humanóides começaram a ser enviados em lotes para os principais fabricantes americanos de robôs humanóides, e o número total de pedidos atualmente atinge cinco dígitos. Nos últimos anos, SIBO e Dayinwei têm desenvolvido ativamente o mercado de robôs humanóides e cães-robôs quadrúpedes. Seus produtos incluem fusos de esferas, parafusos de rolos planetários, redutores harmônicos, corrediças lineares, drivers, módulos de junta e sistemas de controle de movimento de precisão, com um layout de produto completo."
+},
+{
+"id": "d063f5dcdaf03b",
+"t": "Choque a indústria! China controla exportações de robôs sem avisar Banda Nacional de Robôs Quadrúpedes de Taiwan",
+"r": "O responsável do continente anunciou sem aviso prévio o novo sistema de controlo de exportação de \"robôs de pernas\", que será implementado no dia 29 de dezembro. Como os produtos das empresas do continente têm uma quota de mercado global de 90%, ocupando o primeiro lugar, este movimento equivale a bloquear o…",
+"u": "https://money.udn.com/money/story/5612/9914206",
+"f": "經濟日報",
+"s": "money.udn.com",
+"i": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/25/35553962.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&sl=W&fw=1050&exp=3600",
+"d": "2026-12-01T16:33-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "震驚業界！陸無預警管制機器人出口 台灣四足機器人國家隊樂",
+"lg": "en",
+"p": 4.8,
+"cr": 3,
+"cv": "United Daily News",
+"mx": 1,
+"rx": "O responsável do continente anunciou sem aviso prévio o novo sistema de controlo de exportação de \"robôs de pernas\", que será implementado no dia 29 de dezembro. Como os produtos das empresas do continente têm uma quota de mercado global de 90%, ocupando o primeiro lugar, este movimento equivale a bloquear o fornecimento global, chocar a indústria e procurar urgentemente novos fornecedores. Daming e a \"Equipe Nacional de Robôs Quadrúpedes de Taiwan\" Inventec (2356), Compal, TECO, Salomon, etc.\nA indústria salienta que os “robôs com pernas” da China continental são o que Taiwan chama de robôs quadrúpedes (principalmente cães-robôs), bem como robôs humanóides com duas pernas. Desta vez, o foco está nos produtos de quatro patas, que também é uma área em que os fabricantes taiwaneses são bons. Inventec, Compal, etc. têm capacidade para realizar ordens de transferência. Fundições como a Compal e a Inventec implantaram-se ativamente no mercado de robôs nos últimos anos, e ambas se juntaram às plataformas nacionais de I&D acima mencionadas para acelerarem conjuntamente em áreas de alto risco, tais como inspeções de bueiros subterrâneos e assistência a incêndios e desastres."
+},
+{
+"id": "33238bb23f6f73",
+"t": "Choque a indústria! China controla exportações de robôs sem avisar Banda Nacional de Robôs Quadrúpedes de Taiwan",
+"r": "O funcionário do continente anunciou sem aviso prévio o novo sistema de controle de exportação de \"robôs de pernas\", que será implementado em 29 de dezembro. Uma vez que a quota de mercado global dos produtos das empresas do continente é de 90%, ocupando o primeiro lugar, este movimento equivale a bloquear o…",
+"u": "https://udn.com/vote2026/story/7240/9914206",
+"f": "UDN",
+"s": "udn.com",
+"i": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/25/35553962.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600",
+"d": "2026-12-01T16:33-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "震驚業界！陸無預警管制機器人出口 台灣四足機器人國家隊樂",
+"lg": "en",
+"p": 4.8,
+"cr": 3,
+"cv": "United Daily News",
+"mx": 1,
+"rx": "O funcionário do continente anunciou sem aviso prévio o novo sistema de controle de exportação de \"robôs de pernas\", que será implementado em 29 de dezembro. Uma vez que a quota de mercado global dos produtos das empresas do continente é de 90%, ocupando o primeiro lugar, este movimento equivale a bloquear o fornecimento global, chocar a indústria e procurar urgentemente novos fornecedores. Daming, bem como \"Taiwan Quadruped Robot National Team\" Inventec (2356), Compal, TECO, Salomon, etc. estão recebendo ordens de transferência.\nA indústria destacou que os “robôs com pernas” da China continental são o que Taiwan chama de robôs quadrúpedes (principalmente cães-robôs), bem como robôs humanóides com duas pernas. Desta vez, o foco está nos produtos de quatro patas, que também é uma área em que os fabricantes taiwaneses são bons. Inventec, Compal, etc. têm capacidade para realizar ordens de transferência."
 },
 {
 "id": "123a5cdb62e9e0",
@@ -6745,175 +7333,6 @@
 "rx": "A China anunciou controlos de exportação de robôs ambulantes de última geração, como robôs de quatro patas chamados “cães-robôs” e humanóides, citando a possibilidade de que possam ser desviados para uso militar. À medida que a competição pela hegemonia da alta tecnologia com os Estados Unidos se intensifica, interpreta-se que a China pretende reforçar o controlo da cadeia de abastecimento relacionada com robôs. Mês passado 3…"
 },
 {
-"id": "e33279634d50da",
-"t": "スズキが「完成品」ではなく「ロボットの足」を売る理由…異業種との共創で挑む50億円事業",
-"r": "",
-"u": "https://robotstart.info/article/2026/12/01/382688.html",
-"f": "ロボスタ",
-"s": "robotstart.info",
-"i": "https://robotstart.info/imgs/ogp_f/110134.jpg",
-"d": "2026-12-01T02:15-03:00",
-"c": [
-"geral"
-],
-"l": 0,
-"to": "スズキが「完成品」ではなく「ロボットの足」を売る理由…異業種との共創で挑む50億円事業",
-"lg": "?",
-"nt": 1,
-"p": 4.5,
-"cr": 3,
-"cv": "Robotstart",
-"mx": 0
-},
-{
-"id": "0688375eeeeefc",
-"t": "中國也怕技術外流？機器人出口突然收緊 北京點出一大風險",
-"r": "",
-"u": "https://ec.ltn.com.tw/amp/article/breakingnews/5659402",
-"f": "自由財經",
-"s": "ec.ltn.com.tw",
-"i": "https://img.ltn.com.tw/Upload/business/page/800/2026/12/01/phpH5VPXO.jpg",
-"d": "2026-12-01T03:07-03:00",
-"c": [
-"geral"
-],
-"l": 0,
-"to": "中國也怕技術外流？機器人出口突然收緊 北京點出一大風險",
-"lg": "?",
-"nt": 1,
-"p": 4.5,
-"cr": 3,
-"cv": "Liberty Times",
-"mx": 0
-},
-{
-"id": "7048daf8bc02a6",
-"t": "中, '다리 달린 로봇' 수출 통제…군사 전용 우려(종합)",
-"r": "",
-"u": "https://www.yna.co.kr/view/AKR20261201041851009",
-"f": "연합뉴스",
-"s": "yna.co.kr",
-"i": "https://img4.yna.co.kr/photo/reuters/2026/11/27/PRU20261127243601009_P4.jpg",
-"d": "2026-12-01T05:31-03:00",
-"c": [
-"geral"
-],
-"l": 0,
-"to": "中, '다리 달린 로봇' 수출 통제…군사 전용 우려(종합)",
-"lg": "?",
-"nt": 1,
-"p": 4.5,
-"cr": 3,
-"cv": "Yonhap",
-"mx": 0
-},
-{
-"id": "f1f5e439c6adc4",
-"t": "‘A lot of red tape’: why China’s new robotics export controls will hurt US tech",
-"r": "",
-"u": "https://www.scmp.com/tech/tech-war/article/3376470/chinas-new-robotics-export-controls-will-harm-us-innovation-analysts-warn",
-"f": "South China Morning Post",
-"s": "scmp.com",
-"i": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/01/4d489d8d-3a0e-4c2b-9e3e-c6cae2cf3d9c_088e0e63.jpg?itok=9dQCIAJq&v=1796131132",
-"d": "2026-12-01T11:00-03:00",
-"c": [
-"geral"
-],
-"l": 0,
-"to": "‘A lot of red tape’: why China’s new robotics export controls will hurt US tech",
-"lg": "?",
-"nt": 1,
-"p": 4.5,
-"cr": 3,
-"cv": "South China Morning Post",
-"mx": 0
-},
-{
-"id": "90eb3bde06de64",
-"t": "宇樹王興興：家庭機器人未來可望超越其他產業",
-"r": "",
-"u": "https://money.udn.com/money/amp/story/5604/9914074",
-"f": "經濟日報",
-"s": "money.udn.com",
-"i": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/01/35572832.jpg&M=1&s=Y&x=0&y=0&sw=930&sh=620&sl=W&fw=1200&exp=3600",
-"d": "2026-12-01T11:05-03:00",
-"c": [
-"geral"
-],
-"l": 0,
-"to": "宇樹王興興：家庭機器人未來可望超越其他產業",
-"lg": "?",
-"nt": 1,
-"p": 4.5,
-"cr": 3,
-"cv": "United Daily News",
-"mx": 0
-},
-{
-"id": "ca3317ba79e079",
-"t": "The Ajax tank has its problems, but it is uniquely suited to drone warfare",
-"r": "",
-"u": "https://www.telegraph.co.uk/news/2026/12/01/ajax-armour-tank-drones-army-ukraine-war-colonel-flint/",
-"f": "The Telegraph",
-"s": "telegraph.co.uk",
-"i": "https://www.telegraph.co.uk/content/dam/news/2026/12/01/TELEMMGLPICT000513618780_17961348773000_trans_NvBQzQNjv4BqpVlberWd9EgFPZtcLiMQf0Rf_Wk3V23H2268P_XkPxc.jpeg?impolicy=OG-Comment",
-"d": "2026-12-01T11:47-03:00",
-"c": [
-"drones",
-"defesa"
-],
-"l": 0,
-"to": "The Ajax tank has its problems, but it is uniquely suited to drone warfare",
-"lg": "?",
-"nt": 1,
-"p": 4.5,
-"cr": 3,
-"cv": "The Telegraph",
-"mx": 0
-},
-{
-"id": "b0c09c82a107b5",
-"t": "공사장 위험구역 로봇이 점검… 500kg 자재 운반도",
-"r": "",
-"u": "https://www.donga.com/news/It/article/all/20261201/135125010/2",
-"f": "동아일보",
-"s": "donga.com",
-"i": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/01/135124430.4.jpg",
-"d": "2026-12-01T12:30-03:00",
-"c": [
-"geral"
-],
-"l": 0,
-"to": "공사장 위험구역 로봇이 점검… 500kg 자재 운반도",
-"lg": "?",
-"nt": 1,
-"p": 4.5,
-"cr": 3,
-"cv": "Dong-A Ilbo",
-"mx": 0
-},
-{
-"id": "45df8bfe7b508b",
-"t": "‘주차 안내 로봇’ 첫 출근",
-"r": "",
-"u": "https://www.donga.com/news/article/all/20261201/135124405/2",
-"f": "동아일보",
-"s": "donga.com",
-"i": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/01/135126259.1.jpg",
-"d": "2026-12-01T12:30-03:00",
-"c": [
-"geral"
-],
-"l": 0,
-"to": "‘주차 안내 로봇’ 첫 출근",
-"lg": "?",
-"nt": 1,
-"p": 4.5,
-"cr": 3,
-"cv": "Dong-A Ilbo",
-"mx": 0
-},
-{
 "id": "02932766628e86",
 "t": "Tesla planeja aquisição da EMAG para escalar a produção de robôs humanóides",
 "r": "A Tesla apresentou uma proposta de aquisição do fornecedor alemão de sistemas de produção EMAG, de acordo com um documento divulgado pelo regulador antitruste da Alemanha em 27 de novembro.",
@@ -7280,6 +7699,36 @@
 "rx": "Em apenas 48 horas, três grandes notícias de financiamento surgiram uma após a outra no mercado primário de inteligência incorporada: Octopus Dynamics, Aoyi Technology e Hans Dynamics garantiram sucessivamente financiamento no nível de 100 milhões de yuans, o que parece ter dissipado a névoa do esfriamento da pista de inteligência incorporada. No entanto, não se pode ignorar que todos eles contornaram a máquina humanóide completa de uso geral.\nAtualmente, na cadeia industrial de robôs humanóides, embora pistas como mãos hábeis, P&D do \"cérebro grande\" e \"cérebro pequeno\" e chips de inteligência incorporados ainda tenham a imaginação trazida pela inovação tecnológica e sejam favorecidas pelo capital, o setor de máquinas completo está preso no constrangimento da falta de pedidos reais."
 },
 {
+"id": "211c6f9ede5e04",
+"t": "A UAI Robotics está tentando levantar até US$ 100 milhões por meio de um IPO de Hong Kong -36Kr",
+"r": "Para garantir a segurança do seu acesso, o sistema está detectando o ambiente de rede atual. Este processo geralmente leva alguns segundos, aguarde pacientemente.",
+"u": "https://36kr.com/newsflashes/4093394427937539?f=rss",
+"f": "36kr.com",
+"s": "36kr.com",
+"i": "",
+"d": "2026-12-01T05:18-03:00",
+"c": [
+"negocios",
+"medicina"
+],
+"l": 0,
+"to": "优艾智合机器人据悉寻求通过香港IPO筹集至多1亿美元-36氪",
+"lg": "zh",
+"p": 4.0,
+"cr": 2,
+"cv": "36Kr",
+"mx": 3,
+"rx": "Para garantir a segurança do seu acesso, o sistema está detectando o ambiente de rede atual. Este processo geralmente leva alguns segundos, aguarde pacientemente.",
+"o": [
+{
+"f": "36Kr",
+"u": "https://m.36kr.com/newsflashes/4093394427937539",
+"s": "m.36kr.com",
+"id": "7274cb03ccf213"
+}
+]
+},
+{
 "id": "1c8416b866dac2",
 "t": "Xiaopeng responde aos novos regulamentos de controle de exportação de robôs, IRON iniciará a entrega global no segundo semestre de 2027",
 "r": "Para garantir a segurança do seu acesso, o sistema está detectando o ambiente de rede atual. Este processo geralmente leva alguns segundos, aguarde pacientemente.",
@@ -7415,6 +7864,27 @@
 "cv": "The Globe and Mail",
 "mx": 9,
 "rx": "Fuzhou, China--(Newsfile Corp. - 1º de dezembro de 2026) - A primeira Competição Global de Interação de Robótica Inteligente (GIRIC 2026) foi concluída em 29 de novembro em Fuzhou, Fujian, após 12 dias de testes em ambientes urbanos do mundo real. Sob o tema “Co-Working with AI Robots, Co-Walking to the Future”, o concurso centrou-se na forma como a robótica e a inteligência artificial podem ser aplicadas em ambientes práticos, desde a segurança pública e o turismo cultural até aos serviços de saúde e ambientais.\nOs desafios abrangeram uma série de aplicações, incluindo segurança em parques industriais e centros de transporte, visitas a museus, promoção turística, gestão ambiental e operações hospitalares. Desde o início da competição, em 18 de novembro, as 50 equipes realizaram testes práticos em Fuzhou, inclusive em pontos turísticos, estações de metrô, hospitais, parques industriais e outras instalações de serviço público."
+},
+{
+"id": "6713ea9ec3f3ac",
+"t": "A China controla a exportação de robôs. Shanghai Banking Corporation, Dayin Micro e Futian têm vantagens.",
+"r": "A China continental anunciou controles sobre a exportação de alguns robôs com pernas e componentes-chave. A cadeia global de fornecimento de robôs está enfrentando uma reorganização. Espera-se que os três principais fabricantes taiwaneses, Shangyin (2049), Dayinwei e Futian, aproveitem as oportunidades de negócios de…",
+"u": "https://udn.com/news/story/7240/9914208",
+"f": "UDN",
+"s": "udn.com",
+"i": "",
+"d": "2026-12-01T16:25-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "陸管制機器人出口 上銀、大銀微、富田有優勢",
+"lg": "en",
+"p": 3.8,
+"cr": 3,
+"cv": "United Daily News",
+"mx": 1,
+"rx": "A China continental anunciou controles sobre a exportação de alguns robôs com pernas e componentes-chave. A cadeia global de fornecimento de robôs está enfrentando uma reorganização. Espera-se que os três principais fabricantes taiwaneses, Shangyin (2049), Dayinwei e Futian, aproveitem as oportunidades de negócios de pedidos de transferência. Entre eles, Shanghai Silver recebeu um pedido de componentes de cinco dígitos de um grande fabricante americano de robôs humanóides, e Tomita também receberá uma inspeção de fábrica de um grande fabricante norte-americano de cães-robôs em um futuro próximo, e a fábrica taiwanesa tem uma vantagem em sua posição.\nZhuo Wenheng, presidente do Shanghai Banking Group, revelou anteriormente que pequenos parafusos de esferas e corrediças lineares usados ​​nos membros inferiores de robôs humanóides começaram a ser enviados em lotes para os principais fabricantes americanos de robôs humanóides, e o número total de pedidos atualmente atinge cinco dígitos. Zhang Jinfeng, presidente da Futian, disse que um grande fabricante de cães-robôs na América do Norte irá a Futian para inspeção de fábrica em um futuro próximo e espera montar e enviar diretamente para Taiwan no futuro."
 },
 {
 "id": "8e17a70bb7a62f",
@@ -7586,27 +8056,6 @@
 "rx": "A Korea AI and Robot Industry Association anunciou no dia 1º que montará um pavilhão conjunto K-Robot na 'RoboNext 2026', uma exposição de robôs realizada na Intex em Osaka, Japão, de 2 a 4. Sete empresas, incluindo cinco empresas apoiadas pelo Daejeon Techno Park e duas empresas apoiadas pelo Gyeonggi Creative Economy Innovation Center, participarão do pavilhão conjunto. Eles apresentam tecnologias e soluções de IA e robôs que podem ser aplicadas a diversas instalações industriais, desde automação de manufatura até segurança industrial, construção e construção naval e educação. Nas áreas de manufatura e logística, serão exibidas soluções baseadas em IA e gêmeos digitais, e nas áreas de segurança industrial, construção e construção naval, serão exibidos robôs especializados que substituem trabalhos perigosos. As empresas participantes planejam consultar compradores locais e exigir que as empresas confirmem a demanda pela introdução de robôs e encontrem parceiros de distribuição e cooperação tecnológica. Bae Seok-tae, vice-presidente em tempo integral da Korea AI and Robot Industry Association, disse: “Cooperaremos com organizações relacionadas, como Daejeon Techno Park e Gyeonggi Creative Economy Innovation Center, para apoiar ativamente as empresas participantes na descoberta de empresas de demanda local e parceiros de negócios e alcançar resultados práticos de negócios no exterior”. O foco estava na expansão do escopo de uso do robô, que estava focado na manufatura, para logística, construção, assistência médica/bem-estar e serviços."
 },
 {
-"id": "fa52c95984914e",
-"t": "輝達：推理模型加速自駕與機器人演進 工廠將見大量人形機器人",
-"r": "",
-"u": "https://money.udn.com/money/story/5599/9913103",
-"f": "經濟日報",
-"s": "money.udn.com",
-"i": "",
-"d": "2026-12-01T03:13-03:00",
-"c": [
-"geral"
-],
-"l": 0,
-"to": "輝達：推理模型加速自駕與機器人演進 工廠將見大量人形機器人",
-"lg": "?",
-"nt": 1,
-"p": 3.5,
-"cr": 3,
-"cv": "United Daily News",
-"mx": 0
-},
-{
 "id": "2545a511efc189",
 "t": "“53 dedos não significam notas erradas”: o que ainda falta no piano do robô Teotronico",
 "r": "O robô Teotronico toca piano e aparece no palco junto com o pianista Roberto Prosseda. Graças à IA, ele agora também pode falar – e está bastante confiante. São 53 deles que o robô Teotronico tem à sua disposição. Com eles ele pode não apenas tocar com bastante rapidez, mas também com bastante precisão, desde…",
@@ -7751,27 +8200,6 @@
 "cr": 3,
 "cv": "The Wall Street Journal",
 "mx": 3
-},
-{
-"id": "79ebc57fc1ee86",
-"t": "中國對部分腿式機器人實施出口管制 宇樹科技股價下挫",
-"r": "",
-"u": "https://money.udn.com/money/story/5604/9913604",
-"f": "經濟日報",
-"s": "money.udn.com",
-"i": "",
-"d": "2026-12-01T06:13-03:00",
-"c": [
-"geral"
-],
-"l": 0,
-"to": "中國對部分腿式機器人實施出口管制 宇樹科技股價下挫",
-"lg": "?",
-"nt": 1,
-"p": 3.5,
-"cr": 3,
-"cv": "United Daily News",
-"mx": 0
 },
 {
 "id": "ba5758f1adc98d",
@@ -8007,107 +8435,6 @@
 "mx": 3
 },
 {
-"id": "1fadaab6eb231e",
-"t": "陸管制機器人出口 上銀、大銀微、富田有優勢 | 產業熱點 | 產業",
-"r": "",
-"u": "https://money.udn.com/money/story/5612/9914208?from=edn_subcatelist_cate",
-"f": "經濟日報",
-"s": "money.udn.com",
-"i": "",
-"d": "2026-12-01T16:25-03:00",
-"c": [
-"geral"
-],
-"l": 0,
-"to": "陸管制機器人出口 上銀、大銀微、富田有優勢 | 產業熱點 | 產業",
-"lg": "?",
-"nt": 1,
-"p": 3.5,
-"cr": 3,
-"cv": "United Daily News",
-"mx": 0
-},
-{
-"id": "6713ea9ec3f3ac",
-"t": "陸管制機器人出口 上銀、大銀微、富田有優勢",
-"r": "",
-"u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00Q3dGTGpxeW84MUJ6Y2FWMTNOSVViRkk2OXRqajRjSDJBMFd5M19JZ282NmdJQkVMdDZ4ZzJJbVFFM2lDeWRzSDlZck43LU5C0gFWQVVfeXFMTVVLX1ZMc21YTk1yWnFBTlhLdUtQc0ZlaENocFdueHJfR0d0aHdXdGY5dWNSZ2JKWDdLT1V1OWFHcTBLNG5hbGVxSWFkQl90c0dSUFBZSVE?oc=5",
-"f": "UDN",
-"s": "udn.com",
-"i": "",
-"d": "2026-12-01T16:25-03:00",
-"c": [
-"geral"
-],
-"l": 0,
-"to": "陸管制機器人出口 上銀、大銀微、富田有優勢",
-"lg": "?",
-"nt": 1,
-"p": 3.5,
-"cr": 3,
-"cv": "United Daily News"
-},
-{
-"id": "66e303f8c9aefb",
-"t": "陸管制機器人出口 上銀、大銀微、富田有優勢",
-"r": "",
-"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1UVUlwNHJJZTFubkVjQkRsTTQ1YVRic0JzU2JXMDNrbkN2Y19vOVdtdDlqR3RaUjU0V1NydkVseDJtaWRSc1drY1dCQ1NrYVdMMFg1c1I0ZTVjUV9qbzU1VnhFRF9FRklFXzlZTXViOE13ZUM5djVmYl9WVXfSAV9BVV95cUxQUDlPYnY1U0hUSmo3NlM2QjRNVDB4X2laMDJIdlBSdnVla01DbkpCY1ZEcnpkYmVHS2xyd01qQmtScHpaanJJRHU5ckJMOWFPZHBYWkRYUVZxdTJ2N2IyWQ?oc=5",
-"f": "經濟日報",
-"s": "money.udn.com",
-"i": "",
-"d": "2026-12-01T16:25-03:00",
-"c": [
-"geral"
-],
-"l": 0,
-"to": "陸管制機器人出口 上銀、大銀微、富田有優勢",
-"lg": "?",
-"nt": 1,
-"p": 3.5,
-"cr": 3,
-"cv": "United Daily News"
-},
-{
-"id": "d063f5dcdaf03b",
-"t": "震驚業界！陸無預警管制機器人出口 台灣四足機器人國家隊樂",
-"r": "",
-"u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqUW5LWXFXVTlyeVk2aWQwMHVObzRvNUpMbWJGaGZmZzlqc0lFTk5NeGRjTE90WlZSYi1Gb1pCYzNtTV9pNVdOQVBVM29RUGJYYmoxanh4MXhxd9IBX0FVX3lxTE5EQ2VEZ0FqaTFjWWpDOFZGQUNtTjZDMU1VY2hlRkotNW5LMExxdldRRGY1d3BVYkh1bHZnVjZQd0RNaXhWWVNOaDN0eDM4UkZVbjMyMXBBbFlJNzNEQlNR?oc=5",
-"f": "經濟日報",
-"s": "money.udn.com",
-"i": "",
-"d": "2026-12-01T16:33-03:00",
-"c": [
-"geral"
-],
-"l": 0,
-"to": "震驚業界！陸無預警管制機器人出口 台灣四足機器人國家隊樂",
-"lg": "?",
-"nt": 1,
-"p": 3.5,
-"cr": 3,
-"cv": "United Daily News"
-},
-{
-"id": "33238bb23f6f73",
-"t": "震驚業界！陸無預警管制機器人出口 台灣四足機器人國家隊樂",
-"r": "",
-"u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3bTBuREdTX2RZaWlUZzdtTEM4Y2lrWm1LdDFCRkZXaDVzdnQ4bHQ0UTQ4TG1pUS1vY1J2T1lSU2dzQy0wRVRnSzRocjdUZXY5OXhSRzFB0gFWQVVfeXFMTmFkd1lGcFhKV3VSQ1Y5ZTVWeHJOUDNtZ3JKai1zRjcyZ2ZscVV0YlVmMXREM0JVVDNxeWVzdUVkQ1N5R1RDc3g1OW9rLTluLVBBQk9sekE?oc=5",
-"f": "UDN",
-"s": "udn.com",
-"i": "",
-"d": "2026-12-01T16:33-03:00",
-"c": [
-"geral"
-],
-"l": 0,
-"to": "震驚業界！陸無預警管制機器人出口 台灣四足機器人國家隊樂",
-"lg": "?",
-"nt": 1,
-"p": 3.5,
-"cr": 3,
-"cv": "United Daily News"
-},
-{
 "id": "3508ce9260727a",
 "t": "Austrália presenteia Fiji com frota de barcos drone ‘virtualmente impossíveis de detectar’ para combater o comércio de drogas no Pacífico",
 "r": "",
@@ -8210,7 +8537,7 @@
 "p": 3.5,
 "cr": 3,
 "cv": "Axios",
-"mx": 2
+"mx": 3
 },
 {
 "id": "c01fdff4e55cd0",
@@ -8256,7 +8583,7 @@
 },
 {
 "id": "79f698315935e0",
-"t": "中, 첨단로봇 수출 규제 “군사 분야서 활용 우려”… 기술 공급망 통제 강화｜퍼가기",
+"t": "A China regulamenta a exportação de robôs avançados, “preocupa-se com o uso no campo militar”… Fortalecendo o controle da cadeia de fornecimento de tecnologia | Compartilhar",
 "r": "",
 "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTGE3d3hXV0h5VkVacUdpZGxpSWhEX19kYnBlc25wbUtJSTNVVGVtdGpBeE1uMmhoZ3dCWGZBV2gyUkY2c0tmaTBJYVhVRVQ5WFg0VTdQM2lnUU54YzU3d214WF9HOUJFY1VWNnVsX3pFWF9BVmQ1WjNrWGIxSmd3WA?oc=5",
 "f": "동아일보",
@@ -8268,15 +8595,14 @@
 ],
 "l": 0,
 "to": "中, 첨단로봇 수출 규제 “군사 분야서 활용 우려”… 기술 공급망 통제 강화｜퍼가기",
-"lg": "?",
-"nt": 1,
+"lg": "ko",
 "p": 3.5,
 "cr": 3,
 "cv": "Dong-A Ilbo"
 },
 {
 "id": "886379d8978f92",
-"t": "배민 로봇 ‘딜리’, 월 7000㎞ 달린다…사람 개입 없이 99.2% 주행",
+"t": "O robô Baemin ‘Dilly’ percorre 7.000 km por mês… 99,2% dirigindo sem intervenção humana",
 "r": "",
 "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ2NVVkpFZUc2Ry1vWncwWXRIRXMyQlNYS2loSFhlenYxWXltVDJDWTI3bWxrd05FLWhUZ0hkNTJDcWRNcF9tbmFLaDNUN3JUeW9MaTJuTEZXMHJUVVZVcnBibmEwTWM0amxOdmdMRVJ3RUJVSmNNMDdISDBqb0tUelJXenV6bVQ2RS12WmxZNEEtMTFXT2RJM3Bn0gGaAUFVX3lxTE1nY1VWSkVlRzZHLW9adzBZdEhFczJCU1hLaWhIWGV6djFZeW1UMkNZMjdtbGt3TkUtaFRnSGQ1MkNxZE1wX21uYUtoM1Q3clR5b0xpMm5MRlcwclRVVlVycGJuYTBNYzRqbE52Z0xFUndFQlVKY00wN0hIMGpvS1R6Uld6dXptVDZFLXZabFk0QS0xMVdPZEkzcGc?oc=5",
 "f": "Chosunbiz",
@@ -8288,8 +8614,7 @@
 ],
 "l": 0,
 "to": "배민 로봇 ‘딜리’, 월 7000㎞ 달린다…사람 개입 없이 99.2% 주행",
-"lg": "?",
-"nt": 1,
+"lg": "ko",
 "p": 3.5,
 "cr": 3,
 "cv": "Chosun Ilbo"
@@ -8356,6 +8681,25 @@
 "cv": "ETNews",
 "mx": 1,
 "rx": "A IM System (CEO Kim Jin-young) anunciou que está buscando o desenvolvimento e comercialização do 'IM_Pathfinder', um sistema de microrobô médico para intervenção vascular de precisão usando tecnologia de controle remoto de campo magnético. Considerando este ambiente intervencionista vascular, o 'IM_Pathfinder' da I'm System está sendo desenvolvido para orientar remotamente fios-guia magnéticos flexíveis e cateteres com materiais magnéticos no espaço 3D dentro de vasos sanguíneos complexos usando um campo magnético 3D formado por uma bobina eletromagnética. A equipe médica pode controlar remotamente a direção do movimento da ferramenta cirúrgica a partir de uma sala de controle fora da sala de cirurgia. Ao controlar o campo magnético 3D preciso, o material magnético na ponta da ferramenta cirúrgica é dobrado na direção desejada e combinado com um movimento de empurrar através de uma unidade de propulsão motorizada, o movimento é controlado enquanto identifica a estrutura vascular e a localização da ferramenta cirúrgica em tempo real através de imagens de angiografia baseadas em radiação. A I'm System está atualmente desenvolvendo tecnologia com foco em doenças cardiovasculares e cerebrovasculares e expandirá o escopo de aplicação para vasos sanguíneos periféricos, vasos sanguíneos hepáticos e pulmonares, etc. no futuro e continuará a pesquisa para desenvolver um sistema de robô médico de navegação baseado em IA baseado em dados de imagens médicas de pacientes. Com isso, estamos construindo um sistema tecnológico que apoia procedimentos gerais de intervenção vascular, vinculando o processo de verificação da estrutura vascular antes do procedimento com tecnologia de direção de precisão baseada em robô médico. Kim Jin-young, CEO da I'm System, disse: \"Procedimentos intervencionistas vasculares são um campo que requer manipulação cuidadosa de ferramentas cirúrgicas e carga de exposição à radiação. Estamos desenvolvendo uma plataforma de robô médico que combina controle remoto de campo magnético, rastreamento de localização e tecnologia de planejamento de trajetória. No futuro, desenvolveremos uma plataforma que oferece suporte a procedimentos intervencionistas vasculares de precisão, vinculando análise de imagem vascular baseada em IA e tecnologia de navegação automática\"."
+},
+{
+"id": "e8e4be49724b25",
+"t": "Notícias para Gmex Robotics Corporation Registered Shs -A-",
+"r": "",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oMmRMYklabVNwc24wZjV1d19JMERzRjRpcXVLN1hhc0dhck5INTVfQ0VRb1czWFExRGoxSS0weVdHV2ZLTUxLck5id1JoQTBobWtTd2lwSFl0ay1LUzAwN3lZa2hkU3BaaFE?oc=5",
+"f": "markets.businessinsider.com",
+"s": "markets.businessinsider.com",
+"i": "",
+"d": "2026-12-01T22:55-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "News for Gmex Robotics Corporation Registered Shs -A-",
+"lg": "en",
+"p": 3.5,
+"cr": 3,
+"cv": "Business Insider"
 },
 {
 "id": "8a5f3a8755c10a",
@@ -8522,28 +8866,6 @@
 ],
 "l": 0,
 "to": "速腾机器人收入近半，车圈加码「造人」，机器人公司也可能造车",
-"lg": "zh",
-"p": 2.5,
-"cr": 2,
-"cv": "36Kr",
-"mx": 3,
-"rx": "Para garantir a segurança do seu acesso, o sistema está detectando o ambiente de rede atual. Este processo geralmente leva alguns segundos, aguarde pacientemente."
-},
-{
-"id": "211c6f9ede5e04",
-"t": "A UAI Robotics está tentando levantar até US$ 100 milhões por meio de um IPO de Hong Kong -36Kr",
-"r": "Para garantir a segurança do seu acesso, o sistema está detectando o ambiente de rede atual. Este processo geralmente leva alguns segundos, aguarde pacientemente.",
-"u": "https://36kr.com/newsflashes/4093394427937539?f=rss",
-"f": "36kr.com",
-"s": "36kr.com",
-"i": "",
-"d": "2026-12-01T05:18-03:00",
-"c": [
-"negocios",
-"medicina"
-],
-"l": 0,
-"to": "优艾智合机器人据悉寻求通过香港IPO筹集至多1亿美元-36氪",
 "lg": "zh",
 "p": 2.5,
 "cr": 2,
@@ -8762,7 +9084,7 @@
 "p": 2.5,
 "cr": 2,
 "cv": "36Kr",
-"mx": 2,
+"mx": 3,
 "rx": "Para garantir a segurança do seu acesso, o sistema está detectando o ambiente de rede atual. Este processo geralmente leva alguns segundos, aguarde pacientemente."
 },
 {
@@ -8829,6 +9151,25 @@
 "cr": 2,
 "cv": "Tech.eu",
 "mx": 3
+},
+{
+"id": "29b8dadeb6a8de",
+"t": "Um robô de lavagem de carros de seis eixos que reconhece carros com um olhar atento e os lava com precisão, buscando financiamento inicial",
+"r": "",
+"u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5hVjFVM3lZdjJ3MDhxU2tpQ1VFcEFyVHBNMnlJWXpRdmJFTGNwV2p5Um5Sa3owZjBSQm5VVWZnN0tadThVdV9OSVBrOE9FZw?oc=5",
+"f": "36Kr",
+"s": "m.36kr.com",
+"i": "",
+"d": "2026-12-01T13:42-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "慧眼识车、拟人精洗，六轴洗车机器人寻求种子轮融资",
+"lg": "zh",
+"p": 2.2,
+"cr": 2,
+"cv": "36Kr"
 },
 {
 "id": "52001e72dae4c5",
