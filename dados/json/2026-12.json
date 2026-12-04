@@ -1,6 +1,29 @@
 {
 "2026-12-04": [
 {
+"id": "3c332fd065693b",
+"t": "XYG apresenta DEUX, ‘humanóide na vida cotidiana’ na ‘CES 2027’",
+"r": "Empresa de robótica de IA Planejamos apresentar a direção de desenvolvimento de humanóides que trabalham e se comunicam não apenas em instalações industriais, mas também em espaços cotidianos onde as pessoas residem. A CES 2027, organizada pela Consumer Technology Association (CTA), será realizada em Las Vegas, EUA, de 6 a 9 de janeiro de 2027. A XYG foi selecionada como uma empresa elegível para apoio do Instituto Coreano de Empreendedorismo e Desenvolvimento de Empreendedorismo e foi selecionada como uma empresa integrada de robótica do pavilhão coreano no Eureka Park.",
+"u": "https://www.irobotnews.com/news/articleView.html?idxno=49958",
+"f": "Robot Newspaper (Coreia)",
+"s": "irobotnews.com",
+"i": "https://cdn.irobotnews.com/news/photo/202612/49958_106221_4325.png",
+"d": "2026-12-04T17:04-03:00",
+"c": [
+"humanoides",
+"competicoes"
+],
+"l": 1,
+"to": "엑스와이지, 'CES 2027'서 ‘일상 속 휴머노이드’ 듀스(DEUX) 소개",
+"lg": "ko",
+"esp": 1,
+"p": 12.4,
+"cr": 3,
+"cv": "Robot Newspaper",
+"mx": 1,
+"rx": "Empresa de robótica de IA"
+},
+{
 "id": "79b62c8db2a9a9",
 "t": "Motional, apoiada pela Hyundai, lança serviço Robotaxi sem motorista em Las Vegas",
 "r": "A joint venture de condução autônoma do Hyundai Motor Group, Motional, lançou um serviço de robotáxi totalmente sem motorista em Las Vegas, à medida que a empresa acelera seu esforço para diminuir a distância com rivais globais como a Tesla. Em parceria com a Uber, a empresa implantou na quarta-feira veículos…",
@@ -1542,28 +1565,6 @@
 "rx": "Miriam McNabb é editora-chefe da DRONELIFE e CEO da JobForDrones, um mercado profissional de serviços de drones, e uma observadora fascinada da indústria emergente de drones e do ambiente regulatório para drones. Miriam escreveu mais de 3.000 artigos focados no espaço comercial de drones e é palestrante internacional e figura reconhecida no setor. Miriam é formada pela Universidade de Chicago e tem mais de 20 anos de experiência em vendas de alta tecnologia e marketing para novas tecnologias. Para consultoria ou redação da indústria de drones, envie um e-mail para Miriam."
 },
 {
-"id": "981edfa8477630",
-"t": "Pleora maximiza recursos de CPU para imagens de alta largura de banda com o iPORT GEV-PCIe Frame Grabber",
-"r": "O receptor GigE Vision baseado em hardware reduz a utilização da CPU e oferece aquisição de imagens previsível e de baixa latência para aplicações de imagem exigentes",
-"u": "http://www.RoboticsTomorrow.com/news/2026/12/04/pleora-maximizes-cpu-resources-for-high-bandwidth-imaging-with-the-iport-gev-pcie-frame-grabber/27478",
-"f": "Robotics Tomorrow",
-"s": "roboticstomorrow.com",
-"i": "",
-"d": "2026-12-04T14:11-03:00",
-"c": [
-"negocios"
-],
-"l": 0,
-"to": "Pleora Maximizes CPU Resources for High-Bandwidth Imaging with the iPORT GEV-PCIe Frame Grabber",
-"lg": "en",
-"esp": 1,
-"p": 5.6,
-"cr": 3,
-"cv": "Robotics Tomorrow",
-"mx": 9,
-"rx": "O receptor GigE Vision baseado em hardware reduz a utilização da CPU e oferece aquisição de imagens previsível e de baixa latência para aplicações de imagem exigentes. A Pleora Technologies anunciou hoje a disponibilidade do iPORT GEV-PCIe Frame Grabber, um receptor de imagens baseado em hardware que descarrega a aquisição de imagens GigE Vision da CPU host. Ao mover a recepção de imagens para hardware dedicado, o GEV-PCIe permite que os projetistas de sistemas dediquem mais recursos de processamento à análise de imagens, visualização, gravação e outras aplicações, mantendo a interoperabilidade e flexibilidade do padrão GigE Vision. O iPORT GEV-PCIe Frame Grabber aborda esse desafio com recepção de imagem baseada em hardware e um mecanismo integrado de acesso direto à memória (DMA) que transfere dados de imagem diretamente para a memória do host com latência baixa e previsível e utilização mínima da CPU."
-},
-{
 "id": "8c46a376aa5cdb",
 "t": "Com o programa 410, a Defense Innovation Agency quer explorar a robótica humanóide",
 "r": "O exército quer ser pioneiro em novas tecnologias que servirão os exércitos de amanhã, seja na robotização ou na computação quântica. Enquanto sob o teto de vidro as atuais tecnologias de inteligência artificial são apresentadas e discutidas, na feira Adopt AI elas já estão explorando novas possibilidades. Estas 26…",
@@ -1649,7 +1650,7 @@
 "p": 5.6,
 "cr": 3,
 "cv": "Tech Xplore",
-"mx": 2
+"mx": 3
 },
 {
 "id": "ec16a741d86717",
@@ -1693,7 +1694,7 @@
 "p": 5.6,
 "cr": 3,
 "cv": "Tech Xplore",
-"mx": 1
+"mx": 2
 },
 {
 "id": "0fd474d36908bc",
@@ -1717,6 +1718,51 @@
 "cv": "Robotics & Automation News",
 "mx": 1,
 "rx": "A empresa alemã de tecnologia de detecção Flexoo garantiu aproximadamente € 2,4 milhões em financiamento não dilutivo após ser selecionada para a Fase 1 do Next Frontier Robotics Challenge da Sprind. O financiamento apoiará o desenvolvimento do Reflex, a primeira plataforma de IA física táctil da empresa, com o financiamento total a atingir potencialmente 7,2 milhões de euros se o Flexoo avançar com sucesso nas fases subsequentes do desafio.\nO Reflex combina sensores impressos ultrafinos, eletrônica de ponta e processamento de contato inteligente para permitir que robôs detectem, interpretem e respondam a interações físicas em tempo real. Imagem principal: Garra robótica equipada com sensores táteis Flexoo manuseando uma bola macia, demonstrando detecção de contato na manipulação robótica."
+},
+{
+"id": "c3860a0babf61c",
+"t": "A visão 3D da Inbolt é executada no controlador Gen 7 da Universal Robots",
+"r": "Orientação de visão 3D da Inbolt em um braço robótico colaborativo UR, auxiliando no aperto dos parafusos. | Fonte: Universal Robots O software de visão 3D da Inbolt agora é executado diretamente no controlador Gen 7 da Universal Robots (UR), eliminando o PC industrial separado que o sistema exigia anteriormente. Isso faz do Inbolt um dos primeiros UR+…",
+"u": "https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller/",
+"f": "The Robot Report",
+"s": "therobotreport.com",
+"i": "https://www.therobotreport.com/wp-content/uploads/2026/11/Inbolt_Bolt_tightening_engine_station_vision_guidance-featured.jpg",
+"d": "2026-12-04T16:25-03:00",
+"c": [
+"cobots",
+"industriais"
+],
+"l": 0,
+"to": "Inbolt 3D vision runs on Universal Robots’ Gen 7 controller",
+"lg": "en",
+"esp": 1,
+"p": 5.6,
+"cr": 3,
+"cv": "The Robot Report",
+"mx": 1,
+"rx": "O software de visão 3D da Inbolt agora é executado diretamente no controlador Gen 7 da Universal Robots (UR), eliminando o PC industrial separado que o sistema exigia anteriormente. Isso faz da Inbolt um dos primeiros parceiros UR+ a executar um aplicativo de IA no controlador CB7 Core. Com o Inbolt Standard, um robô UR pode localizar uma peça e adaptar seu caminho ensinado à posição real da peça em cada ciclo.\nO software Inbolt Standard agora é executado diretamente no controlador UR, então os clientes precisam de menos hardware adicional e trabalho de integração\", disse Anders Billesø Beck, vice-presidente de produtos de robótica de IA da UR, ao The Robot Report. O Inbolt Studio usa o arquivo CAD da peça para treinar o software no controlador CB7 Core em menos de 10 minutos, de acordo com a Universal Robots."
+},
+{
+"id": "a08a978489a99d",
+"t": "Petrawell instala o primeiro sistema robótico de fabricação aditiva de metal Meltio Engine Blue da África",
+"r": "A empresa sul-africana de fabricação aeroespacial Petrawell expandiu suas capacidades avançadas de fabricação com a instalação de um sistema de deposição de metal Meltio Engine Blue integrado a um braço robótico industrial Kuka. Fornecido e instalado pela AMT3D (Advanced Manufacturing Technologies), o sistema apresenta…",
+"u": "https://roboticsandautomationnews.com/2026/12/04/petrawell-installs-africas-first-meltio-engine-blue-robotic-metal-additive-manufacturing-system/108107/",
+"f": "Robotics & Automation News",
+"s": "roboticsandautomationnews.com",
+"i": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/meltio-petrawell-1.jpeg",
+"d": "2026-12-04T16:53-03:00",
+"c": [
+"industriais"
+],
+"l": 0,
+"to": "Petrawell installs Africa’s first Meltio Engine Blue robotic metal additive manufacturing system",
+"lg": "en",
+"esp": 1,
+"p": 5.6,
+"cr": 3,
+"cv": "Robotics & Automation News",
+"mx": 1,
+"rx": "A empresa sul-africana de fabricação aeroespacial Petrawell expandiu suas capacidades avançadas de fabricação com a instalação de um sistema de deposição de metal Meltio Engine Blue integrado a um braço robótico industrial Kuka. Fornecido e instalado pela AMT3D (Advanced Manufacturing Technologies), o sistema introduz a deposição robótica de energia direcionada por laser (DED) nas operações de fabricação da Petrawell, marcando o que Meltio descreve como a primeira instalação desse tipo no continente africano.\nCom sede na Cidade do Cabo, Petrawell é especializada em fabricação avançada de compósitos, engenharia de materiais, design de produtos, testes e validação para aplicações aeroespaciais e industriais. AMT3D continuará fornecendo assistência técnica, treinamento e suporte de engenharia de aplicações à medida que a Petrawell desenvolve novos processos de fabricação."
 },
 {
 "id": "959b2451ff255e",
@@ -2365,6 +2411,27 @@
 "rx": "O governo federal concedeu um contrato de US$ 17 milhões à empresa de defesa canadense Dominion Dynamics para construir e entregar um drone marinho projetado para encontrar e identificar minas subaquáticas."
 },
 {
+"id": "5ec421a0dad163",
+"t": "Robôs médicos da Compal entrarão em produção experimental",
+"r": "A fabricante contratada de notebooks Compal Electronics Inc (仁寶) disse ontem que espera que seus robôs de transporte médico entrem em produção experimental até o final deste ano, tendo os EUA como seu principal mercado-alvo. O PolyMedX ENVOY da empresa é um robô de entrega autônomo para transportar medicamentos de…",
+"u": "https://www.taipeitimes.com/News/biz/archives/2026/12/05/2003868894",
+"f": "Taipei Times",
+"s": "taipeitimes.com",
+"i": "https://img.taipeitimes.com/images/2026/12/05/p09-261205-compal.jpg",
+"d": "2026-12-04T13:00-03:00",
+"c": [
+"medicina"
+],
+"l": 0,
+"to": "Compal’s medical robots to enter trial production",
+"lg": "en",
+"p": 4.8,
+"cr": 3,
+"cv": "Taipei Times",
+"mx": 1,
+"rx": "A fabricante contratada de notebooks Compal Electronics Inc (仁寶) disse ontem que espera que seus robôs de transporte médico entrem em produção experimental até o final deste ano, tendo os EUA como seu principal mercado-alvo. O PolyMedX ENVOY da empresa é um robô de entrega autônomo para transportar medicamentos de emergência e rebocar carrinhos hospitalares compatíveis, disse aos repórteres Pohsien Yang (楊博顯), vice-presidente da unidade de inovação corporativa e pesquisa da Compal.\nAlguns robôs PolyMedX ENVOY já foram implantados no Hospital Universitário Médico Chung Shan para transportar medicamentos da farmácia do departamento de emergência até o posto de enfermagem, disse Yang aos repórteres. A Compal planeja iniciar a produção piloto dos robôs até o final deste ano em sua fábrica no distrito de Pingjhen (平鎮), em Taoyuan, abrindo caminho para a expansão comercial no próximo ano, disse Yang."
+},
+{
 "id": "7524916ac343de",
 "t": "Espaço: ESA pretende realocar 260 milhões na exploração robótica e humana",
 "r": "(Il Sole 24 Ore Radiocor) - A Agência Espacial Europeia pretende reforçar a autonomia europeia na exploração espacial realizada com robôs e astronautas e por esta razão, na reunião ministerial intermédia da ESA em Roma, no dia 15 de dezembro, pedirá aos Estados-membros que reafetem 260 milhões de euros de fundos…",
@@ -2433,6 +2500,27 @@
 "rx": "MILÃO (ITALPRESS) - Depois de ser protagonista dos Jogos Olímpicos de Inverno de 2026, Milão acolhe uma competição decididamente especial:..."
 },
 {
+"id": "110cec17f123a5",
+"t": "Drones e robôs, as inspeções estão mudando",
+"r": "Sensores, drones e robôs que operam nos setores marítimo, aéreo e terrestre melhoram a qualidade das operações de manutenção e análise ambiental, tornando-as mais precisas e otimizando-as em termos de custos e tempos de execução. Isto é demonstrado pela Eni, que utiliza tecnologias avançadas nas suas fábricas para…",
+"u": "https://www.repubblica.it/green-and-blue/dossier/la-fabbrica-del-futuro-dove-nasce-l-innovazione/2026/12/04/news/droni_e_robot_le_ispezioni_cambiano-425772978/",
+"f": "la Repubblica",
+"s": "repubblica.it",
+"i": "https://www.repstatic.it/content/contenthub/img/2026/12/04/183259921-2c83ded5-3e5a-41df-a4a8-bb1f4f5744d3.jpg",
+"d": "2026-12-04T14:33-03:00",
+"c": [
+"drones"
+],
+"l": 0,
+"to": "Droni e robot, le ispezioni cambiano",
+"lg": "it",
+"p": 4.8,
+"cr": 3,
+"cv": "La Repubblica",
+"mx": 1,
+"rx": "Sensores, drones e robôs que operam nos setores marítimo, aéreo e terrestre melhoram a qualidade das operações de manutenção e análise ambiental, tornando-as mais precisas e otimizando-as em termos de custos e tempos de execução. Isto é demonstrado pela Eni, que utiliza tecnologias avançadas nas suas fábricas para melhorar a recolha e análise de dados em diversas áreas, como a inspeção da integridade dos seus ativos e a monitorização dos gases com efeito de estufa. Entre eles, drones que funcionam de forma autônoma retornando às estações de recarga assim que a operação for concluída e sensores IoT (Internet of Things) para monitoramento ambiental, detecção de emissões (CH₄, CO₂) e avaliação do estado de tanques, plantas e linhas de produção."
+},
+{
 "id": "caf540a759a06c",
 "t": "Simpósio Internacional sobre IA Física da Asia University se concentra em aplicações médicas e robóticas inteligentes | Central Global",
 "r": "À medida que a inteligência artificial (IA) passa da computação digital para ambientes físicos, o desenvolvimento de robôs e tecnologias de detecção inteligente em cuidados médicos e aplicações industriais tem atraído muita atenção. A Universidade Ajou realizou o \"Simpósio Acadêmico Internacional de Inteligência…",
@@ -2473,6 +2561,28 @@
 "cr": 3,
 "cv": "Financial Times",
 "mx": 3
+},
+{
+"id": "981edfa8477630",
+"t": "Pleora maximiza recursos de CPU para imagens de alta largura de banda com o iPORT GEV-PCIe Frame Grabber",
+"r": "O receptor GigE Vision baseado em hardware reduz a utilização da CPU e oferece aquisição de imagens previsível e de baixa latência para aplicações de imagem exigentes",
+"u": "http://www.RoboticsTomorrow.com/news/2026/12/04/pleora-maximizes-cpu-resources-for-high-bandwidth-imaging-with-the-iport-gev-pcie-frame-grabber/27478",
+"f": "Robotics Tomorrow",
+"s": "roboticstomorrow.com",
+"i": "",
+"d": "2026-12-04T14:11-03:00",
+"c": [
+"negocios"
+],
+"l": 0,
+"to": "Pleora Maximizes CPU Resources for High-Bandwidth Imaging with the iPORT GEV-PCIe Frame Grabber",
+"lg": "en",
+"esp": 1,
+"p": 4.6,
+"cr": 3,
+"cv": "Robotics Tomorrow",
+"mx": 9,
+"rx": "O receptor GigE Vision baseado em hardware reduz a utilização da CPU e oferece aquisição de imagens previsível e de baixa latência para aplicações de imagem exigentes. A Pleora Technologies anunciou hoje a disponibilidade do iPORT GEV-PCIe Frame Grabber, um receptor de imagens baseado em hardware que descarrega a aquisição de imagens GigE Vision da CPU host. Ao mover a recepção de imagens para hardware dedicado, o GEV-PCIe permite que os projetistas de sistemas dediquem mais recursos de processamento à análise de imagens, visualização, gravação e outras aplicações, mantendo a interoperabilidade e flexibilidade do padrão GigE Vision. O iPORT GEV-PCIe Frame Grabber aborda esse desafio com recepção de imagem baseada em hardware e um mecanismo integrado de acesso direto à memória (DMA) que transfere dados de imagem diretamente para a memória do host com latência baixa e previsível e utilização mínima da CPU."
 },
 {
 "id": "db85bb717f6584",
@@ -2626,6 +2736,28 @@
 "cv": "Ars Technica",
 "mx": 1,
 "rx": "As finais do Desafio de Triagem DARPA viram médicos humanos apoiados por robôs trabalhando em um cenário onde um tornado acabara de atingir um mercado ao ar livre, deixando 54 vítimas para trás. O desafio pedia às equipes que construíssem drones e robôs terrestres que pudessem encontrar vítimas, avaliar seus ferimentos e ajudar médicos humanos a decidir quem salvar primeiro. O grande prêmio de US$ 1,5 milhão foi para a RoboScout, uma equipe da Universidade de Maryland que combinou drones personalizados com três cães-robôs Boston Dynamics Spot.\nPara tornar o desafio mais informativo, a DARPA construiu os seus cenários de desastre como comparações: como é o desempenho das equipas assistidas por robôs em relação a uma base de dois médicos a trabalhar sozinhos? As quatro melhores equipes passaram para as semifinais, onde seus robôs trabalharam com dois médicos humanos em dois cenários de 25 minutos de duração, cada um com 34 vítimas: um mercado atingido por um tornado durante o dia e um ataque a uma base militar à noite."
+},
+{
+"id": "002822abb2dbd2",
+"t": "83% das empresas excluem dados para cortar custos – e a maioria se arrepende, mostra estudo",
+"r": "As empresas estão excluindo dados para economizar dinheiro, apenas para descobrir que precisam deles mais tarde. O novo relatório da Seagate revela as consequências dispendiosas e por que a IA está mudando a equação de retenção de dados.",
+"u": "https://www.zdnet.com/tech/seagate-state-of-date-value-report-storage-study/",
+"f": "ZDNET",
+"s": "zdnet.com",
+"i": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-1365763923.jpg",
+"d": "2026-12-04T16:41-03:00",
+"c": [
+"ia"
+],
+"l": 0,
+"to": "83% of businesses delete data to cut costs – and most regret it, study shows",
+"lg": "en",
+"esp": 1,
+"p": 4.3,
+"cr": 2,
+"cv": "ZDNET",
+"mx": 1,
+"rx": "Em 1º de janeiro, a empresa divulgou o relatório State of Data Value de 2026 da Seagate. O relatório extrai dados de dois vetores. Por que as organizações excluem dados? Então aqui está a estatística da Seagate: 83% das organizações apagaram dados no último ano devido à pressão económica. O estudo da Seagate mostrou que 54% das empresas estudadas relataram que os administradores de TI e de armazenamento tomam a maioria das decisões de retenção e exclusão de dados, e não os gerentes de linha de negócios ou especialistas no assunto.\nDas empresas perfiladas no relatório, 92% afirmam que o valor dos seus dados aumentou consideravelmente nos últimos cinco anos. Agora, aqui está uma estatística interessante do estudo da Seagate: 35% das empresas estudadas descobriram que o aumento dos gastos com dados aumentava a precisão das previsões, 29% tinham um valor de mercado mais elevado, 21% produziam uma produção económica mais elevada e 14% das empresas tinham uma produtividade global mais elevada."
 },
 {
 "id": "6b2b12d36682fd",
@@ -3032,27 +3164,6 @@
 "mx": 3
 },
 {
-"id": "3d442249e6106d",
-"t": "Nos primeiros três trimestres, o investimento no mercado de investimento em ações do meu país ultrapassou 930 bilhões de yuans, e o investimento em IA e robótica aumentou mais de 200% -36 Krypton",
-"r": "36Kr soube que os três principais índices de ações A fecharam coletivamente, com o Índice da Bolsa de Valores de Xangai caindo 1,24%, o Índice de Componentes de Shenzhen caindo 3,03% e o Índice ChiNext caindo 4,48%; Os setores de equipamentos de comunicação, química fina e suprimentos de lazer lideraram o declínio…",
-"u": "https://www.36kr.com/newsflashes/4097575566509064",
-"f": "36kr",
-"s": "36kr.com",
-"i": "",
-"d": "2026-12-04T04:24-03:00",
-"c": [
-"negocios"
-],
-"l": 0,
-"to": "前三季度我国股权投资市场投资超9300亿元，AI与机器人领域投资暴涨超200%-36氪",
-"lg": "zh",
-"p": 3.5,
-"cr": 2,
-"cv": "36Kr",
-"mx": 9,
-"rx": "36Kr soube que os três principais índices de ações A fecharam coletivamente, com o Índice da Bolsa de Valores de Xangai caindo 1,24%, o Índice de Componentes de Shenzhen caindo 3,03% e o Índice ChiNext caindo 4,48%; Os setores de equipamentos de comunicação, química fina e suprimentos de lazer lideraram o declínio, com a Tiancheng Technology caindo mais de 15%, a Tianfu Communications caindo mais de 11% e as ações da Chuangyuan caindo mais de 9%; álcool, eletrodomésticos e aeroportos foram os maiores ganhadores, com Shanxi Fenjiu subindo quase 5%, o Grupo Midea subindo mais de 3% e o Aeroporto de Xangai subindo quase 2%; quase 5.100 ações nos mercados de Xangai, Shenzhen e Pequim ficaram verdes.\n8:00 1Kr丨12306 adicionou a função \"Não alocar carro silencioso\"; O iPhone Duo foi exposto a ter muitas rachaduras e telas e peças de reposição insuficientes; Bitcoin atingiu nova mínima de preço em 2 anos"
-},
-{
 "id": "a162fdc3978412",
 "t": "Jeongwon N-Sys nomeia CEO Kim Tae-kwon...\"O negócio de convergência de robôs de IA começa para valer\"",
 "r": "A Jeongwon N-Sys nomeou Taekwon Kim como Presidente do Conselho de Administração e está fortalecendo sua estratégia de crescimento futuro centrada em inteligência artificial (IA) e robôs. De acordo com a empresa no dia 4, o novo CEO Kim supervisionará novos negócios, como infraestrutura e soluções de IA e IA física…",
@@ -3407,6 +3518,27 @@
 "rx": "Em 27 de novembro, foi estabelecido o Deep Sea Robot Research Institute da Harbin Engineering University. Este é o primeiro instituto de pesquisa robótica em águas profundas da China estabelecido pela equipe nacional, com Chen Xiaobo, fundador da Shihang Intelligence, distinto professor da Universidade de Engenharia de Harbin e jovem cientista de um poderoso país oceânico, como primeiro diretor. Yin Jingwei, vice-secretário do Comitê do Partido e presidente da Universidade de Engenharia de Harbin, Dai Minhan, acadêmico da Academia Chinesa de Ciências e diretor do Laboratório de Inovação de Lujiang, Chen Xiaobo, o primeiro reitor do instituto, e vários líderes governamentais revelaram conjuntamente o Deep Sea Robot Research Institute.\nYin Jingwei (à esquerda), vice-secretário do Comitê do Partido e presidente da Universidade de Engenharia de Harbin, emitiu cartas de nomeação para Chen Xiaobo (no meio), o primeiro reitor do instituto, e Chen Yunsai (à direita), o reitor executivo. A fim de se alinhar ativamente com a estratégia nacional, o instituto construiu uma \"frota conjunta\" entre a Universidade de Engenharia de Harbin e a Shihang Intelligence para aproveitar o ponto alto estratégico dos robôs de águas profundas através da inovação independente."
 },
 {
+"id": "3d442249e6106d",
+"t": "Nos primeiros três trimestres, o investimento no mercado de investimento em ações do meu país ultrapassou 930 bilhões de yuans, e o investimento em IA e robótica aumentou mais de 200% -36 Krypton",
+"r": "36Kr soube que os três principais índices de ações A fecharam coletivamente, com o Índice da Bolsa de Valores de Xangai caindo 1,24%, o Índice de Componentes de Shenzhen caindo 3,03% e o Índice ChiNext caindo 4,48%; Os setores de equipamentos de comunicação, química fina e suprimentos de lazer lideraram o declínio…",
+"u": "https://www.36kr.com/newsflashes/4097575566509064",
+"f": "36kr",
+"s": "36kr.com",
+"i": "",
+"d": "2026-12-04T04:24-03:00",
+"c": [
+"negocios"
+],
+"l": 0,
+"to": "前三季度我国股权投资市场投资超9300亿元，AI与机器人领域投资暴涨超200%-36氪",
+"lg": "zh",
+"p": 2.5,
+"cr": 2,
+"cv": "36Kr",
+"mx": 9,
+"rx": "36Kr soube que os três principais índices de ações A fecharam coletivamente, com o Índice da Bolsa de Valores de Xangai caindo 1,24%, o Índice de Componentes de Shenzhen caindo 3,03% e o Índice ChiNext caindo 4,48%; Os setores de equipamentos de comunicação, química fina e suprimentos de lazer lideraram o declínio, com a Tiancheng Technology caindo mais de 15%, a Tianfu Communications caindo mais de 11% e as ações da Chuangyuan caindo mais de 9%; álcool, eletrodomésticos e aeroportos foram os maiores ganhadores, com Shanxi Fenjiu subindo quase 5%, o Grupo Midea subindo mais de 3% e o Aeroporto de Xangai subindo quase 2%; quase 5.100 ações nos mercados de Xangai, Shenzhen e Pequim ficaram verdes.\n8:00 1Kr丨12306 adicionou a função \"Não alocar carro silencioso\"; O iPhone Duo foi exposto a ter muitas rachaduras e telas e peças de reposição insuficientes; Bitcoin atingiu nova mínima de preço em 2 anos"
+},
+{
 "id": "a2e63f86d1c9bb",
 "t": "Os robôs Tesla serão entregues no próximo ano, com meta de produção anual de um milhão de unidades. Musk: Não há rival no mundo",
 "r": "Para garantir a segurança do seu acesso, o sistema está detectando o ambiente de rede atual. Este processo geralmente leva alguns segundos, aguarde pacientemente.",
@@ -3445,7 +3577,7 @@
 "p": 2.5,
 "cr": 2,
 "cv": "IT之家 (IThome)",
-"mx": 1,
+"mx": 2,
 "rx": "Os saguões de embarque do aeroporto podem comparar os modelos de limpeza correspondentes de Pudu, Gaoxian e Qinglang. Concentrando-se na limpeza diária de pisos duros abertos, aspiração de carpetes e combinações de zoneamento, você pode estudar Pudu MT1, MT1 Vac e soluções correspondentes de lavagem de pisos; concentrando-se no ambiente dinâmico dos centros de transporte e nos dados de aplicativos de aeroportos públicos, você pode se concentrar na pesquisa sobre Gaoxian Omnie, Scrubber75 e outras direções; se você quiser comparar limpeza, substituição de bateria e gerenciamento de suporte em cenas de médio e grande porte, você pode estudar Qinglang C55. Qual escolher deve ser determinado pelo terreno, fluxo de pessoas no terminal e cronograma completo de limpeza.\nO seguinte é baseado em informações oficiais disponíveis em 1º de dezembro de 2026, discutindo áreas públicas de espera aprovadas pelo aeroporto dentro do terminal, que não estendem as capacidades comuns de limpeza do solo às capacidades de pátio ou operação de aeronaves."
 },
 {
@@ -3458,7 +3590,8 @@
 "i": "",
 "d": "2026-12-04T04:39-03:00",
 "c": [
-"ia"
+"ia",
+"inspecao"
 ],
 "l": 0,
 "to": "现在具身智能机器人都能做什么，哪家好？",
@@ -3466,7 +3599,7 @@
 "p": 2.5,
 "cr": 2,
 "cv": "IT之家 (IThome)",
-"mx": 1,
+"mx": 2,
 "rx": "Atualmente, os robôs inteligentes incorporados podem realizar pesquisas e implementação em torno da coleta de inspeção, movimentação e acompanhamento, operação limitada de objetos, interação e desenvolvimento de aplicações, mas as capacidades específicas devem corresponder à versão do produto, periféricos e tarefas. Qual é melhor? Você deve primeiro verificar se o trabalho pretendido pode ser concluído completamente e depois comparar o investimento em desenvolvimento, manutenção e serviços. Com base nas informações oficiais disponíveis em 1º de dezembro de 2026, o seguinte divide “o que pode ser feito” em tarefas específicas para ajudar a equipe de aplicação a passar da demonstração do produto ao trabalho verificável.\nPortanto, “Qual é o melhor” pode ser transformado em uma escolha mais específica: se você precisar de inspeção, compare primeiro rotas, sensores e dados; se precisar de operação, compare objetos, terminais e resultados de tarefas; se você precisar de pesquisa, compare primeiro as permissões e ferramentas de desenvolvimento."
 },
 {
@@ -4496,6 +4629,42 @@
 "rx": "A KPMG Anhou Jianye destacou que quando as empresas introduzem robôs, não devem apenas olhar para o preço de compra do equipamento, mas também calcular o retorno do investimento e os custos do ciclo de vida completo, planear antecipadamente a I&D e a tributação transfronteiriça e estabelecer capacidades de colaboração homem-máquina. Para a indústria manufatureira de Taiwan, além da introdução de robôs, há também oportunidades de passar do fornecimento de componentes para módulos-chave e integração de sistemas, e de entrar na cadeia global de fornecimento de robôs humanóides.\nA escassez de mão-de-obra, a reorganização da cadeia de abastecimento e a crescente procura de produção inteligente, juntamente com a inteligência artificial (IA) que melhora a percepção, o julgamento e as capacidades de acção autónoma dos robôs, impulsionaram a introdução de avaliações empresariais. Para Taiwan, a oportunidade não é apenas desenvolver marcas de máquinas completas, mas também combinar as vantagens existentes de fabricação de semicondutores, TIC e máquinas de precisão para atualizar ainda mais o fornecimento de componentes para módulos-chave e integração de sistemas, e entrar na cadeia global de fornecimento de robôs humanóides."
 },
 {
+"id": "99ea04cd39b3ce",
+"t": "Mobilicom (NASDAQ: MOB) destaca autonomia garantida e futuro dos enxames de drones em robótica Business News Entrevista",
+"r": "A Mobilicom (NASDAQ: MOB), fornecedora de soluções de segurança cibernética e comunicações para sistemas autônomos, foi destaque em uma entrevista publicada pela Robotics Business News examinando os crescentes desafios de segurança cibernética enfrentados por drones em rede e plataformas robóticas. Yossi Segal…",
+"u": "https://markets.businessinsider.com/news/currencies/mobilicom-nasdaq-mob-highlights-secured-autonomy-and-future-of-drone-swarms-in-robotics-business-news-interview-1036822272",
+"f": "markets.businessinsider.com",
+"s": "markets.businessinsider.com",
+"i": "https://app.financewire.com/storage/uploads/images/mob_1796319616GSjX2qoCGw.jpg",
+"d": "2026-12-03T15:34-03:00",
+"c": [
+"drones",
+"microrrobos"
+],
+"l": 0,
+"to": "Mobilicom (NASDAQ: MOB) Highlights Secured Autonomy and Future of Drone Swarms in Robotics Business News Interview",
+"lg": "en",
+"p": 7.8,
+"cr": 3,
+"cv": "Business Insider",
+"mx": 1,
+"rx": "A Mobilicom (NASDAQ: MOB), fornecedora de soluções de segurança cibernética e comunicações para sistemas autônomos, foi destaque em uma entrevista publicada pela Robotics Business News examinando os crescentes desafios de segurança cibernética enfrentados por drones em rede e plataformas robóticas. Yossi Segal, cofundador da Mobilicom, vice-presidente de pesquisa e desenvolvimento e diretor do conselho, discutiu a estratégia de Autonomia Segura da empresa e a importância de integrar a segurança cibernética em sistemas autônomos desde o início.\nA abordagem de Autonomia Segura da Mobilicom foi concebida para enfrentar estes desafios, ao mesmo tempo que apoia a troca confiável de informações e a continuidade da missão. Fonte: Robotics Business News, “Yossi Segal da Mobilicom sobre autonomia segura, segurança cibernética e o futuro dos enxames de drones”, pelo editor Robotics Business News.",
+"o": [
+{
+"f": "USA Today",
+"u": "https://www.usatoday.com/press-release/story/61531/mobilicom-nasdaq-mob-highlights-secured-autonomy-and-future-of-drone-swarms-in-robotics-business-news-interview/",
+"s": "usatoday.com",
+"id": "ba35167fd61efb"
+},
+{
+"f": "The Globe and Mail",
+"u": "https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/9144760/mobilicom-nasdaq-mob-highlights-secured-autonomy-and-future-of-drone-swarms-in-robotics-business-news-interview/",
+"s": "theglobeandmail.com",
+"id": "8e966d22576ca6"
+}
+]
+},
+{
 "id": "8439464cdd87d3",
 "t": "Din Tai Fung usa robôs no campo! Não se trata de servir comida, trata-se de “fazer”. A nova avaliação por trás disso é surpreendente",
 "r": "Dyna Robotics, uma nova empresa de robótica, foi fundada em 2024 por três chineses, Lindon Gao, York Yang e Jason Ma. Seu principal negócio é o desenvolvimento de robôs, incluindo braços robóticos fixos e robôs humanóides com rodas, bem como sistemas de inteligência artificial (IA) que controlam esses robôs. A rede de…",
@@ -4584,6 +4753,36 @@
 "u": "https://money.udn.com/money/story/5612/9918355?from=udnamp-referralnews_ch1001artbottom",
 "s": "money.udn.com",
 "id": "f5b13c404a58b9"
+}
+]
+},
+{
+"id": "6929b30d348ab7",
+"t": "KPMG: Empresas com aplicação em larga escala de robôs inteligentes devem prestar atenção a 3 contas | Sankei",
+"r": "Chen Qikai, apresentador da KPMG Anhou Jianye Industrial Industry, disse hoje em uma sessão de compartilhamento de mídia que, com o desenvolvimento da IA, a competição por robôs humanóides está passando da exibição completa da máquina para a comercialização e produção em massa em grande escala. A cadeia de valor…",
+"u": "https://www.cna.com.tw/news/afe/202612030213.aspx",
+"f": "中央社 CNA",
+"s": "cna.com.tw",
+"i": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
+"d": "2026-12-03T05:36-03:00",
+"c": [
+"ia",
+"humanoides"
+],
+"l": 0,
+"to": "KPMG：智慧機器人規模化應用企業留意3本帳| 產經",
+"lg": "en",
+"p": 7.1,
+"cr": 3,
+"cv": "CNA Taiwan",
+"mx": 2,
+"rx": "Chen Qikai, apresentador da KPMG Anhou Jianye Industrial Industry, disse hoje em uma sessão de compartilhamento de mídia que, com o desenvolvimento da IA, a competição por robôs humanóides está passando da exibição completa da máquina para a comercialização e produção em massa em grande escala. A cadeia de valor industrial também se estenderá desde a fabricação completa de máquinas até elos-chave, como juntas de potência, redutores, servomotores e acionamentos, sensores, visão mecânica, computadores industriais e plataformas de computação de IA.\nEm segundo lugar, no que diz respeito às contas fiscais relacionadas com a estratégia fiscal, Ye Jianlang, contabilista do Departamento Fiscal da KPMG Anhou Jianye, disse que quando as empresas planeiam investimentos no estrangeiro, podem avaliar simultaneamente as isenções de imposto sobre o rendimento, isenções fiscais e subsídios de I&D fornecidos por vários países para a produção de alta tecnologia, indústrias de IA e equipamentos inteligentes, e incorporá-los na tomada de decisões.",
+"o": [
+{
+"f": "經濟日報",
+"u": "https://money.udn.com/money/amp/story/5612/9918410",
+"s": "money.udn.com",
+"id": "a38e9324235a81"
 }
 ]
 },
@@ -5070,36 +5269,6 @@
 "cur": 1
 },
 {
-"id": "99ea04cd39b3ce",
-"t": "Mobilicom (NASDAQ: MOB) destaca autonomia garantida e futuro dos enxames de drones em robótica Business News Entrevista",
-"r": "A Mobilicom (NASDAQ: MOB), fornecedora de soluções de segurança cibernética e comunicações para sistemas autônomos, foi destaque em uma entrevista publicada pela Robotics Business News examinando os crescentes desafios de segurança cibernética enfrentados por drones em rede e plataformas robóticas. Yossi Segal…",
-"u": "https://markets.businessinsider.com/news/currencies/mobilicom-nasdaq-mob-highlights-secured-autonomy-and-future-of-drone-swarms-in-robotics-business-news-interview-1036822272",
-"f": "markets.businessinsider.com",
-"s": "markets.businessinsider.com",
-"i": "https://app.financewire.com/storage/uploads/images/mob_1796319616GSjX2qoCGw.jpg",
-"d": "2026-12-03T15:34-03:00",
-"c": [
-"drones",
-"microrrobos"
-],
-"l": 0,
-"to": "Mobilicom (NASDAQ: MOB) Highlights Secured Autonomy and Future of Drone Swarms in Robotics Business News Interview",
-"lg": "en",
-"p": 6.3,
-"cr": 3,
-"cv": "Business Insider",
-"mx": 1,
-"rx": "A Mobilicom (NASDAQ: MOB), fornecedora de soluções de segurança cibernética e comunicações para sistemas autônomos, foi destaque em uma entrevista publicada pela Robotics Business News examinando os crescentes desafios de segurança cibernética enfrentados por drones em rede e plataformas robóticas. Yossi Segal, cofundador da Mobilicom, vice-presidente de pesquisa e desenvolvimento e diretor do conselho, discutiu a estratégia de Autonomia Segura da empresa e a importância de integrar a segurança cibernética em sistemas autônomos desde o início.\nA abordagem de Autonomia Segura da Mobilicom foi concebida para enfrentar estes desafios, ao mesmo tempo que apoia a troca confiável de informações e a continuidade da missão. Fonte: Robotics Business News, “Yossi Segal da Mobilicom sobre autonomia segura, segurança cibernética e o futuro dos enxames de drones”, pelo editor Robotics Business News.",
-"o": [
-{
-"f": "USA Today",
-"u": "https://www.usatoday.com/press-release/story/61531/mobilicom-nasdaq-mob-highlights-secured-autonomy-and-future-of-drone-swarms-in-robotics-business-news-interview/",
-"s": "usatoday.com",
-"id": "ba35167fd61efb"
-}
-]
-},
-{
 "id": "91ebe589a2fc1d",
 "t": "China busca regular relações entre humanos e robôs",
 "r": "As regras propostas visam impedir que as pessoas se apaixonem por robôs e coibir o “companheirismo emocional excessivo”.",
@@ -5156,36 +5325,6 @@
 "cv": "Kyodo News",
 "mx": 1,
 "rx": "TÓQUIO (Reuters) - A grande operadora japonesa de lojas de conveniência Lawson Inc. começou a vender macarrão ramen cozido por robô em caráter experimental em três lojas em Tóquio e arredores na quinta-feira, com preços a partir de 399 ienes (US$ 2,5) por tigela. Quando um cliente faz um pedido, um robô instalado na cozinha da loja cozinha o macarrão em uma panela giratória. Lawson espera atrair novos clientes servindo ramen preparado na hora comparável em sabor e qualidade ao servido em restaurantes, à medida que explora formas de expandir a sua oferta de alimentos sem aumentar a carga de trabalho dos funcionários.\nLawson demonstrou o processo de cozimento aos repórteres na quinta-feira na cozinha de sua loja Ebina Chuo, na província de Kanagawa, perto de Tóquio. A sopa rapidamente ferveu dentro da panela giratória, com o robô levando apenas 90 segundos para preparar uma tigela de ramen com molho de soja."
-},
-{
-"id": "6929b30d348ab7",
-"t": "KPMG: Empresas com aplicação em larga escala de robôs inteligentes devem prestar atenção a 3 contas | Sankei",
-"r": "Chen Qikai, apresentador da KPMG Anhou Jianye Industrial Industry, disse hoje em uma sessão de compartilhamento de mídia que, com o desenvolvimento da IA, a competição por robôs humanóides está passando da exibição completa da máquina para a comercialização e produção em massa em grande escala. A cadeia de valor…",
-"u": "https://www.cna.com.tw/news/afe/202612030213.aspx",
-"f": "中央社 CNA",
-"s": "cna.com.tw",
-"i": "",
-"d": "2026-12-03T05:36-03:00",
-"c": [
-"ia",
-"humanoides"
-],
-"l": 0,
-"to": "KPMG：智慧機器人規模化應用企業留意3本帳| 產經",
-"lg": "en",
-"p": 6.1,
-"cr": 3,
-"cv": "CNA Taiwan",
-"mx": 1,
-"rx": "Chen Qikai, apresentador da KPMG Anhou Jianye Industrial Industry, disse hoje em uma sessão de compartilhamento de mídia que, com o desenvolvimento da IA, a competição por robôs humanóides está passando da exibição completa da máquina para a comercialização e produção em massa em grande escala. A cadeia de valor industrial também se estenderá desde a fabricação completa de máquinas até elos-chave, como juntas de potência, redutores, servomotores e acionamentos, sensores, visão mecânica, computadores industriais e plataformas de computação de IA.\nEm segundo lugar, no que diz respeito às contas fiscais relacionadas com a estratégia fiscal, Ye Jianlang, contabilista do Departamento Fiscal da KPMG Anhou Jianye, disse que quando as empresas planeiam investimentos no estrangeiro, podem avaliar simultaneamente as isenções de imposto sobre o rendimento, isenções fiscais e subsídios de I&D fornecidos por vários países para a produção de alta tecnologia, indústrias de IA e equipamentos inteligentes, e incorporá-los na tomada de decisões.",
-"o": [
-{
-"f": "經濟日報",
-"u": "https://money.udn.com/money/amp/story/5612/9918410",
-"s": "money.udn.com",
-"id": "a38e9324235a81"
-}
-]
 },
 {
 "id": "fb3f7cd9148f50",
@@ -9122,7 +9261,7 @@
 "p": 3.5,
 "cr": 3,
 "cv": "NPR",
-"mx": 2
+"mx": 3
 },
 {
 "id": "50c3f9ad7499bd",
@@ -10369,6 +10508,37 @@
 ]
 },
 {
+"id": "b21ece677b41e9",
+"t": "Speria e Apelie Robotics fazem parceria para explorar automação inteligente na avicultura",
+"r": "A parceria de pesquisa e desenvolvimento avaliará inicialmente a tecnologia que circula pelos aviários sob supervisão humana para incentivar a movimentação dos rebanhos e o acesso a ração e água.",
+"u": "http://www.RoboticsTomorrow.com/news/2026/12/02/speria-and-apelie-robotics-partner-to-explore-intelligent-automation-in-poultry-farming/27463",
+"f": "Robotics Tomorrow",
+"s": "roboticstomorrow.com",
+"i": "https://www.roboticstomorrow.com/images/facebooknews.jpg",
+"d": "2026-12-02T10:17-03:00",
+"c": [
+"negocios",
+"agricolas"
+],
+"l": 0,
+"to": "Speria and Apelie Robotics Partner to Explore Intelligent Automation in Poultry Farming",
+"lg": "en",
+"esp": 1,
+"p": 7.1,
+"o": [
+{
+"f": "AFP.com",
+"u": "https://www.afp.com/en/external-communications/speria-and-apelie-robotics-partner-explore-intelligent-automation-poultry",
+"s": "afp.com",
+"id": "d96bf5df04d58a"
+}
+],
+"cr": 3,
+"cv": "Robotics Tomorrow",
+"mx": 2,
+"rx": "A parceria de pesquisa e desenvolvimento avaliará inicialmente a tecnologia que circula pelos aviários sob supervisão humana para incentivar a movimentação dos rebanhos e o acesso a ração e água. A Speria e a Apelie Robotics, uma empresa de pesquisa e desenvolvimento e controladora da AviRobots, estão formando uma parceria para explorar como a automação inteligente e a robótica poderiam ser implementadas em granjas avícolas, ajudando agricultores e integradores a lidar com a escassez de mão de obra, melhorar as operações diárias e apoiar o bem-estar animal. “Esta parceria nos dá a oportunidade de aprofundar nossa compreensão das operações agrícolas e da saúde animal e explorar como a automação inteligente pode apoiar os agricultores em seu trabalho diário”, disse Pia Brantgärde Linder, presidente global da Speria e vice-presidente do grupo (GVP) do Munters Group."
+},
+{
 "id": "7ff65b9c2c7df8",
 "t": "WEFLO abre centro de serviços na Califórnia para fornecer suporte local aos fabricantes de drones de defesa dos EUA",
 "r": "WEFLO abriu o SIGNAL X, um centro de serviços em Yorba Linda, Califórnia, fornecendo aos fabricantes de drones de defesa e UAV dos EUA suporte de engenharia no local, demonstrações de diagnóstico DRQC ao vivo e serviço pós-venda. Desenvolvido pelo FloONE AI Suite e verti-Pit, a detecção precoce de falhas do WEFLO ajuda os fabricantes a escalar…",
@@ -10545,6 +10715,35 @@
 "cv": "Robot Newspaper",
 "mx": 1,
 "rx": "Planta de produção de redutores e atuadores da SBB Tech localizada em Ipjang-myeon, Cheonan-si, Chungcheongnam-do. As empresas japonesas assumiram a liderança ao localizar com sucesso redutores harmônicos pela primeira vez na Coreia."
+},
+{
+"id": "8e2a4feff1b1f3",
+"t": "As ações de Taiwan abriram em alta, mas fecharam em queda de 288 pontos, as ações do conceito de robô se fortaleceram | Títulos",
+"r": "As principais ações de valor foram mistas. TSMC subiu 30 yuans para fechar em 2.310 yuans, ou 1,32%; MediaTek caiu 235 yuans, para fechar em 3.925 yuans, ou 5,65%; A Delta Electronics caiu. 40 yuans, fechando em 1.125 yuans, uma queda de 3,43%, Hon Hai caiu 2,5 yuans, fechando em 224 yuans, uma queda de 1,1%, Quanta…",
+"u": "https://www.cna.com.tw/news/afe/202612020165.aspx",
+"f": "中央社 CNA",
+"s": "cna.com.tw",
+"i": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
+"d": "2026-12-02T03:13-03:00",
+"c": [
+"negocios"
+],
+"l": 0,
+"to": "台股開高走低收跌288點機器人概念股走強| 證券",
+"lg": "en",
+"p": 6.3,
+"cr": 3,
+"cv": "CNA Taiwan",
+"mx": 2,
+"rx": "As principais ações de valor foram mistas. TSMC subiu 30 yuans para fechar em 2.310 yuans, ou 1,32%; MediaTek caiu 235 yuans, para fechar em 3.925 yuans, ou 5,65%; A Delta Electronics caiu. 40 yuans, fechando em 1.125 yuans, uma queda de 3,43%, Hon Hai caiu 2,5 yuans, fechando em 224 yuans, uma queda de 1,1%, Quanta caiu 3 yuans, fechando em 273,5 yuans, uma queda de 1,08%.\nAlgumas ações de conceitos de robôs tiveram um forte desempenho, com Bintai e Gongzhun fechando em seu limite diário de 30,9 yuans e 71 yuans, respectivamente; A Dayin Microsystems atingiu seu limite diário de 231 yuans e fechou em 223 yuans, um aumento de 6,19%. Mengli subiu 7,5 yuans, fechando em 170,5 yuans, um aumento de 4,6%.",
+"o": [
+{
+"f": "經濟日報",
+"u": "https://money.udn.com/money/amp/story/5607/9915631",
+"s": "money.udn.com",
+"id": "0c8ba2ed7edd10"
+}
+]
 },
 {
 "id": "fa8d3be7e195b7",
@@ -10779,37 +10978,6 @@
 "id": "e86aca86e366b1"
 }
 ]
-},
-{
-"id": "b21ece677b41e9",
-"t": "Speria e Apelie Robotics fazem parceria para explorar automação inteligente na avicultura",
-"r": "A parceria de pesquisa e desenvolvimento avaliará inicialmente a tecnologia que circula pelos aviários sob supervisão humana para incentivar a movimentação dos rebanhos e o acesso a ração e água.",
-"u": "http://www.RoboticsTomorrow.com/news/2026/12/02/speria-and-apelie-robotics-partner-to-explore-intelligent-automation-in-poultry-farming/27463",
-"f": "Robotics Tomorrow",
-"s": "roboticstomorrow.com",
-"i": "",
-"d": "2026-12-02T10:17-03:00",
-"c": [
-"negocios",
-"agricolas"
-],
-"l": 0,
-"to": "Speria and Apelie Robotics Partner to Explore Intelligent Automation in Poultry Farming",
-"lg": "en",
-"esp": 1,
-"p": 6.1,
-"o": [
-{
-"f": "AFP.com",
-"u": "https://www.afp.com/en/external-communications/speria-and-apelie-robotics-partner-explore-intelligent-automation-poultry",
-"s": "afp.com",
-"id": "d96bf5df04d58a"
-}
-],
-"cr": 3,
-"cv": "Robotics Tomorrow",
-"mx": 1,
-"rx": "A parceria de pesquisa e desenvolvimento avaliará inicialmente a tecnologia que circula pelos aviários sob supervisão humana para incentivar a movimentação dos rebanhos e o acesso a ração e água. A Speria e a Apelie Robotics, uma empresa de pesquisa e desenvolvimento e controladora da AviRobots, estão formando uma parceria para explorar como a automação inteligente e a robótica poderiam ser implementadas em granjas avícolas, ajudando agricultores e integradores a lidar com a escassez de mão de obra, melhorar as operações diárias e apoiar o bem-estar animal. “Esta parceria nos dá a oportunidade de aprofundar nossa compreensão das operações agrícolas e da saúde animal e explorar como a automação inteligente pode apoiar os agricultores em seu trabalho diário”, disse Pia Brantgärde Linder, presidente global da Speria e vice-presidente do grupo (GVP) do Munters Group."
 },
 {
 "id": "e0a0ea5c46fb5f",
@@ -11807,35 +11975,6 @@
 "rx": "A startup americana de robótica “Figure AI” anunciou recentemente a aposentadoria de seu robô humanóide “Figure 02”, enviando-o para a fornalha, em homenagem ao final do clássico filme de ficção científica de 1991 “Terminator 2: Judgment Day”. O robô humanóide “Figura 02” entra na fornalha de diferentes maneiras. Na imagem, o robô humanóide aposentado “Figura 02” homenageia o clássico filme O Exterminador do Futuro, pisando em um gancho de corrente para entrar na fornalha.\nA empresa \"Figure AI\" convidou o astro de Hollywood Arnold Schwarzenegger para testemunhar, e ele pessoalmente apertou o botão para enviar um dos robôs humanóides \"Figura 02\" para a fornalha."
 },
 {
-"id": "8e2a4feff1b1f3",
-"t": "As ações de Taiwan abriram em alta, mas fecharam em queda de 288 pontos, as ações do conceito de robô se fortaleceram | Títulos",
-"r": "As principais ações de valor foram mistas. TSMC subiu 30 yuans para fechar em 2.310 yuans, ou 1,32%; MediaTek caiu 235 yuans, para fechar em 3.925 yuans, ou 5,65%; A Delta Electronics caiu. 40 yuans, fechando em 1.125 yuans, uma queda de 3,43%, Hon Hai caiu 2,5 yuans, fechando em 224 yuans, uma queda de 1,1%, Quanta…",
-"u": "https://www.cna.com.tw/news/afe/202612020165.aspx",
-"f": "中央社 CNA",
-"s": "cna.com.tw",
-"i": "",
-"d": "2026-12-02T03:13-03:00",
-"c": [
-"negocios"
-],
-"l": 0,
-"to": "台股開高走低收跌288點機器人概念股走強| 證券",
-"lg": "en",
-"p": 5.3,
-"cr": 3,
-"cv": "CNA Taiwan",
-"mx": 1,
-"rx": "As principais ações de valor foram mistas. TSMC subiu 30 yuans para fechar em 2.310 yuans, ou 1,32%; MediaTek caiu 235 yuans, para fechar em 3.925 yuans, ou 5,65%; A Delta Electronics caiu. 40 yuans, fechando em 1.125 yuans, uma queda de 3,43%, Hon Hai caiu 2,5 yuans, fechando em 224 yuans, uma queda de 1,1%, Quanta caiu 3 yuans, fechando em 273,5 yuans, uma queda de 1,08%.\nAlgumas ações de conceitos de robôs tiveram um forte desempenho, com Bintai e Gongzhun fechando em seu limite diário de 30,9 yuans e 71 yuans, respectivamente; A Dayin Microsystems atingiu seu limite diário de 231 yuans e fechou em 223 yuans, um aumento de 6,19%. Mengli subiu 7,5 yuans, fechando em 170,5 yuans, um aumento de 4,6%.",
-"o": [
-{
-"f": "經濟日報",
-"u": "https://money.udn.com/money/amp/story/5607/9915631",
-"s": "money.udn.com",
-"id": "0c8ba2ed7edd10"
-}
-]
-},
-{
 "id": "2745c94b1f4c77",
 "t": "Preço atual das ações da empresa de robôs (02/12/2026)",
 "r": "",
@@ -11882,6 +12021,37 @@
 "u": "https://m.36kr.com/p/4096397341967364",
 "s": "m.36kr.com",
 "id": "231da709d3590c"
+}
+]
+},
+{
+"id": "2b6455b266f4b0",
+"t": "Investimento em construção CITIC: Espera-se que a IA física e os robôs inaugurem novos catalisadores em dezembro, e é recomendado operar comprado sob a expectativa de maior liquidez -36 Krypton",
+"r": "Para garantir a segurança do seu acesso, o sistema está detectando o ambiente de rede atual. Este processo geralmente leva alguns segundos, aguarde pacientemente.",
+"u": "https://36kr.com/newsflashes/4095783085588994",
+"f": "36kr.com",
+"s": "36kr.com",
+"i": "https://img.36krcdn.com/20191024/v2_1571894049839_img_jpg",
+"d": "2026-12-02T21:58-03:00",
+"c": [
+"ia",
+"negocios",
+"medicina"
+],
+"l": 0,
+"to": "中信建投：12月物理AI及机器人有望迎来新催化，流动性改善预期下建议做多-36氪",
+"lg": "zh",
+"p": 5.0,
+"cr": 2,
+"cv": "36Kr",
+"mx": 2,
+"rx": "Para garantir a segurança do seu acesso, o sistema está detectando o ambiente de rede atual. Este processo geralmente leva alguns segundos, aguarde pacientemente.",
+"o": [
+{
+"f": "36kr",
+"u": "https://www.36kr.com/newsflashes/4095783085588994",
+"s": "36kr.com",
+"id": "890527ac887fe7"
 }
 ]
 },
@@ -13758,37 +13928,6 @@
 "u": "https://eu.36kr.com/zh/p/4095846204610434",
 "s": "eu.36kr.com",
 "id": "c5817263f48092"
-}
-]
-},
-{
-"id": "2b6455b266f4b0",
-"t": "Investimento em construção CITIC: Espera-se que a IA física e os robôs inaugurem novos catalisadores em dezembro, e é recomendado operar comprado sob a expectativa de maior liquidez -36 Krypton",
-"r": "Para garantir a segurança do seu acesso, o sistema está detectando o ambiente de rede atual. Este processo geralmente leva alguns segundos, aguarde pacientemente.",
-"u": "https://36kr.com/newsflashes/4095783085588994",
-"f": "36kr.com",
-"s": "36kr.com",
-"i": "",
-"d": "2026-12-02T21:58-03:00",
-"c": [
-"ia",
-"negocios",
-"medicina"
-],
-"l": 0,
-"to": "中信建投：12月物理AI及机器人有望迎来新催化，流动性改善预期下建议做多-36氪",
-"lg": "zh",
-"p": 4.0,
-"cr": 2,
-"cv": "36Kr",
-"mx": 1,
-"rx": "Para garantir a segurança do seu acesso, o sistema está detectando o ambiente de rede atual. Este processo geralmente leva alguns segundos, aguarde pacientemente.",
-"o": [
-{
-"f": "36kr",
-"u": "https://www.36kr.com/newsflashes/4095783085588994",
-"s": "36kr.com",
-"id": "890527ac887fe7"
 }
 ]
 },
@@ -16452,13 +16591,43 @@
 "rx": "O Silicon Valley Humanoids Summit será realizado de 01/12 a 02/12. Além da estreia confirmada do robô humanóide Optimus da Tesla, os principais fabricantes de componentes relacionados a robôs também estão participando do evento, o que inspirou ações globais de conceitos de robôs humanóides e ações de componentes a se recuperarem fortemente nos últimos dias, e também impulsionou a recuperação do desempenho dos três principais índices de robôs do mundo.\nEntre eles, segundo as estatísticas, em 30/11, o índice japonês AI Robot subiu 10,32% na semana passada. Zhuang Weixiang, gerente do ETF Taishin Japan AI Robot (009837), disse que os robôs estão entrando na era da \"produção em massa\". Não importa o quanto as marcas globais de robôs concorram, elas acabarão por ser altamente dependentes do fornecimento japonês de componentes de precisão de alta qualidade, o que contribui para o bom desempenho do preço das ações de médio a longo prazo do ETF Japonês de Robôs."
 },
 {
+"id": "69a941a84d5644",
+"t": "China impõe controles de exportação para alguns robôs com pernas, o preço das ações da Yushu Technology cai | Através do Estreito",
+"r": "(Agência Central de Notícias, Taipei, 1º) O Ministério do Comércio e a Administração Geral das Alfândegas da China anunciaram ontem que implementarão controles de exportação em alguns itens relacionados a robôs com pernas. A Yushu Technology, listada em Xangai e que desenvolve e produz robôs, caiu hoje, fechando em…",
+"u": "https://www.cna.com.tw/news/acn/202612010238.aspx",
+"f": "中央社 CNA",
+"s": "cna.com.tw",
+"i": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
+"d": "2026-12-01T06:05-03:00",
+"c": [
+"quadrupedes",
+"negocios"
+],
+"l": 0,
+"to": "中國對部分腿式機器人實施出口管制宇樹科技股價下挫| 兩岸",
+"lg": "en",
+"p": 7.1,
+"o": [
+{
+"f": "經濟日報",
+"u": "https://money.udn.com/money/story/5603/9913604",
+"s": "money.udn.com",
+"id": "af62cc70599268"
+}
+],
+"cr": 3,
+"cv": "CNA Taiwan",
+"mx": 2,
+"rx": "(Agência Central de Notícias, Taipei, 1º) O Ministério do Comércio e a Administração Geral das Alfândegas da China anunciaram ontem que implementarão controles de exportação em alguns itens relacionados a robôs com pernas. A Yushu Technology, listada em Xangai e que desenvolve e produz robôs, caiu hoje, fechando em queda de 8,04%. O Ministério do Comércio e a Administração Geral das Alfândegas da China emitiram ontem um anúncio, dizendo que, para salvaguardar a segurança e os interesses nacionais, decidiram implementar controlos de exportação em alguns itens relacionados com robôs com pernas.\nUm porta-voz do Ministério do Comércio chinês disse ontem que as medidas envolvem itens que podem ser usados ​​em campos militares, como reconhecimento e eliminação de explosivos (ou eliminação de bombas). São obviamente produtos de dupla utilização e a China implementou controlos de exportação sobre eles de acordo com leis e regulamentos, o que está em linha com as práticas internacionais comuns. O objetivo é salvaguardar a segurança e os interesses nacionais e cumprir obrigações internacionais, como a não proliferação."
+},
+{
 "id": "427fbd3fcf1929",
 "t": "China regula exportações de robôs, ADLINK, NEXCOM e Advantech aproveitam oportunidades de negócios",
 "r": "Sem aviso prévio, o continente introduziu um novo sistema de controlo de exportação para \"robôs com pernas\", estabelecendo restrições aos sistemas operativos e software de simulação ao mesmo tempo, dando aos fabricantes taiwaneses como ADLINK (6166), NEXCOM, Advantech e Lingqun, que estão envolvidos em áreas…",
 "u": "https://money.udn.com/money/story/5612/9914212",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-12-01T16:25-03:00",
 "c": [
 "quadrupedes"
@@ -16487,7 +16656,7 @@
 "u": "https://udn.com/news/story/7240/9914208",
 "f": "UDN",
 "s": "udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-12-01T16:25-03:00",
 "c": [
 "quadrupedes"
@@ -16825,36 +16994,6 @@
 "id": "e50e15c93db746"
 }
 ]
-},
-{
-"id": "69a941a84d5644",
-"t": "China impõe controles de exportação para alguns robôs com pernas, o preço das ações da Yushu Technology cai | Através do Estreito",
-"r": "(Agência Central de Notícias, Taipei, 1º) O Ministério do Comércio e a Administração Geral das Alfândegas da China anunciaram ontem que implementarão controles de exportação em alguns itens relacionados a robôs com pernas. A Yushu Technology, listada em Xangai e que desenvolve e produz robôs, caiu hoje, fechando em…",
-"u": "https://www.cna.com.tw/news/acn/202612010238.aspx",
-"f": "中央社 CNA",
-"s": "cna.com.tw",
-"i": "",
-"d": "2026-12-01T06:05-03:00",
-"c": [
-"quadrupedes",
-"negocios"
-],
-"l": 0,
-"to": "中國對部分腿式機器人實施出口管制宇樹科技股價下挫| 兩岸",
-"lg": "en",
-"p": 6.1,
-"o": [
-{
-"f": "經濟日報",
-"u": "https://money.udn.com/money/story/5603/9913604",
-"s": "money.udn.com",
-"id": "af62cc70599268"
-}
-],
-"cr": 3,
-"cv": "CNA Taiwan",
-"mx": 1,
-"rx": "(Agência Central de Notícias, Taipei, 1º) O Ministério do Comércio e a Administração Geral das Alfândegas da China anunciaram ontem que implementarão controles de exportação em alguns itens relacionados a robôs com pernas. A Yushu Technology, listada em Xangai e que desenvolve e produz robôs, caiu hoje, fechando em queda de 8,04%. O Ministério do Comércio e a Administração Geral das Alfândegas da China emitiram ontem um anúncio, dizendo que, para salvaguardar a segurança e os interesses nacionais, decidiram implementar controlos de exportação em alguns itens relacionados com robôs com pernas.\nUm porta-voz do Ministério do Comércio chinês disse ontem que as medidas envolvem itens que podem ser usados ​​em campos militares, como reconhecimento e eliminação de explosivos (ou eliminação de bombas). São obviamente produtos de dupla utilização e a China implementou controlos de exportação sobre eles de acordo com leis e regulamentos, o que está em linha com as práticas internacionais comuns. O objetivo é salvaguardar a segurança e os interesses nacionais e cumprir obrigações internacionais, como a não proliferação."
 },
 {
 "id": "9e768fed228283",
@@ -20791,7 +20930,7 @@
 "p": 3.5,
 "cr": 3,
 "cv": "CBC",
-"mx": 2
+"mx": 3
 },
 {
 "id": "e4156da2e0f920",
