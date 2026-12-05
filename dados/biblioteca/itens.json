@@ -192,6 +192,24 @@
 ]
 },
 {
+"id": "e24bba949e8718",
+"u": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+"f": "Berkeley AI Research (BAIR)",
+"tipo": "universidade",
+"pais": "EUA",
+"d": "2026-12-03T06:00-03:00",
+"i": "https://bair.berkeley.edu/static/blog/fcs2/task-square.png",
+"inst": "UC Berkeley",
+"to": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+"ro": "FrontierCS 2 is a benchmark of 48 open-ended research and development tasks in 13 areas of computer science, among them ML systems, HPC, databases, cryptography and robotics. Each task is built from a published paper: we delete the paper’s key contribution from its repository and ask an agent to write it back. The…",
+"t": "Exclua o artigo, derrote os autores: apresentando o FrontierCS 2",
+"r": "FrontierCS 2 é uma referência de 48 tarefas abertas de pesquisa e desenvolvimento em 13 áreas da ciência da computação, entre elas sistemas de ML, HPC, bancos de dados, criptografia e robótica. Cada tarefa é construída a partir de um artigo publicado: excluímos a contribuição principal do artigo de seu repositório e pedimos a um agente que a escreva de volta. O…",
+"lg": "en",
+"c": [
+"geral"
+]
+},
+{
 "id": "240f9320c21e03",
 "u": "https://techxplore.com/news/2026-12-people-flawed-robots-mortal-danger.html",
 "f": "Phys.org",
@@ -309,6 +327,24 @@
 "lg": "en",
 "c": [
 "industriais"
+]
+},
+{
+"id": "eab9090ccc5cd6",
+"u": "https://bair.berkeley.edu/blog/2026/12/02/peel/",
+"f": "Berkeley AI Research (BAIR)",
+"tipo": "universidade",
+"pais": "EUA",
+"d": "2026-12-02T06:00-03:00",
+"i": "https://bair.berkeley.edu/static/blog/peel/pipeline.png",
+"inst": "UC Berkeley",
+"to": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
+"ro": "Many essential robotic manipulation tasks – ranging from food preparation to surgery and craftsmanship – remain stubbornly out of reach for autonomous systems. What makes these tasks so difficult? Unlike standard operations (e.g. pick-and-place) where success is binary, tasks like peeling a potato are characterized by…",
+"t": "Como descascar com uma faca: alinhando a manipulação refinada com a preferência humana",
+"r": "Muitas tarefas essenciais de manipulação robótica – desde a preparação de alimentos até à cirurgia e ao artesanato – permanecem teimosamente fora do alcance dos sistemas autónomos. O que torna essas tarefas tão difíceis? Ao contrário das operações padrão (por exemplo, escolher e colocar), onde o sucesso é binário, tarefas como descascar uma batata são caracterizadas por…",
+"lg": "en",
+"c": [
+"medicina"
 ]
 },
 {
