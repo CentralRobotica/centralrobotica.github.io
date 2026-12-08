@@ -1,6 +1,31 @@
 {
 "2026-12-08": [
 {
+"id": "acd9d2cc3e2594",
+"t": "Uma plataforma, muitos robôs: duas empresas canadenses de tecnologia lançam um veículo utilitário robótico na CES 2027",
+"r": "As empresas canadenses InDro Robotics e ENVO Drive Systems estão formando uma parceria para transformar a plataforma elétrica modular UPT em veículos terrestres não tripulados (UGVs) para defesa, resgate, entrega e agricultura. Estreando na CES 2027, o sistema 4WD transporta até 500 kg, percorre até 200 km por carga e adiciona autonomia ao InDro Cortex.",
+"u": "https://www.suasnews.com/2026/12/one-platform-many-robots-two-canadian-technology-companies-debut-a-robotic-utility-vehicle-at-ces-2027/",
+"f": "sUAS News",
+"s": "suasnews.com",
+"i": "https://i0.wp.com/www.suasnews.com/wp-content/uploads/2026/12/cortex.webp?fit=600%2C419&ssl=1",
+"d": "2026-12-08T04:20-03:00",
+"c": [
+"competicoes",
+"defesa",
+"agricolas",
+"resgate"
+],
+"l": 1,
+"to": "One Platform, Many Robots: Two Canadian Technology Companies Debut a Robotic Utility Vehicle at CES 2027",
+"lg": "en",
+"esp": 1,
+"p": 11.6,
+"cr": 3,
+"cv": "sUAS News",
+"mx": 1,
+"rx": "Duas empresas de tecnologia canadenses, InDro Robotics e ENVO Drive Systems, estão colaborando para transformar a plataforma modular de veículos elétricos UPT da ENVO em veículos terrestres não tripulados (UGVs) para resgate e resposta a emergências, segurança e vigilância, agricultura, entrega de última milha e defesa. Eles revelarão o primeiro UPT robótico na CES 2027 em Las Vegas, de 6 a 9 de janeiro de 2027.\nProjetado como um sistema modular “semelhante ao LEGO”, o UPT começa com uma base elétrica de tração nas quatro rodas (chassi, transmissão elétrica e controles) projetada e montada em Burnaby, B.C., que pode ser configurada para mais de 18 aplicações e transportar carga de até 500 kg. Desenvolvido internamente no Canadá, o UPT robótico tem como objetivo reduzir o trabalho de desenvolvimento, os custos de produção e o tempo de implantação em todas as configurações, ao mesmo tempo que oferece uma opção doméstica para defesa, segurança pública e usuários comerciais."
+},
+{
 "id": "c764beb834b47c",
 "t": "China exibe mais recentes robôs, jatos e drones na exposição",
 "r": "Os mais recentes avanços militares e tecnológicos da China estão sendo apresentados ao mundo como parte do maior show aéreo do país, que conta com a presença de oficiais da Força Aérea dos EUA. O espectáculo aéreo surge num contexto de crescente rivalidade estratégica entre a China e os Estados Unidos, à medida que a…",
@@ -119,6 +144,37 @@
 "cv": "Humanoid.guide",
 "mx": 1,
 "rx": "Em uma postagem no LinkedIn, Takayuki Y. descreveu um humanóide bípede navegando por encostas e degraus rochosos, sentindo o terreno e decidindo em tempo real onde e como colocar os pés. A postagem se concentra no posicionamento dos pés enquanto o robô caminha, e não na rota que ele percorre pelo terreno. Uma encosta rochosa e um degrau apresentam problemas diferentes para um bípede. Numa encosta rochosa, o ângulo da superfície e a área disponível para contato podem variar de um ponto de apoio para outro. Em um passo, o pé oscilante precisa passar pela borda antes de pousar em uma altura diferente.\nA postagem não explica como o robô sente o terreno. O comportamento que Takayuki Y. descreve é ​​a ligação entre sentir e caminhar: as informações do terreno informam não apenas onde o próximo pé pousa, mas também como o robô o traz até lá."
+},
+{
+"id": "377a8f0a04f40c",
+"t": "A receita da Junxing-KY nos primeiros 11 meses atingiu um novo recorde no mesmo período, e as engrenagens robóticas serão produzidas em massa no próximo ano",
+"r": "As operações da fábrica de engrenagens de precisão Junxing-KY (4571) continuam a aquecer. Impulsionada pela remessa de novos produtos de ferramentas elétricas, a receita consolidada em novembro atingiu 278 milhões de yuans, um aumento anual de 15,47%, o segundo maior no mesmo período dos anos anteriores. Nos primeiros…",
+"u": "https://stock.ltn.com.tw/article/nvsxwfywm6yz",
+"f": "自由時報",
+"s": "stock.ltn.com.tw",
+"i": "https://img.ltn.com.tw/Upload/business/page/400S/2026/12/08/5666562_1.jpg",
+"d": "2026-12-08T03:55-03:00",
+"c": [
+"negocios",
+"industriais"
+],
+"l": 0,
+"to": "鈞興-KY前11月營收創同期新高 機器人齒輪明年拚量產",
+"lg": "en",
+"p": 6.3,
+"cr": 3,
+"cv": "Liberty Times",
+"mx": 1,
+"rx": "As operações da fábrica de engrenagens de precisão Junxing-KY (4571) continuam a aquecer. Impulsionada pela remessa de novos produtos de ferramentas elétricas, a receita consolidada em novembro atingiu 278 milhões de yuans, um aumento anual de 15,47%, o segundo maior no mesmo período dos anos anteriores. Nos primeiros 11 meses deste ano, a receita acumulou 3,011 bilhões de yuans, um aumento anual de 7,04%, um novo recorde no mesmo período dos anos anteriores. A empresa destacou que a alta temporada para remessas de novos produtos de ferramentas elétricas deverá se estender até janeiro do próximo ano. Além disso, também há relatos de progresso em engrenagens e redutores para robôs de layout. Espera-se que",
+"o": [
+{
+"f": "自由財經",
+"u": "https://ec.ltn.com.tw/article/breakingnews/5666562",
+"s": "ec.ltn.com.tw",
+"id": "70574e305f0e5d"
+}
+],
+"cur": 1
 },
 {
 "id": "9d134ab9f6938f",
@@ -388,6 +444,29 @@
 "rx": "A Diligent Robotics, uma subsidiária da U.S. Serve Robotics, e a Becton Dickinson & Company (BD), uma empresa global de tecnologia médica, estão aplicando tecnologia robótica de ponta ao gerenciamento de medicamentos."
 },
 {
+"id": "39840438f16486",
+"t": "[Relatório] ‘Tanques não tripulados, cães-robôs e grandes drones’ armados com IA… 45 países vêm ver a Indústria de Defesa K",
+"r": "Você pode ver artigos sobre a economia coreana com mais frequência nas pesquisas do Google. No 'K-DEX 2026', que foi inaugurado na maior escala de todos os tempos, as principais empresas de defesa nacionais demonstraram o status global e a capacidade tecnológica da K-Defense, demonstrando um grande número de futuras…",
+"u": "https://www.hankyung.com/article/202612086577i",
+"f": "한국경제",
+"s": "hankyung.com",
+"i": "https://img.hankyung.com/photo/202612/01.46673579.1.jpg",
+"d": "2026-12-08T04:22-03:00",
+"c": [
+"quadrupedes",
+"drones",
+"defesa"
+],
+"l": 0,
+"to": "[르포]'무인전차·로봇개·대드론' AI로 무장…K방산 보러 45개국 총출동",
+"lg": "ko",
+"p": 5.6,
+"cr": 3,
+"cv": "Korea Economic Daily",
+"mx": 1,
+"rx": "Você pode ver artigos sobre a economia coreana com mais frequência nas pesquisas do Google. No 'K-DEX 2026', que foi inaugurado na maior escala de todos os tempos, as principais empresas de defesa nacionais demonstraram o status global e a capacidade tecnológica da K-Defense, demonstrando um grande número de futuras tecnologias de ponta em campos de batalha usando IA e sistemas não tripulados. Alice responderá às perguntas que permaneceram em sua mente enquanto você lia. As informações sobre ações fornecidas pela AI deste serviço são apenas material de referência para fins informativos e não constituem recomendação, conselho ou recomendação de investimento. Os usuários são responsáveis ​​por quaisquer perdas resultantes de seus investimentos."
+},
+{
 "id": "00ab7105e5a26b",
 "t": "Colapso da fusão entre Tesla e SpaceX, preço das ações despenca 10% ｜ Avaliação não pode ser acordada, Tesla Cybercab, robôs enfrentam teste ｜ EUA governo pode fechar, Trump alerta retirada global, interrompe completamente a ajuda à Ucrânia｜2026/12/08 Agência Central de Notícias Global Noon Express",
 "r": "2026/12/08 Destaques de notícias deste episódio:\\n\\n\\n👉A explosão do controle interno de Huida está faltando, Zicheng retira seu endosso e pode reafirmar seu relatório financeiro\\n👉Huida foi exposta e ganhou o contrato secreto, prometendo que sua tecnologia permanecerá nos Estados Unidos\\n👉A fusão com a Space Trump…",
@@ -460,7 +539,8 @@
 "i": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/11/03/Robot%20social%20%e2%80%9cSancho%e2%80%9d%20en%20laboratorio-U73635417860TqX-1200x630@diario_abc.jpg",
 "d": "2026-12-08T02:57-03:00",
 "c": [
-"companhia"
+"companhia",
+"educacao"
 ],
 "l": 0,
 "to": "Sancho, el robot de la UMA que reconoce caras, recuerda conversaciones y sabe identificar emociones",
@@ -515,26 +595,67 @@
 "rx": "AGRIST Co., Ltd., que está promovendo um negócio de tecnologia de alimentos que utiliza robôs de colheita automática equipados com IA para pepinos e pimentões, anunciou que introduzirá gradualmente um total de 10 robôs de colheita desenvolvidos internamente a partir da primavera de 2027 em uma base de demonstração em grande escala para o \"Projeto de Promoção de Criação de Inovação para Pequenas e Médias Empresas (SBIR Fase 3)\" do Ministério da Agricultura, Florestas e Pescas.\nCom a introdução de 10 máquinas, iniciaremos a verificação em grande escala da operação simultânea de múltiplas máquinas, a padronização da operação cooperativa entre humanos e robôs de colheita e a coleta e utilização de dados em toda a instalação. Um total de 10 máquinas, incluindo o robô de colheita automática “Q” equipado com IA (prédio de cultivo de pepino e pimentão verde)"
 },
 {
-"id": "377a8f0a04f40c",
-"t": "A receita da Junxing-KY nos primeiros 11 meses atingiu um novo recorde no mesmo período, e as engrenagens robóticas serão produzidas em massa no próximo ano",
-"r": "As operações da fábrica de engrenagens de precisão Junxing-KY (4571) continuam a aquecer. Impulsionada pela remessa de novos produtos de ferramentas elétricas, a receita consolidada em novembro atingiu 278 milhões de yuans, um aumento anual de 15,47%, o segundo maior no mesmo período dos anos anteriores. Nos primeiros…",
-"u": "https://stock.ltn.com.tw/article/nvsxwfywm6yz",
-"f": "自由時報",
-"s": "stock.ltn.com.tw",
-"i": "https://img.ltn.com.tw/Upload/business/page/400S/2026/12/08/5666562_1.jpg",
-"d": "2026-12-08T03:55-03:00",
+"id": "16ec4b2e9ab306",
+"t": "A “marcação” pode ser deixada para robôs em canteiros de obras com escassez de mão de obra? Será realizado um seminário para falar sobre como utilizar Nikkens de aluguer <09/12/A participação é gratuita>",
+"r": "~Explicar os principais pontos de introdução e utilização com base nos conhecimentos adquiridos através do desenvolvimento e operação do robô de marcação automática \"SUMIDAS\" e exemplos de construção. Num seminário co-organizado pelo Construction RX Consortium para \"IPROS AI-Industry World 2026\" - À medida que a…",
+"u": "https://www.asahi.com/and/pressrelease/17023062",
+"f": "朝日新聞",
+"s": "asahi.com",
+"i": "https://www.asahi.com/and/ogp/ogp_and.png",
+"d": "2026-12-08T03:11-03:00",
 "c": [
-"negocios"
+"geral"
 ],
 "l": 0,
-"to": "鈞興-KY前11月營收創同期新高 機器人齒輪明年拚量產",
-"lg": "en",
+"to": "人手不足の建設現場、「墨出し」はロボットに任せられる？レンタルのニッケンが活用術を語るセミナーを開催＜12/9・参加無料＞",
+"lg": "ja",
 "p": 4.8,
 "cr": 3,
-"cv": "Liberty Times",
-"cur": 1,
+"cv": "Asahi Shimbun",
 "mx": 1,
-"rx": "As operações da fábrica de engrenagens de precisão Junxing-KY (4571) continuam a aquecer. Impulsionada pela remessa de novos produtos de ferramentas elétricas, a receita consolidada em novembro atingiu 278 milhões de yuans, um aumento anual de 15,47%, o segundo maior no mesmo período dos anos anteriores. Nos primeiros 11 meses deste ano, a receita acumulou 3,011 bilhões de yuans, um aumento anual de 7,04%, um novo recorde no mesmo período dos anos anteriores. A empresa destacou que a alta temporada para remessas de novos produtos de ferramentas elétricas deverá se estender até janeiro do próximo ano. Além disso, também há relatos de progresso em engrenagens e redutores para robôs de layout. Espera-se que"
+"rx": "~Explicar os principais pontos de introdução e utilização com base nos conhecimentos adquiridos através do desenvolvimento e operação do robô de marcação automática \"SUMIDAS\" e exemplos de construção. Num seminário co-organizado pelo Construction RX Consortium para \"IPROS AI-Industry World 2026\" - À medida que a escassez de mão-de-obra e de trabalhadores qualificados se torna mais grave nos estaleiros de construção..."
+},
+{
+"id": "ead9fa2adc1bbb",
+"t": "“Aqui nunca são vistos como um obstáculo ao emprego”: no Japão, o robô é visto como o melhor amigo do trabalhador",
+"r": "Para salvar um artigo você deve estar conectado, para poder visualizá-lo em todos os seus dispositivos. DESCRIPTOGRAFIA - No Arquipélago, pioneiro da robotização na indústria desde a década de 1970, as máquinas automatizadas, alimentadas ou não por IA, já compensam a escassez de mão-de-obra associada ao envelhecimento…",
+"u": "https://www.lefigaro.fr/conjoncture/ici-ils-ne-sont-jamais-percus-comme-un-obstacle-a-l-emploi-au-japon-le-robot-vu-comme-le-meilleur-ami-des-travailleurs-20261208",
+"f": "Le Figaro",
+"s": "lefigaro.fr",
+"i": "https://i.f1g.fr/media/cms/1200x630_crop/2026/12/07/1f5a93a627eaa10c0964d5d3b47680798638200597dbaf97d90bcc35963bbfaf.jpg",
+"d": "2026-12-08T04:00-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "«Ici, ils ne sont jamais perçus comme un obstacle à l’emploi» : au Japon, le robot vu comme le meilleur ami des travailleurs",
+"lg": "fr",
+"p": 4.8,
+"cr": 3,
+"cv": "Le Figaro",
+"mx": 1,
+"rx": "Para salvar um artigo você deve estar conectado, para poder visualizá-lo em todos os seus dispositivos. DESCRIPTOGRAFIA - No Arquipélago, pioneiro da robotização na indústria desde a década de 1970, as máquinas automatizadas, alimentadas ou não por IA, já compensam a escassez de mão-de-obra associada ao envelhecimento da população. \"Você sabe que sua mão tem olhos? A mão de um robô não se compara nem à pata de um gato\", observa Alberto Moel. Ele continua apaixonado, mas mantém a cabeça fria... como um crânio de robô.\nEm termos de densidade, a Coreia do Sul domina (1.066 robôs por 10.000 trabalhadores, recorde mundial), seguida por Singapura, Alemanha e Japão, segundo a Federação Internacional de Robótica."
+},
+{
+"id": "867f6c29641bdd",
+"t": "Punch Industry [6165]: Aviso sobre a realização de cerimônia comemorativa da aliança de capital e negócios com Robot Bank Co., Ltd. 8 de dezembro de 2026 (divulgação oportuna): Nikkei Company Information DIGITAL",
+"r": "8 de dezembro de 2026 O documento de divulgação da Punch Industries [6165] ``Aviso sobre a realização da cerimônia para comemorar a aliança de capital e negócios com Robot Bank Co., Ltd.'' pode ser visualizado. Os materiais podem ser baixados em PDF",
+"u": "https://www.nikkei.com/nkd/disclosure/tdnr/20261208593263/",
+"f": "日本経済新聞",
+"s": "nikkei.com",
+"i": "https://www.nikkei.com/nkd/disclosure/tdnr/20261208593263/thumbnail/?ttype=ogp",
+"d": "2026-12-08T04:00-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "パンチ工業[6165]：ロボットバンク株式会社との資本業務提携の記念セレモニー開催に関するお知らせ 2026年12月8日(適時開示) ：日経会社情報DIGITAL",
+"lg": "ja",
+"p": 4.8,
+"cr": 3,
+"cv": "Nikkei Asia",
+"mx": 1,
+"rx": "8 de dezembro de 2026 O documento de divulgação da Punch Industries [6165] ``Aviso sobre a realização da cerimônia para comemorar a aliança de capital e negócios com Robot Bank Co., Ltd.'' pode ser visualizado. Os materiais podem ser baixados em PDF"
 },
 {
 "id": "2d41100bec67dc",
@@ -693,7 +814,8 @@
 "i": "https://e27.co/img/events/17845/3640392f-bb34-45b1-b75c-936bdcdb9c1e-lead-image.png",
 "d": "2026-12-08T03:23-03:00",
 "c": [
-"ia"
+"ia",
+"negocios"
 ],
 "l": 0,
 "to": "Physical AI Hackathon by Hebbian Robotics & OpenAI",
@@ -714,7 +836,8 @@
 "i": "",
 "d": "2026-12-08T03:45-03:00",
 "c": [
-"humanoides"
+"humanoides",
+"medicina"
 ],
 "l": 0,
 "to": "机构：预估2027年全球人形机器人出货量上看15万台",
@@ -722,7 +845,7 @@
 "p": 3.3,
 "cr": 2,
 "cv": "36Kr",
-"mx": 1,
+"mx": 2,
 "rx": "Para garantir a segurança do seu acesso, o sistema está detectando o ambiente de rede atual. Este processo geralmente leva alguns segundos, aguarde pacientemente."
 },
 {
@@ -787,6 +910,27 @@
 "cv": "ASCII.jp",
 "mx": 9,
 "rx": "(Sede: Pequim, China, Presidente: Quan Gang), que fabrica e desenvolve aspiradores de pó robóticos e aspiradores de pó, tem o prazer de anunciar que seu modelo principal \"Roborock Saros 20 Sonic\" (doravante denominado \"Saros 20 Sonic\") ganhou o prêmio principal na categoria de aspirador de robô de \"mybest AWARD 2026\" patrocinado pela mybest Co., Ltd."
+},
+{
+"id": "2c923688edc4de",
+"t": "AVerMedia realiza demonstração de controle remoto (teleoperação) de mão robótica que qualquer pessoa pode experimentar no Yokohama Robot World 2026",
+"r": "(Chiyoda-ku, Tóquio) conduzirá uma demonstração de controle remoto (teleoperação) de uma mão robótica que qualquer pessoa pode experimentar usando o dispositivo de IA de ponta e o robô manual da AVerMedia no \"Yokohama Robot World 2026\" a ser realizado no Pacifico Yokohama de quinta-feira, 10 de dezembro a sexta-feira…",
+"u": "https://ascii.jp/elem/000/004/458/4458980/",
+"f": "ASCII.jp",
+"s": "ascii.jp",
+"i": "",
+"d": "2026-12-08T03:57-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "AVerMedia、横浜ロボットワールド2026にて、どなたでも体験できるロボットハンドの遠隔操作（テレオペレーション）のデモを実施",
+"lg": "ja",
+"p": 2.5,
+"cr": 2,
+"cv": "ASCII.jp",
+"mx": 1,
+"rx": "(Chiyoda-ku, Tóquio) conduzirá uma demonstração de controle remoto (teleoperação) de uma mão robótica que qualquer pessoa pode experimentar usando o dispositivo de IA de ponta e o robô manual da AVerMedia no \"Yokohama Robot World 2026\" a ser realizado no Pacifico Yokohama de quinta-feira, 10 de dezembro a sexta-feira, 11 de dezembro de 2026. Espera-se que esta tecnologia de operação remota (teleoperação) seja usado em uma ampla variedade de campos no futuro, incluindo cirurgia remota usando robôs, suporte médico e trabalho de precisão em áreas de desastre e ambientes perigosos."
 }
 ],
 "2026-12-07": [
@@ -1507,6 +1651,36 @@
 "cv": "Liberty Times",
 "mx": 1,
 "rx": "Qunguang (2385), um importante fabricante de componentes eletrônicos, beneficiou-se da recuperação no impulso das remessas de suas duas principais linhas de produtos de imagem e fontes de alimentação. Sua receita em novembro foi de 6,06 bilhões de yuans, um aumento mensal de 7,3% e uma diminuição anual de 21,6%. Nos primeiros 11 meses deste ano, a receita acumulada foi de 76,76 bilhões de yuans, uma redução anual de 12,5%. Qunguang disse que o projeto de inicialização de robôs dos EUA entrou no estágio de fornecimento estável de pequenos volumes. Com o envio bem-sucedido de produtos de imagem de drones para clientes dos EUA, as operações podem ser esperadas no próximo ano."
+},
+{
+"id": "20533e4cd843f2",
+"t": "Compal entra no sistema de logística hospitalar dos EUA “O que vendemos não são robôs, mas serviços”",
+"r": "Compal (2324), um importante OEM de eletrônicos, está aproveitando a oportunidade de negócios de robôs médicos, não apenas para obter lucro bruto de hardware, mas também para obter receitas de serviços de longo prazo. Yang Boxian, vice-presidente do Compal Innovation Research Institute, revelou que os seus robôs…",
+"u": "https://udn.com/news/story/7240/9925148?from=udn-relatednews_ch2",
+"f": "UDN",
+"s": "udn.com",
+"i": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/07/35589386.png&M=1&s=Y&x=0&y=0&sw=792&sh=528&exp=3600",
+"d": "2026-12-07T04:44-03:00",
+"c": [
+"medicina",
+"logistica"
+],
+"l": 0,
+"to": "仁寶切入美國醫院後勤系統 「賣的不是機器人，是服務」",
+"lg": "en",
+"p": 6.3,
+"cr": 3,
+"cv": "United Daily News",
+"mx": 1,
+"rx": "Compal (2324), um importante OEM de eletrônicos, está aproveitando a oportunidade de negócios de robôs médicos, não apenas para obter lucro bruto de hardware, mas também para obter receitas de serviços de longo prazo. Yang Boxian, vice-presidente do Compal Innovation Research Institute, revelou que os seus robôs médicos deverão iniciar a produção experimental em massa na fábrica de Pingzhen no final de dezembro deste ano, e entrarão no mercado dos EUA no próximo ano, com a primeira paragem prevista para Seattle. Diferente do modelo tradicional de vendas de hardware, a Compal se concentrará em um modelo de cobrança de serviços baseado em assinatura nos Estados Unidos. Espera-se que o negócio de robôs médicos comece a contribuir para a receita no próximo ano.\nYang Boxian revelou que o robô médico entrou agora na fase PVT (Teste de Verificação de Produção), que é o último obstáculo antes da produção formal em massa. Espera-se que a produção experimental em massa seja iniciada na fábrica da cidade de Renbaoping no final de dezembro deste ano.",
+"o": [
+{
+"f": "udn",
+"u": "https://udn.com/news/story/7240/9925148",
+"s": "udn.com",
+"id": "85b33f01cfe758"
+}
+]
 },
 {
 "id": "59766b7377f4c3",
@@ -2828,28 +3002,6 @@
 "cv": "Dong-A Ilbo",
 "mx": 1,
 "rx": "Um grande número de grandes empresas de defesa nacionais está a participar na “Exposição Internacional da Indústria de Defesa da Força Terrestre da Coreia (K-dex)”, uma exposição relacionada com a indústria de defesa e armas terrestres da Coreia. Cada empresa desenvolverá tecnologias de defesa de ponta, como sistemas de comando e controle conectados a satélites ou combinados com inteligência artificial (IA) e armas militares não tripuladas."
-},
-{
-"id": "20533e4cd843f2",
-"t": "Compal entra no sistema de logística hospitalar dos EUA “O que vendemos não são robôs, mas serviços”",
-"r": "Compal (2324), um importante OEM de eletrônicos, está aproveitando a oportunidade de negócios de robôs médicos, não apenas para obter lucro bruto de hardware, mas também para obter receitas de serviços de longo prazo. Yang Boxian, vice-presidente do Compal Innovation Research Institute, revelou que os seus robôs…",
-"u": "https://udn.com/news/story/7240/9925148?from=udn-relatednews_ch2",
-"f": "UDN",
-"s": "udn.com",
-"i": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/07/35589386.png&M=1&s=Y&x=0&y=0&sw=792&sh=528&exp=3600",
-"d": "2026-12-07T04:44-03:00",
-"c": [
-"medicina",
-"logistica"
-],
-"l": 0,
-"to": "仁寶切入美國醫院後勤系統 「賣的不是機器人，是服務」",
-"lg": "en",
-"p": 4.8,
-"cr": 3,
-"cv": "United Daily News",
-"mx": 1,
-"rx": "Compal (2324), um importante OEM de eletrônicos, está aproveitando a oportunidade de negócios de robôs médicos, não apenas para obter lucro bruto de hardware, mas também para obter receitas de serviços de longo prazo. Yang Boxian, vice-presidente do Compal Innovation Research Institute, revelou que os seus robôs médicos deverão iniciar a produção experimental em massa na fábrica de Pingzhen no final de dezembro deste ano, e entrarão no mercado dos EUA no próximo ano, com a primeira paragem prevista para Seattle. Diferente do modelo tradicional de vendas de hardware, a Compal se concentrará em um modelo de cobrança de serviços baseado em assinatura nos Estados Unidos. Espera-se que o negócio de robôs médicos comece a contribuir para a receita no próximo ano.\nYang Boxian revelou que o robô médico entrou agora na fase PVT (Teste de Verificação de Produção), que é o último obstáculo antes da produção formal em massa. Espera-se que a produção experimental em massa seja iniciada na fábrica da cidade de Renbaoping no final de dezembro deste ano."
 },
 {
 "id": "f4523d942813da",
@@ -15800,36 +15952,6 @@
 ]
 },
 {
-"id": "6929b30d348ab7",
-"t": "KPMG: Empresas com aplicação em larga escala de robôs inteligentes devem prestar atenção a 3 contas | Sankei",
-"r": "Chen Qikai, apresentador da KPMG Anhou Jianye Industrial Industry, disse hoje em uma sessão de compartilhamento de mídia que, com o desenvolvimento da IA, a competição por robôs humanóides está passando da exibição completa da máquina para a comercialização e produção em massa em grande escala. A cadeia de valor…",
-"u": "https://www.cna.com.tw/news/afe/202612030213.aspx",
-"f": "中央社 CNA",
-"s": "cna.com.tw",
-"i": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
-"d": "2026-12-03T05:36-03:00",
-"c": [
-"ia",
-"humanoides"
-],
-"l": 0,
-"to": "KPMG：智慧機器人規模化應用企業留意3本帳| 產經",
-"lg": "en",
-"p": 7.1,
-"cr": 3,
-"cv": "CNA Taiwan",
-"mx": 2,
-"rx": "Chen Qikai, apresentador da KPMG Anhou Jianye Industrial Industry, disse hoje em uma sessão de compartilhamento de mídia que, com o desenvolvimento da IA, a competição por robôs humanóides está passando da exibição completa da máquina para a comercialização e produção em massa em grande escala. A cadeia de valor industrial também se estenderá desde a fabricação completa de máquinas até elos-chave, como juntas de potência, redutores, servomotores e acionamentos, sensores, visão mecânica, computadores industriais e plataformas de computação de IA.\nEm segundo lugar, no que diz respeito às contas fiscais relacionadas com a estratégia fiscal, Ye Jianlang, contabilista do Departamento Fiscal da KPMG Anhou Jianye, disse que quando as empresas planeiam investimentos no estrangeiro, podem avaliar simultaneamente as isenções de imposto sobre o rendimento, isenções fiscais e subsídios de I&D fornecidos por vários países para a produção de alta tecnologia, indústrias de IA e equipamentos inteligentes, e incorporá-los na tomada de decisões.",
-"o": [
-{
-"f": "經濟日報",
-"u": "https://money.udn.com/money/amp/story/5612/9918410",
-"s": "money.udn.com",
-"id": "a38e9324235a81"
-}
-]
-},
-{
 "id": "72bfc85bda1d09",
 "t": "Dançando, conversando... Robôs humanóides estacionados na vila de saúde de Chang Gung",
 "r": "Taiwan entrou numa sociedade superenvelhecida e tem escassez de mão-de-obra para cuidados médicos. Os robôs podem se tornar assistentes poderosos da equipe médica? O Sistema Médico Memorial Chang Gung exibiu ontem quatro robôs médicos na Exposição de Tecnologia Médica, entre os quais o robô humanóide \"Xiao Qi\" atraiu…",
@@ -16454,6 +16576,36 @@
 "u": "https://dbr.donga.com/kfocus/view/article_no/4101",
 "s": "dbr.donga.com",
 "id": "12e0b9339f597f"
+}
+]
+},
+{
+"id": "6929b30d348ab7",
+"t": "KPMG: Empresas com aplicação em larga escala de robôs inteligentes devem prestar atenção a 3 contas | Sankei",
+"r": "Chen Qikai, apresentador da KPMG Anhou Jianye Industrial Industry, disse hoje em uma sessão de compartilhamento de mídia que, com o desenvolvimento da IA, a competição por robôs humanóides está passando da exibição completa da máquina para a comercialização e produção em massa em grande escala. A cadeia de valor…",
+"u": "https://www.cna.com.tw/news/afe/202612030213.aspx",
+"f": "中央社 CNA",
+"s": "cna.com.tw",
+"i": "",
+"d": "2026-12-03T05:36-03:00",
+"c": [
+"ia",
+"humanoides"
+],
+"l": 0,
+"to": "KPMG：智慧機器人規模化應用企業留意3本帳| 產經",
+"lg": "en",
+"p": 6.1,
+"cr": 3,
+"cv": "CNA Taiwan",
+"mx": 1,
+"rx": "Chen Qikai, apresentador da KPMG Anhou Jianye Industrial Industry, disse hoje em uma sessão de compartilhamento de mídia que, com o desenvolvimento da IA, a competição por robôs humanóides está passando da exibição completa da máquina para a comercialização e produção em massa em grande escala. A cadeia de valor industrial também se estenderá desde a fabricação completa de máquinas até elos-chave, como juntas de potência, redutores, servomotores e acionamentos, sensores, visão mecânica, computadores industriais e plataformas de computação de IA.\nEm segundo lugar, no que diz respeito às contas fiscais relacionadas com a estratégia fiscal, Ye Jianlang, contabilista do Departamento Fiscal da KPMG Anhou Jianye, disse que quando as empresas planeiam investimentos no estrangeiro, podem avaliar simultaneamente as isenções de imposto sobre o rendimento, isenções fiscais e subsídios de I&D fornecidos por vários países para a produção de alta tecnologia, indústrias de IA e equipamentos inteligentes, e incorporá-los na tomada de decisões.",
+"o": [
+{
+"f": "經濟日報",
+"u": "https://money.udn.com/money/amp/story/5612/9918410",
+"s": "money.udn.com",
+"id": "a38e9324235a81"
 }
 ]
 },
@@ -22520,37 +22672,6 @@
 ]
 },
 {
-"id": "b21ece677b41e9",
-"t": "Speria e Apelie Robotics fazem parceria para explorar automação inteligente na avicultura",
-"r": "A parceria de pesquisa e desenvolvimento avaliará inicialmente a tecnologia que circula pelos aviários sob supervisão humana para incentivar a movimentação dos rebanhos e o acesso a ração e água.",
-"u": "http://www.RoboticsTomorrow.com/news/2026/12/02/speria-and-apelie-robotics-partner-to-explore-intelligent-automation-in-poultry-farming/27463",
-"f": "Robotics Tomorrow",
-"s": "roboticstomorrow.com",
-"i": "https://www.roboticstomorrow.com/images/facebooknews.jpg",
-"d": "2026-12-02T10:17-03:00",
-"c": [
-"negocios",
-"agricolas"
-],
-"l": 0,
-"to": "Speria and Apelie Robotics Partner to Explore Intelligent Automation in Poultry Farming",
-"lg": "en",
-"esp": 1,
-"p": 7.1,
-"o": [
-{
-"f": "AFP.com",
-"u": "https://www.afp.com/en/external-communications/speria-and-apelie-robotics-partner-explore-intelligent-automation-poultry",
-"s": "afp.com",
-"id": "d96bf5df04d58a"
-}
-],
-"cr": 3,
-"cv": "Robotics Tomorrow",
-"mx": 2,
-"rx": "A parceria de pesquisa e desenvolvimento avaliará inicialmente a tecnologia que circula pelos aviários sob supervisão humana para incentivar a movimentação dos rebanhos e o acesso a ração e água. A Speria e a Apelie Robotics, uma empresa de pesquisa e desenvolvimento e controladora da AviRobots, estão formando uma parceria para explorar como a automação inteligente e a robótica poderiam ser implementadas em granjas avícolas, ajudando agricultores e integradores a lidar com a escassez de mão de obra, melhorar as operações diárias e apoiar o bem-estar animal. “Esta parceria nos dá a oportunidade de aprofundar nossa compreensão das operações agrícolas e da saúde animal e explorar como a automação inteligente pode apoiar os agricultores em seu trabalho diário”, disse Pia Brantgärde Linder, presidente global da Speria e vice-presidente do grupo (GVP) do Munters Group."
-},
-{
 "id": "7ff65b9c2c7df8",
 "t": "WEFLO abre centro de serviços na Califórnia para fornecer suporte local aos fabricantes de drones de defesa dos EUA",
 "r": "WEFLO abriu o SIGNAL X, um centro de serviços em Yorba Linda, Califórnia, fornecendo aos fabricantes de drones de defesa e UAV dos EUA suporte de engenharia no local, demonstrações de diagnóstico DRQC ao vivo e serviço pós-venda. Desenvolvido pelo FloONE AI Suite e verti-Pit, a detecção precoce de falhas do WEFLO ajuda os fabricantes a escalar…",
@@ -22727,35 +22848,6 @@
 "cv": "Robot Newspaper",
 "mx": 1,
 "rx": "Planta de produção de redutores e atuadores da SBB Tech localizada em Ipjang-myeon, Cheonan-si, Chungcheongnam-do. As empresas japonesas assumiram a liderança ao localizar com sucesso redutores harmônicos pela primeira vez na Coreia."
-},
-{
-"id": "8e2a4feff1b1f3",
-"t": "As ações de Taiwan abriram em alta, mas fecharam em queda de 288 pontos, as ações do conceito de robô se fortaleceram | Títulos",
-"r": "As principais ações de valor foram mistas. TSMC subiu 30 yuans para fechar em 2.310 yuans, ou 1,32%; MediaTek caiu 235 yuans, para fechar em 3.925 yuans, ou 5,65%; A Delta Electronics caiu. 40 yuans, fechando em 1.125 yuans, uma queda de 3,43%, Hon Hai caiu 2,5 yuans, fechando em 224 yuans, uma queda de 1,1%, Quanta…",
-"u": "https://www.cna.com.tw/news/afe/202612020165.aspx",
-"f": "中央社 CNA",
-"s": "cna.com.tw",
-"i": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
-"d": "2026-12-02T03:13-03:00",
-"c": [
-"negocios"
-],
-"l": 0,
-"to": "台股開高走低收跌288點機器人概念股走強| 證券",
-"lg": "en",
-"p": 6.3,
-"cr": 3,
-"cv": "CNA Taiwan",
-"mx": 2,
-"rx": "As principais ações de valor foram mistas. TSMC subiu 30 yuans para fechar em 2.310 yuans, ou 1,32%; MediaTek caiu 235 yuans, para fechar em 3.925 yuans, ou 5,65%; A Delta Electronics caiu. 40 yuans, fechando em 1.125 yuans, uma queda de 3,43%, Hon Hai caiu 2,5 yuans, fechando em 224 yuans, uma queda de 1,1%, Quanta caiu 3 yuans, fechando em 273,5 yuans, uma queda de 1,08%.\nAlgumas ações de conceitos de robôs tiveram um forte desempenho, com Bintai e Gongzhun fechando em seu limite diário de 30,9 yuans e 71 yuans, respectivamente; A Dayin Microsystems atingiu seu limite diário de 231 yuans e fechou em 223 yuans, um aumento de 6,19%. Mengli subiu 7,5 yuans, fechando em 170,5 yuans, um aumento de 4,6%.",
-"o": [
-{
-"f": "經濟日報",
-"u": "https://money.udn.com/money/amp/story/5607/9915631",
-"s": "money.udn.com",
-"id": "0c8ba2ed7edd10"
-}
-]
 },
 {
 "id": "fa8d3be7e195b7",
@@ -22961,6 +23053,37 @@
 "id": "e86aca86e366b1"
 }
 ]
+},
+{
+"id": "b21ece677b41e9",
+"t": "Speria e Apelie Robotics fazem parceria para explorar automação inteligente na avicultura",
+"r": "A parceria de pesquisa e desenvolvimento avaliará inicialmente a tecnologia que circula pelos aviários sob supervisão humana para incentivar a movimentação dos rebanhos e o acesso a ração e água.",
+"u": "http://www.RoboticsTomorrow.com/news/2026/12/02/speria-and-apelie-robotics-partner-to-explore-intelligent-automation-in-poultry-farming/27463",
+"f": "Robotics Tomorrow",
+"s": "roboticstomorrow.com",
+"i": "",
+"d": "2026-12-02T10:17-03:00",
+"c": [
+"negocios",
+"agricolas"
+],
+"l": 0,
+"to": "Speria and Apelie Robotics Partner to Explore Intelligent Automation in Poultry Farming",
+"lg": "en",
+"esp": 1,
+"p": 6.1,
+"o": [
+{
+"f": "AFP.com",
+"u": "https://www.afp.com/en/external-communications/speria-and-apelie-robotics-partner-explore-intelligent-automation-poultry",
+"s": "afp.com",
+"id": "d96bf5df04d58a"
+}
+],
+"cr": 3,
+"cv": "Robotics Tomorrow",
+"mx": 1,
+"rx": "A parceria de pesquisa e desenvolvimento avaliará inicialmente a tecnologia que circula pelos aviários sob supervisão humana para incentivar a movimentação dos rebanhos e o acesso a ração e água. A Speria e a Apelie Robotics, uma empresa de pesquisa e desenvolvimento e controladora da AviRobots, estão formando uma parceria para explorar como a automação inteligente e a robótica poderiam ser implementadas em granjas avícolas, ajudando agricultores e integradores a lidar com a escassez de mão de obra, melhorar as operações diárias e apoiar o bem-estar animal. “Esta parceria nos dá a oportunidade de aprofundar nossa compreensão das operações agrícolas e da saúde animal e explorar como a automação inteligente pode apoiar os agricultores em seu trabalho diário”, disse Pia Brantgärde Linder, presidente global da Speria e vice-presidente do grupo (GVP) do Munters Group."
 },
 {
 "id": "e0a0ea5c46fb5f",
@@ -24000,6 +24123,35 @@
 "cv": "Liberty Times",
 "mx": 1,
 "rx": "A startup americana de robótica “Figure AI” anunciou recentemente a aposentadoria de seu robô humanóide “Figure 02”, enviando-o para a fornalha, em homenagem ao final do clássico filme de ficção científica de 1991 “Terminator 2: Judgment Day”. O robô humanóide “Figura 02” entra na fornalha de diferentes maneiras. Na imagem, o robô humanóide aposentado “Figura 02” homenageia o clássico filme O Exterminador do Futuro, pisando em um gancho de corrente para entrar na fornalha.\nA empresa \"Figure AI\" convidou o astro de Hollywood Arnold Schwarzenegger para testemunhar, e ele pessoalmente apertou o botão para enviar um dos robôs humanóides \"Figura 02\" para a fornalha."
+},
+{
+"id": "8e2a4feff1b1f3",
+"t": "As ações de Taiwan abriram em alta, mas fecharam em queda de 288 pontos, as ações do conceito de robô se fortaleceram | Títulos",
+"r": "As principais ações de valor foram mistas. TSMC subiu 30 yuans para fechar em 2.310 yuans, ou 1,32%; MediaTek caiu 235 yuans, para fechar em 3.925 yuans, ou 5,65%; A Delta Electronics caiu. 40 yuans, fechando em 1.125 yuans, uma queda de 3,43%, Hon Hai caiu 2,5 yuans, fechando em 224 yuans, uma queda de 1,1%, Quanta…",
+"u": "https://www.cna.com.tw/news/afe/202612020165.aspx",
+"f": "中央社 CNA",
+"s": "cna.com.tw",
+"i": "",
+"d": "2026-12-02T03:13-03:00",
+"c": [
+"negocios"
+],
+"l": 0,
+"to": "台股開高走低收跌288點機器人概念股走強| 證券",
+"lg": "en",
+"p": 5.3,
+"cr": 3,
+"cv": "CNA Taiwan",
+"mx": 1,
+"rx": "As principais ações de valor foram mistas. TSMC subiu 30 yuans para fechar em 2.310 yuans, ou 1,32%; MediaTek caiu 235 yuans, para fechar em 3.925 yuans, ou 5,65%; A Delta Electronics caiu. 40 yuans, fechando em 1.125 yuans, uma queda de 3,43%, Hon Hai caiu 2,5 yuans, fechando em 224 yuans, uma queda de 1,1%, Quanta caiu 3 yuans, fechando em 273,5 yuans, uma queda de 1,08%.\nAlgumas ações de conceitos de robôs tiveram um forte desempenho, com Bintai e Gongzhun fechando em seu limite diário de 30,9 yuans e 71 yuans, respectivamente; A Dayin Microsystems atingiu seu limite diário de 231 yuans e fechou em 223 yuans, um aumento de 6,19%. Mengli subiu 7,5 yuans, fechando em 170,5 yuans, um aumento de 4,6%.",
+"o": [
+{
+"f": "經濟日報",
+"u": "https://money.udn.com/money/amp/story/5607/9915631",
+"s": "money.udn.com",
+"id": "0c8ba2ed7edd10"
+}
+]
 },
 {
 "id": "2745c94b1f4c77",
@@ -28897,43 +29049,13 @@
 "rx": "O Silicon Valley Humanoids Summit será realizado de 01/12 a 02/12. Além da estreia confirmada do robô humanóide Optimus da Tesla, os principais fabricantes de componentes relacionados a robôs também estão participando do evento, o que inspirou ações globais de conceitos de robôs humanóides e ações de componentes a se recuperarem fortemente nos últimos dias, e também impulsionou a recuperação do desempenho dos três principais índices de robôs do mundo.\nEntre eles, segundo as estatísticas, em 30/11, o índice japonês AI Robot subiu 10,32% na semana passada. Zhuang Weixiang, gerente do ETF Taishin Japan AI Robot (009837), disse que os robôs estão entrando na era da \"produção em massa\". Não importa o quanto as marcas globais de robôs concorram, elas acabarão por ser altamente dependentes do fornecimento japonês de componentes de precisão de alta qualidade, o que contribui para o bom desempenho do preço das ações de médio a longo prazo do ETF Japonês de Robôs."
 },
 {
-"id": "69a941a84d5644",
-"t": "China impõe controles de exportação para alguns robôs com pernas, o preço das ações da Yushu Technology cai | Através do Estreito",
-"r": "(Agência Central de Notícias, Taipei, 1º) O Ministério do Comércio e a Administração Geral das Alfândegas da China anunciaram ontem que implementarão controles de exportação em alguns itens relacionados a robôs com pernas. A Yushu Technology, listada em Xangai e que desenvolve e produz robôs, caiu hoje, fechando em…",
-"u": "https://www.cna.com.tw/news/acn/202612010238.aspx",
-"f": "中央社 CNA",
-"s": "cna.com.tw",
-"i": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
-"d": "2026-12-01T06:05-03:00",
-"c": [
-"quadrupedes",
-"negocios"
-],
-"l": 0,
-"to": "中國對部分腿式機器人實施出口管制宇樹科技股價下挫| 兩岸",
-"lg": "en",
-"p": 7.1,
-"o": [
-{
-"f": "經濟日報",
-"u": "https://money.udn.com/money/story/5603/9913604",
-"s": "money.udn.com",
-"id": "af62cc70599268"
-}
-],
-"cr": 3,
-"cv": "CNA Taiwan",
-"mx": 2,
-"rx": "(Agência Central de Notícias, Taipei, 1º) O Ministério do Comércio e a Administração Geral das Alfândegas da China anunciaram ontem que implementarão controles de exportação em alguns itens relacionados a robôs com pernas. A Yushu Technology, listada em Xangai e que desenvolve e produz robôs, caiu hoje, fechando em queda de 8,04%. O Ministério do Comércio e a Administração Geral das Alfândegas da China emitiram ontem um anúncio, dizendo que, para salvaguardar a segurança e os interesses nacionais, decidiram implementar controlos de exportação em alguns itens relacionados com robôs com pernas.\nUm porta-voz do Ministério do Comércio chinês disse ontem que as medidas envolvem itens que podem ser usados ​​em campos militares, como reconhecimento e eliminação de explosivos (ou eliminação de bombas). São obviamente produtos de dupla utilização e a China implementou controlos de exportação sobre eles de acordo com leis e regulamentos, o que está em linha com as práticas internacionais comuns. O objetivo é salvaguardar a segurança e os interesses nacionais e cumprir obrigações internacionais, como a não proliferação."
-},
-{
 "id": "427fbd3fcf1929",
 "t": "China regula exportações de robôs, ADLINK, NEXCOM e Advantech aproveitam oportunidades de negócios",
 "r": "Sem aviso prévio, o continente introduziu um novo sistema de controlo de exportação para \"robôs com pernas\", estabelecendo restrições aos sistemas operativos e software de simulação ao mesmo tempo, dando aos fabricantes taiwaneses como ADLINK (6166), NEXCOM, Advantech e Lingqun, que estão envolvidos em áreas…",
 "u": "https://money.udn.com/money/story/5612/9914212",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://money.udn.com/static/img/moneyudn.jpg",
+"i": "https://udn.com/static/img/UDN_BABY.png",
 "d": "2026-12-01T16:25-03:00",
 "c": [
 "quadrupedes"
@@ -28962,7 +29084,7 @@
 "u": "https://udn.com/news/story/7240/9914208",
 "f": "UDN",
 "s": "udn.com",
-"i": "https://money.udn.com/static/img/moneyudn.jpg",
+"i": "https://udn.com/static/img/UDN_BABY.png",
 "d": "2026-12-01T16:25-03:00",
 "c": [
 "quadrupedes"
@@ -29300,6 +29422,36 @@
 "id": "e50e15c93db746"
 }
 ]
+},
+{
+"id": "69a941a84d5644",
+"t": "China impõe controles de exportação para alguns robôs com pernas, o preço das ações da Yushu Technology cai | Através do Estreito",
+"r": "(Agência Central de Notícias, Taipei, 1º) O Ministério do Comércio e a Administração Geral das Alfândegas da China anunciaram ontem que implementarão controles de exportação em alguns itens relacionados a robôs com pernas. A Yushu Technology, listada em Xangai e que desenvolve e produz robôs, caiu hoje, fechando em…",
+"u": "https://www.cna.com.tw/news/acn/202612010238.aspx",
+"f": "中央社 CNA",
+"s": "cna.com.tw",
+"i": "",
+"d": "2026-12-01T06:05-03:00",
+"c": [
+"quadrupedes",
+"negocios"
+],
+"l": 0,
+"to": "中國對部分腿式機器人實施出口管制宇樹科技股價下挫| 兩岸",
+"lg": "en",
+"p": 6.1,
+"o": [
+{
+"f": "經濟日報",
+"u": "https://money.udn.com/money/story/5603/9913604",
+"s": "money.udn.com",
+"id": "af62cc70599268"
+}
+],
+"cr": 3,
+"cv": "CNA Taiwan",
+"mx": 1,
+"rx": "(Agência Central de Notícias, Taipei, 1º) O Ministério do Comércio e a Administração Geral das Alfândegas da China anunciaram ontem que implementarão controles de exportação em alguns itens relacionados a robôs com pernas. A Yushu Technology, listada em Xangai e que desenvolve e produz robôs, caiu hoje, fechando em queda de 8,04%. O Ministério do Comércio e a Administração Geral das Alfândegas da China emitiram ontem um anúncio, dizendo que, para salvaguardar a segurança e os interesses nacionais, decidiram implementar controlos de exportação em alguns itens relacionados com robôs com pernas.\nUm porta-voz do Ministério do Comércio chinês disse ontem que as medidas envolvem itens que podem ser usados ​​em campos militares, como reconhecimento e eliminação de explosivos (ou eliminação de bombas). São obviamente produtos de dupla utilização e a China implementou controlos de exportação sobre eles de acordo com leis e regulamentos, o que está em linha com as práticas internacionais comuns. O objetivo é salvaguardar a segurança e os interesses nacionais e cumprir obrigações internacionais, como a não proliferação."
 },
 {
 "id": "9e768fed228283",
