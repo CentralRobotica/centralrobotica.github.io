@@ -1,1 +1,1 @@
-window.CR_BIB_META={"atualizado": "2026-12-09T17:57-03:00", "total": 1903, "universidades": 443, "arxiv": 1978};
+window.CR_BIB_META={"atualizado": "2026-12-09T18:53-03:00", "total": 1903, "universidades": 443, "arxiv": 1978};
