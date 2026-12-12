@@ -527,7 +527,8 @@
 "i": "https://img.etimg.com/thumb/msid-136681945,width-1200,height-900,overlay-economictimes/news/videos/its-a-catastrophe-drone-footage-shows-scene-of-powerful-explosion-in-serbia.jpg",
 "d": "2026-12-12T10:31-03:00",
 "c": [
-"drones"
+"drones",
+"defesa"
 ],
 "l": 0,
 "to": "'It's a catastrophe': Drone footage shows scene of powerful explosion in Serbia - The Economic Times Video | ET Tv",
@@ -577,7 +578,7 @@
 "p": 4.6,
 "cr": 3,
 "cv": "Nikkei Asia",
-"mx": 1,
+"mx": 2,
 "rx": "Osaka Metro, KDDI e AVITA iniciaram experimentos de demonstração em humanóides que utilizam IA física. Nosso objetivo é introduzir isso no serviço de informações de atendimento ao cliente do Osaka Metro. Exploramos os motivos, as dificuldades e as questões relacionadas ao experimento de demonstração por meio de entrevistas com os envolvidos."
 },
 {
@@ -778,8 +779,8 @@
 "i": "https://hobby.watch.impress.co.jp/img/hbw/list/2164/153/01.jpg",
 "d": "2026-12-12T12:00-03:00",
 "c": [
-"companhia",
-"educacao"
+"educacao",
+"companhia"
 ],
 "l": 0,
 "to": "リアルなカプセル自販機がロボットに完全変形！ カプセルトイファンのワクワク感を具現化した「超合金 ガシャポンステーションロボ」【#魂ネイションズ】",
@@ -1245,6 +1246,40 @@
 "u": "https://ec.ltn.com.tw/article/breakingnews/5670365",
 "s": "ec.ltn.com.tw",
 "id": "b6032132314b25"
+}
+]
+},
+{
+"id": "caefb241de4789",
+"t": "Índia implanta drones, elefantes e forças especiais na caça a um tigre fugitivo",
+"r": "",
+"u": "https://www.reuters.com/business/environment/india-deploys-drones-elephants-special-forces-hunt-an-escaped-tiger-2026-12-11/",
+"f": "Reuters",
+"s": "reuters.com",
+"i": "",
+"d": "2026-12-11T02:42-03:00",
+"c": [
+"drones"
+],
+"l": 0,
+"to": "India deploys drones, elephants and special forces in the hunt for an escaped tiger",
+"lg": "en",
+"p": 6.5,
+"cr": 3,
+"cv": "Reuters",
+"mx": 3,
+"o": [
+{
+"f": "Al Jazeera",
+"u": "https://www.aljazeera.com/news/2026/12/11/drones-and-elephants-join-indias-chaotic-hunt-for-escaped-wild-tiger",
+"s": "aljazeera.com",
+"id": "9cd905481ae2cd"
+},
+{
+"f": "The National",
+"u": "https://www.thenationalnews.com/news/asia/2026/12/11/india-tiger-hunt-chennai/",
+"s": "thenationalnews.com",
+"id": "a9c7005d652f66"
 }
 ]
 },
@@ -2391,34 +2426,6 @@
 "cr": 3,
 "cv": "Robot Newspaper",
 "mx": 3
-},
-{
-"id": "caefb241de4789",
-"t": "Índia implanta drones, elefantes e forças especiais na caça a um tigre fugitivo",
-"r": "",
-"u": "https://www.reuters.com/business/environment/india-deploys-drones-elephants-special-forces-hunt-an-escaped-tiger-2026-12-11/",
-"f": "Reuters",
-"s": "reuters.com",
-"i": "",
-"d": "2026-12-11T02:42-03:00",
-"c": [
-"drones"
-],
-"l": 0,
-"to": "India deploys drones, elephants and special forces in the hunt for an escaped tiger",
-"lg": "en",
-"p": 5.0,
-"cr": 3,
-"cv": "Reuters",
-"mx": 3,
-"o": [
-{
-"f": "Al Jazeera",
-"u": "https://www.aljazeera.com/news/2026/12/11/drones-and-elephants-join-indias-chaotic-hunt-for-escaped-wild-tiger",
-"s": "aljazeera.com",
-"id": "9cd905481ae2cd"
-}
-]
 },
 {
 "id": "8acdd71ac68468",
@@ -8650,6 +8657,26 @@
 "mx": 3
 },
 {
+"id": "bd14ef2a8a2cfe",
+"t": "Veja Rivian mirar em Tesla com impulso autônomo",
+"r": "",
+"u": "https://www.bloomberg.com/news/videos/2026-12-10/rivian-takes-aim-at-tesla-with-self-driving-push-video",
+"f": "Bloomberg.com",
+"s": "bloomberg.com",
+"i": "",
+"d": "2026-12-10T16:22-03:00",
+"c": [
+"autonomos"
+],
+"l": 0,
+"to": "Watch Rivian Takes Aim at Tesla With Self-Driving Push",
+"lg": "en",
+"p": 3.5,
+"cr": 3,
+"cv": "Bloomberg",
+"mx": 1
+},
+{
 "id": "74b1a122491c32",
 "t": "Samsung já testa como funcionarão as redes 6G: inteligência artificial para conectar robôs e fábricas",
 "r": "A Samsung deixa claro que o 6G não depende apenas de antenas ou equipamentos de telecomunicações, mas de inteligência artificial. A marca tem colaborações AI-RAN com KT e SK Telecom na Coreia do Sul, abrangendo desde o lançamento do projeto até a implantação e validação de rede no local no caminho para 6G nativo de…",
@@ -12565,6 +12592,27 @@
 "rx": "Os trabalhadores da Amazon estão trocando tarefas repetitivas de armazém por empregos de robótica mais bem pagos. Mas será que a automação pode criar novas carreiras suficientes?"
 },
 {
+"id": "655d1e0ae18455",
+"t": "Índia diz que ‘incursão de drones’ relatada por Bangladesh foi apenas de aves migratórias",
+"r": "A Índia negou ter violado o espaço aéreo de Bangladesh ao enviar drones para o país vizinho. Os militares de Bangladesh alegaram na segunda-feira que o espaço aéreo do país foi violado por nove drones vindos da fronteira no oeste e no noroeste. A Índia partilha uma fronteira de 4.096 km com o Bangladesh, quase 20% da…",
+"u": "https://www.independent.co.uk/asia/india/india-bangladesh-airspace-violation-drone-bird-b3099331.html",
+"f": "The Independent",
+"s": "independent.co.uk",
+"i": "https://static.independent.co.uk/2026/12/09/05/2280499229..?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+"d": "2026-12-09T07:01-03:00",
+"c": [
+"drones"
+],
+"l": 0,
+"to": "India says ‘drone incursion’ reported by Bangladesh was just migratory birds",
+"lg": "en",
+"p": 4.8,
+"cr": 3,
+"cv": "The Independent",
+"mx": 1,
+"rx": "A Índia negou ter violado o espaço aéreo de Bangladesh ao enviar drones para o país vizinho. Os militares de Bangladesh alegaram na segunda-feira que o espaço aéreo do país foi violado por nove drones vindos da fronteira no oeste e no noroeste. A Índia partilha uma fronteira de 4.096 km com o Bangladesh, quase 20% da qual está largamente aberta. As tensões ao longo da fronteira aumentaram nos últimos meses devido a alegadas deportações forçadas pela Índia, assassinatos e disputas sobre cercas.\nA Índia está a considerar libertar cobras venenosas e crocodilos em rios perto da fronteira como uma alternativa à construção de uma barreira física ao longo de partes da sua fronteira oriental. Os guardas de fronteira do Bangladesh, por outro lado, intensificaram as patrulhas e lançaram campanhas de sensibilização pública ao longo de partes da fronteira devido a preocupações de que a Índia tenha forçado ilegalmente pessoas a entrar no país."
+},
+{
 "id": "07a770802b620f",
 "t": "O tecnólogo-chefe da Amazon Robotics tem um motivo pessoal para querer que os robôs vão além dos armazéns: H",
 "r": "O tecnólogo-chefe da Amazon Robotics, Tye Brady, quer um robô para seu pai. “Meu pai tem 85 anos.",
@@ -12753,6 +12801,27 @@
 "cv": "Nature",
 "mx": 1,
 "rx": "A IA é excelente em algumas formas de raciocínio sofisticado, mas a sua capacidade de converter dados confusos do mundo real num modelo preciso do ambiente é rudimentar em comparação com os humanos. Este «gargalo de perceção» pode limitar a utilidade, a precisão e a fiabilidade dos modelos de IA. “O problema central de muitos modelos atuais de IA é que eles ficam presos em si mesmos – estão tão ocupados raciocinando através de vastos conjuntos de dados que não conseguem olhar para cima ou para fora”, diz Natsuki Kataoka, co-fundador da empresa de robótica baseada em IA Highlanders em Tóquio, Japão.\n“A comunidade de desenvolvimento de IA estava tão focada em melhorar as habilidades de raciocínio em modelos de IA que os problemas de percepção foram ignorados.” A equipe dos Highlanders está usando insights do teste de benchmark MMBU para melhorar as habilidades de percepção do Kepler."
+},
+{
+"id": "5e2353fa6206cb",
+"t": "IA e robótica",
+"r": "A nova tecnologia tem o potencial de transformar e perturbar.",
+"u": "https://www.nature.com/collections/afcbbbfhcc",
+"f": "Nature",
+"s": "nature.com",
+"i": "https://media.springernature.com/w500/nature-cms/uploads/collections/AI_Robotics_HERO_copy-8de7cae9c011c4990e17829b11e56608.jpg",
+"d": "2026-12-09T11:39-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "AI and robotics",
+"lg": "en",
+"p": 4.8,
+"cr": 3,
+"cv": "Nature",
+"mx": 1,
+"rx": "A nova tecnologia tem o potencial de transformar e perturbar."
 },
 {
 "id": "a559a62b39503e",
@@ -13972,6 +14041,28 @@
 "cv": "36Kr",
 "mx": 1,
 "rx": "A empresa suíça de tecnologia robótica Flexion Robotics foi fundada em 2024, dedicada ao desenvolvimento de uma pilha de software autônoma em camadas para robôs. A Flexion Robotics desenvolveu uma pilha de software autônoma em camadas para robôs, que integra grandes modelos de linguagem, modelos de visão-linguagem-ação e modelos de controle de corpo inteiro baseados em Transformer, permitindo que os robôs raciocinem, ajam e se adaptem em ambientes complexos do mundo real, executem tarefas de forma autônoma, sem depender de scripts ou operação remota.\nA pilha de software da Flexion Robotics foi adaptada para mais de 15 plataformas robóticas, incluindo robôs humanóides, plataformas com rodas e manipuladores, com campos de aplicação alvo abrangendo ambientes industriais, logística, fabricação, resposta a desastres e assim por diante. A Flexion Robotics é uma empresa incluída na lista 2026 TOP100 Swiss Startups."
+},
+{
+"id": "a702125780e15d",
+"t": "Quando a inteligência incorporada sai do estágio de demonstração: como as capacidades de engenharia impulsionam avanços para robôs domésticos",
+"r": "Atualmente, a MetaBot está desenvolvendo um robô quadrúpede de consumo para entrar no caminho da inteligência incorporada doméstica. Como pode esta empresa, que acumulou experiência em robôs quadrúpedes industriais, construir um robô doméstico? Esta pequena equipe já havia trabalhado em cães-robôs industriais e…",
+"u": "https://eu.36kr.com/en/p/4104394597811715",
+"f": "36Kr",
+"s": "eu.36kr.com",
+"i": "https://img.36krcdn.com/hsossms/20261209/v2_b65f57043e6b40eb8eeaae0c1b47cc4c@000000_oswg17777oswg480oswg480_img_000?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center",
+"d": "2026-12-09T00:22-03:00",
+"c": [
+"casa",
+"ia"
+],
+"l": 0,
+"to": "When Embodied Intelligence Exits the Demo Stage: How Engineering Capabilities Drive Breakthroughs for Home Robots",
+"lg": "en",
+"p": 3.5,
+"cr": 2,
+"cv": "36Kr",
+"mx": 1,
+"rx": "Atualmente, a MetaBot está desenvolvendo um robô quadrúpede de consumo para entrar no caminho da inteligência incorporada doméstica. Como pode esta empresa, que acumulou experiência em robôs quadrúpedes industriais, construir um robô doméstico? Esta pequena equipe já havia trabalhado em cães-robôs industriais e desenvolveu um ritmo de engenharia extremamente rápido: desenho em 7 dias, processamento em 7 dias e produção de uma máquina completa no 15º dia. Mas a equipe logo percebeu que fabricar produtos de consumo não significa apenas reduzir proporcionalmente os cães-robôs industriais.\nO design de comunicação utilizado anteriormente pela equipe era de cerca de 100 Hz, enquanto o controle motor do cão-robô exigia uma frequência de uma vez por milissegundo, ou seja, 1000 vezes por segundo. A equipe de dados construiu um “avatar sombra” para o cão-robô – um veículo de coleta de dados."
 },
 {
 "id": "c506bc96289034",
@@ -15349,7 +15440,7 @@
 "u": "https://money.udn.com/money/story/5612/9930630?from=edn_related_storybottom",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-12-08T18:00-03:00",
 "c": [
 "geral"
@@ -16156,7 +16247,7 @@
 "u": "https://money.udn.com/money/story/5612/9930062?from=edn_related_storybottom",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-12-08T13:00-03:00",
 "c": [
 "humanoides",
@@ -36683,6 +36774,36 @@
 ]
 },
 {
+"id": "6929b30d348ab7",
+"t": "KPMG: Empresas com aplicação em larga escala de robôs inteligentes devem prestar atenção a 3 contas | Sankei",
+"r": "Chen Qikai, apresentador da KPMG Anhou Jianye Industrial Industry, disse hoje em uma sessão de compartilhamento de mídia que, com o desenvolvimento da IA, a competição por robôs humanóides está passando da exibição completa da máquina para a comercialização e produção em massa em grande escala. A cadeia de valor…",
+"u": "https://www.cna.com.tw/news/afe/202612030213.aspx",
+"f": "中央社 CNA",
+"s": "cna.com.tw",
+"i": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
+"d": "2026-12-03T05:36-03:00",
+"c": [
+"ia",
+"humanoides"
+],
+"l": 0,
+"to": "KPMG：智慧機器人規模化應用企業留意3本帳| 產經",
+"lg": "en",
+"p": 7.1,
+"cr": 3,
+"cv": "CNA Taiwan",
+"mx": 2,
+"rx": "Chen Qikai, apresentador da KPMG Anhou Jianye Industrial Industry, disse hoje em uma sessão de compartilhamento de mídia que, com o desenvolvimento da IA, a competição por robôs humanóides está passando da exibição completa da máquina para a comercialização e produção em massa em grande escala. A cadeia de valor industrial também se estenderá desde a fabricação completa de máquinas até elos-chave, como juntas de potência, redutores, servomotores e acionamentos, sensores, visão mecânica, computadores industriais e plataformas de computação de IA.\nEm segundo lugar, no que diz respeito às contas fiscais relacionadas com a estratégia fiscal, Ye Jianlang, contabilista do Departamento Fiscal da KPMG Anhou Jianye, disse que quando as empresas planeiam investimentos no estrangeiro, podem avaliar simultaneamente as isenções de imposto sobre o rendimento, isenções fiscais e subsídios de I&D fornecidos por vários países para a produção de alta tecnologia, indústrias de IA e equipamentos inteligentes, e incorporá-los na tomada de decisões.",
+"o": [
+{
+"f": "經濟日報",
+"u": "https://money.udn.com/money/amp/story/5612/9918410",
+"s": "money.udn.com",
+"id": "a38e9324235a81"
+}
+]
+},
+{
 "id": "72bfc85bda1d09",
 "t": "Dançando, conversando... Robôs humanóides estacionados na vila de saúde de Chang Gung",
 "r": "Taiwan entrou numa sociedade superenvelhecida e tem escassez de mão-de-obra para cuidados médicos. Os robôs podem se tornar assistentes poderosos da equipe médica? O Sistema Médico Memorial Chang Gung exibiu ontem quatro robôs médicos na Exposição de Tecnologia Médica, entre os quais o robô humanóide \"Xiao Qi\" atraiu…",
@@ -37307,36 +37428,6 @@
 "u": "https://dbr.donga.com/kfocus/view/article_no/4101",
 "s": "dbr.donga.com",
 "id": "12e0b9339f597f"
-}
-]
-},
-{
-"id": "6929b30d348ab7",
-"t": "KPMG: Empresas com aplicação em larga escala de robôs inteligentes devem prestar atenção a 3 contas | Sankei",
-"r": "Chen Qikai, apresentador da KPMG Anhou Jianye Industrial Industry, disse hoje em uma sessão de compartilhamento de mídia que, com o desenvolvimento da IA, a competição por robôs humanóides está passando da exibição completa da máquina para a comercialização e produção em massa em grande escala. A cadeia de valor…",
-"u": "https://www.cna.com.tw/news/afe/202612030213.aspx",
-"f": "中央社 CNA",
-"s": "cna.com.tw",
-"i": "",
-"d": "2026-12-03T05:36-03:00",
-"c": [
-"ia",
-"humanoides"
-],
-"l": 0,
-"to": "KPMG：智慧機器人規模化應用企業留意3本帳| 產經",
-"lg": "en",
-"p": 6.1,
-"cr": 3,
-"cv": "CNA Taiwan",
-"mx": 1,
-"rx": "Chen Qikai, apresentador da KPMG Anhou Jianye Industrial Industry, disse hoje em uma sessão de compartilhamento de mídia que, com o desenvolvimento da IA, a competição por robôs humanóides está passando da exibição completa da máquina para a comercialização e produção em massa em grande escala. A cadeia de valor industrial também se estenderá desde a fabricação completa de máquinas até elos-chave, como juntas de potência, redutores, servomotores e acionamentos, sensores, visão mecânica, computadores industriais e plataformas de computação de IA.\nEm segundo lugar, no que diz respeito às contas fiscais relacionadas com a estratégia fiscal, Ye Jianlang, contabilista do Departamento Fiscal da KPMG Anhou Jianye, disse que quando as empresas planeiam investimentos no estrangeiro, podem avaliar simultaneamente as isenções de imposto sobre o rendimento, isenções fiscais e subsídios de I&D fornecidos por vários países para a produção de alta tecnologia, indústrias de IA e equipamentos inteligentes, e incorporá-los na tomada de decisões.",
-"o": [
-{
-"f": "經濟日報",
-"u": "https://money.udn.com/money/amp/story/5612/9918410",
-"s": "money.udn.com",
-"id": "a38e9324235a81"
 }
 ]
 },
@@ -43444,6 +43535,37 @@
 ]
 },
 {
+"id": "b21ece677b41e9",
+"t": "Speria e Apelie Robotics fazem parceria para explorar automação inteligente na avicultura",
+"r": "A parceria de pesquisa e desenvolvimento avaliará inicialmente a tecnologia que circula pelos aviários sob supervisão humana para incentivar a movimentação dos rebanhos e o acesso a ração e água.",
+"u": "http://www.RoboticsTomorrow.com/news/2026/12/02/speria-and-apelie-robotics-partner-to-explore-intelligent-automation-in-poultry-farming/27463",
+"f": "Robotics Tomorrow",
+"s": "roboticstomorrow.com",
+"i": "https://www.roboticstomorrow.com/images/facebooknews.jpg",
+"d": "2026-12-02T10:17-03:00",
+"c": [
+"negocios",
+"agricolas"
+],
+"l": 0,
+"to": "Speria and Apelie Robotics Partner to Explore Intelligent Automation in Poultry Farming",
+"lg": "en",
+"esp": 1,
+"p": 7.1,
+"o": [
+{
+"f": "AFP.com",
+"u": "https://www.afp.com/en/external-communications/speria-and-apelie-robotics-partner-explore-intelligent-automation-poultry",
+"s": "afp.com",
+"id": "d96bf5df04d58a"
+}
+],
+"cr": 3,
+"cv": "Robotics Tomorrow",
+"mx": 2,
+"rx": "A parceria de pesquisa e desenvolvimento avaliará inicialmente a tecnologia que circula pelos aviários sob supervisão humana para incentivar a movimentação dos rebanhos e o acesso a ração e água. A Speria e a Apelie Robotics, uma empresa de pesquisa e desenvolvimento e controladora da AviRobots, estão formando uma parceria para explorar como a automação inteligente e a robótica poderiam ser implementadas em granjas avícolas, ajudando agricultores e integradores a lidar com a escassez de mão de obra, melhorar as operações diárias e apoiar o bem-estar animal. “Esta parceria nos dá a oportunidade de aprofundar nossa compreensão das operações agrícolas e da saúde animal e explorar como a automação inteligente pode apoiar os agricultores em seu trabalho diário”, disse Pia Brantgärde Linder, presidente global da Speria e vice-presidente do grupo (GVP) do Munters Group."
+},
+{
 "id": "7ff65b9c2c7df8",
 "t": "WEFLO abre centro de serviços na Califórnia para fornecer suporte local aos fabricantes de drones de defesa dos EUA",
 "r": "WEFLO abriu o SIGNAL X, um centro de serviços em Yorba Linda, Califórnia, fornecendo aos fabricantes de drones de defesa e UAV dos EUA suporte de engenharia no local, demonstrações de diagnóstico DRQC ao vivo e serviço pós-venda. Desenvolvido pelo FloONE AI Suite e verti-Pit, a detecção precoce de falhas do WEFLO ajuda os fabricantes a escalar…",
@@ -43620,6 +43742,35 @@
 "cv": "Robot Newspaper",
 "mx": 1,
 "rx": "Planta de produção de redutores e atuadores da SBB Tech localizada em Ipjang-myeon, Cheonan-si, Chungcheongnam-do. As empresas japonesas assumiram a liderança ao localizar com sucesso redutores harmônicos pela primeira vez na Coreia."
+},
+{
+"id": "8e2a4feff1b1f3",
+"t": "As ações de Taiwan abriram em alta, mas fecharam em queda de 288 pontos, as ações do conceito de robô se fortaleceram | Títulos",
+"r": "As principais ações de valor foram mistas. TSMC subiu 30 yuans para fechar em 2.310 yuans, ou 1,32%; MediaTek caiu 235 yuans, para fechar em 3.925 yuans, ou 5,65%; A Delta Electronics caiu. 40 yuans, fechando em 1.125 yuans, uma queda de 3,43%, Hon Hai caiu 2,5 yuans, fechando em 224 yuans, uma queda de 1,1%, Quanta…",
+"u": "https://www.cna.com.tw/news/afe/202612020165.aspx",
+"f": "中央社 CNA",
+"s": "cna.com.tw",
+"i": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
+"d": "2026-12-02T03:13-03:00",
+"c": [
+"negocios"
+],
+"l": 0,
+"to": "台股開高走低收跌288點機器人概念股走強| 證券",
+"lg": "en",
+"p": 6.3,
+"cr": 3,
+"cv": "CNA Taiwan",
+"mx": 2,
+"rx": "As principais ações de valor foram mistas. TSMC subiu 30 yuans para fechar em 2.310 yuans, ou 1,32%; MediaTek caiu 235 yuans, para fechar em 3.925 yuans, ou 5,65%; A Delta Electronics caiu. 40 yuans, fechando em 1.125 yuans, uma queda de 3,43%, Hon Hai caiu 2,5 yuans, fechando em 224 yuans, uma queda de 1,1%, Quanta caiu 3 yuans, fechando em 273,5 yuans, uma queda de 1,08%.\nAlgumas ações de conceitos de robôs tiveram um forte desempenho, com Bintai e Gongzhun fechando em seu limite diário de 30,9 yuans e 71 yuans, respectivamente; A Dayin Microsystems atingiu seu limite diário de 231 yuans e fechou em 223 yuans, um aumento de 6,19%. Mengli subiu 7,5 yuans, fechando em 170,5 yuans, um aumento de 4,6%.",
+"o": [
+{
+"f": "經濟日報",
+"u": "https://money.udn.com/money/amp/story/5607/9915631",
+"s": "money.udn.com",
+"id": "0c8ba2ed7edd10"
+}
+]
 },
 {
 "id": "fa8d3be7e195b7",
@@ -43825,37 +43976,6 @@
 "id": "e86aca86e366b1"
 }
 ]
-},
-{
-"id": "b21ece677b41e9",
-"t": "Speria e Apelie Robotics fazem parceria para explorar automação inteligente na avicultura",
-"r": "A parceria de pesquisa e desenvolvimento avaliará inicialmente a tecnologia que circula pelos aviários sob supervisão humana para incentivar a movimentação dos rebanhos e o acesso a ração e água.",
-"u": "http://www.RoboticsTomorrow.com/news/2026/12/02/speria-and-apelie-robotics-partner-to-explore-intelligent-automation-in-poultry-farming/27463",
-"f": "Robotics Tomorrow",
-"s": "roboticstomorrow.com",
-"i": "",
-"d": "2026-12-02T10:17-03:00",
-"c": [
-"negocios",
-"agricolas"
-],
-"l": 0,
-"to": "Speria and Apelie Robotics Partner to Explore Intelligent Automation in Poultry Farming",
-"lg": "en",
-"esp": 1,
-"p": 6.1,
-"o": [
-{
-"f": "AFP.com",
-"u": "https://www.afp.com/en/external-communications/speria-and-apelie-robotics-partner-explore-intelligent-automation-poultry",
-"s": "afp.com",
-"id": "d96bf5df04d58a"
-}
-],
-"cr": 3,
-"cv": "Robotics Tomorrow",
-"mx": 1,
-"rx": "A parceria de pesquisa e desenvolvimento avaliará inicialmente a tecnologia que circula pelos aviários sob supervisão humana para incentivar a movimentação dos rebanhos e o acesso a ração e água. A Speria e a Apelie Robotics, uma empresa de pesquisa e desenvolvimento e controladora da AviRobots, estão formando uma parceria para explorar como a automação inteligente e a robótica poderiam ser implementadas em granjas avícolas, ajudando agricultores e integradores a lidar com a escassez de mão de obra, melhorar as operações diárias e apoiar o bem-estar animal. “Esta parceria nos dá a oportunidade de aprofundar nossa compreensão das operações agrícolas e da saúde animal e explorar como a automação inteligente pode apoiar os agricultores em seu trabalho diário”, disse Pia Brantgärde Linder, presidente global da Speria e vice-presidente do grupo (GVP) do Munters Group."
 },
 {
 "id": "e0a0ea5c46fb5f",
@@ -44895,35 +45015,6 @@
 "cv": "Liberty Times",
 "mx": 1,
 "rx": "A startup americana de robótica “Figure AI” anunciou recentemente a aposentadoria de seu robô humanóide “Figure 02”, enviando-o para a fornalha, em homenagem ao final do clássico filme de ficção científica de 1991 “Terminator 2: Judgment Day”. O robô humanóide “Figura 02” entra na fornalha de diferentes maneiras. Na imagem, o robô humanóide aposentado “Figura 02” homenageia o clássico filme O Exterminador do Futuro, pisando em um gancho de corrente para entrar na fornalha.\nA empresa \"Figure AI\" convidou o astro de Hollywood Arnold Schwarzenegger para testemunhar, e ele pessoalmente apertou o botão para enviar um dos robôs humanóides \"Figura 02\" para a fornalha."
-},
-{
-"id": "8e2a4feff1b1f3",
-"t": "As ações de Taiwan abriram em alta, mas fecharam em queda de 288 pontos, as ações do conceito de robô se fortaleceram | Títulos",
-"r": "As principais ações de valor foram mistas. TSMC subiu 30 yuans para fechar em 2.310 yuans, ou 1,32%; MediaTek caiu 235 yuans, para fechar em 3.925 yuans, ou 5,65%; A Delta Electronics caiu. 40 yuans, fechando em 1.125 yuans, uma queda de 3,43%, Hon Hai caiu 2,5 yuans, fechando em 224 yuans, uma queda de 1,1%, Quanta…",
-"u": "https://www.cna.com.tw/news/afe/202612020165.aspx",
-"f": "中央社 CNA",
-"s": "cna.com.tw",
-"i": "",
-"d": "2026-12-02T03:13-03:00",
-"c": [
-"negocios"
-],
-"l": 0,
-"to": "台股開高走低收跌288點機器人概念股走強| 證券",
-"lg": "en",
-"p": 5.3,
-"cr": 3,
-"cv": "CNA Taiwan",
-"mx": 1,
-"rx": "As principais ações de valor foram mistas. TSMC subiu 30 yuans para fechar em 2.310 yuans, ou 1,32%; MediaTek caiu 235 yuans, para fechar em 3.925 yuans, ou 5,65%; A Delta Electronics caiu. 40 yuans, fechando em 1.125 yuans, uma queda de 3,43%, Hon Hai caiu 2,5 yuans, fechando em 224 yuans, uma queda de 1,1%, Quanta caiu 3 yuans, fechando em 273,5 yuans, uma queda de 1,08%.\nAlgumas ações de conceitos de robôs tiveram um forte desempenho, com Bintai e Gongzhun fechando em seu limite diário de 30,9 yuans e 71 yuans, respectivamente; A Dayin Microsystems atingiu seu limite diário de 231 yuans e fechou em 223 yuans, um aumento de 6,19%. Mengli subiu 7,5 yuans, fechando em 170,5 yuans, um aumento de 4,6%.",
-"o": [
-{
-"f": "經濟日報",
-"u": "https://money.udn.com/money/amp/story/5607/9915631",
-"s": "money.udn.com",
-"id": "0c8ba2ed7edd10"
-}
-]
 },
 {
 "id": "2745c94b1f4c77",
@@ -49842,13 +49933,43 @@
 "rx": "O Silicon Valley Humanoids Summit será realizado de 01/12 a 02/12. Além da estreia confirmada do robô humanóide Optimus da Tesla, os principais fabricantes de componentes relacionados a robôs também estão participando do evento, o que inspirou ações globais de conceitos de robôs humanóides e ações de componentes a se recuperarem fortemente nos últimos dias, e também impulsionou a recuperação do desempenho dos três principais índices de robôs do mundo.\nEntre eles, segundo as estatísticas, em 30/11, o índice japonês AI Robot subiu 10,32% na semana passada. Zhuang Weixiang, gerente do ETF Taishin Japan AI Robot (009837), disse que os robôs estão entrando na era da \"produção em massa\". Não importa o quanto as marcas globais de robôs concorram, elas acabarão por ser altamente dependentes do fornecimento japonês de componentes de precisão de alta qualidade, o que contribui para o bom desempenho do preço das ações de médio a longo prazo do ETF Japonês de Robôs."
 },
 {
+"id": "69a941a84d5644",
+"t": "China impõe controles de exportação para alguns robôs com pernas, o preço das ações da Yushu Technology cai | Através do Estreito",
+"r": "(Agência Central de Notícias, Taipei, 1º) O Ministério do Comércio e a Administração Geral das Alfândegas da China anunciaram ontem que implementarão controles de exportação em alguns itens relacionados a robôs com pernas. A Yushu Technology, listada em Xangai e que desenvolve e produz robôs, caiu hoje, fechando em…",
+"u": "https://www.cna.com.tw/news/acn/202612010238.aspx",
+"f": "中央社 CNA",
+"s": "cna.com.tw",
+"i": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
+"d": "2026-12-01T06:05-03:00",
+"c": [
+"quadrupedes",
+"negocios"
+],
+"l": 0,
+"to": "中國對部分腿式機器人實施出口管制宇樹科技股價下挫| 兩岸",
+"lg": "en",
+"p": 7.1,
+"o": [
+{
+"f": "經濟日報",
+"u": "https://money.udn.com/money/story/5603/9913604",
+"s": "money.udn.com",
+"id": "af62cc70599268"
+}
+],
+"cr": 3,
+"cv": "CNA Taiwan",
+"mx": 2,
+"rx": "(Agência Central de Notícias, Taipei, 1º) O Ministério do Comércio e a Administração Geral das Alfândegas da China anunciaram ontem que implementarão controles de exportação em alguns itens relacionados a robôs com pernas. A Yushu Technology, listada em Xangai e que desenvolve e produz robôs, caiu hoje, fechando em queda de 8,04%. O Ministério do Comércio e a Administração Geral das Alfândegas da China emitiram ontem um anúncio, dizendo que, para salvaguardar a segurança e os interesses nacionais, decidiram implementar controlos de exportação em alguns itens relacionados com robôs com pernas.\nUm porta-voz do Ministério do Comércio chinês disse ontem que as medidas envolvem itens que podem ser usados ​​em campos militares, como reconhecimento e eliminação de explosivos (ou eliminação de bombas). São obviamente produtos de dupla utilização e a China implementou controlos de exportação sobre eles de acordo com leis e regulamentos, o que está em linha com as práticas internacionais comuns. O objetivo é salvaguardar a segurança e os interesses nacionais e cumprir obrigações internacionais, como a não proliferação."
+},
+{
 "id": "427fbd3fcf1929",
 "t": "China regula exportações de robôs, ADLINK, NEXCOM e Advantech aproveitam oportunidades de negócios",
 "r": "Sem aviso prévio, o continente introduziu um novo sistema de controlo de exportação para \"robôs com pernas\", estabelecendo restrições aos sistemas operativos e software de simulação ao mesmo tempo, dando aos fabricantes taiwaneses como ADLINK (6166), NEXCOM, Advantech e Lingqun, que estão envolvidos em áreas…",
 "u": "https://money.udn.com/money/story/5612/9914212",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-12-01T16:25-03:00",
 "c": [
 "quadrupedes"
@@ -49877,7 +49998,7 @@
 "u": "https://udn.com/news/story/7240/9914208",
 "f": "UDN",
 "s": "udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-12-01T16:25-03:00",
 "c": [
 "quadrupedes"
@@ -50215,36 +50336,6 @@
 "id": "e50e15c93db746"
 }
 ]
-},
-{
-"id": "69a941a84d5644",
-"t": "China impõe controles de exportação para alguns robôs com pernas, o preço das ações da Yushu Technology cai | Através do Estreito",
-"r": "(Agência Central de Notícias, Taipei, 1º) O Ministério do Comércio e a Administração Geral das Alfândegas da China anunciaram ontem que implementarão controles de exportação em alguns itens relacionados a robôs com pernas. A Yushu Technology, listada em Xangai e que desenvolve e produz robôs, caiu hoje, fechando em…",
-"u": "https://www.cna.com.tw/news/acn/202612010238.aspx",
-"f": "中央社 CNA",
-"s": "cna.com.tw",
-"i": "",
-"d": "2026-12-01T06:05-03:00",
-"c": [
-"quadrupedes",
-"negocios"
-],
-"l": 0,
-"to": "中國對部分腿式機器人實施出口管制宇樹科技股價下挫| 兩岸",
-"lg": "en",
-"p": 6.1,
-"o": [
-{
-"f": "經濟日報",
-"u": "https://money.udn.com/money/story/5603/9913604",
-"s": "money.udn.com",
-"id": "af62cc70599268"
-}
-],
-"cr": 3,
-"cv": "CNA Taiwan",
-"mx": 1,
-"rx": "(Agência Central de Notícias, Taipei, 1º) O Ministério do Comércio e a Administração Geral das Alfândegas da China anunciaram ontem que implementarão controles de exportação em alguns itens relacionados a robôs com pernas. A Yushu Technology, listada em Xangai e que desenvolve e produz robôs, caiu hoje, fechando em queda de 8,04%. O Ministério do Comércio e a Administração Geral das Alfândegas da China emitiram ontem um anúncio, dizendo que, para salvaguardar a segurança e os interesses nacionais, decidiram implementar controlos de exportação em alguns itens relacionados com robôs com pernas.\nUm porta-voz do Ministério do Comércio chinês disse ontem que as medidas envolvem itens que podem ser usados ​​em campos militares, como reconhecimento e eliminação de explosivos (ou eliminação de bombas). São obviamente produtos de dupla utilização e a China implementou controlos de exportação sobre eles de acordo com leis e regulamentos, o que está em linha com as práticas internacionais comuns. O objetivo é salvaguardar a segurança e os interesses nacionais e cumprir obrigações internacionais, como a não proliferação."
 },
 {
 "id": "9e768fed228283",
