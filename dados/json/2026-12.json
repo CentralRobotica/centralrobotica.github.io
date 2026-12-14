@@ -15,7 +15,7 @@
 "l": 1,
 "to": "OpenAI 新模型大躍進 機器人量產有望加速",
 "lg": "en",
-"p": 13.8,
+"p": 15.3,
 "o": [
 {
 "f": "UDN",
@@ -28,12 +28,40 @@
 "u": "https://tech.udn.com/tech/story/123454/9939107?form=udn_ch2_common3_cate",
 "s": "tech.udn.com",
 "id": "6c5b21d3088471"
+},
+{
+"f": "udn",
+"u": "https://udn.com/news/story/7240/9939107",
+"s": "udn.com",
+"id": "c89c39e5fb6775"
 }
 ],
 "cr": 3,
 "cv": "United Daily News",
 "mx": 1,
 "rx": "OpenAI lançou um novo modelo de IA GPT-6.3Astra na semana passada. Na avaliação do robô por uma organização terceirizada, a pontuação melhorou significativamente em comparação com o modelo da geração anterior, atingindo uma pontuação surpreendente de 96 pontos. A pessoa jurídica está otimista de que isso ajudará o processo de produção em massa de robôs, e espera-se que os fabricantes taiwaneses se beneficiem disso. De acordo com relatos da mídia estrangeira, na avaliação de terceiros AA-Robotics v0.1, o 6.3 Astra aumentou 17 pontos para 96 ​​pontos em comparação com o 6.2 Astra. Os investidores estrangeiros apontaram que esta rodada de atualizações fortalece principalmente a compreensão do ambiente e as capacidades de raciocínio de tarefas da camada S2 do robô, e também deverá encurtar o ciclo desde o design da solução até a verificação da simulação. Quanto à operação repetitiva de ambas as armas e ao desempenho da implantação no local, são necessárias verificações adicionais."
+},
+{
+"id": "bcb4f6364725bf",
+"t": "A nova mão robótica humanóide da UMA levanta 70 libras com motores fora dos dedos",
+"r": "Uma empresa francesa criou um robô manual acionado por tendões com 23 graus de liberdade, construído para trabalhos industriais e de fácil manutenção.",
+"u": "https://interestingengineering.com/ai-robotics/tendon-driven-robotic-hand",
+"f": "Interesting Engineering",
+"s": "interestingengineering.com",
+"i": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/uma-robot-hand-tendon.jpg",
+"d": "2026-12-14T10:31-03:00",
+"c": [
+"humanoides"
+],
+"l": 1,
+"to": "UMA’s new humanoid robotic hand lifts 70 pounds with motors outside its fingers",
+"lg": "en",
+"esp": 1,
+"p": 12.4,
+"cr": 3,
+"cv": "Interesting Engineering",
+"mx": 1,
+"rx": "Uma empresa francesa criou um robô manual acionado por tendões com 23 graus de liberdade, construído para trabalhos industriais e de fácil manutenção."
 },
 {
 "id": "2e557993281799",
@@ -104,25 +132,26 @@
 "rx": "O próximo campo de batalha da IA ​​é a fábrica... O ‘volante de dados’ preenche a lacuna corporativa"
 },
 {
-"id": "afc971b9f85dc9",
-"t": "LG Display traz ‘cara de robô’ inovadora para a CES 2027, revelando soluções de exibição de mobilidade de próxima geração",
-"r": "Homenageado com o Prêmio de Inovação CES 2027 na categoria Robótica, o display facial especializado do LG Display minimiza a sensação inquietante ou mecânica dos robôs, oferecendo uma aparência natural e humana e expressões faciais realistas.",
-"u": "http://www.RoboticsTomorrow.com/news/2026/12/14/lg-display-brings-breakthrough-robot-face-to-ces-2027-unveiling-next-generation-mobility-display-solutions/27512",
-"f": "Robotics Tomorrow",
-"s": "roboticstomorrow.com",
-"i": "",
-"d": "2026-12-14T09:54-03:00",
+"id": "b7787697750228",
+"t": "Iit, novo robô quadrúpede para operar em cenários de emergência",
+"r": "Mas o novo protótipo de robô quadrúpede com dois braços, desenvolvido pela equipe de pesquisadores da unidade Humanoids & human centered mecatrônica, coordenada por Nikolaos Tsagarakis, do Instituto Italiano de Tecnologia (Iit), tem muito pouco de antigo. O robô, após testes de campo em ambiente natural nas alturas de…",
+"u": "https://www.ilsole24ore.com/art/iit-nuovo-quadrupede-robot-operare-scenari-d-emergenza-AJlULjlC",
+"f": "Il Sole 24 ORE",
+"s": "ilsole24ore.com",
+"i": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/15/Immagini/Ritagli/kion-U88301758527kSZ-1440x752@IlSole24Ore-Web.jpg?r=1170x507",
+"d": "2026-12-14T11:50-03:00",
 "c": [
-"competicoes"
+"quadrupedes",
+"resgate"
 ],
 "l": 1,
-"to": "LG Display brings breakthrough 'robot face' to CES 2027, unveiling next-generation mobility display solutions",
-"lg": "en",
-"esp": 1,
+"to": "Iit, nuovo quadrupede robot per operare in scenari d’emergenza",
+"lg": "it",
 "p": 11.6,
 "cr": 3,
-"cv": "Robotics Tomorrow",
-"mx": 9
+"cv": "Il Sole 24 Ore",
+"mx": 1,
+"rx": "Mas o novo protótipo de robô quadrúpede com dois braços, desenvolvido pela equipe de pesquisadores da unidade Humanoids & human centered mecatrônica, coordenada por Nikolaos Tsagarakis, do Instituto Italiano de Tecnologia (Iit), tem muito pouco de antigo. O robô, após testes de campo em ambiente natural nas alturas de Génova, explica uma nota, “demonstrou que consegue adaptar o seu ritmo às irregularidades do terreno, incluindo lama, pedras, relva e mudanças de declive, bem como transportar nas costas uma lata de água de 10 quilos”.\nA velocidade máxima que Kyon pode atingir, esclarece o cientista, depende do tipo de terreno e da configuração dos membros: pode variar de 5 quilômetros por hora com as pernas a 10 quilômetros por hora com as rodas, e tem autonomia que varia de 2 a 4 horas, dependendo do uso, garantida por uma bateria alojada na parte traseira."
 },
 {
 "id": "25feba63ac5f3f",
@@ -186,6 +215,27 @@
 "cv": "The Economic Times",
 "mx": 1,
 "rx": "(Veja todas as notícias de negócios, notícias de última hora e atualizações de notícias mais recentes no The Economic Times.)"
+},
+{
+"id": "afc971b9f85dc9",
+"t": "LG Display traz ‘cara de robô’ inovadora para a CES 2027, revelando soluções de exibição de mobilidade de próxima geração",
+"r": "Homenageado com o Prêmio de Inovação CES 2027 na categoria Robótica, o display facial especializado do LG Display minimiza a sensação inquietante ou mecânica dos robôs, oferecendo uma aparência natural e humana e expressões faciais realistas.",
+"u": "http://www.RoboticsTomorrow.com/news/2026/12/14/lg-display-brings-breakthrough-robot-face-to-ces-2027-unveiling-next-generation-mobility-display-solutions/27512",
+"f": "Robotics Tomorrow",
+"s": "roboticstomorrow.com",
+"i": "",
+"d": "2026-12-14T09:54-03:00",
+"c": [
+"competicoes"
+],
+"l": 1,
+"to": "LG Display brings breakthrough 'robot face' to CES 2027, unveiling next-generation mobility display solutions",
+"lg": "en",
+"esp": 1,
+"p": 10.6,
+"cr": 3,
+"cv": "Robotics Tomorrow",
+"mx": 9
 },
 {
 "id": "17ecd6cef329de",
@@ -317,31 +367,6 @@
 "cv": "Robotstart",
 "mx": 1,
 "rx": "(DNP) assinaram um Memorando de Entendimento (MOU) relativo a uma parceria em 14 de dezembro de 2026, para o desenvolvimento, fabricação e implementação social de robôs humanóides produzidos internamente. As duas empresas prosseguirão com o desenvolvimento conjunto em três temas: IA física, componentes robóticos e segurança, e considerarão a demonstração e comercialização usando os locais de negócios e a rede de clientes da DNP.\nAtom é uma startup que desenvolve internamente um humanóide bípede de braços duplos e um modelo de plataforma física de IA que é capaz de reconhecimento, julgamento e ação autônomos."
-},
-{
-"id": "a5e6abbadd3382",
-"t": "LG obtém a primeira certificação UL 3115 do mundo para software de IA para robôs industriais",
-"r": "UL Solutions certifica modelo visão-linguagem-ação da LG, apoiando o desenvolvimento de IA física segura e confiável",
-"u": "http://www.RoboticsTomorrow.com/news/2026/12/14/lg-electronics-earns-worlds-first-ul-3115-certification-for-robot-ai-software/27511",
-"f": "Robotics Tomorrow",
-"s": "roboticstomorrow.com",
-"i": "",
-"d": "2026-12-14T04:15-03:00",
-"c": [
-"industriais"
-],
-"l": 0,
-"to": "LG earns world’s first UL 3115 certification for industrial robot AI software",
-"lg": "en",
-"p": 5.6,
-"esp": 1,
-"xid": [
-"a4b8d490802f0d"
-],
-"cr": 3,
-"cv": "Robotics Tomorrow",
-"cur": 1,
-"mx": 9
 },
 {
 "id": "309d3092de15e6",
@@ -591,25 +616,27 @@
 "rx": "Em estudo publicado na Nature, os pesquisadores demonstraram as propriedades elétricas incomuns do fosfeto de nióbio (NbP), material pertencente a uma classe de substâncias conhecidas como semimetais topológicos. Ao contrário dos metais convencionais, como o cobre, o fosfeto de nióbio apresenta uma vantagem notável em dimensões extremamente pequenas. \"O fosfeto de nióbio e semimetais semelhantes podem se tornar uma nova plataforma para fios e interconexões em nanoescala na nanoeletrônica do futuro\", disse Shan Wang, professor de ciência de materiais e coautor sênior do estudo.\nPara explorar os limites elétricos do fosfeto de nióbio, os pesquisadores fabricaram tiras planas excepcionalmente pequenas do material conhecido como nanofitas. O fosfeto de nióbio foi um dos vários materiais considerados pela equipe de pesquisa em sua busca por uma alternativa à fiação convencional em nanoescala."
 },
 {
-"id": "4e4237d1cbcdfb",
-"t": "Potencializando robótica de armazém mais inteligente com o Winmate WNAI-E600",
-"r": "Habilitando Percepção Inteligente e Tomada de Decisão Autônoma",
-"u": "http://www.RoboticsTomorrow.com/news/2026/12/14/powering-smarter-warehouse-robotics-with-the-winmate-wnai-e600/27513",
+"id": "9ecbe11ad7958a",
+"t": "ATEC2026 termina em Hong Kong enquanto robôs autônomos enfrentam a final extrema da trilha MacLehose",
+"r": "Uma equipe composta por pesquisadores da Universidade de Tsinghua, da Universidade de Hong Kong (HKU) e de outras instituições renomadas saiu vitoriosa de um grupo de equipes internacionais de elite, garantindo o prêmio principal de US$ 150.000. Slip Robotics levanta US$ 60 milhões para movimentar as cargas mais…",
+"u": "http://www.RoboticsTomorrow.com/news/2026/12/14/atec2026-concludes-in-hong-kong-as-autonomous-robots-tackle-extreme-maclehose-trail-final/27514",
 "f": "Robotics Tomorrow",
 "s": "roboticstomorrow.com",
-"i": "",
-"d": "2026-12-14T09:55-03:00",
+"i": "https://www.roboticstomorrow.com/images/facebooknews.jpg",
+"d": "2026-12-14T09:58-03:00",
 "c": [
-"logistica"
+"ia",
+"negocios"
 ],
 "l": 0,
-"to": "Powering Smarter Warehouse Robotics with the Winmate WNAI-E600",
+"to": "ATEC2026 Concludes in Hong Kong as Autonomous Robots Tackle Extreme MacLehose Trail Final",
 "lg": "en",
 "esp": 1,
 "p": 5.6,
 "cr": 3,
 "cv": "Robotics Tomorrow",
-"mx": 9
+"mx": 2,
+"rx": "Uma equipe composta por pesquisadores da Universidade de Tsinghua, da Universidade de Hong Kong (HKU) e de outras instituições renomadas saiu vitoriosa de um grupo de equipes internacionais de elite, garantindo o prêmio principal de US$ 150.000. Slip Robotics levanta US$ 60 milhões para movimentar as cargas mais pesadas Artigos simples Uma nova forma de memória ajuda robôs a aprender habilidades complexas Automação sustentável por meio de monitoramento de energia e controle de processos IA incorporada como a próxima grande evolução da inteligência artificial Uso de IA para criar soldagem robótica \"sobre-humana\" Cada carga capturada A sexta edição da competição foi iniciada pela Comunidade de Exploração de Tecnologia Avançada (ATEC) e pela Universidade Chinesa de Hong Kong (CUHK)."
 },
 {
 "id": "784259ab0ef884",
@@ -1282,9 +1309,9 @@
 "i": "https://cdn.i-scmp.com/sites/default/files/styles/wide_landscape/public/d8/images/canvas/2026/12/14/31a41a6c-0b8a-4762-9be5-1e2231896e2d_fd10b1f7.jpg?itok=afl9UOr0",
 "d": "2026-12-14T09:18-03:00",
 "c": [
+"defesa",
 "drones",
-"microrrobos",
-"defesa"
+"microrrobos"
 ],
 "l": 0,
 "to": "Inside the Zhuhai Airshow: stealth jets, drone swarms and laser weapons",
@@ -1305,7 +1332,7 @@
 "i": "https://www.ansa.it/webimages/img_1280x720/2026/12/14/ac1fca1e6548a42427913e52a77c67f5.jpg",
 "d": "2026-12-14T09:23-03:00",
 "c": [
-"geral"
+"negocios"
 ],
 "l": 0,
 "to": "Brasile, IA e robot possono sostituire il 3,7% degli occupati",
@@ -1326,7 +1353,7 @@
 "i": "https://www.ansa.it/webimages/img_1280x720/2026/12/14/71ae1c1e3f1269bb21be3a3f137727ae.jpg",
 "d": "2026-12-14T09:48-03:00",
 "c": [
-"geral"
+"industriais"
 ],
 "l": 0,
 "to": "Accordo tra Cim e ChinaEU per la robotica avanzata",
@@ -1336,6 +1363,69 @@
 "cv": "ANSA",
 "mx": 1,
 "rx": "Cim e ChinaEU assinaram um Memorando de Entendimento para promover a colaboração industrial e tecnológica entre a Itália e a China nos setores de robótica avançada, automação industrial e IA física. (LIDAR)"
+},
+{
+"id": "474ce9cf1b3eca",
+"t": "Urban Infrastructure Group lança programa de robótica para desenvolver sistema de acabamento de concreto supervisionado por operador",
+"r": "O desenvolvimento em estágio inicial de um sistema de acabamento robótico com bateria elétrica supervisionado pelo operador para lajes de porão residenciais está em andamento, com testes no local iniciados em outubro de 2026 Brampton, Ontário - (Newsfile Corp. - 14 de dezembro de 2026) - Urban Infrastructure Group…",
+"u": "https://www.theglobeandmail.com/investing/markets/markets-news/Newsfile/9273254/urban-infrastructure-group-launches-robotics-program-to-develop-operator-supervised-concrete-finishing-system/",
+"f": "The Globe and Mail",
+"s": "theglobeandmail.com",
+"i": "https://www.theglobeandmail.com/pf/resources/assets/meta/twitter-summary-240x240.png?d=1005",
+"d": "2026-12-14T10:54-03:00",
+"c": [
+"construcao"
+],
+"l": 0,
+"to": "Urban Infrastructure Group Launches Robotics Program to Develop Operator-Supervised Concrete Finishing System",
+"lg": "en",
+"p": 4.8,
+"cr": 3,
+"cv": "The Globe and Mail",
+"mx": 1,
+"rx": "O desenvolvimento em estágio inicial de um sistema de acabamento robótico com bateria elétrica supervisionado pelo operador para lajes de porão residenciais está em andamento, com testes no local iniciados em outubro de 2026 Brampton, Ontário - (Newsfile Corp. - 14 de dezembro de 2026) - Urban Infrastructure Group Inc. construção residencial.\nInformações prospectivas: Este comunicado à imprensa contém informações prospectivas, incluindo declarações sobre o desenvolvimento, capacidades e benefícios pretendidos, testes, testes de campo e cronograma (incluindo o plano de desenvolvimento de seis fases e sua data prevista de conclusão) do sistema robótico de acabamento de concreto supervisionado pelo operador da UIG e o financiamento do programa."
+},
+{
+"id": "df259390ba62f3",
+"t": "Um braço robótico revoluciona o trabalho do arqueólogo: análises de horas serão feitas em 5 minutos",
+"r": "Os testes do projeto europeu AUTOMATA começam na Universidade de Pisa. Com a IA será possível obter muito mais informações de uma exposição e ao mesmo tempo selecionar…",
+"u": "https://www.repubblica.it/tecnologia/2026/12/14/news/braccio_robotico_archeologia_universita_pisa_automata-425794550/",
+"f": "la Repubblica",
+"s": "repubblica.it",
+"i": "https://www.repstatic.it/content/contenthub/img/2026/12/14/150505152-7bb983fc-531c-4be2-a173-25f99b12ef8d.jpg",
+"d": "2026-12-14T11:05-03:00",
+"c": [
+"industriais"
+],
+"l": 0,
+"to": "Un braccio robotico rivoluziona il lavoro dell'archeologo: analisi di ore si faranno in 5 minuti",
+"lg": "it",
+"p": 4.8,
+"cr": 3,
+"cv": "La Repubblica",
+"mx": 1,
+"rx": "Os testes do projeto europeu AUTOMATA começam na Universidade de Pisa. Com a IA será possível obter muito mais informações de uma exposição e ao mesmo tempo selecionar…"
+},
+{
+"id": "56dded589cc9ca",
+"t": "Um robô de IA para cada 12 habitantes e um terço do mercado global: é assim que o Japão quer “conquistar” o mundo novamente",
+"r": "Entre modelos humanóides e armas mecânicas, Tóquio pretende produzir 10 milhões de unidades até 2040 e trazer a sua tecnologia de volta às prateleiras e fábricas em todo o planeta. O Japão está pronto para investir em robôs para conquistar o mundo. Os objetivos são ambiciosos: até 2030 introduzir 350 mil robôs no país…",
+"u": "https://www.corriere.it/tecnologia/26_dicembre_14/un-robot-ai-ogni-12-abitanti-e-un-terzo-del-mercato-globale-cosi-il-giappone-vuole-conquistare-di-nuovo-il-mondo-423bd79e-8562-4463-8e27-671862d3bxlk.shtml",
+"f": "Corriere della Sera",
+"s": "corriere.it",
+"i": "https://dimages2.corriereobjects.it/files/og_thumbnail/uploads/2026/12/11/6b1be5bed6b69.jpeg",
+"d": "2026-12-14T11:46-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "Un robot AI ogni 12 abitanti e un terzo del mercato globale: così il Giappone vuole «conquistare» di nuovo il mondo",
+"lg": "it",
+"p": 4.8,
+"cr": 3,
+"cv": "Corriere della Sera",
+"mx": 1,
+"rx": "Entre modelos humanóides e armas mecânicas, Tóquio pretende produzir 10 milhões de unidades até 2040 e trazer a sua tecnologia de volta às prateleiras e fábricas em todo o planeta. O Japão está pronto para investir em robôs para conquistar o mundo. Os objetivos são ambiciosos: até 2030 introduzir 350 mil robôs no país para “fortalecer a competitividade e resolver questões sociais” – nos próximos 10 anos terão de atingir os 10 milhões de unidades – e até 2040 cobrir cerca de um terço da quota de mercado global de robôs multifunções alimentados por inteligência artificial.\nEstamos a quatro anos do primeiro objectivo, ou seja, atingir a quota de 350 mil robôs para o mercado interno, e apenas catorze para os 10 milhões de unidades."
 },
 {
 "id": "fc9b4ec1cfa882",
@@ -1360,26 +1450,50 @@
 "rx": "A Volvo Cars está treinando seu humanóide AEON para mostrar às pessoas como trabalhar e para ver se os robôs podem aprender e usá-lo nas fábricas. O que chama a atenção é que a própria equipe da Volvo, que utiliza os robôs, está envolvida no seu aprendizado. O que você ensina aos robôs nas fábricas reais e como planeja colocá-lo em uso prático?\n*Esta coluna foi publicada na revista por e-mail distribuída em 2 de dezembro de 2026, como coluna do editor-chefe \"Robotopi! Um redator técnico e consultor com conhecimento sobre câmeras digitais, robôs, IA, Internet, segurança, etc."
 },
 {
-"id": "9ecbe11ad7958a",
-"t": "ATEC2026 termina em Hong Kong enquanto robôs autônomos enfrentam a final extrema da trilha MacLehose",
-"r": "Uma equipe composta por pesquisadores da Universidade de Tsinghua, da Universidade de Hong Kong (HKU) e de outras instituições renomadas saiu vitoriosa de um grupo de equipes internacionais de elite, garantindo o prêmio principal de US$ 150.000. Slip Robotics levanta US$ 60 milhões para movimentar as cargas mais…",
-"u": "http://www.RoboticsTomorrow.com/news/2026/12/14/atec2026-concludes-in-hong-kong-as-autonomous-robots-tackle-extreme-maclehose-trail-final/27514",
+"id": "a5e6abbadd3382",
+"t": "LG obtém a primeira certificação UL 3115 do mundo para software de IA para robôs industriais",
+"r": "UL Solutions certifica modelo visão-linguagem-ação da LG, apoiando o desenvolvimento de IA física segura e confiável",
+"u": "http://www.RoboticsTomorrow.com/news/2026/12/14/lg-electronics-earns-worlds-first-ul-3115-certification-for-robot-ai-software/27511",
 "f": "Robotics Tomorrow",
 "s": "roboticstomorrow.com",
 "i": "",
-"d": "2026-12-14T09:58-03:00",
+"d": "2026-12-14T04:15-03:00",
 "c": [
-"geral"
+"industriais"
 ],
 "l": 0,
-"to": "ATEC2026 Concludes in Hong Kong as Autonomous Robots Tackle Extreme MacLehose Trail Final",
+"to": "LG earns world’s first UL 3115 certification for industrial robot AI software",
+"lg": "en",
+"p": 4.6,
+"esp": 1,
+"xid": [
+"a4b8d490802f0d"
+],
+"cr": 3,
+"cv": "Robotics Tomorrow",
+"mx": 9,
+"cur": 1
+},
+{
+"id": "4e4237d1cbcdfb",
+"t": "Potencializando robótica de armazém mais inteligente com o Winmate WNAI-E600",
+"r": "Habilitando Percepção Inteligente e Tomada de Decisão Autônoma",
+"u": "http://www.RoboticsTomorrow.com/news/2026/12/14/powering-smarter-warehouse-robotics-with-the-winmate-wnai-e600/27513",
+"f": "Robotics Tomorrow",
+"s": "roboticstomorrow.com",
+"i": "",
+"d": "2026-12-14T09:55-03:00",
+"c": [
+"logistica"
+],
+"l": 0,
+"to": "Powering Smarter Warehouse Robotics with the Winmate WNAI-E600",
 "lg": "en",
 "esp": 1,
 "p": 4.6,
 "cr": 3,
 "cv": "Robotics Tomorrow",
-"mx": 1,
-"rx": "Uma equipe composta por pesquisadores da Universidade de Tsinghua, da Universidade de Hong Kong (HKU) e de outras instituições renomadas saiu vitoriosa de um grupo de equipes internacionais de elite, garantindo o prêmio principal de US$ 150.000. Slip Robotics levanta US$ 60 milhões para movimentar as cargas mais pesadas Artigos simples Uma nova forma de memória ajuda robôs a aprender habilidades complexas Automação sustentável por meio de monitoramento de energia e controle de processos IA incorporada como a próxima grande evolução da inteligência artificial Uso de IA para criar soldagem robótica \"sobre-humana\" Cada carga capturada A sexta edição da competição foi iniciada pela Comunidade de Exploração de Tecnologia Avançada (ATEC) e pela Universidade Chinesa de Hong Kong (CUHK)."
+"mx": 9
 },
 {
 "id": "ea2f171216ec16",
@@ -1486,6 +1600,27 @@
 "cv": "36Kr",
 "mx": 1,
 "rx": "O volume de remessas de robôs humanóides chineses está a constituir uma vantagem esmagadora no mercado global, mas do outro lado da expansão internacional em grande escala, os limites para conformidade de exportação, fornecimento de tecnologia e serviços localizados estão a aumentar. Dados do Smart Analytics Global (SAG), um instituto de pesquisa de mercado dos EUA, mostram que no primeiro semestre de 2026, as remessas de fabricantes chineses de robôs humanóides representaram mais de 97% do total global.\nEm 3 de dezembro, o \"Relatório de pesquisa de mercado de robôs humanóides 2026 Q1-Q3\" lançado em conjunto pela CCID Publishing Media Co., Ltd. e *China Electronics News* mostra que a remessa global de robôs humanóides nos primeiros três trimestres foi de cerca de 49.000 unidades, e os fabricantes chineses contribuíram com cerca de 95% da remessa total."
+},
+{
+"id": "145ef865393d27",
+"t": "O novo Real-Face Display da LG quer tornar os robôs humanóides mais amigáveis ​​e naturais – e manterá contato visual com você",
+"r": "Se você é LG, desenvolve um Real-Face Display (ou ‘rosto de robô’) que visa imitar de perto as expressões humanas, e ele chegará à grande exposição CES 2027 no próximo mês. Antes da CES, a LG Display revelou alguns detalhes sobre o que está por vir, dizendo que a inovadora tecnologia de exibição é a primeira do gênero…",
+"u": "https://www.techradar.com/science/robotics/lg-shows-off-its-robot-face-ahead-of-ces-2027-the-real-face-display-tracks-eyes-and-promises-to-make-humanoids-more-life-like",
+"f": "TechRadar",
+"s": "techradar.com",
+"i": "https://cdn.mos.cms.futurecdn.net/JcwGGzua2RVKc8cq6JzNr8-1200-80.jpg",
+"d": "2026-12-14T09:52-03:00",
+"c": [
+"humanoides"
+],
+"l": 0,
+"to": "LG's new Real-Face Display wants to make humanoid robots friendlier and more natural — and it'll keep eye contact with you",
+"lg": "en",
+"p": 4.3,
+"cr": 2,
+"cv": "TechRadar",
+"mx": 1,
+"rx": "Se você é LG, desenvolve um Real-Face Display (ou ‘rosto de robô’) que visa imitar de perto as expressões humanas, e ele chegará à grande exposição CES 2027 no próximo mês. Antes da CES, a LG Display revelou alguns detalhes sobre o que está por vir, dizendo que a inovadora tecnologia de exibição é a primeira do gênero e foi projetada para ajudar a construir confiança e melhorar a comunicação entre humanos e máquinas.\nDe acordo com o comunicado de imprensa, o Real-Face Display trará consigo uma “aparência natural e humana” e exibirá “expressões faciais realistas” para que o robô ao qual está conectado pareça menos mecânico e artificial para os usuários. Um robô com a tela instalada será capaz de “manter contato visual natural e consistente”, mesmo se você estiver se movendo enquanto conversa com ele."
 },
 {
 "id": "3fdcfcb7b31766",
@@ -2063,6 +2198,26 @@
 "cr": 2,
 "cv": "heise online",
 "mx": 3
+},
+{
+"id": "184b0fdf8afa89",
+"t": "Qual robô varredor tem o melhor efeito de limpeza? Guia de compras de 2026 + 5 testes principais + quatro padrões de compra rígidos",
+"r": "",
+"u": "https://www.ithome.com/1/041/787.htm",
+"f": "IT之家",
+"s": "ithome.com",
+"i": "",
+"d": "2026-12-14T11:15-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "哪款扫地机器人清洁效果好？2026选购攻略+5款旗舰测试+四大选购硬标准",
+"lg": "zh",
+"p": 2.2,
+"cr": 2,
+"cv": "IT之家 (IThome)",
+"mx": 1
 }
 ],
 "2026-12-13": [
@@ -2119,8 +2274,8 @@
 "i": "https://www.robotics247.com/images/2026_article/PuduRobotics-humanoid-GITEX-main-Robotics247-2026.jpg",
 "d": "2026-12-13T10:13-03:00",
 "c": [
-"humanoides",
-"servico"
+"servico",
+"humanoides"
 ],
 "l": 1,
 "to": "Pudu Robotics unveils upgraded D9 humanoid and showcases robot portfolio at GITEX GLOBAL 2026",
@@ -2549,7 +2704,7 @@
 "u": "https://money.udn.com/money/story/11074/9937683?from=edn_stock_index",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://money.udn.com/static/img/moneyudn.jpg",
+"i": "https://udn.com/static/img/UDN_BABY.png",
 "d": "2026-12-13T13:39-03:00",
 "c": [
 "industriais"
@@ -5211,6 +5366,27 @@
 "cv": "Robotics 24/7",
 "mx": 1,
 "rx": "A tecnologia de soldagem autônoma da Path Robotics está atualmente implantada nas instalações da Anduril Industries em Orange County, Califórnia, com planos de expansão para Arsenal-2 em Baltimore County, Maryland. A IA física para a empresa de manufatura Path Robotics anunciou sua parceria com a Anduril Industries. A Path Robotics disse que suas tecnologias já estão implantadas na protofábrica de 160.000 pés quadrados da Anduril em Orange County, Califórnia, onde as empresas estão avançando no desenvolvimento de processos de soldagem para estruturas submarinas críticas. O trabalho tem como objetivo estabelecer uma base para escalar a IA física da Path Robotics no Arsenal-2, parte do investimento de US$ 3,7 bilhões da Anduril para expandir a produção naval.\nA Path Robotics disse que a colaboração surge num momento crítico para a construção naval americana, à medida que os EUA procuram reconstruir a sua base marítima industrial."
+},
+{
+"id": "65626852bdf834",
+"t": "Por dentro da equipe da Amazon construindo ‘robôs para todos’",
+"r": "Em 2021, a Amazon lançou o Astro, um dispositivo de US$ 1.500 equipado com o assistente digital da Amazon. Mas isso não decolou. É aí que entra a Fauna Robotics. A Fauna, com sede em Nova York, construiu o Sprout, um robô acolchoado de 3,5 pés de altura que está sendo testado por pesquisadores e desenvolvedores, com…",
+"u": "https://www.cnbc.com/video/2026/12/12/inside-amazons-team-building-robots-for-everyone.html",
+"f": "CNBC",
+"s": "cnbc.com",
+"i": "https://image.cnbcfm.com/api/v1/image/108569656-1797025004128-Sprout_Fun.jpg?v=1797025095&w=1920&h=1080",
+"d": "2026-12-12T09:59-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "Inside Amazon’s team building ‘robots for everyone’",
+"lg": "en",
+"p": 4.8,
+"cr": 3,
+"cv": "CNBC",
+"mx": 1,
+"rx": "Em 2021, a Amazon lançou o Astro, um dispositivo de US$ 1.500 equipado com o assistente digital da Amazon. Mas isso não decolou. É aí que entra a Fauna Robotics. A Fauna, com sede em Nova York, construiu o Sprout, um robô acolchoado de 3,5 pés de altura que está sendo testado por pesquisadores e desenvolvedores, com Nvidia e Disney entre seus primeiros…"
 },
 {
 "id": "e419b4f38845c7",
@@ -22584,7 +22760,7 @@
 "u": "https://money.udn.com/money/story/5612/9930630?from=edn_related_storybottom",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://money.udn.com/static/img/moneyudn.jpg",
+"i": "https://udn.com/static/img/UDN_BABY.png",
 "d": "2026-12-08T18:00-03:00",
 "c": [
 "geral"
@@ -23453,7 +23629,7 @@
 "u": "https://money.udn.com/money/story/5612/9930062?from=edn_related_storybottom",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://money.udn.com/static/img/moneyudn.jpg",
+"i": "https://udn.com/static/img/UDN_BABY.png",
 "d": "2026-12-08T13:00-03:00",
 "c": [
 "humanoides",
@@ -44446,36 +44622,6 @@
 ]
 },
 {
-"id": "6929b30d348ab7",
-"t": "KPMG: Empresas com aplicação em larga escala de robôs inteligentes devem prestar atenção a 3 contas | Sankei",
-"r": "Chen Qikai, apresentador da KPMG Anhou Jianye Industrial Industry, disse hoje em uma sessão de compartilhamento de mídia que, com o desenvolvimento da IA, a competição por robôs humanóides está passando da exibição completa da máquina para a comercialização e produção em massa em grande escala. A cadeia de valor…",
-"u": "https://www.cna.com.tw/news/afe/202612030213.aspx",
-"f": "中央社 CNA",
-"s": "cna.com.tw",
-"i": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
-"d": "2026-12-03T05:36-03:00",
-"c": [
-"ia",
-"humanoides"
-],
-"l": 0,
-"to": "KPMG：智慧機器人規模化應用企業留意3本帳| 產經",
-"lg": "en",
-"p": 7.1,
-"cr": 3,
-"cv": "CNA Taiwan",
-"mx": 2,
-"rx": "Chen Qikai, apresentador da KPMG Anhou Jianye Industrial Industry, disse hoje em uma sessão de compartilhamento de mídia que, com o desenvolvimento da IA, a competição por robôs humanóides está passando da exibição completa da máquina para a comercialização e produção em massa em grande escala. A cadeia de valor industrial também se estenderá desde a fabricação completa de máquinas até elos-chave, como juntas de potência, redutores, servomotores e acionamentos, sensores, visão mecânica, computadores industriais e plataformas de computação de IA.\nEm segundo lugar, no que diz respeito às contas fiscais relacionadas com a estratégia fiscal, Ye Jianlang, contabilista do Departamento Fiscal da KPMG Anhou Jianye, disse que quando as empresas planeiam investimentos no estrangeiro, podem avaliar simultaneamente as isenções de imposto sobre o rendimento, isenções fiscais e subsídios de I&D fornecidos por vários países para a produção de alta tecnologia, indústrias de IA e equipamentos inteligentes, e incorporá-los na tomada de decisões.",
-"o": [
-{
-"f": "經濟日報",
-"u": "https://money.udn.com/money/amp/story/5612/9918410",
-"s": "money.udn.com",
-"id": "a38e9324235a81"
-}
-]
-},
-{
 "id": "72bfc85bda1d09",
 "t": "Dançando, conversando... Robôs humanóides estacionados na vila de saúde de Chang Gung",
 "r": "Taiwan entrou numa sociedade superenvelhecida e tem escassez de mão-de-obra para cuidados médicos. Os robôs podem se tornar assistentes poderosos da equipe médica? O Sistema Médico Memorial Chang Gung exibiu ontem quatro robôs médicos na Exposição de Tecnologia Médica, entre os quais o robô humanóide \"Xiao Qi\" atraiu…",
@@ -45100,6 +45246,36 @@
 "u": "https://dbr.donga.com/kfocus/view/article_no/4101",
 "s": "dbr.donga.com",
 "id": "12e0b9339f597f"
+}
+]
+},
+{
+"id": "6929b30d348ab7",
+"t": "KPMG: Empresas com aplicação em larga escala de robôs inteligentes devem prestar atenção a 3 contas | Sankei",
+"r": "Chen Qikai, apresentador da KPMG Anhou Jianye Industrial Industry, disse hoje em uma sessão de compartilhamento de mídia que, com o desenvolvimento da IA, a competição por robôs humanóides está passando da exibição completa da máquina para a comercialização e produção em massa em grande escala. A cadeia de valor…",
+"u": "https://www.cna.com.tw/news/afe/202612030213.aspx",
+"f": "中央社 CNA",
+"s": "cna.com.tw",
+"i": "",
+"d": "2026-12-03T05:36-03:00",
+"c": [
+"ia",
+"humanoides"
+],
+"l": 0,
+"to": "KPMG：智慧機器人規模化應用企業留意3本帳| 產經",
+"lg": "en",
+"p": 6.1,
+"cr": 3,
+"cv": "CNA Taiwan",
+"mx": 1,
+"rx": "Chen Qikai, apresentador da KPMG Anhou Jianye Industrial Industry, disse hoje em uma sessão de compartilhamento de mídia que, com o desenvolvimento da IA, a competição por robôs humanóides está passando da exibição completa da máquina para a comercialização e produção em massa em grande escala. A cadeia de valor industrial também se estenderá desde a fabricação completa de máquinas até elos-chave, como juntas de potência, redutores, servomotores e acionamentos, sensores, visão mecânica, computadores industriais e plataformas de computação de IA.\nEm segundo lugar, no que diz respeito às contas fiscais relacionadas com a estratégia fiscal, Ye Jianlang, contabilista do Departamento Fiscal da KPMG Anhou Jianye, disse que quando as empresas planeiam investimentos no estrangeiro, podem avaliar simultaneamente as isenções de imposto sobre o rendimento, isenções fiscais e subsídios de I&D fornecidos por vários países para a produção de alta tecnologia, indústrias de IA e equipamentos inteligentes, e incorporá-los na tomada de decisões.",
+"o": [
+{
+"f": "經濟日報",
+"u": "https://money.udn.com/money/amp/story/5612/9918410",
+"s": "money.udn.com",
+"id": "a38e9324235a81"
 }
 ]
 },
@@ -51207,6 +51383,37 @@
 ]
 },
 {
+"id": "b21ece677b41e9",
+"t": "Speria e Apelie Robotics fazem parceria para explorar automação inteligente na avicultura",
+"r": "A parceria de pesquisa e desenvolvimento avaliará inicialmente a tecnologia que circula pelos aviários sob supervisão humana para incentivar a movimentação dos rebanhos e o acesso a ração e água.",
+"u": "http://www.RoboticsTomorrow.com/news/2026/12/02/speria-and-apelie-robotics-partner-to-explore-intelligent-automation-in-poultry-farming/27463",
+"f": "Robotics Tomorrow",
+"s": "roboticstomorrow.com",
+"i": "https://www.roboticstomorrow.com/images/facebooknews.jpg",
+"d": "2026-12-02T10:17-03:00",
+"c": [
+"negocios",
+"agricolas"
+],
+"l": 0,
+"to": "Speria and Apelie Robotics Partner to Explore Intelligent Automation in Poultry Farming",
+"lg": "en",
+"esp": 1,
+"p": 7.1,
+"o": [
+{
+"f": "AFP.com",
+"u": "https://www.afp.com/en/external-communications/speria-and-apelie-robotics-partner-explore-intelligent-automation-poultry",
+"s": "afp.com",
+"id": "d96bf5df04d58a"
+}
+],
+"cr": 3,
+"cv": "Robotics Tomorrow",
+"mx": 3,
+"rx": "A parceria de pesquisa e desenvolvimento avaliará inicialmente a tecnologia que circula pelos aviários sob supervisão humana para incentivar a movimentação dos rebanhos e o acesso a ração e água. A Speria e a Apelie Robotics, uma empresa de pesquisa e desenvolvimento e controladora da AviRobots, estão formando uma parceria para explorar como a automação inteligente e a robótica poderiam ser implementadas em granjas avícolas, ajudando agricultores e integradores a lidar com a escassez de mão de obra, melhorar as operações diárias e apoiar o bem-estar animal. “Esta parceria nos dá a oportunidade de aprofundar nossa compreensão das operações agrícolas e da saúde animal e explorar como a automação inteligente pode apoiar os agricultores em seu trabalho diário”, disse Pia Brantgärde Linder, presidente global da Speria e vice-presidente do grupo (GVP) do Munters Group."
+},
+{
 "id": "7ff65b9c2c7df8",
 "t": "WEFLO abre centro de serviços na Califórnia para fornecer suporte local aos fabricantes de drones de defesa dos EUA",
 "r": "WEFLO abriu o SIGNAL X, um centro de serviços em Yorba Linda, Califórnia, fornecendo aos fabricantes de drones de defesa e UAV dos EUA suporte de engenharia no local, demonstrações de diagnóstico DRQC ao vivo e serviço pós-venda. Desenvolvido pelo FloONE AI Suite e verti-Pit, a detecção precoce de falhas do WEFLO ajuda os fabricantes a escalar…",
@@ -51383,35 +51590,6 @@
 "cv": "Robot Newspaper",
 "mx": 1,
 "rx": "Planta de produção de redutores e atuadores da SBB Tech localizada em Ipjang-myeon, Cheonan-si, Chungcheongnam-do. As empresas japonesas assumiram a liderança ao localizar com sucesso redutores harmônicos pela primeira vez na Coreia."
-},
-{
-"id": "8e2a4feff1b1f3",
-"t": "As ações de Taiwan abriram em alta, mas fecharam em queda de 288 pontos, as ações do conceito de robô se fortaleceram | Títulos",
-"r": "As principais ações de valor foram mistas. TSMC subiu 30 yuans para fechar em 2.310 yuans, ou 1,32%; MediaTek caiu 235 yuans, para fechar em 3.925 yuans, ou 5,65%; A Delta Electronics caiu. 40 yuans, fechando em 1.125 yuans, uma queda de 3,43%, Hon Hai caiu 2,5 yuans, fechando em 224 yuans, uma queda de 1,1%, Quanta…",
-"u": "https://www.cna.com.tw/news/afe/202612020165.aspx",
-"f": "中央社 CNA",
-"s": "cna.com.tw",
-"i": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
-"d": "2026-12-02T03:13-03:00",
-"c": [
-"negocios"
-],
-"l": 0,
-"to": "台股開高走低收跌288點機器人概念股走強| 證券",
-"lg": "en",
-"p": 6.3,
-"cr": 3,
-"cv": "CNA Taiwan",
-"mx": 2,
-"rx": "As principais ações de valor foram mistas. TSMC subiu 30 yuans para fechar em 2.310 yuans, ou 1,32%; MediaTek caiu 235 yuans, para fechar em 3.925 yuans, ou 5,65%; A Delta Electronics caiu. 40 yuans, fechando em 1.125 yuans, uma queda de 3,43%, Hon Hai caiu 2,5 yuans, fechando em 224 yuans, uma queda de 1,1%, Quanta caiu 3 yuans, fechando em 273,5 yuans, uma queda de 1,08%.\nAlgumas ações de conceitos de robôs tiveram um forte desempenho, com Bintai e Gongzhun fechando em seu limite diário de 30,9 yuans e 71 yuans, respectivamente; A Dayin Microsystems atingiu seu limite diário de 231 yuans e fechou em 223 yuans, um aumento de 6,19%. Mengli subiu 7,5 yuans, fechando em 170,5 yuans, um aumento de 4,6%.",
-"o": [
-{
-"f": "經濟日報",
-"u": "https://money.udn.com/money/amp/story/5607/9915631",
-"s": "money.udn.com",
-"id": "0c8ba2ed7edd10"
-}
-]
 },
 {
 "id": "fa8d3be7e195b7",
@@ -51617,37 +51795,6 @@
 "id": "e86aca86e366b1"
 }
 ]
-},
-{
-"id": "b21ece677b41e9",
-"t": "Speria e Apelie Robotics fazem parceria para explorar automação inteligente na avicultura",
-"r": "A parceria de pesquisa e desenvolvimento avaliará inicialmente a tecnologia que circula pelos aviários sob supervisão humana para incentivar a movimentação dos rebanhos e o acesso a ração e água.",
-"u": "http://www.RoboticsTomorrow.com/news/2026/12/02/speria-and-apelie-robotics-partner-to-explore-intelligent-automation-in-poultry-farming/27463",
-"f": "Robotics Tomorrow",
-"s": "roboticstomorrow.com",
-"i": "",
-"d": "2026-12-02T10:17-03:00",
-"c": [
-"negocios",
-"agricolas"
-],
-"l": 0,
-"to": "Speria and Apelie Robotics Partner to Explore Intelligent Automation in Poultry Farming",
-"lg": "en",
-"esp": 1,
-"p": 6.1,
-"o": [
-{
-"f": "AFP.com",
-"u": "https://www.afp.com/en/external-communications/speria-and-apelie-robotics-partner-explore-intelligent-automation-poultry",
-"s": "afp.com",
-"id": "d96bf5df04d58a"
-}
-],
-"cr": 3,
-"cv": "Robotics Tomorrow",
-"mx": 2,
-"rx": "A parceria de pesquisa e desenvolvimento avaliará inicialmente a tecnologia que circula pelos aviários sob supervisão humana para incentivar a movimentação dos rebanhos e o acesso a ração e água. A Speria e a Apelie Robotics, uma empresa de pesquisa e desenvolvimento e controladora da AviRobots, estão formando uma parceria para explorar como a automação inteligente e a robótica poderiam ser implementadas em granjas avícolas, ajudando agricultores e integradores a lidar com a escassez de mão de obra, melhorar as operações diárias e apoiar o bem-estar animal. “Esta parceria nos dá a oportunidade de aprofundar nossa compreensão das operações agrícolas e da saúde animal e explorar como a automação inteligente pode apoiar os agricultores em seu trabalho diário”, disse Pia Brantgärde Linder, presidente global da Speria e vice-presidente do grupo (GVP) do Munters Group."
 },
 {
 "id": "e0a0ea5c46fb5f",
@@ -52687,6 +52834,35 @@
 "cv": "Liberty Times",
 "mx": 1,
 "rx": "A startup americana de robótica “Figure AI” anunciou recentemente a aposentadoria de seu robô humanóide “Figure 02”, enviando-o para a fornalha, em homenagem ao final do clássico filme de ficção científica de 1991 “Terminator 2: Judgment Day”. O robô humanóide “Figura 02” entra na fornalha de diferentes maneiras. Na imagem, o robô humanóide aposentado “Figura 02” homenageia o clássico filme O Exterminador do Futuro, pisando em um gancho de corrente para entrar na fornalha.\nA empresa \"Figure AI\" convidou o astro de Hollywood Arnold Schwarzenegger para testemunhar, e ele pessoalmente apertou o botão para enviar um dos robôs humanóides \"Figura 02\" para a fornalha."
+},
+{
+"id": "8e2a4feff1b1f3",
+"t": "As ações de Taiwan abriram em alta, mas fecharam em queda de 288 pontos, as ações do conceito de robô se fortaleceram | Títulos",
+"r": "As principais ações de valor foram mistas. TSMC subiu 30 yuans para fechar em 2.310 yuans, ou 1,32%; MediaTek caiu 235 yuans, para fechar em 3.925 yuans, ou 5,65%; A Delta Electronics caiu. 40 yuans, fechando em 1.125 yuans, uma queda de 3,43%, Hon Hai caiu 2,5 yuans, fechando em 224 yuans, uma queda de 1,1%, Quanta…",
+"u": "https://www.cna.com.tw/news/afe/202612020165.aspx",
+"f": "中央社 CNA",
+"s": "cna.com.tw",
+"i": "",
+"d": "2026-12-02T03:13-03:00",
+"c": [
+"negocios"
+],
+"l": 0,
+"to": "台股開高走低收跌288點機器人概念股走強| 證券",
+"lg": "en",
+"p": 5.3,
+"cr": 3,
+"cv": "CNA Taiwan",
+"mx": 1,
+"rx": "As principais ações de valor foram mistas. TSMC subiu 30 yuans para fechar em 2.310 yuans, ou 1,32%; MediaTek caiu 235 yuans, para fechar em 3.925 yuans, ou 5,65%; A Delta Electronics caiu. 40 yuans, fechando em 1.125 yuans, uma queda de 3,43%, Hon Hai caiu 2,5 yuans, fechando em 224 yuans, uma queda de 1,1%, Quanta caiu 3 yuans, fechando em 273,5 yuans, uma queda de 1,08%.\nAlgumas ações de conceitos de robôs tiveram um forte desempenho, com Bintai e Gongzhun fechando em seu limite diário de 30,9 yuans e 71 yuans, respectivamente; A Dayin Microsystems atingiu seu limite diário de 231 yuans e fechou em 223 yuans, um aumento de 6,19%. Mengli subiu 7,5 yuans, fechando em 170,5 yuans, um aumento de 4,6%.",
+"o": [
+{
+"f": "經濟日報",
+"u": "https://money.udn.com/money/amp/story/5607/9915631",
+"s": "money.udn.com",
+"id": "0c8ba2ed7edd10"
+}
+]
 },
 {
 "id": "2745c94b1f4c77",
@@ -57605,43 +57781,13 @@
 "rx": "O Silicon Valley Humanoids Summit será realizado de 01/12 a 02/12. Além da estreia confirmada do robô humanóide Optimus da Tesla, os principais fabricantes de componentes relacionados a robôs também estão participando do evento, o que inspirou ações globais de conceitos de robôs humanóides e ações de componentes a se recuperarem fortemente nos últimos dias, e também impulsionou a recuperação do desempenho dos três principais índices de robôs do mundo.\nEntre eles, segundo as estatísticas, em 30/11, o índice japonês AI Robot subiu 10,32% na semana passada. Zhuang Weixiang, gerente do ETF Taishin Japan AI Robot (009837), disse que os robôs estão entrando na era da \"produção em massa\". Não importa o quanto as marcas globais de robôs concorram, elas acabarão por ser altamente dependentes do fornecimento japonês de componentes de precisão de alta qualidade, o que contribui para o bom desempenho do preço das ações de médio a longo prazo do ETF Japonês de Robôs."
 },
 {
-"id": "69a941a84d5644",
-"t": "China impõe controles de exportação para alguns robôs com pernas, o preço das ações da Yushu Technology cai | Através do Estreito",
-"r": "(Agência Central de Notícias, Taipei, 1º) O Ministério do Comércio e a Administração Geral das Alfândegas da China anunciaram ontem que implementarão controles de exportação em alguns itens relacionados a robôs com pernas. A Yushu Technology, listada em Xangai e que desenvolve e produz robôs, caiu hoje, fechando em…",
-"u": "https://www.cna.com.tw/news/acn/202612010238.aspx",
-"f": "中央社 CNA",
-"s": "cna.com.tw",
-"i": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
-"d": "2026-12-01T06:05-03:00",
-"c": [
-"quadrupedes",
-"negocios"
-],
-"l": 0,
-"to": "中國對部分腿式機器人實施出口管制宇樹科技股價下挫| 兩岸",
-"lg": "en",
-"p": 7.1,
-"o": [
-{
-"f": "經濟日報",
-"u": "https://money.udn.com/money/story/5603/9913604",
-"s": "money.udn.com",
-"id": "af62cc70599268"
-}
-],
-"cr": 3,
-"cv": "CNA Taiwan",
-"mx": 2,
-"rx": "(Agência Central de Notícias, Taipei, 1º) O Ministério do Comércio e a Administração Geral das Alfândegas da China anunciaram ontem que implementarão controles de exportação em alguns itens relacionados a robôs com pernas. A Yushu Technology, listada em Xangai e que desenvolve e produz robôs, caiu hoje, fechando em queda de 8,04%. O Ministério do Comércio e a Administração Geral das Alfândegas da China emitiram ontem um anúncio, dizendo que, para salvaguardar a segurança e os interesses nacionais, decidiram implementar controlos de exportação em alguns itens relacionados com robôs com pernas.\nUm porta-voz do Ministério do Comércio chinês disse ontem que as medidas envolvem itens que podem ser usados ​​em campos militares, como reconhecimento e eliminação de explosivos (ou eliminação de bombas). São obviamente produtos de dupla utilização e a China implementou controlos de exportação sobre eles de acordo com leis e regulamentos, o que está em linha com as práticas internacionais comuns. O objetivo é salvaguardar a segurança e os interesses nacionais e cumprir obrigações internacionais, como a não proliferação."
-},
-{
 "id": "427fbd3fcf1929",
 "t": "China regula exportações de robôs, ADLINK, NEXCOM e Advantech aproveitam oportunidades de negócios",
 "r": "Sem aviso prévio, o continente introduziu um novo sistema de controlo de exportação para \"robôs com pernas\", estabelecendo restrições aos sistemas operativos e software de simulação ao mesmo tempo, dando aos fabricantes taiwaneses como ADLINK (6166), NEXCOM, Advantech e Lingqun, que estão envolvidos em áreas…",
 "u": "https://money.udn.com/money/story/5612/9914212",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://money.udn.com/static/img/moneyudn.jpg",
+"i": "https://udn.com/static/img/UDN_BABY.png",
 "d": "2026-12-01T16:25-03:00",
 "c": [
 "quadrupedes"
@@ -57670,7 +57816,7 @@
 "u": "https://udn.com/news/story/7240/9914208",
 "f": "UDN",
 "s": "udn.com",
-"i": "https://money.udn.com/static/img/moneyudn.jpg",
+"i": "https://udn.com/static/img/UDN_BABY.png",
 "d": "2026-12-01T16:25-03:00",
 "c": [
 "quadrupedes"
@@ -58008,6 +58154,36 @@
 "id": "e50e15c93db746"
 }
 ]
+},
+{
+"id": "69a941a84d5644",
+"t": "China impõe controles de exportação para alguns robôs com pernas, o preço das ações da Yushu Technology cai | Através do Estreito",
+"r": "(Agência Central de Notícias, Taipei, 1º) O Ministério do Comércio e a Administração Geral das Alfândegas da China anunciaram ontem que implementarão controles de exportação em alguns itens relacionados a robôs com pernas. A Yushu Technology, listada em Xangai e que desenvolve e produz robôs, caiu hoje, fechando em…",
+"u": "https://www.cna.com.tw/news/acn/202612010238.aspx",
+"f": "中央社 CNA",
+"s": "cna.com.tw",
+"i": "",
+"d": "2026-12-01T06:05-03:00",
+"c": [
+"quadrupedes",
+"negocios"
+],
+"l": 0,
+"to": "中國對部分腿式機器人實施出口管制宇樹科技股價下挫| 兩岸",
+"lg": "en",
+"p": 6.1,
+"o": [
+{
+"f": "經濟日報",
+"u": "https://money.udn.com/money/story/5603/9913604",
+"s": "money.udn.com",
+"id": "af62cc70599268"
+}
+],
+"cr": 3,
+"cv": "CNA Taiwan",
+"mx": 1,
+"rx": "(Agência Central de Notícias, Taipei, 1º) O Ministério do Comércio e a Administração Geral das Alfândegas da China anunciaram ontem que implementarão controles de exportação em alguns itens relacionados a robôs com pernas. A Yushu Technology, listada em Xangai e que desenvolve e produz robôs, caiu hoje, fechando em queda de 8,04%. O Ministério do Comércio e a Administração Geral das Alfândegas da China emitiram ontem um anúncio, dizendo que, para salvaguardar a segurança e os interesses nacionais, decidiram implementar controlos de exportação em alguns itens relacionados com robôs com pernas.\nUm porta-voz do Ministério do Comércio chinês disse ontem que as medidas envolvem itens que podem ser usados ​​em campos militares, como reconhecimento e eliminação de explosivos (ou eliminação de bombas). São obviamente produtos de dupla utilização e a China implementou controlos de exportação sobre eles de acordo com leis e regulamentos, o que está em linha com as práticas internacionais comuns. O objetivo é salvaguardar a segurança e os interesses nacionais e cumprir obrigações internacionais, como a não proliferação."
 },
 {
 "id": "9e768fed228283",
