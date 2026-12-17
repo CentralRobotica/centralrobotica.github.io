@@ -260,6 +260,29 @@
 "rx": "Robô Atlas atinge 98% de precisão em segundo teste de fábrica da Hyundai, mas ainda precisa dobrar sua velocidade operacional."
 },
 {
+"id": "5d64d9ecd34dee",
+"t": "Tecnologia otimista estreia Trina Twins na CES 2027 para ajudar robôs humanóides a detectar deslizamentos antes que objetos caiam",
+"r": "A detecção de vibração do tamanho da ponta do dedo e a IA de borda de potência ultrabaixa permitem uma aderência mais confiável e um manuseio delicado de objetos",
+"u": "http://www.RoboticsTomorrow.com/news/2026/12/17/upbeat-technology-debuts-trina-twins-at-ces-2027-to-help-humanoid-robots-detect-slip-before-objects-fall-/27532",
+"f": "Robotics Tomorrow",
+"s": "roboticstomorrow.com",
+"i": "https://www.roboticstomorrow.com/images/facebooknews.jpg",
+"d": "2026-12-17T09:40-03:00",
+"c": [
+"humanoides",
+"competicoes"
+],
+"l": 0,
+"to": "Upbeat Technology Debuts Trina Twins at CES 2027 to Help Humanoid Robots Detect Slip Before Objects Fall",
+"lg": "en",
+"esp": 1,
+"p": 6.4,
+"cr": 3,
+"cv": "Robotics Tomorrow",
+"mx": 1,
+"rx": "A detecção de vibração do tamanho da ponta do dedo e a IA de borda de potência ultrabaixa permitem uma aderência mais confiável e um manuseio delicado de objetos"
+},
+{
 "id": "f384dae9fdee60",
 "t": "Carros autônomos: o robotáxi Cybercab da Tesla se perde em um calçadão",
 "r": "Um táxi-robô-táxi sem motorista da Tesla se perdeu em um calçadão de praia para pedestres e ciclistas na cidade de Miami Beach, Flórida. Uma testemunha ocular disse à NBC que os caminhantes e corredores tinham que evitar o carro. Um porta-voz da polícia disse à delegacia: \"Isso poderia ter sido trágico. Alguém poderia…",
@@ -589,6 +612,74 @@
 "cv": "Assembly Magazine",
 "mx": 1,
 "rx": "SAN JOSE, Califórnia – Peraso demonstrou uma conexão sem fio de 60 GHz entre um robô humanóide e um servidor de IA de ponta, permitindo que o robô descarregue cargas de trabalho de IA mais exigentes enquanto mantém funções críticas de tempo a bordo. A demonstração usou uma arquitetura de computação híbrida que combina uma GPU NVIDIA local com um cluster de GPU remoto. A GPU local lida com reflexos e outras ações urgentes que exigem latência extremamente baixa, enquanto o cluster remoto fornece o poder de computação adicional necessário para executar modelos mais complexos que seriam muito caros para serem executados localmente.\nA demonstração alcançou taxas de dados sustentadas de aproximadamente 500 Mbps do robô para o servidor de borda e 100 Mbps de volta para o robô. A conexão foi usada para transferir dados de sensores, vídeo, telemetria e operacionais."
+},
+{
+"id": "ac04ef6e81fc5b",
+"t": "Congresso aprova Lei ROTOR: O que novos requisitos de segurança da aviação significam para integração de drones",
+"r": "A legislação histórica amplia os requisitos de rastreamento de aeronaves, fortalece as medidas para evitar colisões e melhora a coordenação em todo o espaço aéreo nacional. A Câmara dos Representantes dos EUA votou 413-9 em 16 de dezembro para aprovar a Lei bipartidária de Transparência e Reforma de Supervisão de Operações de Rotorcraft (ROTOR)…",
+"u": "https://dronelife.com/2026/12/17/rotor-act-drone-integration-aviation-safety/",
+"f": "DroneLife",
+"s": "dronelife.com",
+"i": "https://dronelife.com/wp-content/uploads/2026/12/Dark-Blue-Utility-Helicopter-in-Flight.png",
+"d": "2026-12-17T10:19-03:00",
+"c": [
+"drones"
+],
+"l": 0,
+"to": "Congress Passes ROTOR Act: What New Aviation Safety Requirements Mean for Drone Integration",
+"lg": "en",
+"esp": 1,
+"p": 5.6,
+"cr": 3,
+"cv": "DroneLife",
+"mx": 1,
+"rx": "Embora o projeto de lei se concentre principalmente na aviação tradicional, as suas disposições têm implicações importantes para as indústrias comerciais de drones e de mobilidade aérea avançada. De acordo com a legislação, as aeronaves cobertas que operam no espaço aéreo onde o ADS-B Out é necessário também devem operar com o ADS-B In até 31 de dezembro de 2031. Para a indústria de drones, um dos aspectos mais significativos da Lei ROTOR é a expansão da visibilidade eletrônica entre as aeronaves tradicionais.\nQuando mais aeronaves tripuladas transmitem as suas posições, os operadores de drones e os sistemas de gestão do espaço aéreo têm acesso a mais informações sobre potenciais conflitos. A Lei ROTOR não estabelece um mandato ADS-B geral para pequenos drones comerciais. A Lei ROTOR chega enquanto a FAA trabalha para estabelecer uma estrutura regulatória para operações rotineiras de drones BVLOS sob a Parte 108 proposta."
+},
+{
+"id": "7623f955898a66",
+"t": "Financiamento federal visa fabricação de drones americanos mais rápida e de baixo custo",
+"r": "Iniciativa de US$ 37,3 milhões reúne a AEVEX e a Universidade Estadual do Mississippi para melhorar a economia da produção doméstica de drones. Construir uma indústria americana competitiva de drones requer mais do que investimento em novas fábricas. Os fabricantes também devem desenvolver métodos de produção que lhes permitam atender à crescente demanda…",
+"u": "https://dronelife.com/2026/12/17/american-drone-manufacturing-aevex-mississippi-state/",
+"f": "DroneLife",
+"s": "dronelife.com",
+"i": "https://dronelife.com/wp-content/uploads/2026/12/msstateopa_211304957198158_6728330401709211640_ACI-Sunset-Photo.png",
+"d": "2026-12-17T10:29-03:00",
+"c": [
+"drones",
+"negocios",
+"industriais"
+],
+"l": 0,
+"to": "Federal Funding Targets Faster, Lower-Cost American Drone Manufacturing",
+"lg": "en",
+"esp": 1,
+"p": 5.6,
+"cr": 3,
+"cv": "DroneLife",
+"mx": 1,
+"rx": "Construir uma indústria americana competitiva de drones exige mais do que investimento em novas fábricas. Uma nova parceria entre a AEVEX e a Mississippi State University (MSU) visa enfrentar esse desafio. Apoiada por um prêmio federal de US$ 37,3 milhões, a iniciativa desenvolverá métodos mais rápidos e econômicos para a fabricação de componentes compostos de aeronaves. A iniciativa poderia aumentar em dez vezes o rendimento da produção e reduzir os custos de fabricação em até 50% para estruturas de aeronaves selecionadas, de acordo com a AEVEX.\nEmbora a iniciativa AEVEX e MSU se concentre em aplicações de defesa, as suas tecnologias de produção subjacentes podem ter relevância para a indústria comercial de drones. No entanto, se a investigação atingir os objectivos declarados, poderá ajudar a resolver um dos desafios mais significativos que a indústria americana de drones enfrenta: produzir aeronaves de alto desempenho em volume e a preços competitivos."
+},
+{
+"id": "d6058c933788d8",
+"t": "Segurança do Espaço Aéreo como Serviço: Nível Oculto se Expande para Infraestrutura Industrial",
+"r": "Um novo contrato comercial destaca o potencial de receitas recorrentes na detecção de drones e na monitorização do espaço aéreo. À medida que crescem as preocupações com a actividade não autorizada de drones, uma oportunidade comercial está a desenvolver-se para além da venda de equipamento de detecção: a monitorização do espaço aéreo como serviço. Em 16 de dezembro, Hidden Level anunciou…",
+"u": "https://dronelife.com/2026/12/17/hidden-level-airspace-monitoring-services/",
+"f": "DroneLife",
+"s": "dronelife.com",
+"i": "https://dronelife.com/wp-content/uploads/2026/12/Industrial-Campus-at-Dusk.png",
+"d": "2026-12-17T10:41-03:00",
+"c": [
+"drones"
+],
+"l": 0,
+"to": "Airspace Security as a Service: Hidden Level Expands Into Industrial Infrastructure",
+"lg": "en",
+"esp": 1,
+"p": 5.6,
+"cr": 3,
+"cv": "DroneLife",
+"mx": 1,
+"rx": "À medida que crescem as preocupações com a actividade não autorizada de drones, surge uma oportunidade comercial que vai além da venda de equipamento de detecção: a monitorização do espaço aéreo como serviço. Em 16 de dezembro, a Hidden Level anunciou um acordo de dois anos para fornecer seu Serviço de Monitoramento do Espaço Aéreo (AMS) no Centro de Fabricação e Tecnologia AE Shoals em Cherokee, Alabama. A Hidden Level instalará, operará e manterá uma rede de sensores que fornecerá informações em tempo real sobre as atividades de aeronaves e drones ao redor das instalações.\n“Trabalhar com a Hidden Level nos dará maior visibilidade da atividade dos drones no campus, fornecendo informações valiosas para ajudar nossa equipe a tomar decisões de segurança informadas.” A distinção é importante para uma indústria intimamente ligada aos desenvolvimentos regulamentares: a procura comercial de sensibilização para o espaço aéreo pode crescer independentemente da autoridade alargada de mitigação de drones."
 },
 {
 "id": "d5bdf993700706",
@@ -1082,27 +1173,6 @@
 "rx": "Estes são alguns dos problemas que os profissionais de saúde precisam de resolver e para os quais a robótica e a inteligência artificial podem oferecer soluções. Os responsáveis ​​pelo LabORA, o laboratório aberto de robótica sanitária da Catalunha, confiam neste, que amanhã reunirá cerca de vinte estudantes de diferentes universidades e mestrados num hackathon que visa desenvolver soluções tecnológicas para seis desafios diários enfrentados pelos cuidadores.\nE além de promover soluções e possíveis protótipos, Gobern destaca que a iniciativa busca aproximar os futuros profissionais de tecnologia das necessidades do setor assistencial, para que quem projeta os robôs do futuro conheça em primeira mão os problemas das pessoas que essas máquinas terão que ajudar."
 },
 {
-"id": "083b41092887cd",
-"t": "IKKA-KY: A cadeia de abastecimento de robôs não vermelhos não estará ausente das operações no próximo ano e deverá aumentar |",
-"r": "A IKKA-KY realizou um briefing corporativo online à tarde, antecipando as operações do próximo ano. A IKKA-KY espera que a avaliação do projeto automotivo cresça ligeiramente, a vida inteligente e outros negócios deverão crescer de 10% a 15%, e a operação geral no próximo ano deverá crescer em uma porcentagem de um…",
-"u": "https://www.cna.com.tw/news/afe/202612170317.aspx",
-"f": "中央社 CNA",
-"s": "cna.com.tw",
-"i": "",
-"d": "2026-12-17T08:16-03:00",
-"c": [
-"geral"
-],
-"l": 0,
-"to": "IKKA-KY：機器人非紅供應鏈不缺席明年營運看增| 產經",
-"lg": "en",
-"p": 4.8,
-"cr": 3,
-"cv": "CNA Taiwan",
-"mx": 9,
-"rx": "A IKKA-KY realizou um briefing corporativo online à tarde, antecipando as operações do próximo ano. A IKKA-KY espera que a avaliação do projeto automotivo cresça ligeiramente, a vida inteligente e outros negócios deverão crescer de 10% a 15%, e a operação geral no próximo ano deverá crescer em uma porcentagem de um dígito. Ansiosa pelo futuro layout dos robôs, a IKKA-KY destacou que continua a ver oportunidades de negócios no mercado continental da China. Os produtos de engrenagens plásticas das empresas afiliadas do grupo entraram nos serviços da China e em produtos robóticos de varredura. A fábrica de Dongguan da IKKA-KY não perderá as oportunidades de negócios de robôs chineses.\nA IKKA-KY afirmou que usará seus relacionamentos existentes com clientes na cadeia da indústria automotiva japonesa para aproveitar novas oportunidades de negócios na cadeia de suprimentos derivadas da indústria de robôs e estender os relacionamentos de cooperação existentes ao mercado de componentes e módulos relacionados a robôs."
-},
-{
 "id": "654c920be7d200",
 "t": "TopNetwork olha para o futuro com realidade aumentada, robótica e IA",
 "r": "ROMA (ITALPRESS) - A realidade aumentada e a realidade virtual estão redefinindo a forma como os seres humanos interagem com a tecnologia. Do...",
@@ -1122,27 +1192,6 @@
 "cv": "Il Sole 24 Ore",
 "mx": 1,
 "rx": "ROMA (ITALPRESS) - A realidade aumentada e a realidade virtual estão redefinindo a forma como os seres humanos interagem com a tecnologia. Do..."
-},
-{
-"id": "8eab83d41c4607",
-"t": "IKKA-KY: A cadeia de suprimentos não vermelha de robôs não está ausente e as operações devem aumentar no próximo ano | Pontos críticos da indústria | Indústria",
-"r": "A Daiichi Kasei Holdings IKKA-KY, uma subsidiária do Grupo Nori, disse hoje que não estará ausente da \"cadeia de fornecimento não vermelha\" de robôs e está abrindo o mercado para componentes e módulos relacionados a robôs. Espera-se que oportunidades de negócios relacionadas estejam disponíveis em 2028 e que novos…",
-"u": "https://money.udn.com/money/story/5612/9946922",
-"f": "經濟日報",
-"s": "money.udn.com",
-"i": "",
-"d": "2026-12-17T08:30-03:00",
-"c": [
-"logistica"
-],
-"l": 0,
-"to": "IKKA-KY：機器人非紅供應鏈不缺席 明年營運看增 | 產業熱點 | 產業",
-"lg": "en",
-"p": 4.8,
-"cr": 3,
-"cv": "United Daily News",
-"mx": 9,
-"rx": "A Daiichi Kasei Holdings IKKA-KY, uma subsidiária do Grupo Nori, disse hoje que não estará ausente da \"cadeia de fornecimento não vermelha\" de robôs e está abrindo o mercado para componentes e módulos relacionados a robôs. Espera-se que oportunidades de negócios relacionadas estejam disponíveis em 2028 e que novos projetos de desenvolvimento de produtos automotivos sejam implementados de 2027 a 2028. Ansiosa pelo futuro layout dos robôs, a IKKA-KY destacou que continua a ver oportunidades de negócios no mercado continental da China. Os produtos de engrenagens plásticas das empresas afiliadas do grupo entraram nos serviços da China e em produtos robóticos de varredura. A fábrica de Dongguan da IKKA-KY não perderá as oportunidades de negócios de robôs chineses.\nA IKKA-KY afirmou que usará seus relacionamentos existentes com clientes na cadeia da indústria automotiva japonesa para aproveitar novas oportunidades de negócios na cadeia de suprimentos derivadas da indústria de robôs e estender os relacionamentos de cooperação existentes ao mercado de componentes e módulos relacionados a robôs."
 },
 {
 "id": "d4d3b643d8f63a",
@@ -1424,6 +1473,48 @@
 "cv": "The Globe and Mail",
 "mx": 9,
 "rx": "A carteira de pedidos da Ondas cresceu de US$ 68 milhões no final de 2025 para US$ 835 milhões, impulsionada por aquisições e novas reservas. Está expandindo a capacidade dos EUA para cumprir sua carteira e projeta receitas de US$ 1,1 bilhão no próximo ano. A empresa possui uma carteira de pedidos de US$ 835 milhões, mas as ações caíram 75% em relação ao máximo de 52 semanas. Durante o ano, a Ondas causou grande impacto com a aquisição da Mistral por US$ 175 milhões, com todas as ações, que ostentava uma carteira de pedidos de US$ 264 milhões.\nOlhando para o futuro, a Ondas está expandindo sua fabricação, testes e estoque nos EUA para cumprir sua enorme carteira de pedidos de US$ 835 milhões. A equipe de analistas do Motley Fool Stock Advisor acaba de identificar o que eles acreditam serem as 10 melhores ações para os investidores comprarem agora… e Ondas não era uma delas."
+},
+{
+"id": "083b41092887cd",
+"t": "IKKA-KY: A cadeia de abastecimento de robôs não vermelhos não estará ausente das operações no próximo ano e deverá aumentar |",
+"r": "A IKKA-KY realizou um briefing corporativo online à tarde, antecipando as operações do próximo ano. A IKKA-KY espera que a avaliação do projeto automotivo cresça ligeiramente, a vida inteligente e outros negócios deverão crescer de 10% a 15%, e a operação geral no próximo ano deverá crescer em uma porcentagem de um…",
+"u": "https://www.cna.com.tw/news/afe/202612170317.aspx",
+"f": "中央社 CNA",
+"s": "cna.com.tw",
+"i": "",
+"d": "2026-12-17T08:16-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "IKKA-KY：機器人非紅供應鏈不缺席明年營運看增| 產經",
+"lg": "en",
+"p": 3.8,
+"cr": 3,
+"cv": "CNA Taiwan",
+"mx": 9,
+"rx": "A IKKA-KY realizou um briefing corporativo online à tarde, antecipando as operações do próximo ano. A IKKA-KY espera que a avaliação do projeto automotivo cresça ligeiramente, a vida inteligente e outros negócios deverão crescer de 10% a 15%, e a operação geral no próximo ano deverá crescer em uma porcentagem de um dígito. Ansiosa pelo futuro layout dos robôs, a IKKA-KY destacou que continua a ver oportunidades de negócios no mercado continental da China. Os produtos de engrenagens plásticas das empresas afiliadas do grupo entraram nos serviços da China e em produtos robóticos de varredura. A fábrica de Dongguan da IKKA-KY não perderá as oportunidades de negócios de robôs chineses.\nA IKKA-KY afirmou que usará seus relacionamentos existentes com clientes na cadeia da indústria automotiva japonesa para aproveitar novas oportunidades de negócios na cadeia de suprimentos derivadas da indústria de robôs e estender os relacionamentos de cooperação existentes ao mercado de componentes e módulos relacionados a robôs."
+},
+{
+"id": "8eab83d41c4607",
+"t": "IKKA-KY: A cadeia de suprimentos não vermelha de robôs não está ausente e as operações devem aumentar no próximo ano | Pontos críticos da indústria | Indústria",
+"r": "A Daiichi Kasei Holdings IKKA-KY, uma subsidiária do Grupo Nori, disse hoje que não estará ausente da \"cadeia de fornecimento não vermelha\" de robôs e está abrindo o mercado para componentes e módulos relacionados a robôs. Espera-se que oportunidades de negócios relacionadas estejam disponíveis em 2028 e que novos…",
+"u": "https://money.udn.com/money/story/5612/9946922",
+"f": "經濟日報",
+"s": "money.udn.com",
+"i": "",
+"d": "2026-12-17T08:30-03:00",
+"c": [
+"logistica"
+],
+"l": 0,
+"to": "IKKA-KY：機器人非紅供應鏈不缺席 明年營運看增 | 產業熱點 | 產業",
+"lg": "en",
+"p": 3.8,
+"cr": 3,
+"cv": "United Daily News",
+"mx": 9,
+"rx": "A Daiichi Kasei Holdings IKKA-KY, uma subsidiária do Grupo Nori, disse hoje que não estará ausente da \"cadeia de fornecimento não vermelha\" de robôs e está abrindo o mercado para componentes e módulos relacionados a robôs. Espera-se que oportunidades de negócios relacionadas estejam disponíveis em 2028 e que novos projetos de desenvolvimento de produtos automotivos sejam implementados de 2027 a 2028. Ansiosa pelo futuro layout dos robôs, a IKKA-KY destacou que continua a ver oportunidades de negócios no mercado continental da China. Os produtos de engrenagens plásticas das empresas afiliadas do grupo entraram nos serviços da China e em produtos robóticos de varredura. A fábrica de Dongguan da IKKA-KY não perderá as oportunidades de negócios de robôs chineses.\nA IKKA-KY afirmou que usará seus relacionamentos existentes com clientes na cadeia da indústria automotiva japonesa para aproveitar novas oportunidades de negócios na cadeia de suprimentos derivadas da indústria de robôs e estender os relacionamentos de cooperação existentes ao mercado de componentes e módulos relacionados a robôs."
 },
 {
 "id": "0a3f09cc9a89cb",
@@ -1717,7 +1808,7 @@
 "p": 3.5,
 "cr": 3,
 "cv": "The Washington Post",
-"mx": 2
+"mx": 3
 },
 {
 "id": "4cd82fa2a273f3",
@@ -1738,7 +1829,7 @@
 "p": 3.3,
 "cr": 2,
 "cv": "IT之家 (IThome)",
-"mx": 1,
+"mx": 2,
 "rx": "A IT House informou em 17 de dezembro que em 16 de dezembro, horário local, a Boston Dynamics anunciou que o robô humanóide Atlas completou um teste de prova de conceito (POC) de uma semana na fábrica da Hyundai Motor Group Metaplant America (HMGMA) na Geórgia, EUA. A taxa de conclusão ponta a ponta das tarefas de classificação de peças atingiu 98% e a taxa de intervenção manual foi de 9,5%.\nÉ relatado que o Hyundai Motor Group planeja apresentar oficialmente o Atlas para realizar a triagem de peças em sua fábrica na Geórgia em 2028 e expandir para trabalhos de montagem mais complexos em 2030."
 },
 {
@@ -1751,7 +1842,8 @@
 "i": "",
 "d": "2026-12-17T10:02-03:00",
 "c": [
-"humanoides"
+"humanoides",
+"medicina"
 ],
 "l": 0,
 "to": "鸣志电器：机器人（含人形机器人）业务对公司2026年度经营业绩不构成重大影响-36氪",
@@ -1759,7 +1851,7 @@
 "p": 3.3,
 "cr": 2,
 "cv": "36Kr",
-"mx": 1,
+"mx": 2,
 "rx": "Para garantir a segurança do seu acesso, o sistema está detectando o ambiente de rede atual. Este processo geralmente leva alguns segundos, aguarde pacientemente."
 },
 {
@@ -2535,7 +2627,7 @@
 "u": "https://udn.com/news/story/7252/9944212",
 "f": "UDN",
 "s": "udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-12-16T06:24-03:00",
 "c": [
 "humanoides"
@@ -6916,7 +7008,8 @@
 "i": "https://img.etnews.com/news/article/2026/12/16/news-p.v1.20261216.9ebf2a21f60248248eb16797f57b991e_P1.jpg",
 "d": "2026-12-16T18:00-03:00",
 "c": [
-"geral"
+"resgate",
+"inspecao"
 ],
 "l": 0,
 "to": "상인 떠난 밤, AI 로봇이 전통시장 불씨 찾는다…버넥트, 서울 화재순찰로봇 공급",
@@ -8455,7 +8548,7 @@
 "u": "https://money.udn.com/money/story/5612/9944025?from=edn_related_storybottom",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-12-15T13:00-03:00",
 "c": [
 "geral"
@@ -18651,7 +18744,7 @@
 "u": "https://money.udn.com/money/story/11074/9937683?from=edn_stock_index",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-12-13T13:39-03:00",
 "c": [
 "industriais"
@@ -24845,7 +24938,7 @@
 "i": "https://robotstart.info/imgs/ogp_f/110652.jpg",
 "d": "2026-12-11T03:00-03:00",
 "c": [
-"geral"
+"inspecao"
 ],
 "l": 0,
 "to": "アイリスオーヤマ、三井不動産の新たな警備体制に自律移動型警備ロボット「SQ-2」を本格導入 日本橋三井タワーなど8拠点を担当 1枚目の写真・画像",
@@ -39889,7 +39982,7 @@
 "u": "https://money.udn.com/money/story/5612/9930630?from=edn_related_storybottom",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-12-08T18:00-03:00",
 "c": [
 "geral"
@@ -40758,7 +40851,7 @@
 "u": "https://money.udn.com/money/story/5612/9930062?from=edn_related_storybottom",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-12-08T13:00-03:00",
 "c": [
 "humanoides",
@@ -61843,6 +61936,36 @@
 ]
 },
 {
+"id": "6929b30d348ab7",
+"t": "KPMG: Empresas com aplicação em larga escala de robôs inteligentes devem prestar atenção a 3 contas | Sankei",
+"r": "Chen Qikai, apresentador da KPMG Anhou Jianye Industrial Industry, disse hoje em uma sessão de compartilhamento de mídia que, com o desenvolvimento da IA, a competição por robôs humanóides está passando da exibição completa da máquina para a comercialização e produção em massa em grande escala. A cadeia de valor…",
+"u": "https://www.cna.com.tw/news/afe/202612030213.aspx",
+"f": "中央社 CNA",
+"s": "cna.com.tw",
+"i": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
+"d": "2026-12-03T05:36-03:00",
+"c": [
+"ia",
+"humanoides"
+],
+"l": 0,
+"to": "KPMG：智慧機器人規模化應用企業留意3本帳| 產經",
+"lg": "en",
+"p": 7.1,
+"cr": 3,
+"cv": "CNA Taiwan",
+"mx": 2,
+"rx": "Chen Qikai, apresentador da KPMG Anhou Jianye Industrial Industry, disse hoje em uma sessão de compartilhamento de mídia que, com o desenvolvimento da IA, a competição por robôs humanóides está passando da exibição completa da máquina para a comercialização e produção em massa em grande escala. A cadeia de valor industrial também se estenderá desde a fabricação completa de máquinas até elos-chave, como juntas de potência, redutores, servomotores e acionamentos, sensores, visão mecânica, computadores industriais e plataformas de computação de IA.\nEm segundo lugar, no que diz respeito às contas fiscais relacionadas com a estratégia fiscal, Ye Jianlang, contabilista do Departamento Fiscal da KPMG Anhou Jianye, disse que quando as empresas planeiam investimentos no estrangeiro, podem avaliar simultaneamente as isenções de imposto sobre o rendimento, isenções fiscais e subsídios de I&D fornecidos por vários países para a produção de alta tecnologia, indústrias de IA e equipamentos inteligentes, e incorporá-los na tomada de decisões.",
+"o": [
+{
+"f": "經濟日報",
+"u": "https://money.udn.com/money/amp/story/5612/9918410",
+"s": "money.udn.com",
+"id": "a38e9324235a81"
+}
+]
+},
+{
 "id": "72bfc85bda1d09",
 "t": "Dançando, conversando... Robôs humanóides estacionados na vila de saúde de Chang Gung",
 "r": "Taiwan entrou numa sociedade superenvelhecida e tem escassez de mão-de-obra para cuidados médicos. Os robôs podem se tornar assistentes poderosos da equipe médica? O Sistema Médico Memorial Chang Gung exibiu ontem quatro robôs médicos na Exposição de Tecnologia Médica, entre os quais o robô humanóide \"Xiao Qi\" atraiu…",
@@ -62467,36 +62590,6 @@
 "u": "https://dbr.donga.com/kfocus/view/article_no/4101",
 "s": "dbr.donga.com",
 "id": "12e0b9339f597f"
-}
-]
-},
-{
-"id": "6929b30d348ab7",
-"t": "KPMG: Empresas com aplicação em larga escala de robôs inteligentes devem prestar atenção a 3 contas | Sankei",
-"r": "Chen Qikai, apresentador da KPMG Anhou Jianye Industrial Industry, disse hoje em uma sessão de compartilhamento de mídia que, com o desenvolvimento da IA, a competição por robôs humanóides está passando da exibição completa da máquina para a comercialização e produção em massa em grande escala. A cadeia de valor…",
-"u": "https://www.cna.com.tw/news/afe/202612030213.aspx",
-"f": "中央社 CNA",
-"s": "cna.com.tw",
-"i": "",
-"d": "2026-12-03T05:36-03:00",
-"c": [
-"ia",
-"humanoides"
-],
-"l": 0,
-"to": "KPMG：智慧機器人規模化應用企業留意3本帳| 產經",
-"lg": "en",
-"p": 6.1,
-"cr": 3,
-"cv": "CNA Taiwan",
-"mx": 1,
-"rx": "Chen Qikai, apresentador da KPMG Anhou Jianye Industrial Industry, disse hoje em uma sessão de compartilhamento de mídia que, com o desenvolvimento da IA, a competição por robôs humanóides está passando da exibição completa da máquina para a comercialização e produção em massa em grande escala. A cadeia de valor industrial também se estenderá desde a fabricação completa de máquinas até elos-chave, como juntas de potência, redutores, servomotores e acionamentos, sensores, visão mecânica, computadores industriais e plataformas de computação de IA.\nEm segundo lugar, no que diz respeito às contas fiscais relacionadas com a estratégia fiscal, Ye Jianlang, contabilista do Departamento Fiscal da KPMG Anhou Jianye, disse que quando as empresas planeiam investimentos no estrangeiro, podem avaliar simultaneamente as isenções de imposto sobre o rendimento, isenções fiscais e subsídios de I&D fornecidos por vários países para a produção de alta tecnologia, indústrias de IA e equipamentos inteligentes, e incorporá-los na tomada de decisões.",
-"o": [
-{
-"f": "經濟日報",
-"u": "https://money.udn.com/money/amp/story/5612/9918410",
-"s": "money.udn.com",
-"id": "a38e9324235a81"
 }
 ]
 },
@@ -68604,6 +68697,37 @@
 ]
 },
 {
+"id": "b21ece677b41e9",
+"t": "Speria e Apelie Robotics fazem parceria para explorar automação inteligente na avicultura",
+"r": "A parceria de pesquisa e desenvolvimento avaliará inicialmente a tecnologia que circula pelos aviários sob supervisão humana para incentivar a movimentação dos rebanhos e o acesso a ração e água.",
+"u": "http://www.RoboticsTomorrow.com/news/2026/12/02/speria-and-apelie-robotics-partner-to-explore-intelligent-automation-in-poultry-farming/27463",
+"f": "Robotics Tomorrow",
+"s": "roboticstomorrow.com",
+"i": "https://www.roboticstomorrow.com/images/facebooknews.jpg",
+"d": "2026-12-02T10:17-03:00",
+"c": [
+"negocios",
+"agricolas"
+],
+"l": 0,
+"to": "Speria and Apelie Robotics Partner to Explore Intelligent Automation in Poultry Farming",
+"lg": "en",
+"esp": 1,
+"p": 7.1,
+"o": [
+{
+"f": "AFP.com",
+"u": "https://www.afp.com/en/external-communications/speria-and-apelie-robotics-partner-explore-intelligent-automation-poultry",
+"s": "afp.com",
+"id": "d96bf5df04d58a"
+}
+],
+"cr": 3,
+"cv": "Robotics Tomorrow",
+"mx": 2,
+"rx": "A parceria de pesquisa e desenvolvimento avaliará inicialmente a tecnologia que circula pelos aviários sob supervisão humana para incentivar a movimentação dos rebanhos e o acesso a ração e água. A Speria e a Apelie Robotics, uma empresa de pesquisa e desenvolvimento e controladora da AviRobots, estão formando uma parceria para explorar como a automação inteligente e a robótica poderiam ser implementadas em granjas avícolas, ajudando agricultores e integradores a lidar com a escassez de mão de obra, melhorar as operações diárias e apoiar o bem-estar animal. “Esta parceria nos dá a oportunidade de aprofundar nossa compreensão das operações agrícolas e da saúde animal e explorar como a automação inteligente pode apoiar os agricultores em seu trabalho diário”, disse Pia Brantgärde Linder, presidente global da Speria e vice-presidente do grupo (GVP) do Munters Group."
+},
+{
 "id": "7ff65b9c2c7df8",
 "t": "WEFLO abre centro de serviços na Califórnia para fornecer suporte local aos fabricantes de drones de defesa dos EUA",
 "r": "WEFLO abriu o SIGNAL X, um centro de serviços em Yorba Linda, Califórnia, fornecendo aos fabricantes de drones de defesa e UAV dos EUA suporte de engenharia no local, demonstrações de diagnóstico DRQC ao vivo e serviço pós-venda. Desenvolvido pelo FloONE AI Suite e verti-Pit, a detecção precoce de falhas do WEFLO ajuda os fabricantes a escalar…",
@@ -68780,6 +68904,35 @@
 "cv": "Robot Newspaper",
 "mx": 1,
 "rx": "Planta de produção de redutores e atuadores da SBB Tech localizada em Ipjang-myeon, Cheonan-si, Chungcheongnam-do. As empresas japonesas assumiram a liderança ao localizar com sucesso redutores harmônicos pela primeira vez na Coreia."
+},
+{
+"id": "8e2a4feff1b1f3",
+"t": "As ações de Taiwan abriram em alta, mas fecharam em queda de 288 pontos, as ações do conceito de robô se fortaleceram | Títulos",
+"r": "As principais ações de valor foram mistas. TSMC subiu 30 yuans para fechar em 2.310 yuans, ou 1,32%; MediaTek caiu 235 yuans, para fechar em 3.925 yuans, ou 5,65%; A Delta Electronics caiu. 40 yuans, fechando em 1.125 yuans, uma queda de 3,43%, Hon Hai caiu 2,5 yuans, fechando em 224 yuans, uma queda de 1,1%, Quanta…",
+"u": "https://www.cna.com.tw/news/afe/202612020165.aspx",
+"f": "中央社 CNA",
+"s": "cna.com.tw",
+"i": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
+"d": "2026-12-02T03:13-03:00",
+"c": [
+"negocios"
+],
+"l": 0,
+"to": "台股開高走低收跌288點機器人概念股走強| 證券",
+"lg": "en",
+"p": 6.3,
+"cr": 3,
+"cv": "CNA Taiwan",
+"mx": 2,
+"rx": "As principais ações de valor foram mistas. TSMC subiu 30 yuans para fechar em 2.310 yuans, ou 1,32%; MediaTek caiu 235 yuans, para fechar em 3.925 yuans, ou 5,65%; A Delta Electronics caiu. 40 yuans, fechando em 1.125 yuans, uma queda de 3,43%, Hon Hai caiu 2,5 yuans, fechando em 224 yuans, uma queda de 1,1%, Quanta caiu 3 yuans, fechando em 273,5 yuans, uma queda de 1,08%.\nAlgumas ações de conceitos de robôs tiveram um forte desempenho, com Bintai e Gongzhun fechando em seu limite diário de 30,9 yuans e 71 yuans, respectivamente; A Dayin Microsystems atingiu seu limite diário de 231 yuans e fechou em 223 yuans, um aumento de 6,19%. Mengli subiu 7,5 yuans, fechando em 170,5 yuans, um aumento de 4,6%.",
+"o": [
+{
+"f": "經濟日報",
+"u": "https://money.udn.com/money/amp/story/5607/9915631",
+"s": "money.udn.com",
+"id": "0c8ba2ed7edd10"
+}
+]
 },
 {
 "id": "fa8d3be7e195b7",
@@ -68985,37 +69138,6 @@
 "id": "e86aca86e366b1"
 }
 ]
-},
-{
-"id": "b21ece677b41e9",
-"t": "Speria e Apelie Robotics fazem parceria para explorar automação inteligente na avicultura",
-"r": "A parceria de pesquisa e desenvolvimento avaliará inicialmente a tecnologia que circula pelos aviários sob supervisão humana para incentivar a movimentação dos rebanhos e o acesso a ração e água.",
-"u": "http://www.RoboticsTomorrow.com/news/2026/12/02/speria-and-apelie-robotics-partner-to-explore-intelligent-automation-in-poultry-farming/27463",
-"f": "Robotics Tomorrow",
-"s": "roboticstomorrow.com",
-"i": "",
-"d": "2026-12-02T10:17-03:00",
-"c": [
-"negocios",
-"agricolas"
-],
-"l": 0,
-"to": "Speria and Apelie Robotics Partner to Explore Intelligent Automation in Poultry Farming",
-"lg": "en",
-"esp": 1,
-"p": 6.1,
-"o": [
-{
-"f": "AFP.com",
-"u": "https://www.afp.com/en/external-communications/speria-and-apelie-robotics-partner-explore-intelligent-automation-poultry",
-"s": "afp.com",
-"id": "d96bf5df04d58a"
-}
-],
-"cr": 3,
-"cv": "Robotics Tomorrow",
-"mx": 1,
-"rx": "A parceria de pesquisa e desenvolvimento avaliará inicialmente a tecnologia que circula pelos aviários sob supervisão humana para incentivar a movimentação dos rebanhos e o acesso a ração e água. A Speria e a Apelie Robotics, uma empresa de pesquisa e desenvolvimento e controladora da AviRobots, estão formando uma parceria para explorar como a automação inteligente e a robótica poderiam ser implementadas em granjas avícolas, ajudando agricultores e integradores a lidar com a escassez de mão de obra, melhorar as operações diárias e apoiar o bem-estar animal. “Esta parceria nos dá a oportunidade de aprofundar nossa compreensão das operações agrícolas e da saúde animal e explorar como a automação inteligente pode apoiar os agricultores em seu trabalho diário”, disse Pia Brantgärde Linder, presidente global da Speria e vice-presidente do grupo (GVP) do Munters Group."
 },
 {
 "id": "e0a0ea5c46fb5f",
@@ -70055,35 +70177,6 @@
 "cv": "Liberty Times",
 "mx": 1,
 "rx": "A startup americana de robótica “Figure AI” anunciou recentemente a aposentadoria de seu robô humanóide “Figure 02”, enviando-o para a fornalha, em homenagem ao final do clássico filme de ficção científica de 1991 “Terminator 2: Judgment Day”. O robô humanóide “Figura 02” entra na fornalha de diferentes maneiras. Na imagem, o robô humanóide aposentado “Figura 02” homenageia o clássico filme O Exterminador do Futuro, pisando em um gancho de corrente para entrar na fornalha.\nA empresa \"Figure AI\" convidou o astro de Hollywood Arnold Schwarzenegger para testemunhar, e ele pessoalmente apertou o botão para enviar um dos robôs humanóides \"Figura 02\" para a fornalha."
-},
-{
-"id": "8e2a4feff1b1f3",
-"t": "As ações de Taiwan abriram em alta, mas fecharam em queda de 288 pontos, as ações do conceito de robô se fortaleceram | Títulos",
-"r": "As principais ações de valor foram mistas. TSMC subiu 30 yuans para fechar em 2.310 yuans, ou 1,32%; MediaTek caiu 235 yuans, para fechar em 3.925 yuans, ou 5,65%; A Delta Electronics caiu. 40 yuans, fechando em 1.125 yuans, uma queda de 3,43%, Hon Hai caiu 2,5 yuans, fechando em 224 yuans, uma queda de 1,1%, Quanta…",
-"u": "https://www.cna.com.tw/news/afe/202612020165.aspx",
-"f": "中央社 CNA",
-"s": "cna.com.tw",
-"i": "",
-"d": "2026-12-02T03:13-03:00",
-"c": [
-"negocios"
-],
-"l": 0,
-"to": "台股開高走低收跌288點機器人概念股走強| 證券",
-"lg": "en",
-"p": 5.3,
-"cr": 3,
-"cv": "CNA Taiwan",
-"mx": 1,
-"rx": "As principais ações de valor foram mistas. TSMC subiu 30 yuans para fechar em 2.310 yuans, ou 1,32%; MediaTek caiu 235 yuans, para fechar em 3.925 yuans, ou 5,65%; A Delta Electronics caiu. 40 yuans, fechando em 1.125 yuans, uma queda de 3,43%, Hon Hai caiu 2,5 yuans, fechando em 224 yuans, uma queda de 1,1%, Quanta caiu 3 yuans, fechando em 273,5 yuans, uma queda de 1,08%.\nAlgumas ações de conceitos de robôs tiveram um forte desempenho, com Bintai e Gongzhun fechando em seu limite diário de 30,9 yuans e 71 yuans, respectivamente; A Dayin Microsystems atingiu seu limite diário de 231 yuans e fechou em 223 yuans, um aumento de 6,19%. Mengli subiu 7,5 yuans, fechando em 170,5 yuans, um aumento de 4,6%.",
-"o": [
-{
-"f": "經濟日報",
-"u": "https://money.udn.com/money/amp/story/5607/9915631",
-"s": "money.udn.com",
-"id": "0c8ba2ed7edd10"
-}
-]
 },
 {
 "id": "2745c94b1f4c77",
@@ -75002,13 +75095,43 @@
 "rx": "O Silicon Valley Humanoids Summit será realizado de 01/12 a 02/12. Além da estreia confirmada do robô humanóide Optimus da Tesla, os principais fabricantes de componentes relacionados a robôs também estão participando do evento, o que inspirou ações globais de conceitos de robôs humanóides e ações de componentes a se recuperarem fortemente nos últimos dias, e também impulsionou a recuperação do desempenho dos três principais índices de robôs do mundo.\nEntre eles, segundo as estatísticas, em 30/11, o índice japonês AI Robot subiu 10,32% na semana passada. Zhuang Weixiang, gerente do ETF Taishin Japan AI Robot (009837), disse que os robôs estão entrando na era da \"produção em massa\". Não importa o quanto as marcas globais de robôs concorram, elas acabarão por ser altamente dependentes do fornecimento japonês de componentes de precisão de alta qualidade, o que contribui para o bom desempenho do preço das ações de médio a longo prazo do ETF Japonês de Robôs."
 },
 {
+"id": "69a941a84d5644",
+"t": "China impõe controles de exportação para alguns robôs com pernas, o preço das ações da Yushu Technology cai | Através do Estreito",
+"r": "(Agência Central de Notícias, Taipei, 1º) O Ministério do Comércio e a Administração Geral das Alfândegas da China anunciaram ontem que implementarão controles de exportação em alguns itens relacionados a robôs com pernas. A Yushu Technology, listada em Xangai e que desenvolve e produz robôs, caiu hoje, fechando em…",
+"u": "https://www.cna.com.tw/news/acn/202612010238.aspx",
+"f": "中央社 CNA",
+"s": "cna.com.tw",
+"i": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
+"d": "2026-12-01T06:05-03:00",
+"c": [
+"quadrupedes",
+"negocios"
+],
+"l": 0,
+"to": "中國對部分腿式機器人實施出口管制宇樹科技股價下挫| 兩岸",
+"lg": "en",
+"p": 7.1,
+"o": [
+{
+"f": "經濟日報",
+"u": "https://money.udn.com/money/story/5603/9913604",
+"s": "money.udn.com",
+"id": "af62cc70599268"
+}
+],
+"cr": 3,
+"cv": "CNA Taiwan",
+"mx": 2,
+"rx": "(Agência Central de Notícias, Taipei, 1º) O Ministério do Comércio e a Administração Geral das Alfândegas da China anunciaram ontem que implementarão controles de exportação em alguns itens relacionados a robôs com pernas. A Yushu Technology, listada em Xangai e que desenvolve e produz robôs, caiu hoje, fechando em queda de 8,04%. O Ministério do Comércio e a Administração Geral das Alfândegas da China emitiram ontem um anúncio, dizendo que, para salvaguardar a segurança e os interesses nacionais, decidiram implementar controlos de exportação em alguns itens relacionados com robôs com pernas.\nUm porta-voz do Ministério do Comércio chinês disse ontem que as medidas envolvem itens que podem ser usados ​​em campos militares, como reconhecimento e eliminação de explosivos (ou eliminação de bombas). São obviamente produtos de dupla utilização e a China implementou controlos de exportação sobre eles de acordo com leis e regulamentos, o que está em linha com as práticas internacionais comuns. O objetivo é salvaguardar a segurança e os interesses nacionais e cumprir obrigações internacionais, como a não proliferação."
+},
+{
 "id": "baaf9a728e3653",
 "t": "Robôs controlados por Lu têm vantagens na exportação para Shanghai Banking Corporation, Dayin Micro e Futian | Indústria de Tecnologia | Indústria e Economia",
 "r": "A China continental anunciou controles sobre a exportação de alguns robôs com pernas e componentes-chave. A cadeia global de fornecimento de robôs está enfrentando uma reorganização. Espera-se que os três principais fabricantes taiwaneses, Shangyin (2049), Dayinwei e Futian, aproveitem as oportunidades de negócios de…",
 "u": "https://udn.com/news/story/7240/9914208",
 "f": "UDN",
 "s": "udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-12-01T16:25-03:00",
 "c": [
 "quadrupedes"
@@ -75037,7 +75160,7 @@
 "u": "https://money.udn.com/money/story/5612/9914212",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-12-01T16:25-03:00",
 "c": [
 "quadrupedes"
@@ -75375,36 +75498,6 @@
 "id": "e50e15c93db746"
 }
 ]
-},
-{
-"id": "69a941a84d5644",
-"t": "China impõe controles de exportação para alguns robôs com pernas, o preço das ações da Yushu Technology cai | Através do Estreito",
-"r": "(Agência Central de Notícias, Taipei, 1º) O Ministério do Comércio e a Administração Geral das Alfândegas da China anunciaram ontem que implementarão controles de exportação em alguns itens relacionados a robôs com pernas. A Yushu Technology, listada em Xangai e que desenvolve e produz robôs, caiu hoje, fechando em…",
-"u": "https://www.cna.com.tw/news/acn/202612010238.aspx",
-"f": "中央社 CNA",
-"s": "cna.com.tw",
-"i": "",
-"d": "2026-12-01T06:05-03:00",
-"c": [
-"quadrupedes",
-"negocios"
-],
-"l": 0,
-"to": "中國對部分腿式機器人實施出口管制宇樹科技股價下挫| 兩岸",
-"lg": "en",
-"p": 6.1,
-"o": [
-{
-"f": "經濟日報",
-"u": "https://money.udn.com/money/story/5603/9913604",
-"s": "money.udn.com",
-"id": "af62cc70599268"
-}
-],
-"cr": 3,
-"cv": "CNA Taiwan",
-"mx": 1,
-"rx": "(Agência Central de Notícias, Taipei, 1º) O Ministério do Comércio e a Administração Geral das Alfândegas da China anunciaram ontem que implementarão controles de exportação em alguns itens relacionados a robôs com pernas. A Yushu Technology, listada em Xangai e que desenvolve e produz robôs, caiu hoje, fechando em queda de 8,04%. O Ministério do Comércio e a Administração Geral das Alfândegas da China emitiram ontem um anúncio, dizendo que, para salvaguardar a segurança e os interesses nacionais, decidiram implementar controlos de exportação em alguns itens relacionados com robôs com pernas.\nUm porta-voz do Ministério do Comércio chinês disse ontem que as medidas envolvem itens que podem ser usados ​​em campos militares, como reconhecimento e eliminação de explosivos (ou eliminação de bombas). São obviamente produtos de dupla utilização e a China implementou controlos de exportação sobre eles de acordo com leis e regulamentos, o que está em linha com as práticas internacionais comuns. O objetivo é salvaguardar a segurança e os interesses nacionais e cumprir obrigações internacionais, como a não proliferação."
 },
 {
 "id": "9e768fed228283",
