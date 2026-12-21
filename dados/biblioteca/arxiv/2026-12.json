@@ -1,5 +1,1054 @@
 [
 {
+"id": "851eed8b6a2e29",
+"u": "https://arxiv.org/abs/2612.29497",
+"to": "Targeted Reinforcement Learning via Agentic Programmatic Exploration",
+"ro": "Long-horizon robot tasks demand diverse skills. Equipping LLM-based coding agents with deep reinforcement learning (RL) could enable hybrid skill libraries that combine modular programs with end-to-end learned policies. However, we observe that agents can overestimate the effectiveness and necessity of RL, invoking it prematurely for overly difficult or trivial tasks, resulting in prolonged training. We present…",
+"au": "Bowen Li, Ziyong Ma, Matteo Merler, Yichao Liang, Yifan Lin, Qianwei Wang, Sebastian Scherer, Ruwan Wickramarachchi, Jonathan Francis, Tom Silver",
+"d": "2026-12-21T02:00-03:00",
+"t": "Aprendizagem por reforço direcionada por meio de exploração programática agente",
+"r": "As tarefas robóticas de longo horizonte exigem diversas habilidades. Equipar agentes de codificação baseados em LLM com aprendizagem por reforço profundo (RL) poderia permitir bibliotecas de habilidades híbridas que combinam programas modulares com políticas aprendidas de ponta a ponta. Contudo, observamos que os agentes podem superestimar a eficácia e a necessidade da RL, invocando-a prematuramente para tarefas excessivamente difíceis ou triviais, resultando em treinamento prolongado. Apresentamos…",
+"c": [
+"ia"
+]
+},
+{
+"id": "d4f61caf15562c",
+"u": "https://arxiv.org/abs/2612.29536",
+"to": "Hyper-Dynamic Robot Manipulation",
+"ro": "Humans learn reactive skills like catching a ball in two parts: they first learn how a thrown ball flies, then practice moving their own hands to meet it. Getting robots to succeed at these tasks requires a similar process. However, manipulation is usually trained as one visuo-motor skill, by imitating demonstrations teleoperated by human experts. In hyper-dynamic tasks, the object moves at several meters per…",
+"au": "Zhenyang Feng, Jimin Heo, Erik Sudderth, Unnat Jain",
+"d": "2026-12-21T02:00-03:00",
+"t": "Manipulação de robô hiperdinâmico",
+"r": "Os humanos aprendem habilidades reativas, como pegar uma bola em duas partes: primeiro aprendem como uma bola lançada voa e depois praticam mover as próprias mãos para alcançá-la. Fazer com que os robôs tenham sucesso nessas tarefas requer um processo semelhante. No entanto, a manipulação é geralmente treinada como uma habilidade visuomotora, imitando demonstrações teleoperadas por especialistas humanos. Em tarefas hiperdinâmicas, o objeto se move a vários metros por…",
+"c": [
+"geral"
+]
+},
+{
+"id": "717f5ffa7461a4",
+"u": "https://arxiv.org/abs/2612.29539",
+"to": "STAGE-WAM: Hierarchical Generative Replay for Continual Robot Learning with World Action Models",
+"ro": "Vision-language-action models can perform diverse manipulation tasks but tend to forget previously learned skills when learning new behaviors. World-action models can rehearse these skills by generating observations and actions, but prediction errors accumulate over full-episode rollouts, degrading replay and introducing errors in task learning. We introduce STAGE-WAM, a hierarchical generative replay method that…",
+"au": "Youssef Ghallab, Asif Hanif, Shreya Shukla, Liang Ma, Xiaodan Liang, Fakhri Karray, Ivan Laptev",
+"d": "2026-12-21T02:00-03:00",
+"t": "STAGE-WAM: Replay Gerativo Hierárquico para Aprendizagem Contínua de Robôs com Modelos de Ação Mundial",
+"r": "Os modelos visão-linguagem-ação podem realizar diversas tarefas de manipulação, mas tendem a esquecer habilidades previamente aprendidas ao aprender novos comportamentos. Os modelos de ação mundial podem ensaiar essas habilidades gerando observações e ações, mas os erros de previsão se acumulam ao longo do lançamento de episódios completos, degradando a repetição e introduzindo erros no aprendizado de tarefas. Apresentamos STAGE-WAM, um método de reprodução generativa hierárquica que…",
+"c": [
+"ia"
+]
+},
+{
+"id": "90fb8eab6e2c13",
+"u": "https://arxiv.org/abs/2612.29549",
+"to": "Phase-Frame-Object: Pre-Execution Screening for One-Shot Imitation Learning in Robotic Manipulation",
+"ro": "One-shot imitation transfers a skill from a single demonstration to a new scene with different object poses. In object-centric transfer, the system estimates the boundaries of the demonstrated contact phases, the scene-to-robot frame transform, and the object and its pose for each phase. These estimates determine the trajectory. After contact, their errors are coupled with disturbances such as slip, so deviations do…",
+"au": "Xiaoshuai Chen, Wei Chen, Dongmyoung Lee, Rui Zong, Jingqi Jiang, Nicolas Rojas, Petar Kormushev",
+"d": "2026-12-21T02:00-03:00",
+"t": "Phase-Frame-Object: Triagem de Pré-Execução para Aprendizagem de Imitação One-Shot em Manipulação Robótica",
+"r": "A imitação única transfere uma habilidade de uma única demonstração para uma nova cena com diferentes poses de objetos. Na transferência centrada no objeto, o sistema estima os limites das fases de contato demonstradas, a transformação do quadro cena-robô e o objeto e sua pose para cada fase. Essas estimativas determinam a trajetória. Após o contato, seus erros são acompanhados de perturbações como escorregamento, então os desvios…",
+"c": [
+"geral"
+]
+},
+{
+"id": "1c3dce966f7e9a",
+"u": "https://arxiv.org/abs/2612.29585",
+"to": "Measuring the Model, Not the Drive: How Well Do Open-Loop Metrics Predict Closed-Loop Driving Robustness under Visual Degradations?",
+"ro": "Robustness of driving policies to camera corruption is usually reported open loop: corrupt a frame and measure how far the prediction moves. Closed-loop evaluation is mature but expensive, and to our knowledge the two have not been compared for the same policy under the same corruptions. We make that comparison for DriveMoE, a mixture-of-experts vision-language-action (VLA) model. We execute 130 closed-loop…",
+"au": "Shayok Bagchi, Abrar Majeedi, Yin Li",
+"d": "2026-12-21T02:00-03:00",
+"t": "Medindo o modelo, não o impulso: até que ponto as métricas de circuito aberto predizem a robustez do impulso em circuito fechado sob degradações visuais?",
+"r": "A robustez das políticas de condução para a corrupção da câmera é geralmente relatada em circuito aberto: corromper um quadro e medir até que ponto a previsão se move. A avaliação em circuito fechado é madura, mas cara, e, tanto quanto sabemos, as duas não foram comparadas para a mesma política sob as mesmas corrupções. Fazemos essa comparação para o DriveMoE, um modelo de visão-linguagem-ação (VLA) que combina especialistas. Executamos 130 circuitos fechados…",
+"c": [
+"ia"
+]
+},
+{
+"id": "0b2391c72ff349",
+"u": "https://arxiv.org/abs/2612.29589",
+"to": "ShadowMimic: Frozen Proprioceptive Dynamics for Humanoid Motion Tracking and Structured Hardware Adaptation",
+"ro": "World-model humanoid trackers can now train on a single GPU, yet their dynamics models rely on privileged simulator states and cannot be used onboard to diagnose latency, hardware wear, or unmodeled payloads. We present ShadowMimic, which pairs a proprioceptive whole-body motion tracker with a single frozen proprioceptive dynamics predictor reused across two timescales: online delay compensation and blind actuator…",
+"au": "Fangcheng Jin, Yuqi Wang, Xiaoze Yuan, Guodong Yang, Zhengtao Zhang, En Li, Xinran Yu, Hongzheng Sun, Xiaolong Hui, Tianbo Yang, Boqian Liu",
+"d": "2026-12-21T02:00-03:00",
+"t": "ShadowMimic: dinâmica proprioceptiva congelada para rastreamento de movimento humanóide e adaptação estruturada de hardware",
+"r": "Rastreadores humanóides de modelo mundial agora podem treinar em uma única GPU, mas seus modelos dinâmicos dependem de estados de simulador privilegiados e não podem ser usados ​​a bordo para diagnosticar latência, desgaste de hardware ou cargas úteis não modeladas. Apresentamos o ShadowMimic, que combina um rastreador de movimento proprioceptivo de corpo inteiro com um único preditor de dinâmica proprioceptiva congelado reutilizado em duas escalas de tempo: compensação de atraso online e atuador cego…",
+"c": [
+"humanoides",
+"medicina"
+]
+},
+{
+"id": "c04e0458c5a1f5",
+"u": "https://arxiv.org/abs/2612.29622",
+"to": "SAM-FoundationX: An Open-Source, End-to-End Perception Pipeline for Millimetre-Accurate Zero-Shot 6-DoF Pose Estimation",
+"ro": "Robotic manipulation requires accurate object localization in workcells whose part catalogues, camera configurations, and visual conditions can change. We present SAM-FoundationX, an open-source perception pipeline for CAD-based 6-DoF object pose estimation that combines pretrained segmentation, stereo, and pose models without target-object neural-network fine-tuning. SAM 3 generates text-prompted instance…",
+"au": "Zheng Wang, Yizhou Zhao, Bowen Wen, Wind Yuan, Nishant Sharma, Louise Huang, Gabriel James Goenawan, Zi Jian Yew, Felix Neumann, Anton Boykov",
+"d": "2026-12-21T02:00-03:00",
+"t": "SAM-FoundationX: um pipeline de percepção de ponta a ponta de código aberto para estimativa milimétrica de pose zero-shot 6-DoF",
+"r": "A manipulação robótica requer localização precisa de objetos em células de trabalho cujos catálogos de peças, configurações de câmeras e condições visuais podem mudar. Apresentamos SAM-FoundationX, um pipeline de percepção de código aberto para estimativa de pose de objeto 6-DoF baseada em CAD que combina segmentação pré-treinada, estéreo e modelos de pose sem ajuste fino da rede neural do objeto alvo. SAM 3 gera instância solicitada por texto…",
+"c": [
+"inspecao",
+"ia"
+]
+},
+{
+"id": "e8b436722b1663",
+"u": "https://arxiv.org/abs/2612.29641",
+"to": "Admissible Over Winning: Rational Reactive Synthesis in Robotics",
+"ro": "Reactive synthesis is a framework for synthesizing strategies for robots from high-level (task) requirements to interact with dynamic environments. This is typically achieved through modeling the interaction as a 2-player reachability game and computing a winning strategy. However, winning strategies may not exist, even in simple scenarios. In such cases, it is still desirable for the robot to attempt the task…",
+"au": "Karan Muvvala, Morteza Lahijanian",
+"d": "2026-12-21T02:00-03:00",
+"t": "Admissível em vez de vencer: Síntese Reativa Racional em Robótica",
+"r": "A síntese reativa é uma estrutura para sintetizar estratégias para robôs a partir de requisitos de alto nível (tarefas) para interagir com ambientes dinâmicos. Isso normalmente é conseguido modelando a interação como um jogo de acessibilidade para 2 jogadores e computando uma estratégia vencedora. Contudo, estratégias vencedoras podem não existir, mesmo em cenários simples. Nesses casos, ainda é desejável que o robô tente a tarefa…",
+"c": [
+"geral"
+]
+},
+{
+"id": "1031419e4fef4e",
+"u": "https://arxiv.org/abs/2612.29731",
+"to": "GCSL from Pixels: Geometric Regularization for Navigable Visual Goal Spaces",
+"ro": "Goal-Conditioned Supervised Learning (GCSL) learns goal-reaching behavior through hindsight relabeling and self-imitation, without a reward function, value function, or expert demonstrations. We propose that its success in physical state spaces may depend on an assumption it never states, that the state/goal space carries the environment's factors in linearly decodable form. While low-dimensional states provide this…",
+"au": "Hamid Mohammadi, Morteza Badali, Kamal Gupta",
+"d": "2026-12-21T02:00-03:00",
+"t": "GCSL de Pixels: Regularização Geométrica para Espaços de Metas Visuais Navegáveis",
+"r": "A Aprendizagem Supervisionada Condicionada por Metas (GCSL) aprende o comportamento de alcance de metas por meio de reclassificação retrospectiva e autoimitação, sem função de recompensa, função de valor ou demonstrações de especialistas. Propomos que o seu sucesso em espaços de estados físicos pode depender de uma suposição que nunca afirma, de que o espaço de estados/objetivos carrega os fatores do ambiente em forma linearmente decodificável. Embora os estados de baixa dimensão forneçam isso…",
+"c": [
+"geral"
+]
+},
+{
+"id": "a2c8f93f517565",
+"u": "https://arxiv.org/abs/2612.29766",
+"to": "Robomorphic by Design: Measuring and Decomposing Robot-like Design from Rankings Across 201 Robots",
+"ro": "Robot morphology shapes how people perceive, relate to, and interact with robots, yet most systematic research on design-driven perception has focused on human-likeness. This paper presents the first systematic investigation of robot-likeness in robot design. We conducted an online user study (N=248) in which participants evaluated 201 robots along four perceptual axes (i.e., robot-likeness, human-likeness…",
+"au": "Nathaniel Dennler, Andreea Bobu, Filipa Correia",
+"d": "2026-12-21T02:00-03:00",
+"t": "Robomórfico por design: medindo e decompondo design semelhante a um robô a partir de classificações de 201 robôs",
+"r": "A morfologia dos robôs molda a forma como as pessoas percebem, se relacionam e interagem com os robôs, mas a maioria das pesquisas sistemáticas sobre a percepção orientada pelo design tem se concentrado na semelhança humana. Este artigo apresenta a primeira investigação sistemática da semelhança de robôs no projeto de robôs. Conduzimos um estudo de usuários on-line (N = 248) no qual os participantes avaliaram 201 robôs ao longo de quatro eixos de percepção (ou seja, semelhança de robô, semelhança humana…",
+"c": [
+"ia"
+]
+},
+{
+"id": "33a9988830a37c",
+"u": "https://arxiv.org/abs/2612.29779",
+"to": "Conscious Frontier Analysis Model: Learning-Based Path Planning for PointGoal Navigation",
+"ro": "The objective of PointGoal navigation is to guide mobile robot to their destination in the shortest distance possible without a prioir map. However, due to the environment uncertainty, finding a solution is complicated. To address this issue, we propose a conscious frontier analysis model based on a partially observable Markov decision process. Our model uses synthetic maps for training and selects frontiers (points…",
+"au": "Shri Harish Manoharan, Wei-Yu Chiu, Chao-Tsung Huang",
+"d": "2026-12-21T02:00-03:00",
+"t": "Modelo de análise de fronteira consciente: planejamento de caminho baseado em aprendizagem para navegação PointGoal",
+"r": "O objetivo da navegação PointGoal é guiar o robô móvel até seu destino na menor distância possível, sem um mapa prévio. No entanto, devido à incerteza do ambiente, encontrar uma solução é complicado. Para resolver esta questão, propomos um modelo de análise de fronteira consciente baseado em um processo de decisão de Markov parcialmente observável. Nosso modelo utiliza mapas sintéticos para treinamento e seleciona fronteiras (pontos…",
+"c": [
+"geral"
+]
+},
+{
+"id": "a09a8afa6d6a33",
+"u": "https://arxiv.org/abs/2612.29852",
+"to": "From Side-by-Side Accompaniment to Wheelchair Pushing: A Cross-Domain Risk and Autonomy Assessment of Assistive Humanoids",
+"ro": "Humanoid robots are increasingly considered for older-adult care, but their value depends on how they support everyday activities without compromising safety, personal choice, or human relationships. This study uses a focused critical literature review and two constructed scenarios to examine mobility assistance: non-contact indoor accompaniment for an older adult who walks independently (Scenario A), and a humanoid…",
+"au": "Yuan Liu, Hongyan Chang, Haohan Li, Shiyu Chen, Brian Baetz, Zhen Gao",
+"d": "2026-12-21T02:00-03:00",
+"t": "Do acompanhamento lado a lado ao empurrão em cadeira de rodas: uma avaliação de risco e autonomia entre humanóides assistenciais",
+"r": "Os robôs humanóides são cada vez mais considerados para o cuidado de adultos mais velhos, mas o seu valor depende de como apoiam as atividades quotidianas sem comprometer a segurança, a escolha pessoal ou as relações humanas. Este estudo utiliza uma revisão crítica da literatura focada e dois cenários construídos para examinar a assistência à mobilidade: acompanhamento interno sem contato para um idoso que caminha de forma independente (Cenário A) e um humanóide…",
+"c": [
+"humanoides"
+]
+},
+{
+"id": "0e15c647f5f9cf",
+"u": "https://arxiv.org/abs/2612.29864",
+"to": "KDDM:Kuramoto Decision Diffusion Models",
+"ro": "Diffusion-based decision making has seen explosive popularity due to the ability in producing rich, multimodal trajectories. However, existing frameworks erase the structure of robotic data, which is critical for action fluidity and non-myopic planning, through stochastic noising, then denoise or recover it only probabilistically. This paper aims to address the problem of incorporating spatio-temporal dependencies…",
+"au": "Xinyu Yuan, Keyu Lin, Zhiye Wang, Yichen Yan, Yan Qiao, Zonghui Wang, Wenzhi Chen",
+"d": "2026-12-21T02:00-03:00",
+"t": "KDDM: Modelos de difusão de decisão de Kuramoto",
+"r": "A tomada de decisão baseada na difusão obteve popularidade explosiva devido à capacidade de produzir trajetórias ricas e multimodais. No entanto, as estruturas existentes apagam a estrutura dos dados robóticos, o que é crítico para a fluidez da ação e o planejamento não míope, por meio de ruído estocástico e, em seguida, eliminam o ruído ou os recuperam apenas probabilisticamente. Este artigo visa abordar o problema da incorporação de dependências espaço-temporais…",
+"c": [
+"geral"
+]
+},
+{
+"id": "ffffb563a21867",
+"u": "https://arxiv.org/abs/2612.29867",
+"to": "Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models",
+"ro": "We introduce Drift-WAM, a method for training one-step world-action models (WAMs) without a pretrained multi-step teacher. Recent efficient WAMs compute video features in a single pass, but iterative action sampling still dominates latency, and sampling actions in one step lowers the success rate on RoboTwin 2.0 from 93.1% to 68.9%. We address this drop by tailoring each branch's objective to its role in one-step…",
+"au": "Juil Koo, Jia-Wei Liu, Fu-Jen Chu, Shengyi Qian, Minhyuk Sung, Zhaoen Su",
+"d": "2026-12-21T02:00-03:00",
+"t": "Drift-WAM: Adaptando objetivos de vídeo e ação para modelos de ação mundial de uma etapa",
+"r": "Apresentamos o Drift-WAM, um método para treinar modelos de ação mundial (WAMs) de uma etapa sem um professor pré-treinado de várias etapas. WAMs eficientes recentes computam recursos de vídeo em uma única passagem, mas a amostragem de ação iterativa ainda domina a latência, e a amostragem de ações em uma única etapa reduz a taxa de sucesso no RoboTwin 2.0 de 93,1% para 68,9%. Abordamos essa queda adaptando o objetivo de cada agência à sua função em uma única etapa…",
+"c": [
+"geral"
+]
+},
+{
+"id": "47179ea8e1f987",
+"u": "https://arxiv.org/abs/2612.29869",
+"to": "DexPrism: Decoupling Demonstration Futures into Latent Anticipation and Flow Correction for Dexterous VLAs",
+"ro": "Dexterous manipulation requires coordinating arm transport, wrist rotation, and finger articulation through contact, where minor pre-contact errors often cause grasp misses or stalls. Standard vision-language-action (VLA) policies trained with behavior cloning supervise only current actions from current observations, giving the policy no explicit signal about how motions unfold or how contact shifts the required…",
+"au": "Zhibo Zhang, Dongming Han, Changhong He, Jiahao Xie, Si Liu, Huaxia Xia, Xuetao Xing",
+"d": "2026-12-21T02:00-03:00",
+"t": "DexPrism: Desacoplando Futuros de Demonstração em Antecipação Latente e Correção de Fluxo para VLAs Hábeis",
+"r": "A manipulação hábil requer coordenação do transporte do braço, rotação do punho e articulação dos dedos através do contato, onde pequenos erros pré-contato geralmente causam erros de preensão ou travamentos. As políticas padrão de visão-linguagem-ação (VLA) treinadas com clonagem de comportamento supervisionam apenas as ações atuais a partir das observações atuais, não dando à política nenhum sinal explícito sobre como os movimentos se desenrolam ou como o contato muda o necessário…",
+"c": [
+"ia"
+]
+},
+{
+"id": "38da89dcdc8307",
+"u": "https://arxiv.org/abs/2612.29875",
+"to": "Memento: Separating the Object from the Moment in Deformable Digital Twins",
+"ro": "A recording of a deformable object shows more than the object. Its first frame also holds a moment: the pull of a grasp, the weight that presses it onto a table, the creases of earlier handling. Digital twins store this moment in the object: a twin that copies its rest shape from the first frame matches the observed surface more closely than one that fits its own, yet learns a stiffness scattered over orders of…",
+"au": "Xinying Guo, Yuhang Han, Ying Sun, Jianfei Yang",
+"d": "2026-12-21T02:00-03:00",
+"t": "Memento: separando o objeto do momento em gêmeos digitais deformáveis",
+"r": "A gravação de um objeto deformável mostra mais do que o objeto. Seu primeiro quadro também guarda um momento: o puxão de uma mão, o peso que o pressiona sobre a mesa, as dobras do manuseio anterior. Os gêmeos digitais armazenam esse momento no objeto: um gêmeo que copia sua forma de repouso do primeiro quadro corresponde melhor à superfície observada do que aquele que se ajusta à sua própria, mas aprende uma rigidez espalhada por ordens de…",
+"c": [
+"geral"
+]
+},
+{
+"id": "7e1930c8a5eca6",
+"u": "https://arxiv.org/abs/2612.29877",
+"to": "PrefNBV: Learning Next-Best-View Policy from Vision-Language Model Preferences for Robotic Grasping",
+"ro": "Active viewpoint selection is critical for robotic grasping in cluttered scenes, where a single observation often leaves the target occluded. Existing next-best-view (NBV) methods rely on hand-crafted geometric or semantic information gain, or query vision-language models (VLMs) at inference time at the expense of latency. We propose PrefNBV, a new NBV policy trained from offline VLM preferences over candidate…",
+"au": "Tae Hyeon Kweon, Dong Il Park, Soo Jeon",
+"d": "2026-12-21T02:00-03:00",
+"t": "PrefNBV: Aprendendo a política de próxima melhor visualização a partir das preferências do modelo de linguagem de visão para apreensão robótica",
+"r": "A seleção ativa do ponto de vista é crítica para a apreensão robótica em cenas desordenadas, onde uma única observação muitas vezes deixa o alvo obstruído. Os métodos existentes de próxima melhor visualização (NBV) dependem do ganho de informações geométricas ou semânticas artesanais, ou consultam modelos de linguagem de visão (VLMs) no tempo de inferência em detrimento da latência. Propomos PrefNBV, uma nova política de NBV treinada a partir das preferências offline do VLM sobre o candidato…",
+"c": [
+"geral"
+]
+},
+{
+"id": "6c6ea9ea8aeca2",
+"u": "https://arxiv.org/abs/2612.29886",
+"to": "GeoFirst: Learning World-Consistent Geometry for Robust Robot Manipulation",
+"ro": "World-action models (WAMs) have shown promise for embodied intelligence, but their core value lies in the latent representations learned through prediction rather than explicit future imagination. Existing WAMs rely on RGB video prediction, which lacks 3D geometric structure, while depth-based approaches treat depth as an auxiliary task from limited viewpoints---yielding representations that lack cross-view…",
+"au": "Hongxiao Yu, Tianyi Yan, Zhenxin Zhu, Bing Wang, Guang Chen, Hangjun Ye, Lue Fan, Zhaoxiang Zhang",
+"d": "2026-12-21T02:00-03:00",
+"t": "GeoFirst: Aprendendo geometria consistente com o mundo para manipulação robusta de robôs",
+"r": "Os modelos de ação mundial (WAMs) têm-se mostrado promissores para a inteligência incorporada, mas o seu valor central reside nas representações latentes aprendidas através da previsão, e não na imaginação futura explícita. Os WAMs existentes dependem da previsão de vídeo RGB, que carece de estrutura geométrica 3D, enquanto as abordagens baseadas em profundidade tratam a profundidade como uma tarefa auxiliar a partir de pontos de vista limitados – produzindo representações que carecem de visão cruzada…",
+"c": [
+"ia"
+]
+},
+{
+"id": "b3b9b7f35db2e2",
+"u": "https://arxiv.org/abs/2612.29910",
+"to": "EventVLA: Where Actions Meet the World",
+"ro": "Continuous vision-language-action (VLA) policies have scaled imitation learning to large manipulation datasets, yet training them solely on short-horizon action chunks spends most supervision on repetitive free-space transit rather than physical contact. In practice, a manipulation episode is organized around a small sequence of discrete spatial interactions: reaching a 3D point and closing or opening the gripper to…",
+"au": "Dian Zhou, Yipeng Tang",
+"d": "2026-12-21T02:00-03:00",
+"t": "EventVLA: onde as ações encontram o mundo",
+"r": "As políticas de visão-linguagem-ação contínua (VLA) escalaram a aprendizagem por imitação para grandes conjuntos de dados de manipulação, mas treiná-los apenas em pedaços de ação de horizonte curto gasta a maior parte da supervisão no trânsito repetitivo no espaço livre, em vez do contato físico. Na prática, um episódio de manipulação é organizado em torno de uma pequena sequência de interações espaciais discretas: atingir um ponto 3D e fechar ou abrir a pinça para…",
+"c": [
+"negocios",
+"ia"
+]
+},
+{
+"id": "06478e2ad7edbf",
+"u": "https://arxiv.org/abs/2612.29962",
+"to": "Failure Has a Footprint: Rethinking Sidewalk Robot Failure in Public Space",
+"ro": "As service robots enter public streets, their failures raise challenges for the management of shared public space. A stopped sidewalk robot can obstruct pedestrian access and disproportionately affect disabled pedestrians who depend on continuous accessible routes. Prior HRI research has examined how robots communicate failure, seek help, and recover, yet the stopping positions of failed robots, their impacts on…",
+"au": "Kaizhen Tan, Tim Guangyu Wu, Diyu Zheng, ChengHe Guan",
+"d": "2026-12-21T02:00-03:00",
+"t": "A falha tem uma pegada: repensando a falha do robô na calçada no espaço público",
+"r": "À medida que os robôs de serviço entram nas vias públicas, as suas falhas levantam desafios para a gestão do espaço público partilhado. Um robô parado na calçada pode obstruir o acesso de pedestres e afetar desproporcionalmente os pedestres deficientes que dependem de rotas acessíveis contínuas. Pesquisas anteriores de HRI examinaram como os robôs comunicam falhas, buscam ajuda e se recuperam, mas as posições de parada dos robôs que falharam, seus impactos sobre…",
+"c": [
+"entrega",
+"servico"
+]
+},
+{
+"id": "86780e7767119d",
+"u": "https://arxiv.org/abs/2612.29980",
+"to": "InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation",
+"ro": "General-purpose humanoid loco-manipulation in human environments demands large-scale, diverse whole-body interaction data with dexterous hand-object contact. Teleoperation demands skilled operators, while motion capture or video retargeted to a robot imposes human contacts on a different body, leaving hands inside objects and feet sliding. We present InterHarness, a simulation harness where a coding agent…",
+"au": "Yufei Zhu, Runyi Yu, Yinhuai Wang, Xingyu Chen, Tao Huang, Mengyang Li, Yushi Du, Qifeng Chen, Ping Tan, Ruoli Dai, Yuexin Ma, Lei Han",
+"d": "2026-12-21T02:00-03:00",
+"t": "InterHarness: Síntese Agente de Diversas Loco-Manipulação Humanóide Destreza",
+"r": "A manipulação de locomotivas humanóides de uso geral em ambientes humanos exige dados diversificados e em larga escala de interação de todo o corpo com contato hábil entre mão e objeto. A teleoperação exige operadores qualificados, enquanto a captura de movimento ou vídeo redirecionado para um robô impõe contatos humanos em um corpo diferente, deixando as mãos dentro dos objetos e os pés deslizando. Apresentamos o InterHarness, um equipamento de simulação onde um agente de codificação…",
+"c": [
+"humanoides"
+]
+},
+{
+"id": "14a82ec0707d6a",
+"u": "https://arxiv.org/abs/2612.30045",
+"to": "TacFRS: Plug-in Flow Reversal for High-Frequency Tactile Revision of VLA Models",
+"ro": "Vision-language-action (VLA) models offer strong behavioral priors for robotic manipulation, but contact-rich tasks demand rapid feedback that infrequent visual policy updates cannot readily provide. We introduce Tactile Flow Reversal Steering (TacFRS), a lightweight framework that equips pretrained flow-based VLAs with high-frequency tactile action correction while keeping the base policy frozen. TacFRS uses…",
+"au": "Chaoyi Liu, Kaiyue Chen, Junlai Li, Rongxuan Zhang, Tianjian Xu, Qin Huang, Hao Su, Rui Chen, Jing Xu",
+"d": "2026-12-21T02:00-03:00",
+"t": "TacFRS: Plug-in de reversão de fluxo para revisão tátil de alta frequência de modelos VLA",
+"r": "Os modelos de visão-linguagem-ação (VLA) oferecem fortes antecedentes comportamentais para manipulação robótica, mas tarefas ricas em contato exigem feedback rápido que atualizações visuais pouco frequentes de políticas não podem fornecer prontamente. Apresentamos o Tactile Flow Reversal Steering (TacFRS), uma estrutura leve que equipa VLAs pré-treinados baseados em fluxo com correção de ação tátil de alta frequência, mantendo a política base congelada. TacFRS usa…",
+"c": [
+"ia"
+]
+},
+{
+"id": "f552ed28a4e5c6",
+"u": "https://arxiv.org/abs/2612.30051",
+"to": "LociNav: Pose-Indexed Visual Caching and Retrieval for Iterative Object-Goal Navigation",
+"ro": "Vision-language model (VLM) driven navigation agents process streaming egocentric video to find objects in unseen environments, yet they discard the visual features computed at each step, thus losing access to useful observations as the context budget fills. When the agent pursues consecutive goals in the same scene, this per-step forgetting wastes both the information and the computation that earlier exploration…",
+"au": "Shuyao Shi, Kang G. Shin",
+"d": "2026-12-21T02:00-03:00",
+"t": "LociNav: cache visual indexado por pose e recuperação para navegação iterativa objeto-objetivo",
+"r": "Os agentes de navegação orientados pelo modelo de linguagem de visão (VLM) processam streaming de vídeo egocêntrico para encontrar objetos em ambientes invisíveis, mas descartam os recursos visuais computados em cada etapa, perdendo assim o acesso a observações úteis à medida que o orçamento do contexto é preenchido. Quando o agente persegue objetivos consecutivos na mesma cena, esse esquecimento passo a passo desperdiça tanto a informação quanto o cálculo que a exploração anterior…",
+"c": [
+"geral"
+]
+},
+{
+"id": "33078c2fc6c589",
+"u": "https://arxiv.org/abs/2612.30069",
+"to": "Beyond Physical Harm: Towards a Conceptual Framework for Holistic Safety for Robots in Dementia Care",
+"ro": "Robots are increasingly proposed to support people living with dementia. However, safety in human-robot interaction (HRI) is still largely defined as the prevention of physical harm. For a robot embedded in the daily life of a person with dementia, this definition is insufficient: harms can be psychological, relational, or informational, can accumulate over time, and may go unrecognized or unreported. This paper…",
+"au": "Theron Boozer, Roschelle Fritz, Shu-Fen Wung, Kevin Berner, Fengpei Yuan",
+"d": "2026-12-21T02:00-03:00",
+"t": "Além dos danos físicos: em direção a uma estrutura conceitual para segurança holística para robôs no tratamento da demência",
+"r": "Os robôs são cada vez mais propostos para apoiar pessoas que vivem com demência. No entanto, a segurança na interação humano-robô (HRI) ainda é amplamente definida como a prevenção de danos físicos. Para um robô integrado na vida quotidiana de uma pessoa com demência, esta definição é insuficiente: os danos podem ser psicológicos, relacionais ou informativos, podem acumular-se ao longo do tempo e podem passar despercebidos ou não ser notificados. Este artigo…",
+"c": [
+"geral"
+]
+},
+{
+"id": "b6d0e5d0af2784",
+"u": "https://arxiv.org/abs/2612.30082",
+"to": "RoLT: Robot Learning with Text",
+"ro": "Language models achieve impressive general intelligence leveraging universal text supervisions and large scale training. However, direct robot learning with text is still considered sub-optimal. State-of-the-art (SOTA) relies on vision language action models (VLAs) with extra architectures/losses not compatible with standard vision language model (VLM) training. This work rethinks the necessity of VLAs and proposes…",
+"au": "Zhipeng Cai, Shugao Ma, Xitong Yang, Beibei Liu, Sizhe An, Robert Wang, Jakob Julian Engel",
+"d": "2026-12-21T02:00-03:00",
+"t": "RoLT: Aprendizado de Robô com Texto",
+"r": "Os modelos linguísticos alcançam uma inteligência geral impressionante, aproveitando as supervisões universais de texto e o treinamento em larga escala. No entanto, a aprendizagem direta do robô com texto ainda é considerada abaixo do ideal. O estado da arte (SOTA) depende de modelos de ação de linguagem de visão (VLAs) com arquiteturas/perdas extras não compatíveis com o treinamento de modelo de linguagem de visão padrão (VLM). Este trabalho repensa a necessidade dos VLAs e propõe…",
+"c": [
+"ia"
+]
+},
+{
+"id": "cd1ff5b45ec8c4",
+"u": "https://arxiv.org/abs/2612.30130",
+"to": "DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model",
+"ro": "Real-time computer-use agents such as Skydive can operate any software through its GUI, but the GUIs of robots were not designed for them, least of all for dexterous manipulation. A dexterous hand appears as a list of separate joint sliders, so an agent has to spread a single hand pose over many drags and many time steps while the object in the hand keeps moving. We present DexSkydive, a framework that pairs a GUI…",
+"au": "Haoyu Zhao, Xudong Wang, Feibo Duan, Weiguang Zhao, Chen Gao, Jianshu Zhou, Shuicheng Yan",
+"d": "2026-12-21T02:00-03:00",
+"t": "DexSkydive: Agentes de uso de computador em tempo real orientam a manipulação manual por meio de um modelo de dinâmica de curva",
+"r": "Agentes de uso de computador em tempo real, como o Skydive, podem operar qualquer software por meio de sua GUI, mas as GUIs dos robôs não foram projetadas para eles, muito menos para manipulação hábil. Uma mão hábil aparece como uma lista de controles deslizantes de juntas separados, de modo que um agente precisa espalhar uma única pose de mão ao longo de muitos movimentos e passos de tempo enquanto o objeto na mão continua se movendo. Apresentamos DexSkydive, um framework que combina uma GUI…",
+"c": [
+"geral"
+]
+},
+{
+"id": "57fde783cdcc59",
+"u": "https://arxiv.org/abs/2612.30140",
+"to": "RelVerify: Detecting VLA Execution Failures via Task-Critical Relational State Specifications",
+"ro": "VLA models typically output low-level actions without explicitly representing task progress or subtask completion. This makes it difficult for an external monitor to identify how far the task has progressed and whether the execution has deviated from the instruction. Existing failure detectors primarily produce failure signals or verdicts based on holistic video assessments or learned policy-execution signals…",
+"au": "Hui Li, Xiaoming Wu, Yao Fu, Baixin Lu, Hui Zhang, Chaofeng Sha, Xin Peng, Zhen Dong",
+"d": "2026-12-21T02:00-03:00",
+"t": "RelVerify: Detectando falhas de execução de VLA por meio de especificações de estado relacional de tarefa crítica",
+"r": "Os modelos VLA normalmente geram ações de baixo nível sem representar explicitamente o progresso da tarefa ou a conclusão de subtarefas. Isto torna difícil para um monitor externo identificar até que ponto a tarefa progrediu e se a execução se desviou da instrução. Os detectores de falhas existentes produzem principalmente sinais de falha ou veredictos com base em avaliações holísticas de vídeo ou sinais aprendidos de execução de políticas...",
+"c": [
+"ia"
+]
+},
+{
+"id": "a04a9f6c2c0a04",
+"u": "https://arxiv.org/abs/2612.30173",
+"to": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
+"ro": "Agentic robotics pairs foundation models with structured runtime harnesses to plan, invoke skills, and recover from failures without task-specific retraining. Existing systems typically target single-episode, object-centric manipulation with fixed goals and allow execution to pause during deliberation. Robots with proactive standing roles in open spaces shared with people must operate continuously as people come and…",
+"au": "Wei Wang, Xinchen Yu, Junchen Zhu, Chunze Lin, Qing Luan, Li Yi",
+"d": "2026-12-21T02:00-03:00",
+"t": "AstraBrain-Agent: Robótica Agente em Tempo Real para Interação Humana Simultânea e Funções Permanentes",
+"r": "A robótica Agentic combina modelos básicos com equipamentos de tempo de execução estruturados para planejar, invocar habilidades e se recuperar de falhas sem retreinamento específico da tarefa. Os sistemas existentes normalmente visam a manipulação centrada em objetos de episódio único com objetivos fixos e permitem que a execução seja pausada durante a deliberação. Robôs com funções proativas em espaços abertos compartilhados com pessoas devem operar continuamente à medida que as pessoas chegam e…",
+"c": [
+"ia"
+]
+},
+{
+"id": "347277694a427d",
+"u": "https://arxiv.org/abs/2612.30179",
+"to": "CyberStudio: From GPU to PPU -- A Software and Infrastructure Architecture for Physical Intelligence",
+"ro": "CUDA gave researchers a common way to specify work on a GPU, unlocking predictable scaling laws for digital intelligence. Robotics uses that infrastructure to train models, yet deploying intelligence into factories and laboratories stalls on a deeper bottleneck: generating, verifying, and governing physical evidence. Whereas digital compute runs on uniform silicon, physical intelligence depends on three…",
+"au": "Peng Yin, Hairong Qu, Hongyu Ma, Kai Shi, Shiqi Zhao, Xin You, Yangmao Zhang, Yongsong Yang, Zhikang Su",
+"d": "2026-12-21T02:00-03:00",
+"t": "CyberStudio: Da GPU à PPU – Uma arquitetura de software e infraestrutura para inteligência física",
+"r": "CUDA deu aos pesquisadores uma maneira comum de especificar o trabalho em uma GPU, desbloqueando leis de escalabilidade previsíveis para inteligência digital. A robótica utiliza essa infraestrutura para treinar modelos, mas a implantação de inteligência em fábricas e laboratórios enfrenta um gargalo mais profundo: gerar, verificar e controlar evidências físicas. Enquanto a computação digital funciona em silício uniforme, a inteligência física depende de três…",
+"c": [
+"ia"
+]
+},
+{
+"id": "08d61b323dd2ea",
+"u": "https://arxiv.org/abs/2612.30189",
+"to": "CareDrive-V2: Single-Trajectory Refinement Across Driving Planners",
+"ro": "Building on CARE-Drive v1, we introduce CareDrive-V2, a new refinement strategy that lets a single set of experts improve trajectories from different driving planners. The experts start from the planner's chosen trajectory and iteratively refine its waypoints and headings. In each round, they compare candidate corrections with the original plan and select an update based on predicted progress and risk. With the same…",
+"au": "Xiao Ma, Yijun Chen, Zhiquan Hu, Jicheng Zhao, Lin Zhang, Ran Ji, Jie Huang, Changwang Zhang, Chuang Dai",
+"d": "2026-12-21T02:00-03:00",
+"t": "CareDrive-V2: refinamento de trajetória única entre planejadores de direção",
+"r": "Com base no CARE-Drive v1, apresentamos o CareDrive-V2, uma nova estratégia de refinamento que permite que um único conjunto de especialistas melhore as trajetórias de diferentes planejadores de direção. Os especialistas partem da trajetória escolhida pelo planejador e refinam iterativamente seus pontos de referência e rumos. Em cada rodada, eles comparam as correções candidatas com o plano original e selecionam uma atualização com base no progresso e no risco previstos. Com o mesmo…",
+"c": [
+"geral"
+]
+},
+{
+"id": "26ab4a9f3921ad",
+"u": "https://arxiv.org/abs/2612.30207",
+"to": "Dexterous In-Hand Reorientation via Proprioceptive World Action Model",
+"ro": "Dexterous in-hand reorientation requires coordinated manipulation under complex hand-object interactions and accurate estimation of object orientation. Reorientation about different commanded rotation axes further increases the complexity of dexterous manipulation. Meanwhile, obtaining reliable object poses remains challenging in real-world scenarios. Vision-based pose estimation approaches are vulnerable to…",
+"au": "Zitong Feng, Jiayi Chen, Jiangran Lyu, Li Yi, He Wang",
+"d": "2026-12-21T02:00-03:00",
+"t": "Reorientação hábil na mão por meio do modelo de ação mundial proprioceptiva",
+"r": "A reorientação manual hábil requer manipulação coordenada sob complexas interações mão-objeto e estimativa precisa da orientação do objeto. A reorientação sobre diferentes eixos de rotação comandados aumenta ainda mais a complexidade da manipulação hábil. Enquanto isso, obter poses de objetos confiáveis ​​continua sendo um desafio em cenários do mundo real. Abordagens de estimativa de pose baseadas na visão são vulneráveis ​​a…",
+"c": [
+"geral"
+]
+},
+{
+"id": "f0c2317245cfea",
+"u": "https://arxiv.org/abs/2612.30212",
+"to": "UniHand2Rob: Contact-Guided Cross-Morphology Latent Space for Unified Hand-to-Robot Dexterous Manipulation",
+"ro": "Transferring human dexterous manipulation to diverse robot hands is challenging because each morphology needs distinct joint trajectories for the same interaction. Departing from pose-centric transfer, we observe that object motion and temporal contact evolution are more consistent across morphologies than joint trajectories. We propose UniHand2Rob, which factorizes manipulation into a shared object-centric…",
+"au": "Zixun Jiao, Tianqi Shen, Fuqing Duan, Ning An",
+"d": "2026-12-21T02:00-03:00",
+"t": "UniHand2Rob: Espaço Latente de Morfologia Cruzada Guiado por Contato para Manipulação Hábil Unificada Mão-Robô",
+"r": "Transferir a manipulação hábil humana para diversas mãos robóticas é um desafio porque cada morfologia precisa de trajetórias articulares distintas para a mesma interação. Partindo da transferência centrada na pose, observamos que o movimento do objeto e a evolução do contato temporal são mais consistentes entre as morfologias do que as trajetórias articulares. Propomos o UniHand2Rob, que fatora a manipulação em um objeto compartilhado centrado…",
+"c": [
+"geral"
+]
+},
+{
+"id": "6e483526f1600b",
+"u": "https://arxiv.org/abs/2612.30215",
+"to": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents",
+"ro": "Recent advances in embodied AI demonstrate the navigation capabilities of vision-language models (VLMs). However, many specialized vision-and-language navigation (VLN) systems use fixed, task-specific interaction loops, limiting their ability to adapt to complex, long-horizon navigation and to general-purpose tasks beyond navigation. Even with a harness designed to help them complete navigation tasks, frontier VLMs…",
+"au": "Yang Zhou, Zixuan Huang, Sunzhu Li, Guiyong Zheng, Zhimin Yang, Zhengyang Cai, Yongqiang He, Shunyu Liu, Peiliang Li, Kaixuan Wang, Xiaozhi Chen, Yuxiang Cai",
+"d": "2026-12-21T02:00-03:00",
+"t": "WorldWalker: Navegação Incorporada como uma Subtarefa para Agentes de Uso Geral",
+"r": "Avanços recentes na IA incorporada demonstram as capacidades de navegação dos modelos de linguagem de visão (VLMs). No entanto, muitos sistemas especializados de navegação de visão e linguagem (VLN) usam loops de interação fixos e específicos para tarefas, limitando sua capacidade de adaptação à navegação complexa e de longo horizonte e a tarefas de uso geral além da navegação. Mesmo com um arnês projetado para ajudá-los a completar tarefas de navegação, os VLMs de fronteira…",
+"c": [
+"ia"
+]
+},
+{
+"id": "acdbe5fc3cbfeb",
+"u": "https://arxiv.org/abs/2612.30218",
+"to": "Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness",
+"ro": "General embodied navigation requires a robot to understand requests in any form and reach the right place in any environment. We present Etak, which combines an off-the-shelf vision-language model (VLM) and an off-the-shelf VLN model. At its core is Evolving Associative Memory (EAM), built on the insight that environment knowledge should stay close to raw experience and evolve with every task. EAM keeps the robot's…",
+"au": "Yuxuan Yan, Shiqi Jiang, Siru Chen, Ruichun Ma, Yifan Yang, Xin Ding, Ting Cao, Qianqian Yang, Zhiguo Shi, Yuanchao Shu",
+"d": "2026-12-21T02:00-03:00",
+"t": "Etak: Navegação Corporificada Geral com Memória Associativa em Evolução e Chicote Agente",
+"r": "A navegação incorporada geral requer que um robô entenda as solicitações de qualquer forma e chegue ao lugar certo em qualquer ambiente. Apresentamos o Etak, que combina um modelo de linguagem de visão (VLM) pronto para uso e um modelo VLN pronto para uso. Em sua essência está a Memória Associativa em Evolução (EAM), construída com base na percepção de que o conhecimento do ambiente deve permanecer próximo da experiência bruta e evoluir com cada tarefa. EAM mantém o robô…",
+"c": [
+"geral"
+]
+},
+{
+"id": "b445cd1e0f980b",
+"u": "https://arxiv.org/abs/2612.30257",
+"to": "STANCE: Contact-Routed World Models for Differentiable Humanoid Control",
+"ro": "Differentiable world models promise sample-efficient humanoid control, yet stiff analytical contacts trigger stick-slip gradient spikes. Outside massive fixed-surface simulation, learned models, even grey-box rigid-body hybrids, instead suffer gradient exploitation: policies score high in imagination yet collapse in execution. A key structural cause is the unactuated floating base, whose momentum changes only via…",
+"au": "Xiaolei Chu, Guanren Zhou, Ziqi Wang, Khalid Mosalam",
+"d": "2026-12-21T02:00-03:00",
+"t": "STANCE: Modelos mundiais roteados por contato para controle humanóide diferenciável",
+"r": "Modelos de mundo diferenciáveis ​​prometem controle humanóide com eficiência de amostragem, mas contatos analíticos rígidos desencadeiam picos de gradiente stick-slip. Fora da simulação massiva de superfícies fixas, os modelos aprendidos, mesmo os híbridos de corpo rígido de caixa cinzenta, sofrem uma exploração gradiente: as políticas têm uma pontuação elevada na imaginação, mas entram em colapso na execução. Uma causa estrutural chave é a base flutuante não atuada, cujo momento muda apenas através de…",
+"c": [
+"humanoides",
+"ia"
+]
+},
+{
+"id": "a9718b9923cfd7",
+"u": "https://arxiv.org/abs/2612.30258",
+"to": "Code as Policies via Geometry-Conditioned Branching and Evolution",
+"ro": "Synthesizing robot-control programs from language requires geometric information that object poses alone do not provide, including functional directions and interaction locations. We introduce LOGIC, a geometry-conditioned policy synthesis framework that maps task instructions to a search space structured around geometric hypotheses and task-relevant control parameters. For each hypothesis, an LLM constructs an…",
+"au": "Yuanlin Duan, Wensen Mao, He Zhu",
+"d": "2026-12-21T02:00-03:00",
+"t": "Codifique como políticas por meio de ramificação e evolução condicionadas por geometria",
+"r": "Sintetizar programas de controle de robôs a partir da linguagem requer informações geométricas que as poses dos objetos por si só não fornecem, incluindo direções funcionais e locais de interação. Apresentamos LOGIC, uma estrutura de síntese de políticas condicionada por geometria que mapeia instruções de tarefas para um espaço de busca estruturado em torno de hipóteses geométricas e parâmetros de controle relevantes para tarefas. Para cada hipótese, um LLM constrói um…",
+"c": [
+"geral"
+]
+},
+{
+"id": "cddb9f898ed122",
+"u": "https://arxiv.org/abs/2612.30271",
+"to": "CHARM: Benchmarking Capability-to-Harm Generalization in Generalist Robot Policies",
+"ro": "Generalist robot policies are increasingly capable of transferring learned skills across tasks and environments. Yet this raises a critical safety question: Can robot policies trained on safe tasks generalize to harmful capabilities without task-specific adaptation? We find that they can. We call this phenomenon capability-to-harm generalization, where advances in robotic manipulation inadvertently enable…",
+"au": "Zhengxian Huang, Wenjun Zhu, Richeng Jin, Wenyuan Xu, Xiaoyu Ji",
+"d": "2026-12-21T02:00-03:00",
+"t": "CHARM: Comparando a generalização da capacidade de causar danos em políticas generalistas de robôs",
+"r": "As políticas generalistas de robôs são cada vez mais capazes de transferir competências aprendidas entre tarefas e ambientes. No entanto, isto levanta uma questão crítica de segurança: as políticas de robôs treinados em tarefas seguras podem generalizar-se para capacidades prejudiciais sem adaptação específica à tarefa? Descobrimos que eles podem. Chamamos esse fenômeno de generalização da capacidade de causar danos, onde os avanços na manipulação robótica inadvertidamente permitem…",
+"c": [
+"geral"
+]
+},
+{
+"id": "639c9e2b799511",
+"u": "https://arxiv.org/abs/2612.30279",
+"to": "Vision-Language Reward Models Confuse Near-Misses with Successes in Robot Manipulation",
+"ro": "Vision-language models (VLMs) are increasingly used as reward models for robot manipulation, where they filter and rerank a policy's rollouts. They are typically evaluated on how well they separate successful rollouts from failed ones. Most failures in these evaluations are obvious, such as a dropped object, yet reward models are now often applied to policies that are already competent, where nearly every rollout…",
+"au": "Kevin Yang, Kanpat Vesessook, Aaron Zhang",
+"d": "2026-12-21T02:00-03:00",
+"t": "Modelos de recompensa de visão-linguagem confundem quase erros com sucessos na manipulação de robôs",
+"r": "Os modelos de linguagem de visão (VLMs) são cada vez mais usados ​​como modelos de recompensa para manipulação de robôs, onde filtram e reclassificam as implementações de uma política. Eles normalmente são avaliados com base em quão bem separam as implementações bem-sucedidas das que falharam. A maioria das falhas nestas avaliações são óbvias, como a queda de um objeto, mas os modelos de recompensa são agora frequentemente aplicados a políticas que já são competentes, onde quase todas as implementações…",
+"c": [
+"geral"
+]
+},
+{
+"id": "c912f77471b35a",
+"u": "https://arxiv.org/abs/2612.30283",
+"to": "CrossMemVLA: Anchor-Event Memory Coupling for Vision-Language-Action Models",
+"ro": "In long-horizon manipulation, task-relevant visual cues may disappear from view, while similar observations can correspond to different execution stages, requiring robots to recover historical visual evidence and infer task progress from past events. These two processes are interdependent: task progress determines which historical visual evidence is relevant, while that visual evidence, in turn, helps resolve…",
+"au": "Wei Chai, Jiahao Zhu, Hongqing Liu, Di Wu, Xuetao Xing, Huaxia Xia",
+"d": "2026-12-21T02:00-03:00",
+"t": "CrossMemVLA: Acoplamento de memória de evento âncora para modelos de visão-linguagem-ação",
+"r": "Na manipulação de horizonte longo, pistas visuais relevantes para a tarefa podem desaparecer de vista, enquanto observações semelhantes podem corresponder a diferentes estágios de execução, exigindo que os robôs recuperem evidências visuais históricas e infiram o progresso da tarefa a partir de eventos passados. Esses dois processos são interdependentes: o progresso da tarefa determina quais evidências visuais históricas são relevantes, enquanto essas evidências visuais, por sua vez, ajudam a resolver…",
+"c": [
+"ia"
+]
+},
+{
+"id": "491c8552e62374",
+"u": "https://arxiv.org/abs/2612.30298",
+"to": "Multi-Agent Tsallis Actor-Critic for Autonomous Vehicle Fleet Coordination on Road Graph Networks",
+"ro": "We introduce the multi-vehicle road graph delivery problem, aimed at solving real-time delivery tasks using autonomous vehicle fleets. Our approach utilizes road graph representations to accurately capture the characteristics of urban road networks. To address this problem efficiently, we propose a multi-agent reinforcement learning (MARL) framework incorporating an attention-based state encoder, which effectively…",
+"au": "Geunje Cheon, Junseok Kim, Gunmin Lee, Subin Shin, Jeongho Park, Jaewon Lee, Hyeokjin Kwon, Songhwai Oh",
+"d": "2026-12-21T02:00-03:00",
+"t": "Multiagente Tsallis Ator-Crítico pela Coordenação de Frotas de Veículos Autônomos em Redes Rodoviárias",
+"r": "Introduzimos o problema de entrega de gráficos rodoviários multi-veículos, que visa resolver tarefas de entrega em tempo real usando frotas de veículos autônomos. Nossa abordagem utiliza representações gráficas de estradas para capturar com precisão as características das redes rodoviárias urbanas. Para resolver este problema de forma eficiente, propomos uma estrutura de aprendizagem por reforço multiagente (MARL) que incorpora um codificador de estado baseado em atenção, que efetivamente…",
+"c": [
+"autonomos"
+]
+},
+{
+"id": "639bb7600878b0",
+"u": "https://arxiv.org/abs/2612.30320",
+"to": "The Evaluator Within: Uncovering Emergent Self-Evaluation in Embodied Models",
+"ro": "How much does an embodied model reveal about its own execution reliability through the actions it generates? Recent work demonstrates the promise of intrinsic self-evaluation, but its measured effectiveness depends on how action predictions are converted into execution-level scores. We investigate whether conventional scoring underestimates this capability and identify the choices that better expose the underlying…",
+"au": "Yongkang Deng, Weijie Tu, Zhirui Fang, Samith Va, Pengxu Wei, Xiu Li, Jianbin Jiao, Weijian Deng",
+"d": "2026-12-21T02:00-03:00",
+"t": "O avaliador interno: descobrindo a autoavaliação emergente em modelos incorporados",
+"r": "Quanto um modelo incorporado revela sobre a confiabilidade de sua própria execução por meio das ações que gera? Trabalhos recentes demonstram a promessa da autoavaliação intrínseca, mas a sua eficácia medida depende de como as previsões de ação são convertidas em pontuações ao nível da execução. Investigamos se a pontuação convencional subestima esta capacidade e identificamos as escolhas que melhor expõem o subjacente…",
+"c": [
+"geral"
+]
+},
+{
+"id": "d3c74cd179912e",
+"u": "https://arxiv.org/abs/2612.30328",
+"to": "Robot Design-and-Use Agent: Towards Autonomous Embodied Morphology-Control Co-Design for Modular Manipulators",
+"ro": "Modular robots enable task-specific morphological adaptation, but exploiting this flexibility requires jointly optimizing module configurations and control policies over a combinatorial design space. Effective co-design demands spatial and physical reasoning over configuration-dependent kinematics and dynamics, including workspace reachability, collision avoidance, and motion feasibility. While recent multimodal…",
+"au": "Alfonsus Rodriques Rendy, Jiacheng Liu, Zeyu Xiao, Hao Wen, Ya-Qin Zhang, Yuanchun Li",
+"d": "2026-12-21T02:00-03:00",
+"t": "Agente de design e uso de robô: rumo ao co-design autônomo de controle de morfologia incorporado para manipuladores modulares",
+"r": "Os robôs modulares permitem a adaptação morfológica específica da tarefa, mas explorar essa flexibilidade requer a otimização conjunta das configurações dos módulos e das políticas de controle em um espaço de design combinatório. O co-design eficaz exige raciocínio espacial e físico sobre a cinemática e dinâmica dependentes da configuração, incluindo acessibilidade do espaço de trabalho, prevenção de colisões e viabilidade de movimento. Embora multimodal recente…",
+"c": [
+"geral"
+]
+},
+{
+"id": "615ded971a2c27",
+"u": "https://arxiv.org/abs/2612.30334",
+"to": "ForceWorld: A Force World Simulator with Visual and Force Feedback",
+"ro": "Many existing world models focus on predicting future visual observations conditioned on robot actions. In contact-rich manipulation, however, distinct physical outcomes can appear visually similar. In such cases, force signals can provide key information about how the robot interacts with its environment. Therefore, we present ForceWorld, an action-conditioned world simulator that provides visual and force feedback…",
+"au": "Yefei Chen, Yaxuan Li, Zhongyi Zhou, Junjie Wen, Jinming Li, Minjie Zhu, Yaxin Peng, Chaomin Shen, Yichen Zhu",
+"d": "2026-12-21T02:00-03:00",
+"t": "ForceWorld: um simulador de mundo de força com feedback visual e de força",
+"r": "Muitos modelos mundiais existentes concentram-se na previsão de observações visuais futuras condicionadas às ações dos robôs. Na manipulação rica em contato, entretanto, resultados físicos distintos podem parecer visualmente semelhantes. Nesses casos, os sinais de força podem fornecer informações importantes sobre como o robô interage com o seu ambiente. Portanto, apresentamos o ForceWorld, um simulador de mundo condicionado pela ação que fornece feedback visual e de força…",
+"c": [
+"ia"
+]
+},
+{
+"id": "0cbac434b32715",
+"u": "https://arxiv.org/abs/2612.30343",
+"to": "Factored Q-Chunking",
+"ro": "Reinforcement learning (RL) from demonstrations can teach robots long-horizon manipulation skills despite sparse rewards. Q-chunking, a simple and effective recipe for this setting, has the policy output a short sequence (a chunk) of future actions and scores the whole chunk with one critic. However, it commits every joint of the robot to the same chunk, even though many robots combine parts that act on different…",
+"au": "Zecheng Zhu, Hongze Yu, Stephen James",
+"d": "2026-12-21T02:00-03:00",
+"t": "Q-Chunking Fatorado",
+"r": "O aprendizado por reforço (RL) de demonstrações pode ensinar aos robôs habilidades de manipulação de longo horizonte, apesar das escassas recompensas. O Q-chunking, uma receita simples e eficaz para esta configuração, tem como resultado político uma sequência curta (um pedaço) de ações futuras e pontua todo o pedaço com uma crítica. No entanto, ele compromete todas as juntas do robô no mesmo pedaço, embora muitos robôs combinem peças que atuam em diferentes…",
+"c": [
+"ia"
+]
+},
+{
+"id": "6e12b51cbb45c3",
+"u": "https://arxiv.org/abs/2612.30369",
+"to": "Learning Occlusion-Aware Driving with Self-Play: Seeing Less Does Not Teach More",
+"ro": "Self-play reinforcement learning has emerged as a viable approach to train performant autonomous driving policies in object-level simulation. Many such policies are trained with full visibility, and even where occlusion is modeled, it remains unclear whether this prepares them for hidden traffic. We present a systematic study of geometric occlusion in self-play driving and analyze whether restricting visibility…",
+"au": "Anna Rothenhaeusler, Andreas Look, Faris Janjos, Markus Mazzola, Raghu Rajan, Joschka Boedecker",
+"d": "2026-12-21T02:00-03:00",
+"t": "Aprendendo a dirigir com consciência de oclusão com brincadeiras autônomas: ver menos não ensina mais",
+"r": "A aprendizagem por reforço de auto-jogo emergiu como uma abordagem viável para treinar políticas de direção autônoma de alto desempenho em simulação em nível de objeto. Muitas dessas políticas são treinadas com total visibilidade e, mesmo onde a oclusão é modelada, ainda não está claro se isso as prepara para o tráfego oculto. Apresentamos um estudo sistemático da oclusão geométrica na direção autônoma e analisamos se a restrição de visibilidade…",
+"c": [
+"ia"
+]
+},
+{
+"id": "f93b6ca1f563f6",
+"u": "https://arxiv.org/abs/2612.30370",
+"to": "Learning from Last-Mile Failures in Fine-Grained Robotic Manipulation",
+"ro": "Fine-grained robotic manipulation operates at tight tolerances; therefore, real-robot data collection inevitably yields many failed trials. Standard practice discards these failures or compresses each into a scalar reward, preference, or advantage. We take a global view: all trials form one record of how a task is performed, and success is a label set by the task tolerance. This record reveals a sharp regularity…",
+"au": "Yanzhe Chen, Zechen Bai, Zhijun Cao, Yiqi Lin, Guoqiang Liang, Kevin Yuchen Ma, Mike Zheng Shou",
+"d": "2026-12-21T02:00-03:00",
+"t": "Aprendendo com as falhas da última milha na manipulação robótica refinada",
+"r": "A manipulação robótica refinada opera com tolerâncias restritas; portanto, a coleta de dados de robôs reais inevitavelmente produz muitos testes fracassados. A prática padrão descarta essas falhas ou comprime cada uma delas em uma recompensa, preferência ou vantagem escalar. Assumimos uma visão global: todas as tentativas formam um registro de como uma tarefa é executada, e o sucesso é um rótulo definido pela tolerância à tarefa. Este registo revela uma regularidade acentuada…",
+"c": [
+"entrega"
+]
+},
+{
+"id": "0ad92a536b96ae",
+"u": "https://arxiv.org/abs/2612.30378",
+"to": "PTZ Camera-Based UAV Localisation Using Pretrained Siamese Visual Networks and Geometric Modelling",
+"ro": "Accurate 3D localisation of custom UAVs in GPS-denied environments is critical for applications such as indoor inspection and infrastructure maintenance. While deep learning-based visual methods are robust in unstructured scenes, most rely on object detectors trained on large labelled datasets, limiting their applicability to custom-built UAV platforms. This paper proposes an active PTZ camera-based localisation…",
+"au": "Xueyan Oh, Ryan Lim, Shaohui Foong, U-Xuan Tan",
+"d": "2026-12-21T02:00-03:00",
+"t": "Localização de UAV baseada em câmera PTZ usando redes visuais siamesas pré-treinadas e modelagem geométrica",
+"r": "A localização 3D precisa de UAVs personalizados em ambientes sem GPS é crítica para aplicações como inspeção interna e manutenção de infraestrutura. Embora os métodos visuais baseados em aprendizagem profunda sejam robustos em cenas não estruturadas, a maioria depende de detectores de objetos treinados em grandes conjuntos de dados rotulados, limitando sua aplicabilidade a plataformas UAV personalizadas. Este artigo propõe uma localização ativa baseada em câmera PTZ…",
+"c": [
+"drones",
+"inspecao"
+]
+},
+{
+"id": "56ec4a366b4ed8",
+"u": "https://arxiv.org/abs/2612.30380",
+"to": "Executable but Not Composable: Diagnosing Compositional Generalization Failures in Vision-Language-Action Models",
+"ro": "Vision-language-action (VLA) models have shown strong performance across a wide range of robotic manipulation tasks. As they are extended to more complex tasks, a natural requirement is compositional generalization, the ability to execute novel combinations of learned skills. However, current VLAs often fail at such recombination, and the reasons for this failure remain poorly understood. In this work, we study…",
+"au": "Zhaoyang Shi, Xin Zhou, Xinzhu Dong, Miao Jin, Wuxuan Gong, Chen Wei, Xiaobo Liu, Jitong Huo, Pengbo Wang, Weiran Xu",
+"d": "2026-12-21T02:00-03:00",
+"t": "Executável, mas não combinável: diagnosticando falhas de generalização composicional em modelos de visão-linguagem-ação",
+"r": "Os modelos de visão-linguagem-ação (VLA) mostraram forte desempenho em uma ampla gama de tarefas de manipulação robótica. À medida que se estendem a tarefas mais complexas, um requisito natural é a generalização composicional, a capacidade de executar novas combinações de competências aprendidas. No entanto, os VLAs atuais muitas vezes falham nessa recombinação, e as razões para esta falha permanecem pouco compreendidas. Neste trabalho estudamos…",
+"c": [
+"medicina",
+"ia"
+]
+},
+{
+"id": "aa8744718a4117",
+"u": "https://arxiv.org/abs/2612.30418",
+"to": "Beyond Physical Feasibility: Choquet-Calibrated Behavioral Admissibility for Constrained Diffusion Planning",
+"ro": "Diffusion planners capture multimodal robot behaviors, but their generated trajectories may violate constraints introduced after training. Physical projection can enforce these constraints but may also move a trajectory away from all demonstrated strategies. We study this \\emph{feasible-but-implausible} failure mode and propose Choquet-Calibrated \\textbf{I}nformation \\textbf{A}ggregation for \\textbf{B}ehavioral…",
+"au": "Sheng Liu, Yanhao Huang, Heng Zhang, Jinrong Yang, Fan Ye, Xiaocong Li",
+"d": "2026-12-21T02:00-03:00",
+"t": "Além da viabilidade física: admissibilidade comportamental calibrada por Choquet para planejamento de difusão restrita",
+"r": "Os planejadores de difusão capturam comportamentos de robôs multimodais, mas suas trajetórias geradas podem violar restrições introduzidas após o treinamento. A projeção física pode impor essas restrições, mas também pode afastar-se de todas as estratégias demonstradas. Estudamos esse modo de falha \\emph{viável, mas implausível} e propomos uma agregação \\textbf{I}nformação \\textbf{A} calibrada por Choquet para \\textbf{B}comportamental…",
+"c": [
+"ia"
+]
+},
+{
+"id": "4da83bdcf944b9",
+"u": "https://arxiv.org/abs/2612.30428",
+"to": "Predictive Auxiliary Objective for Payload-Adaptive Multi-Motion Humanoid Balancing",
+"ro": "Achieving versatile humanoid control requires a single policy that can execute many diverse motions while remaining robust to unobserved environment conditions, such as payloads carried in the robot's hands. Each of these requirements is demanding on its own, and combining them compounds the difficulty: the same policy must represent motions with very different dynamics and, for each of them, infer conditions it…",
+"au": "Maciej St\\k{e}pie\\'n, Constant Roux, Olivier Stasse",
+"d": "2026-12-21T02:00-03:00",
+"t": "Objetivo auxiliar preditivo para balanceamento humanóide multimovimento adaptável à carga útil",
+"r": "Alcançar o controle humanóide versátil requer uma política única que possa executar diversos movimentos, ao mesmo tempo que permanece robusta a condições ambientais não observadas, como cargas transportadas nas mãos do robô. Cada um destes requisitos é exigente por si só, e combiná-los aumenta a dificuldade: a mesma política deve representar movimentos com dinâmicas muito diferentes e, para cada um deles, inferir condições…",
+"c": [
+"humanoides"
+]
+},
+{
+"id": "9d44d2a4e495f1",
+"u": "https://arxiv.org/abs/2612.30436",
+"to": "HeyCine: Language-Directed Embodied Cinematography via Progress-Grounded Relational Control",
+"ro": "We study language-directed embodied cinematography, where a physical camera autonomously films a moving subject from a plain-language shot. Such a shot demands steady progress and real-time reaction to unpredicted subject motion and platform lag, yet open-loop planners lose the subject and numeric-goal controllers stall when intent changes mid-shot. We introduce HeyCine, a progress-grounded relational control…",
+"au": "Kui Wu, Beiyu Guo, Peijin Lin, Fuyuan Yang, Haijun Liu, Siwen Wang, Zhoujun Li, Hao Chen, Fangwei Zhong",
+"d": "2026-12-21T02:00-03:00",
+"t": "HeyCine: Cinematografia Incorporada Dirigida por Linguagem via Controle Relacional Baseado no Progresso",
+"r": "Estudamos a cinematografia corporificada dirigida pela linguagem, onde uma câmera física filma autonomamente um assunto em movimento a partir de uma tomada em linguagem simples. Tal tomada exige progresso constante e reação em tempo real ao movimento imprevisto do assunto e ao atraso da plataforma, mas os planejadores de circuito aberto perdem o assunto e os controladores de meta numérica param quando a intenção muda no meio da foto. Apresentamos o HeyCine, um controle relacional baseado no progresso…",
+"c": [
+"ia"
+]
+},
+{
+"id": "509df458d043f6",
+"u": "https://arxiv.org/abs/2612.30528",
+"to": "ReCo: Reactivating and Consolidating Skill Engrams for Continual Vision-Language-Action Learning",
+"ro": "A robot that learns continually should not only keep its skills but become a better learner with each one. We study this cumulative skill acquisition in continual vision-language-action (VLA) learning, with a few demonstrations per skill and no stored data. Modular learners avoid forgetting by freezing each skill in an adapter, but treat adapters as indivisible: new adapters trained from scratch ignore past…",
+"au": "Xinyuan Yuan, Yangbo Feng, Wandong Zhang, Kailun Yang, Zhao Chen, Yukun Zuo",
+"d": "2026-12-21T02:00-03:00",
+"t": "ReCo: Reativando e Consolidando Engramas de Habilidades para Aprendizagem Contínua de Visão-Linguagem-Ação",
+"r": "Um robô que aprende continuamente não deve apenas manter suas habilidades, mas também aprender melhor com cada uma delas. Estudamos essa aquisição cumulativa de habilidades no aprendizado contínuo de visão-linguagem-ação (VLA), com algumas demonstrações por habilidade e nenhum dado armazenado. Os alunos modulares evitam o esquecimento ao congelar cada habilidade em um adaptador, mas tratam os adaptadores como indivisíveis: novos adaptadores treinados do zero ignoram o passado…",
+"c": [
+"ia",
+"negocios"
+]
+},
+{
+"id": "3ab90cfa35d9e4",
+"u": "https://arxiv.org/abs/2612.30564",
+"to": "The Teachable Robot: Tactile process memory and structure transfer expertise via a sense of success",
+"ro": "A new instance of a known process therefore needs no retraining. We define success as unit acceptance in production: the complete process, within tolerance, ended by the robot itself without intervention, retry, or reset. Under this definition, one model per process, a fixed process graph with one completion detector per event, succeeded in 92% of 125 trials on 16 specimens of six contact-rich processes. Teaching…",
+"au": "K\\\"ubra Karacan, Lingyun Chen, Sami Haddadin",
+"d": "2026-12-21T02:00-03:00",
+"t": "O robô ensinável: memória de processo tátil e experiência em transferência de estrutura por meio de uma sensação de sucesso",
+"r": "Uma nova instância de um processo conhecido, portanto, não precisa de retreinamento. Definimos sucesso como aceitação da unidade na produção: o processo completo, dentro da tolerância, finalizado pelo próprio robô sem intervenção, nova tentativa ou reinicialização. Sob esta definição, um modelo por processo, um gráfico de processo fixo com um detector de conclusão por evento, teve sucesso em 92% dos 125 testes em 16 amostras de seis processos ricos em contato. Ensino…",
+"c": [
+"educacao"
+]
+},
+{
+"id": "48baed225d7611",
+"u": "https://arxiv.org/abs/2612.30565",
+"to": "NaviWAM: Coupled World-Action Prediction for Embodied Navigation",
+"ro": "Embodied navigation requires agents to translate task specifications and evolving visual observations into executable motion. Action labels supervise low-dimensional trajectories but do not directly constrain the richer visual changes along a route. We introduce NaviWAM, a coupled world--action prediction framework that complements trajectory supervision with next-frame feature prediction. A vision--language model…",
+"au": "Lu Yue, Jiahang Liu, Siyuan Li, Pengju Tian, Qi Su, Zirui Zhou, Tianyu Xu, Minghan Li, Wenbo Cui, Zhiyong Wang, Ruochen Xu, Feitian Zhang, Zhizheng Zhang, He…",
+"d": "2026-12-21T02:00-03:00",
+"t": "NaviWAM: previsão de ação mundial acoplada para navegação incorporada",
+"r": "A navegação incorporada exige que os agentes traduzam as especificações das tarefas e evoluam as observações visuais em movimentos executáveis. Os rótulos de ação supervisionam trajetórias de baixa dimensão, mas não restringem diretamente as mudanças visuais mais ricas ao longo de uma rota. Apresentamos o NaviWAM, uma estrutura acoplada de previsão de ação mundial que complementa a supervisão de trajetória com a previsão de recursos do próximo quadro. Um modelo de visão-linguagem…",
+"c": [
+"geral"
+]
+},
+{
+"id": "4b6e2a1fafc1d4",
+"u": "https://arxiv.org/abs/2612.30622",
+"to": "TacMimic: Tactile-Aware World Model Is All You Need for Dexterous Hand-Object Tracking Control",
+"ro": "Recent advances in model-based reinforcement learning (MBRL) have enabled robots to track complex motions with high precision. However, extending this success to dexterous hand-object tracking remains challenging due to its inherently contact-rich dynamics. Even subtle changes in finger actions can trigger abrupt contact transitions, making it difficult for world models to accurately capture the sensitivity of…",
+"au": "Zhaoyang Liu, Shutong Ding, Panxin Tao, Yimiao Zhou, Jingya Wang, Ye Shi",
+"d": "2026-12-21T02:00-03:00",
+"t": "TacMimic: o modelo mundial com reconhecimento tátil é tudo que você precisa para um controle hábil de rastreamento de objetos manuais",
+"r": "Avanços recentes na aprendizagem por reforço baseada em modelo (MBRL) permitiram que robôs rastreassem movimentos complexos com alta precisão. No entanto, estender esse sucesso ao rastreamento hábil de objetos manuais continua sendo um desafio devido à sua dinâmica inerentemente rica em contato. Mesmo mudanças sutis nas ações dos dedos podem desencadear transições abruptas de contato, tornando difícil para os modelos mundiais capturarem com precisão a sensibilidade de…",
+"c": [
+"ia"
+]
+},
+{
+"id": "87b8137e32a9e0",
+"u": "https://arxiv.org/abs/2612.30624",
+"to": "CrossTTT: Cross-Embodiment Adaptation via Task-Agnostic Test-Time Training",
+"ro": "Replacing an arm or gripper can change both the policy's view of the scene and the motion produced by a command. Yet, observations and commands recorded during a robot's own movements reveal how its hardware looks and moves, even if they are task agnostic. We introduce CrossTTT, which uses these records to adapt a pretrained robot policy without downstream task demonstrations. The policy conditions perception and…",
+"au": "Shengzhe Gan, Zijian Wu, Xinglei Yu, Mazeyu Ji, Haowen Gong, Qiming Qiu, Kaiyan Xiao, Zhongyuan Bao, Fangneng Zhan",
+"d": "2026-12-21T02:00-03:00",
+"t": "CrossTTT: adaptação entre incorporações por meio de treinamento em tempo de teste independente de tarefas",
+"r": "A substituição de um braço ou pinça pode alterar tanto a visão da cena que o policial tem quanto o movimento produzido por um comando. No entanto, observações e comandos gravados durante os movimentos do próprio robô revelam a aparência e o movimento do seu hardware, mesmo que sejam independentes de tarefas. Apresentamos o CrossTTT, que usa esses registros para adaptar uma política de robô pré-treinado sem demonstrações de tarefas posteriores. A política condiciona a percepção e…",
+"c": [
+"geral"
+]
+},
+{
+"id": "76408bc8165b3f",
+"u": "https://arxiv.org/abs/2612.30626",
+"to": "PhyRes: Retargeting Humanoid Motion for the Controller, Not the Pose",
+"ro": "A humanoid commanded into a perfectly balanced single-leg pose can still fall: the compliant whole-body controller that tracks the command never reaches it, but sags under gravity and carries the executed center of mass (CoM) off the stance foot. We argue that the command that keeps the executed robot balanced is neither the kinematic pose targeted by retargeters nor the executed state imitated by distillation-based…",
+"au": "Keyu Ji",
+"d": "2026-12-21T02:00-03:00",
+"t": "PhyRes: redirecionando o movimento humanóide para o controlador, não para a pose",
+"r": "Um humanóide comandado em uma pose de perna única perfeitamente equilibrada ainda pode cair: o controlador de corpo inteiro complacente que rastreia o comando nunca o alcança, mas cede sob a gravidade e carrega o centro de massa (CoM) executado para fora do pé de apoio. Argumentamos que o comando que mantém o robô executado equilibrado não é nem a pose cinemática alvo dos retargeters nem o estado executado imitado pelos sistemas baseados em destilação…",
+"c": [
+"humanoides"
+]
+},
+{
+"id": "962b63e69a04f9",
+"u": "https://arxiv.org/abs/2612.30630",
+"to": "Solis: Streaming Unified World Models for Robotic Interaction",
+"ro": "Robotic interaction couples actions, changes in the environment, and progress toward a task. Modeling these modalities jointly offers a foundation for both generating actions toward desired outcomes and anticipating the consequences of actions. We present Solis, a streaming unified world model that learns a joint distribution over observations, actions, and progress-derived values using a single video diffusion…",
+"au": "Chenming Zhang, Wenzhao Zheng, Ruiqi Song, Ruilin Wang, Long Chen, Nanning Zheng",
+"d": "2026-12-21T02:00-03:00",
+"t": "Solis: Streaming de modelos mundiais unificados para interação robótica",
+"r": "A interação robótica une ações, mudanças no ambiente e progresso em direção a uma tarefa. A modelação conjunta destas modalidades oferece uma base tanto para gerar ações em direção aos resultados desejados como para antecipar as consequências das ações. Apresentamos Solis, um modelo mundial unificado de streaming que aprende uma distribuição conjunta de observações, ações e valores derivados de progresso usando uma única difusão de vídeo…",
+"c": [
+"ia"
+]
+},
+{
+"id": "ea96b739e86e4d",
+"u": "https://arxiv.org/abs/2612.30655",
+"to": "AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation",
+"ro": "In aerial vision-language navigation, a landmark that distinguishes a target may leave the camera's field of view before the target's finer details become visible. We present AeroDive, a zero-shot framework that enables Skydive to pilot a simulated drone as a robot-use agent. Given a language instruction, Skydive combines five synchronized views with motion feedback to plan short paths, select a site for…",
+"au": "Jiabin Lou, Chenxi Sang, Haobo Zhou, Yifan Chen, Yirong Yang, Haopeng Wang, Xinyu Liu, Wenjun Wu",
+"d": "2026-12-21T02:00-03:00",
+"t": "AeroDive: Skydive como piloto Zero-Shot para navegação aérea com linguagem de visão",
+"r": "Na navegação por linguagem de visão aérea, um ponto de referência que distingue um alvo pode deixar o campo de visão da câmera antes que os detalhes mais sutis do alvo se tornem visíveis. Apresentamos o AeroDive, uma estrutura zero-shot que permite ao Skydive pilotar um drone simulado como um agente de uso de robô. Com instruções de idioma, o Skydive combina cinco visualizações sincronizadas com feedback de movimento para planejar caminhos curtos, selecionar um local para…",
+"c": [
+"drones"
+]
+},
+{
+"id": "d055d106e12af9",
+"u": "https://arxiv.org/abs/2612.30665",
+"to": "REPEAT: A Real-World Evaluation Platform for Extensive Autonomous Trials",
+"ro": "Evaluating robot policies at the reliability levels required for industrial deployment demands thousands of consecutive real-world episodes, a scale made impractical by the human labor of manual environment resets. We present REPEAT, a Real-World Evaluation Platform for Extensive Autonomous Trials, built around a suite of self-resetting manipulation tasks that eliminate per-episode human intervention on successful…",
+"au": "Johannes Hechtl, William Hebberd, Cesar Maximiliano Colmonero Martinez, Momen Khalil, Philine Meister, Philipp Schmitt, Ioannis Havoutis, Wolfram Burgard",
+"d": "2026-12-21T02:00-03:00",
+"t": "REPEAT: Uma plataforma de avaliação do mundo real para testes autônomos extensivos",
+"r": "Avaliar as políticas de robôs nos níveis de confiabilidade exigidos para implantação industrial exige milhares de episódios consecutivos do mundo real, uma escala tornada impraticável pelo trabalho humano de redefinições manuais do ambiente. Apresentamos REPEAT, uma plataforma de avaliação do mundo real para testes autônomos extensos, construída em torno de um conjunto de tarefas de manipulação de auto-redefinição que eliminam a intervenção humana por episódio em caso de sucesso…",
+"c": [
+"geral"
+]
+},
+{
+"id": "e7eeb0ccb87166",
+"u": "https://arxiv.org/abs/2612.30686",
+"to": "Flow-GRO: A Conditioned-Source Action Head for Flow-Matching Vision-Language-Action Models",
+"ro": "Flow-based Vision-Language-Action (VLA) policies generate robot actions through a source-to-action process under multimodal conditioning, with the source distribution determining the initial states of generation. Although conditioned-source methods replace a fixed Gaussian with a context-dependent distribution, standard imitation supervises each source-to-action path independently and does not explicitly compare…",
+"au": "Bofang Jia, Kai Tang, Yingqi Zheng, Wei Xiao, Haichao Liu, Zhenyu Wu, Xinyang Song, Yuquan Xue, Ziwei Wang",
+"d": "2026-12-21T02:00-03:00",
+"t": "Flow-GRO: um cabeçote de ação de fonte condicionada para modelos de visão-linguagem-ação que combinam fluxo",
+"r": "Políticas de visão-linguagem-ação (VLA) baseadas em fluxo geram ações de robôs por meio de um processo fonte-a-ação sob condicionamento multimodal, com a distribuição da fonte determinando os estados iniciais de geração. Embora os métodos de fonte condicionada substituam uma Gaussiana fixa por uma distribuição dependente do contexto, a imitação padrão supervisiona cada caminho da fonte à ação de forma independente e não compara explicitamente…",
+"c": [
+"ia"
+]
+},
+{
+"id": "a394d68aec10c1",
+"u": "https://arxiv.org/abs/2612.30695",
+"to": "DS-GRPO: Noise-Space Adaptation of Diffusion Policies with Action-Space Verification",
+"ro": "Diffusion steering adapts a pretrained generative policy without altering its weights: a small steering policy selects the initial noise of the frozen sampler, reweighting the base policy's behaviors within their support. Yet the signals one could adapt to, e.g., a demonstration, a success, a distance to a target, are all only verifiable in action space, while steering optimizes in noise space. Existing methods…",
+"au": "Siqiao Huang, Qingxin Wang, Wentao Zhang, Guanqi He, Guanchen Chu, Yulin Zhang, Hang Zhao",
+"d": "2026-12-21T02:00-03:00",
+"t": "DS-GRPO: Adaptação de políticas de difusão ao espaço de ruído com verificação de espaço de ação",
+"r": "A direção de difusão adapta uma política generativa pré-treinada sem alterar seus pesos: uma pequena política de direção seleciona o ruído inicial do amostrador congelado, reponderando os comportamentos da política base dentro de seu suporte. No entanto, os sinais aos quais podemos nos adaptar, por exemplo, uma demonstração, um sucesso, uma distância até um alvo, são todos verificáveis ​​apenas no espaço de ação, enquanto a direção é otimizada no espaço de ruído. Métodos existentes…",
+"c": [
+"geral"
+]
+},
+{
+"id": "07fd3387351278",
+"u": "https://arxiv.org/abs/2612.30703",
+"to": "MiND-SLAM: A Microcontroller-deployable Neural Dense SLAM",
+"ro": "We present MiND-SLAM, the first neural dense SLAM system that runs entirely on an ultra-low-power microcontroller unit (MCU): a device 3-4 orders of magnitude less capable than the GPUs required for existing approaches. Neural SLAM algorithms track camera poses and learn a signed distance function to encode the map implicitly in the network parameters, requiring up to several GB of memory. MiND-SLAM builds upon the…",
+"au": "Luca Crupi, Lorenzo Lamberti, Alessandro Giusti, Daniele Palossi",
+"d": "2026-12-21T02:00-03:00",
+"t": "MiND-SLAM: um SLAM denso neural implantável por microcontrolador",
+"r": "Apresentamos MiND-SLAM, o primeiro sistema SLAM neural denso que roda inteiramente em uma unidade microcontroladora (MCU) de consumo ultrabaixo: um dispositivo 3-4 ordens de magnitude menos capaz do que as GPUs necessárias para as abordagens existentes. Os algoritmos Neural SLAM rastreiam as poses da câmera e aprendem uma função de distância sinalizada para codificar o mapa implicitamente nos parâmetros de rede, exigindo até vários GB de memória. MiND-SLAM baseia-se no…",
+"c": [
+"geral"
+]
+},
+{
+"id": "4d38837c2d975c",
+"u": "https://arxiv.org/abs/2612.30770",
+"to": "Grounding Partner Intent in Physical Outcomes for Cooperative Robot Support",
+"ro": "When two robots that were not designed or trained together must work on the same object, they need a simple way to coordinate. We study an asymmetric form of this zero-shot cooperation, in which the two robots are never trained jointly. An acting robot arm announces in natural language what it will do to an object, and a support arm must decide where to grip or hold the object, and from which direction, so that the…",
+"au": "Josse Van de Kerckhove, Victor Tuytte, Pieter Van Molle, Bart Dhoedt, Pieter Simoens",
+"d": "2026-12-21T02:00-03:00",
+"t": "Fundamentando a intenção do parceiro em resultados físicos para suporte cooperativo de robôs",
+"r": "Quando dois robôs que não foram projetados ou treinados juntos precisam trabalhar no mesmo objeto, eles precisam de uma forma simples de coordenação. Estudamos uma forma assimétrica desta cooperação zero-shot, na qual os dois robôs nunca são treinados em conjunto. Um braço robótico atuante anuncia em linguagem natural o que fará com um objeto, e um braço de suporte deve decidir onde agarrar ou segurar o objeto e em que direção, para que o…",
+"c": [
+"ia"
+]
+},
+{
+"id": "78c914fdcdff9e",
+"u": "https://arxiv.org/abs/2612.30814",
+"to": "Equipment-Aware Whole-Body Learning for Humanoid Maneuvering of Nonholonomic Wheeled Equipment",
+"ro": "Hospitals and industrial facilities use manually operated wheeled equipment to move people and supplies. A humanoid could use existing handles for transport if it can guide the equipment accurately through confined spaces. Steering around a fixed axle requires the robot to apply a turning moment while stepping with the handle. We propose equipment-aware whole-body learning, in which the robot interacts physically…",
+"au": "Mingyu Wu, Xueyan Oh, U-Xuan Tan",
+"d": "2026-12-21T02:00-03:00",
+"t": "Aprendizagem de corpo inteiro com reconhecimento de equipamento para manobras humanóides de equipamentos com rodas não holonômicas",
+"r": "Hospitais e instalações industriais utilizam equipamentos com rodas operados manualmente para transportar pessoas e suprimentos. Um humanóide poderia usar as alças existentes para transporte se pudesse guiar o equipamento com precisão através de espaços confinados. Dirigir em torno de um eixo fixo exige que o robô aplique um momento de giro enquanto pisa com a alavanca. Propomos aprendizagem de corpo inteiro com reconhecimento de equipamento, na qual o robô interage fisicamente…",
+"c": [
+"humanoides",
+"medicina"
+]
+},
+{
+"id": "741e89836ce184",
+"u": "https://arxiv.org/abs/2612.30832",
+"to": "Res-JEPA: Residual Prediction for Latent World Modeling",
+"ro": "Latent world models enable visual goal-conditioned planning by predicting future latent representations conditioned on candidate action sequences. Existing latent world models typically predict complete future latent representations entangling persistent scene content with action-induced changes and making it less direct to focus on the changes that determine task progress. To address this limitation, we propose…",
+"au": "Dongao Cai, Bohan Hou, Jiahua Dong, Jiuning Gu, Xianjing Han, Na Zheng, Jianfei Yang, Xuemeng Song",
+"d": "2026-12-21T02:00-03:00",
+"t": "Res-JEPA: Predição Residual para Modelagem de Mundo Latente",
+"r": "Os modelos de mundo latente permitem o planejamento visual condicionado por objetivos, prevendo futuras representações latentes condicionadas a sequências de ações candidatas. Os modelos de mundo latente existentes normalmente prevêem representações latentes futuras completas, enredando o conteúdo persistente da cena com mudanças induzidas pela ação e tornando menos direto o foco nas mudanças que determinam o progresso da tarefa. Para resolver essa limitação, propomos…",
+"c": [
+"ia"
+]
+},
+{
+"id": "047ceb95256ba3",
+"u": "https://arxiv.org/abs/2612.30834",
+"to": "ManiCycle: Closing the Loop on Policy Self-Improvement with Weight Editing",
+"ro": "Developing reliable manipulation policies requires human effort to collect demonstrations, reset scenes, and diagnose deployment failures. ManiCycle autonomously runs this cycle after task and workstation configuration. A coding agent develops task and reset programs, collects verified demonstrations, and trains an initial visuomotor policy. It uses rollout evidence to choose between fine-tuning on targeted…",
+"au": "Guangqi Jiang, Guanxing Qu, Ningyue Wang, Mengyu Chen, Jia Jia, Huazhe Xu, Xueyan Zou",
+"d": "2026-12-21T02:00-03:00",
+"t": "ManiCycle: fechando o ciclo de autoaperfeiçoamento de políticas com edição de peso",
+"r": "O desenvolvimento de políticas de manipulação confiáveis ​​requer esforço humano para coletar demonstrações, redefinir cenas e diagnosticar falhas de implantação. O ManiCycle executa este ciclo de forma autônoma após a configuração da tarefa e da estação de trabalho. Um agente de codificação desenvolve programas de tarefas e redefinições, coleta demonstrações verificadas e treina uma política visuomotora inicial. Ele usa evidências de implementação para escolher entre o ajuste fino…",
+"c": [
+"medicina"
+]
+},
+{
+"id": "f62679662eaaee",
+"u": "https://arxiv.org/abs/2612.30835",
+"to": "A mazing swarm transports a payload to target using embodied and decentralized interactions",
+"ro": "Cooperative transport in complex environments prevails in ants, but remains difficult to implement in robotic swarms. Here we propose a decentralized approach where a swarm cooperatively transports a payload to a target in a complex maze. We show that combining mechanical interactions embodied in the robots' physical design with a distributed information-relaying-protocol between neighbors successfully guides a…",
+"au": "Eduardo Calvo, Luco Buise, Matan Yah Ben Zion",
+"d": "2026-12-21T02:00-03:00",
+"t": "Um enxame labiríntico transporta uma carga útil para o alvo usando interações incorporadas e descentralizadas",
+"r": "O transporte cooperativo em ambientes complexos prevalece nas formigas, mas continua difícil de implementar em enxames robóticos. Aqui propomos uma abordagem descentralizada onde um enxame transporta cooperativamente uma carga útil para um alvo em um labirinto complexo. We show that combining mechanical interactions embodied in the robots' physical design with a distributed information-relaying-protocol between neighbors successfully guides a…",
+"c": [
+"microrrobos"
+]
+},
+{
+"id": "31e2cc1e97c573",
+"u": "https://arxiv.org/abs/2612.30857",
+"to": "PIONEER: Panoramic Imagined Occupancy-guided Active Mapping for Efficient Aerial Exploration",
+"ro": "Active mapping seeks informative observations for efficient aerial exploration and reconstruction, yet perspective observations couple viewpoint utility to camera positions and orientations, increasing the cost of explicit search over candidate poses. Panoramic vision instead provide nearly complete angular coverage and enable position-centric planning. However, exploration in large environments still requires…",
+"au": "Yilin Zhao, Zeyi Ren, Wei Zuo, Jiawen Zhang, Chengyang Li, Shuai Wang, Sheng Zhou, Zhisheng Niu",
+"d": "2026-12-21T02:00-03:00",
+"t": "PIONEER: Mapeamento ativo guiado por ocupação imaginada panorâmica para exploração aérea eficiente",
+"r": "O mapeamento ativo busca observações informativas para exploração e reconstrução aérea eficientes, mas as observações em perspectiva acoplam a utilidade do ponto de vista às posições e orientações da câmera, aumentando o custo da pesquisa explícita sobre as poses candidatas. Em vez disso, a visão panorâmica fornece cobertura angular quase completa e permite o planejamento centrado na posição. Porém, a exploração em grandes ambientes ainda requer…",
+"c": [
+"geral"
+]
+},
+{
+"id": "3f7cbe98e616d6",
+"u": "https://arxiv.org/abs/2612.30861",
+"to": "Latent-Space Action Optimization under Implicit Constraints for Robotic Manipulation",
+"ro": "Robot manipulation tasks can often be formulated as a constrained optimization problem, where the feasibility constraints are imposed by dynamics, object contacts, and kinematic requirements. However, effectively formulating these implicit and hybrid constraints for the real-world tasks presents significant challenges. In this work, we propose a data-driven reparameterization approach that enables optimization…",
+"au": "Yi Wang, Ko Ayusawa, Gentiane Venture, Eiichi Yoshida",
+"d": "2026-12-21T02:00-03:00",
+"t": "Otimização de ação em espaço latente sob restrições implícitas para manipulação robótica",
+"r": "As tarefas de manipulação de robôs muitas vezes podem ser formuladas como um problema de otimização restrito, onde as restrições de viabilidade são impostas pela dinâmica, contatos de objetos e requisitos cinemáticos. No entanto, a formulação eficaz destas restrições implícitas e híbridas para as tarefas do mundo real apresenta desafios significativos. Neste trabalho, propomos uma abordagem de reparametrização baseada em dados que permite a otimização…",
+"c": [
+"geral"
+]
+},
+{
+"id": "4eb975e25809e0",
+"u": "https://arxiv.org/abs/2612.30865",
+"to": "Force-Aware Keypoint Policies: Visuo-Tactile Generalization for Tool-Use",
+"ro": "Generalizing robotic tool-use skills across different tools remains challenging, since differences in geometry and compliance change the force needed for successful manipulation. Existing imitation learning methods perform well on a specific tool, but even small changes in tong shape, mass, or stiffness often require collecting new training data. In this paper, we propose Force-Aware Keypoint Policies (FAKP), a…",
+"au": "Yuka Ariki, Tetsuya Narita",
+"d": "2026-12-21T02:00-03:00",
+"t": "Políticas de ponto-chave com reconhecimento de força: generalização visuo-tátil para uso de ferramentas",
+"r": "Generalizar as habilidades de uso de ferramentas robóticas em diferentes ferramentas continua sendo um desafio, uma vez que as diferenças na geometria e na conformidade alteram a força necessária para uma manipulação bem-sucedida. Os métodos de aprendizagem por imitação existentes funcionam bem em uma ferramenta específica, mas mesmo pequenas mudanças no formato, na massa ou na rigidez da pinça geralmente exigem a coleta de novos dados de treinamento. Neste artigo, propomos Políticas de Ponto-Chave com Consciência de Força (FAKP), uma…",
+"c": [
+"geral"
+]
+},
+{
+"id": "58dc658eeaac91",
+"u": "https://arxiv.org/abs/2612.30970",
+"to": "Onboard 3D Spatial Reasoning for Safe and Interactive Language-Guided UAV Planning",
+"ro": "We present SARA-3D, a single language model that lets an indoor drone follow natural-language requests: it understands the room in 3D, plans its own flight, and asks when a request is ambiguous. Its 3D encoder captures the room's occupied and free space, and every object's shape, appearance, extent, and the places from which it can be approached, landed on, or viewed. Given an instruction, it reasons before it acts…",
+"au": "Rongqian Chen, Beomyeol Yu, Jingshuo Li, Ruijie Li, Zeyu Fang, Yiwen Liang, Chuchu Chen, Weidong Cao, Taeyoung Lee, Mahdi Imani, Tian Lan",
+"d": "2026-12-21T02:00-03:00",
+"t": "Raciocínio espacial 3D integrado para planejamento seguro e interativo de UAV guiado por linguagem",
+"r": "Apresentamos o SARA-3D, um modelo de linguagem única que permite que um drone interno siga solicitações de linguagem natural: ele entende a sala em 3D, planeja seu próprio voo e pergunta quando uma solicitação é ambígua. Seu codificador 3D captura o espaço ocupado e livre da sala, e a forma, aparência, extensão de cada objeto e os locais de onde ele pode ser abordado, pousado ou visualizado. Dada uma instrução, raciocina antes de agir...",
+"c": [
+"drones"
+]
+},
+{
+"id": "6004ab3fb75cd2",
+"u": "https://arxiv.org/abs/2612.31010",
+"to": "Learning-Based Cost Functions for Improved Autonomous Navigation in Confined Terrains",
+"ro": "Navigation through confined terrains, such as narrow corridors or cluttered environments, poses a significant challenge for trajectory planners. Both gradient- and sampling-based planners depend on carefully tuned, terrain-aware cost functions to avoid local minima. However, designing such terms manually is brittle, environment-specific, and hard to scale. In this work, we present a gradient-based planner that…",
+"au": "Anton Pollak, Fabio H\\\"ubel, Pascal Roth, Jonas Frey, Cesar Cadena, Marco Hutter",
+"d": "2026-12-21T02:00-03:00",
+"t": "Funções de custo baseadas em aprendizagem para navegação autônoma aprimorada em terrenos confinados",
+"r": "A navegação através de terrenos confinados, como corredores estreitos ou ambientes desordenados, representa um desafio significativo para os planejadores de trajetória. Tanto os planejadores baseados em gradiente quanto em amostragem dependem de funções de custo cuidadosamente ajustadas e conscientes do terreno para evitar mínimos locais. No entanto, projetar esses termos manualmente é frágil, específico do ambiente e difícil de escalar. Neste trabalho, apresentamos um planner baseado em gradiente que…",
+"c": [
+"geral"
+]
+},
+{
+"id": "af81148ecf0640",
+"u": "https://arxiv.org/abs/2612.31059",
+"to": "ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback",
+"ro": "Multimodal LLM agents offer a promising paradigm for building simulation-ready worlds from embodied manipulation videos via code synthesis. However, existing agents rely primarily on visual checks, ungrounded self-assessments, or coarse execution signals, making it difficult to validate coupled modeling assumptions and pinpoint error sources. We present ExecWorld, an agentic framework that closes the refinement loop…",
+"au": "Zikai Wang, Zhilu Zhang, Zhixiong Ma, Hongzhi Zhang, Hui Li, Wangmeng Zuo",
+"d": "2026-12-21T02:00-03:00",
+"t": "ExecWorld: Modelagem de mundo pronto para Sim a partir de vídeos incorporados por meio de feedback de execução de tarefas",
+"r": "Os agentes LLM multimodais oferecem um paradigma promissor para a construção de mundos prontos para simulação a partir de vídeos de manipulação incorporados por meio de síntese de código. No entanto, os agentes existentes dependem principalmente de verificações visuais, autoavaliações infundadas ou sinais de execução grosseiros, tornando difícil validar suposições de modelagem acoplada e identificar fontes de erro. Apresentamos ExecWorld, uma estrutura de agência que fecha o ciclo de refinamento…",
+"c": [
+"ia"
+]
+},
+{
+"id": "4961bb23739ef0",
+"u": "https://arxiv.org/abs/2612.31068",
+"to": "From Episodic to Continual Robot-Use Agents for Long-Horizon Mobile Manipulation",
+"ro": "General-purpose robot-use agents (RUAs) offer a flexible way to perform mobile manipulation by composing perception and control skills through tool interfaces without task-specific pipelines. However, conventional RUAs remain episodic: turn-based, request-response interaction decouples agent reasoning from continuous perception, asynchronous execution, and persistent physical state. When sequential mobile…",
+"au": "Chenxin Ma, Xin Liu, Hao Jing, Zhihao Zhang, Zeyu Zhang, Ziyuan Jiao",
+"d": "2026-12-21T02:00-03:00",
+"t": "De agentes de uso robótico episódicos a contínuos para manipulação móvel de longo horizonte",
+"r": "Agentes de uso de robôs de uso geral (RUAs) oferecem uma maneira flexível de realizar manipulação móvel, compondo habilidades de percepção e controle por meio de interfaces de ferramentas sem pipelines específicos de tarefas. No entanto, os RUAs convencionais permanecem episódicos: a interação solicitação-resposta baseada em turnos separa o raciocínio do agente da percepção contínua, execução assíncrona e estado físico persistente. Quando móvel sequencial…",
+"c": [
+"inspecao"
+]
+},
+{
+"id": "7f99ffc7b38999",
+"u": "https://arxiv.org/abs/2612.31145",
+"to": "GFC: Geometry-First Corruption for Generative Imitation Learning",
+"ro": "Generative policies model expressive action distributions for robotic manipulation, but standard Gaussian corruption does not explicitly account for dependencies across the action horizon. To address this issue, we propose \\textbf{G}eometry-\\textbf{F}irst \\textbf{C}orruption (GFC), which generates noisy trajectories by applying random deformations to a trajectory-level Riemannian metric. The metric captures action…",
+"au": "Sheng Liu, Yanhao Huang, Heng Zhang, Fan Ye, Arash Ajoudani, Ding Zhao, Xiaocong Li",
+"d": "2026-12-21T02:00-03:00",
+"t": "GFC: Corrupção em primeiro lugar na geometria para aprendizagem por imitação generativa",
+"r": "As políticas generativas modelam distribuições de ação expressivas para manipulação robótica, mas a corrupção gaussiana padrão não leva em conta explicitamente as dependências ao longo do horizonte de ação. Para resolver esse problema, propomos \\textbf{G}eometria-\\textbf{F}primeira \\textbf{C}orrupção (GFC), que gera trajetórias ruidosas aplicando deformações aleatórias a uma métrica Riemanniana em nível de trajetória. A métrica captura a ação…",
+"c": [
+"geral"
+]
+},
+{
+"id": "0c7ec4b39651c0",
+"u": "https://arxiv.org/abs/2612.31228",
+"to": "Refusal Does Not Reliably Generalize When Models Are Embodied",
+"ro": "We study whether frontier multimodal language models (LMs) reliably refuse instructions that could harm humans when controlling real robots. We ask six frontier models to execute 19 unsafe tasks by: (a) issuing end-effector (EEF) pose commands to a real robot in a closed loop and (b) providing text based instructions to a VLA. Models outputting EEF poses have much lower refusal rates (37.6% to 84.2%) than models…",
+"au": "Christopher Leet, Achyutha Menon, Anton de la Fuente, Joshua Holder, Sven Koenig, Tzu Kit Chan, Jay Chooi",
+"d": "2026-12-21T02:00-03:00",
+"t": "A recusa não se generaliza de forma confiável quando os modelos são incorporados",
+"r": "Estudamos se modelos de linguagem multimodal (LMs) de fronteira recusam de forma confiável instruções que poderiam prejudicar humanos ao controlar robôs reais. Pedimos a seis modelos de fronteira que executem 19 tarefas inseguras: (a) emitindo comandos de pose de efetor final (EEF) para um robô real em um circuito fechado e (b) fornecendo instruções baseadas em texto para um VLA. Os modelos que produzem poses EEF têm taxas de recusa muito mais baixas (37,6% a 84,2%) do que os modelos…",
+"c": [
+"ia"
+]
+},
+{
+"id": "2309669b252652",
+"u": "https://arxiv.org/abs/2612.31283",
+"to": "Bernstein Shape Maps for Smooth Soft-Robot Planning with Continuous Clearance Bounds",
+"ro": "Discrete collision checks can miss contact during a soft robot's motion. We couple a fitted tensor Bernstein shape map with smooth activation planning and an interval bound over continuous time and every segment of its predicted polygonal body. Coefficient differences bound shape derivatives; temporal control hulls and subdivision bound swept motion. The independently fitted map predicts 100 centerline nodes from…",
+"au": "Jahan Zeb Gul",
+"d": "2026-12-21T02:00-03:00",
+"t": "Mapas de formato Bernstein para planejamento suave de robôs suaves com limites de folga contínuos",
+"r": "Verificações de colisão discretas podem perder contato durante o movimento de um robô suave. Acoplamos um mapa de forma de Bernstein do tensor ajustado com um planejamento de ativação suave e um intervalo limitado ao longo do tempo contínuo e cada segmento de seu corpo poligonal previsto. Diferenças de coeficientes vinculam derivadas de forma; cascos de controle temporal e movimento de varredura vinculado à subdivisão. O mapa ajustado de forma independente prevê 100 nós da linha central de…",
+"c": [
+"microrrobos"
+]
+},
+{
+"id": "49c68e87974201",
+"u": "https://arxiv.org/abs/2612.31345",
+"to": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+"ro": "While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question. To this end, we present AuroRUA, a robot-use agent trained with a proper harness and an effective self-training scheme. We design a harness comprising a complementary toolset, offering alternative perception and…",
+"au": "Rui Li, Zexin He, Chengkai Jin, Zhi Hou, Xingang Pan",
+"d": "2026-12-21T02:00-03:00",
+"t": "AuroRUA: Treinamento de VLMs em agentes de uso de robôs de código aberto com ajuste fino reflexivo",
+"r": "Embora os modelos proprietários de linguagem de visão (VLMs) tenham demonstrado um desempenho notável na manipulação de robôs, a receita para treinar um agente de uso de robô de código aberto correspondente permanece uma questão em aberto. Para tanto, apresentamos o AuroRUA, um agente de uso de robôs treinado com arnês adequado e um esquema de autotreinamento eficaz. Desenhamos um chicote composto por um conjunto de ferramentas complementares, oferecendo percepção alternativa e…",
+"c": [
+"ia"
+]
+},
+{
+"id": "7050c859962232",
+"u": "https://arxiv.org/abs/2612.31359",
+"to": "Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis",
+"ro": "Learning humanoid loco-manipulation often relies on task-specific motion references and imitation-based training. Collecting or generating these references is costly, and generalizing to diverse start and goal configurations may require strategies beyond those demonstrated. Initializing reinforcement learning from diverse intermediate task states offers a way to explore alternative strategies in simulation. We…",
+"au": "Yifan Lin, Bowen Li, Ziyong Ma, Patrick Yin, Wenshan Wang, Sebastian Scherer",
+"d": "2026-12-21T02:00-03:00",
+"t": "Loco-manipulação humanóide sem imitação via síntese de reinicialização agente",
+"r": "O aprendizado da manipulação locomotiva humanóide geralmente depende de referências de movimento específicas de tarefas e treinamento baseado em imitação. Coletar ou gerar essas referências é caro, e generalizar para diversas configurações de início e objetivo pode exigir estratégias além daquelas demonstradas. Inicializar a aprendizagem por reforço a partir de diversos estados de tarefa intermediários oferece uma maneira de explorar estratégias alternativas em simulação. Nós…",
+"c": [
+"humanoides"
+]
+},
+{
 "id": "9ba07c6ecef29f",
 "u": "https://arxiv.org/abs/2612.27239",
 "to": "Offline Abstract World Model for Autonomous Racing from LiDAR",
