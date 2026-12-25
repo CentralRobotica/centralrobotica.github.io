@@ -274,7 +274,7 @@
 "u": "https://udn.com/news/story/7240/9961339?from=udn-relatednews_ch2",
 "f": "UDN",
 "s": "udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-12-24T14:20-03:00",
 "c": [
 "negocios"
@@ -931,6 +931,28 @@
 "rx": "A US Asylon Robotics foi estendida à Marinha com base na conclusão de uma inspeção visual de uma aeronave de transporte C-130 da Força Aérea dos EUA em menos de três horas."
 },
 {
+"id": "3a8d9b8ee386c6",
+"t": "A startup Atom de Tóquio se une à fabricante de chips Renesas em robôs fabricados no Japão, não na China",
+"r": "O CEO da Atom, Shunsuke Aoki, à esquerda, e o presidente da Renesas Electronics, Hidetoshi Shibata, mostram um robô humanóide desenvolvido pela Atom em uma entrevista coletiva em 24 de dezembro. (Foto de Naoko Inoue) TÓQUIO – A startup Atom, com sede em Tóquio, e a fabricante japonesa de chips Renesas Electronics…",
+"u": "https://asia.nikkei.com/business/technology/tokyo-startup-atom-teams-with-chipmaker-renesas-on-robots-made-in-japan-not-china",
+"f": "Nikkei Asia",
+"s": "asia.nikkei.com",
+"i": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F8%2F1%2F6%2F0%2F13670618-1-eng-GB%2F790f237a9842-20261224N-Atom-Renesas-robot.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+"d": "2026-12-24T13:12-03:00",
+"c": [
+"negocios",
+"humanoides"
+],
+"l": 0,
+"to": "Tokyo startup Atom teams with chipmaker Renesas on robots made in Japan, not China",
+"lg": "en",
+"p": 5.6,
+"cr": 3,
+"cv": "Nikkei Asia",
+"mx": 1,
+"rx": "O CEO da Atom, Shunsuke Aoki, à esquerda, e o presidente da Renesas Electronics, Hidetoshi Shibata, mostram um robô humanóide desenvolvido pela Atom em uma entrevista coletiva em 24 de dezembro. (Foto de Naoko Inoue) TÓQUIO – A startup Atom, com sede em Tóquio, e a fabricante japonesa de chips Renesas Electronics anunciaram na quinta-feira uma parceria no desenvolvimento de robôs humanóides, parte de um esforço para construir uma cadeia de abastecimento doméstica para produção em massa que não dependa da China."
+},
+{
 "id": "16c05810ab2bcf",
 "t": "[CES Preview] Humanóides Samsung, LG e Kia aparecem... AI home e peças saem com tudo",
 "r": "Na ‘CES 2027’, a maior exposição mundial de eletrodomésticos e tecnologia da informação (TI), realizada em Las Vegas, EUA, em janeiro do próximo ano, grandes empresas nacionais revelarão um grande número de tecnologias e produtos físicos de inteligência artificial (IA). Samsung Electronics e LG Electronics estão…",
@@ -1037,26 +1059,6 @@
 "cr": 3,
 "cv": "Robot Newspaper",
 "mx": 3
-},
-{
-"id": "0c43759b989172",
-"t": "Fotos e ilustrações (1ª foto) | Atom e Renesas colaboram para desenvolver semicondutores para robôs humanóides e usá-los em locais de fabricação",
-"r": "",
-"u": "https://dot.asahi.com/articles/photo/301017",
-"f": "AERA DIGITAL",
-"s": "dot.asahi.com",
-"i": "",
-"d": "2026-12-24T07:10-03:00",
-"c": [
-"humanoides"
-],
-"l": 0,
-"to": "写真・図版（1枚目）| アトムとルネサス、ヒューマノイドロボット向け半導体の開発と、製造現場での活用に向けて協業",
-"lg": "ja",
-"p": 5.3,
-"cr": 3,
-"cv": "Asahi Shimbun",
-"mx": 9
 },
 {
 "id": "132e7dd5ca0e87",
@@ -1471,7 +1473,7 @@
 "i": "https://dimg.donga.com/egc/CDB/VODA/Article/MK1/PR1036/MK1_C115872378.jpg",
 "d": "2026-12-24T08:19-03:00",
 "c": [
-"geral"
+"negocios"
 ],
 "l": 0,
 "to": "펀치맨의 펀치투어 - 로봇의 반란? / 목숨 건 무임승차 / 중국판 '스카프 아저씨'? / 기우뚱하더니 '쿵'! MBN 261224 방송",
@@ -1489,10 +1491,11 @@
 "u": "https://dronexl.co/jobs/chaos-industries-legal-technology-engineer-integrations-automation-and-ai-995fb9/",
 "f": "DroneXL",
 "s": "dronexl.co",
-"i": "https://dronexl.co/assets/og-jobs.jpg",
+"i": "",
 "d": "2026-12-24T08:46-03:00",
 "c": [
-"drones"
+"drones",
+"defesa"
 ],
 "l": 0,
 "to": "Legal Technology Engineer (Integrations, Automation & AI) at Chaos Industries: drone job",
@@ -1500,7 +1503,7 @@
 "p": 4.8,
 "cr": 3,
 "cv": "DroneXL",
-"mx": 1,
+"mx": 9,
 "rx": "A CHAOS Industries, uma empresa de tecnologia de defesa, busca um engenheiro prático integrado em seu grupo de Operações Jurídicas em Washington, D.C. A pessoa constrói e administra plataformas de tecnologia jurídica, integrações, automações e fluxos de trabalho habilitados para IA, cobrindo contratos, propriedade intelectual, controles de exportação e conformidade. Fonte: a postagem completa no quadro de empregos da Chaos Industries. DroneXL resume as vagas abertas com suas próprias palavras e links para a postagem do empregador; aplique lá. Verifique o pagamento, a localização e os requisitos no original antes de se inscrever."
 },
 {
@@ -1510,7 +1513,7 @@
 "u": "https://dronexl.co/jobs/saronic-senior-workday-developer-patt-da43bf/",
 "f": "DroneXL",
 "s": "dronexl.co",
-"i": "https://dronexl.co/assets/og-jobs.jpg",
+"i": "",
 "d": "2026-12-24T08:48-03:00",
 "c": [
 "drones"
@@ -1521,7 +1524,7 @@
 "p": 4.8,
 "cr": 3,
 "cv": "DroneXL",
-"mx": 1,
+"mx": 9,
 "rx": "Saronic, um desenvolvedor de plataformas marítimas autônomas, precisa de um desenvolvedor sênior do Workday em Austin para ser responsável pela entrega técnica de folha de pagamento, ausência, controle de tempo e agendamento. A função pertence à equipe de Sistemas de Pessoas de Aplicativos Corporativos e trabalha em estreita colaboração com a Equipe de Pessoas nas decisões de configuração e design. Fonte: postagem completa no quadro de empregos da Saronic. DroneXL resume as vagas abertas com suas próprias palavras e links para a postagem do empregador; aplique lá. Verifique o pagamento, a localização e os requisitos no original antes de se inscrever."
 },
 {
@@ -1555,7 +1558,7 @@
 "i": "https://cdn.udn.com/img/960/photo/web/video/455066_0412e9ad4032aea5_o.jpg",
 "d": "2026-12-24T09:52-03:00",
 "c": [
-"geral"
+"drones"
 ],
 "l": 0,
 "to": "機械、工具機重返成長！未來進攻AI 伺服器、無人機、機器人等新領域| 財經",
@@ -1724,7 +1727,7 @@
 "i": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/24/35643983.jpg&M=1&s=Y&x=0&y=47&sw=1200&sh=800&sl=W&fw=1050&exp=3600",
 "d": "2026-12-24T12:18-03:00",
 "c": [
-"geral"
+"servico"
 ],
 "l": 0,
 "to": "致伸攜鴻準攻服務型機器人 進軍日本餐旅市場",
@@ -1755,27 +1758,6 @@
 "cv": "The Economic Times",
 "mx": 1,
 "rx": "Veja notícias e artigos com a tag \"ieee+transactions+on+robotics\" no cio."
-},
-{
-"id": "3a8d9b8ee386c6",
-"t": "A startup Atom de Tóquio se une à fabricante de chips Renesas em robôs fabricados no Japão, não na China",
-"r": "O CEO da Atom, Shunsuke Aoki, à esquerda, e o presidente da Renesas Electronics, Hidetoshi Shibata, mostram um robô humanóide desenvolvido pela Atom em uma entrevista coletiva em 24 de dezembro. (Foto de Naoko Inoue) TÓQUIO – A startup Atom, com sede em Tóquio, e a fabricante japonesa de chips Renesas Electronics…",
-"u": "https://asia.nikkei.com/business/technology/tokyo-startup-atom-teams-with-chipmaker-renesas-on-robots-made-in-japan-not-china",
-"f": "Nikkei Asia",
-"s": "asia.nikkei.com",
-"i": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F8%2F1%2F6%2F0%2F13670618-1-eng-GB%2F790f237a9842-20261224N-Atom-Renesas-robot.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
-"d": "2026-12-24T13:12-03:00",
-"c": [
-"negocios"
-],
-"l": 0,
-"to": "Tokyo startup Atom teams with chipmaker Renesas on robots made in Japan, not China",
-"lg": "en",
-"p": 4.8,
-"cr": 3,
-"cv": "Nikkei Asia",
-"mx": 1,
-"rx": "O CEO da Atom, Shunsuke Aoki, à esquerda, e o presidente da Renesas Electronics, Hidetoshi Shibata, mostram um robô humanóide desenvolvido pela Atom em uma entrevista coletiva em 24 de dezembro. (Foto de Naoko Inoue) TÓQUIO – A startup Atom, com sede em Tóquio, e a fabricante japonesa de chips Renesas Electronics anunciaram na quinta-feira uma parceria no desenvolvimento de robôs humanóides, parte de um esforço para construir uma cadeia de abastecimento doméstica para produção em massa que não dependa da China."
 },
 {
 "id": "bb4f0fd58d1334",
@@ -1968,6 +1950,27 @@
 "rx": "Kraken Robotics (OTC:KRKNF) viu algumas grandes oscilações este ano, mas está prestes a terminar 2026 com uma nota negativa. O preço das ações da empresa caiu 49% no acumulado do ano até o momento em que este livro foi escrito e agora caiu 69% em relação ao máximo histórico alcançado em março. Com o relatório do terceiro trimestre publicado pela empresa em novembro, a Kraken reduziu sua orientação para o ano inteiro para 2026 de entre 290 milhões e 320 milhões de dólares canadenses (CA$) para entre CA$ 250 milhões e CA$ 260 milhões.\nCom seu relatório do terceiro trimestre, a Kraken orientou vendas entre CA$ 490 milhões e CA$ 540 milhões em 2027. Se a empresa conseguir atingir ou exceder sua orientação de vendas para 2027, as ações poderão obter grandes ganhos acima dos níveis atuais. Continuo a deter as ações e penso que poderá obter fortes ganhos se a empresa atingir as suas metas, mas 2027 deverá ser um ano de prova para a Kraken."
 },
 {
+"id": "6c599f1b8c7c31",
+"t": "Dreame, fabricante de aspiradores robóticos da China, obtém ajuda da JD.com após reviravolta no EV",
+"r": "A Dreame anunciou planos de diversificar seu negócio principal de aspiradores robóticos. (Foto de Kohei Fujimura) PEQUIM/XANGAI – A chinesa Dreame Technology, a segunda maior fabricante mundial de robôs aspiradores, está recebendo ajuda do grupo de comércio eletrônico JD.com depois que uma ambiciosa diversificação em…",
+"u": "https://asia.nikkei.com/business/electronics/china-robot-vacuum-maker-dreame-catches-lifeline-from-jd.com-after-ev-u-turn",
+"f": "Nikkei Asia",
+"s": "asia.nikkei.com",
+"i": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F8%2F9%2F0%2F1%2F13671098-1-eng-GB%2F62c9408a8979-20261224N-Dreame-vacuum.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+"d": "2026-12-24T19:18-03:00",
+"c": [
+"casa"
+],
+"l": 0,
+"to": "China robot vacuum maker Dreame catches lifeline from JD.com after EV U-turn",
+"lg": "en",
+"p": 4.8,
+"cr": 3,
+"cv": "Nikkei Asia",
+"mx": 1,
+"rx": "A Dreame anunciou planos de diversificar seu negócio principal de aspiradores robóticos. (Foto de Kohei Fujimura) PEQUIM/XANGAI – A chinesa Dreame Technology, a segunda maior fabricante mundial de robôs aspiradores, está recebendo ajuda do grupo de comércio eletrônico JD.com depois que uma ambiciosa diversificação em veículos elétricos e smartphones a deixou esticada."
+},
+{
 "id": "d9cf2720e4c64a",
 "t": "Samsung e LG competem para proteger ‘cérebro robótico’ no Vale do Silício",
 "r": "Decidimos construir uma plataforma de software que conecte hardware de robô e modelos de IA e desenvolver um modelo de IA de robô de uso geral que possa executar uma variedade de tarefas. Ambas as empresas, que estabeleceram uma base empresarial através da aquisição de uma empresa especializada em robôs, parecem estar…",
@@ -2040,7 +2043,8 @@
 "i": "https://img.ltn.com.tw/Upload/aichannel/page/800/2026/12/25/phpOzVi6h.jpg",
 "d": "2026-12-24T22:11-03:00",
 "c": [
-"geral"
+"ia",
+"negocios"
 ],
 "l": 0,
 "to": "浙大博士生僅用1800萬參數AI 讓機器人精準放回AirPods、全靠模擬訓練",
@@ -2096,26 +2100,6 @@
 "rx": "Pequim, China--(Newsfile Corp. - 24 de dezembro de 2026) - Em 19 de dezembro de 2026, a Conferência de Parceiros do Ecossistema Global X-Humanoid 2026 e Evento de Renovação de Marca, com o tema \"Todas as Coisas Prosperam\", foi realizada no Centro Internacional de Exposições e Convenções Beiren Etrong de Pequim. A conferência reuniu parceiros industriais globais, universidades, instituições de pesquisa, desenvolvedores, empresas da cadeia de suprimentos e especialistas do setor para trocar ideias sobre inovação tecnológica de IA incorporada, aplicações industriais, desenvolvimento de ecossistemas e cooperação internacional, explorando conjuntamente novos caminhos para o desenvolvimento em larga escala da indústria de IA incorporada.\nA Conferência de Parceiros do Ecossistema Global X-Humanoid de 2026 definiu ainda mais a estratégia de desenvolvimento da empresa em inovação tecnológica, aplicações industriais, ecossistemas de desenvolvedores e desenvolvimento de padrões."
 },
 {
-"id": "0165d7d437d5e8",
-"t": "Robô de construção em seu site",
-"r": "",
-"u": "https://xtech.nikkei.com/atcl/nxt/column/18/03639/index.html?%3Fi_cid=nbpnxt_bn_child&fieldSubSeg=fdxKEYWORDXKEYWORDARPKEYWORDMECEKEYWORDPHEVKEYWORDKEYWORDPHEVKEYWORD",
-"f": "日経クロステック",
-"s": "xtech.nikkei.com",
-"i": "",
-"d": "2026-12-24T06:31-03:00",
-"c": [
-"geral"
-],
-"l": 0,
-"to": "あなたの現場に建設ロボット",
-"lg": "ja",
-"p": 4.5,
-"cr": 3,
-"cv": "Nikkei Asia",
-"mx": 9
-},
-{
 "id": "69992016a5ce51",
 "t": "Magic Atom, empresa de robôs \"Zhuimi System\", nega os rumores de ter sido \"vendida\": os relatórios relevantes são falsos e o trabalho de financiamento será realizado de acordo com o plano estabelecido.",
 "r": "A IT House informou em 24 de dezembro que havia rumores de que Zhumi estava considerando vender sua empresa de robôs humanóides incubados MagicLab, incluindo, mas não se limitando a vendas de pacotes e redução de avaliações para financiamento. A este respeito, Magic Atom disse hoje ao \"Daily Economic News\" que os…",
@@ -2157,6 +2141,26 @@
 "cv": "ITmedia",
 "mx": 1,
 "rx": "@centuryAq[}mCĥ̊Jł́AAg̃q[}mChütBWJAIilHm\\j̗vɊÂAAI_ɂ@̐A[^[AZT[MAʐM AdǗȂǂɗp锼̂̊JɂČBāAlTX̊i̗̍pœKAǂBAg͐s[U[ƂāA]ʂvdllTXɒec₂AlTX͂𔼓̊JɐB @q[}mChւ̓ڂƗʎÝAOɂ锼̂̊J🯂Ă̎g˂ƂȂBlTX̔̂Ag̃q[}mChɓAA If␧\\tgEFAƂ̓B@ł̐\\AxAd́AMASAAғȂǂ]^؂ƂƂɁAʎYɌiMA̐ɂĂB @q[}mCĥ̊JƕsčŝA̐_ł̃q[}mCh̊płBlTX̔̐_ɂāAAg̃q[}mCh̊pB̔˔ _Ȃǂ̍Ƃz肵AN[[ł̐xÓdC΍AƎ҂Ƃ̈SȋƂv𓥂؂ȂAƌʌ؂i ActuallyB,ʂSAoϐ𓥂؂ĒiKIɓ𔻒fB @lTX GNgjNX \\sВCEO̎ēcṕuꃋlTX́AtBWJAI̒Ɍ2i҂̃Pbgƒ`ĂBtBWJAI̒łA炭ɑ؂Ń{[orWlXƂȂ̂q[}mChBO[oŃq[}mChɊւ ł邪AAg͑̋ƂAI̎g؂Őɍs\\��BЂƂ{Ђ̖LFɂĔɋ������������������������������������������� ɂĂAAg̐ꏕɂȂ΂ƍlĂAlTXAAgƂ̋ƂʂāAtBWJAI\\[VIɊJĂvƌB\n@ȂA_ŃAg̔̐iƂČĂ̂Aq[}mCh̏]ɓ鐧pMPUAԐżȂȂǂ̃AN`G[^̐S}CRp[̂BlTX́AЂArm}CRVRM OSFETȂǂ̔̐iō\\uq[}mChAN`G[^vbgtH[vJĂA2027Nɂ͕]Lbgs꓊\\肾BAgƂ̋ƂłA̐i̗p\\B"
+},
+{
+"id": "0c43759b989172",
+"t": "Fotos e ilustrações (1ª foto) | Atom e Renesas colaboram para desenvolver semicondutores para robôs humanóides e usá-los em locais de fabricação",
+"r": "",
+"u": "https://dot.asahi.com/articles/photo/301017",
+"f": "AERA DIGITAL",
+"s": "dot.asahi.com",
+"i": "",
+"d": "2026-12-24T07:10-03:00",
+"c": [
+"humanoides"
+],
+"l": 0,
+"to": "写真・図版（1枚目）| アトムとルネサス、ヒューマノイドロボット向け半導体の開発と、製造現場での活用に向けて協業",
+"lg": "ja",
+"p": 4.3,
+"cr": 3,
+"cv": "Asahi Shimbun",
+"mx": 9
 },
 {
 "id": "5d864190a603e3",
@@ -2688,6 +2692,26 @@
 "cv": "DigiTimes",
 "mx": 1,
 "rx": "A tecnologia de display está avançando de designs dobráveis ​​e enroláveis ​​para displays extensíveis..."
+},
+{
+"id": "0165d7d437d5e8",
+"t": "Robô de construção em seu site",
+"r": "",
+"u": "https://xtech.nikkei.com/atcl/nxt/column/18/03639/index.html?%3Fi_cid=nbpnxt_bn_child&fieldSubSeg=fdxKEYWORDXKEYWORDARPKEYWORDMECEKEYWORDPHEVKEYWORDKEYWORDPHEVKEYWORD",
+"f": "日経クロステック",
+"s": "xtech.nikkei.com",
+"i": "",
+"d": "2026-12-24T06:31-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "あなたの現場に建設ロボット",
+"lg": "ja",
+"p": 3.5,
+"cr": 3,
+"cv": "Nikkei Asia",
+"mx": 9
 },
 {
 "id": "a45307755406e9",
@@ -3246,6 +3270,27 @@
 "rx": "Para obter informações sobre solução de problemas, consulte aqui . (Link de referência para a página) A caixa de diálogo de consentimento não pôde ser carregada corretamente, o consentimento é apenas provisório. Dados precisos de geolocalização podem ser processados ​​para serem usados ​​para uma ou mais finalidades de processamento."
 },
 {
+"id": "9990cf5cc982f2",
+"t": "Hangzhou Robot Company, uma subsidiária da Yushu Technology, aumentou seu capital para 26,5 milhões",
+"r": "Para garantir a segurança do seu acesso, o sistema está detectando o ambiente de rede atual. Este processo geralmente leva alguns segundos, aguarde pacientemente.",
+"u": "https://36kr.com/newsflashes/4127040954685957?f=rss",
+"f": "36Kr",
+"s": "36kr.com",
+"i": "",
+"d": "2026-12-24T23:44-03:00",
+"c": [
+"negocios"
+],
+"l": 0,
+"to": "宇树科技旗下杭州机器人公司增资至2650万",
+"lg": "zh",
+"p": 2.5,
+"cr": 2,
+"cv": "36Kr",
+"mx": 1,
+"rx": "Para garantir a segurança do seu acesso, o sistema está detectando o ambiente de rede atual. Este processo geralmente leva alguns segundos, aguarde pacientemente."
+},
+{
 "id": "4bc09c8957c47e",
 "t": "O arquivo nacional de drones foi hackeado, o pesadelo dos vazamentos continua na França",
 "r": "",
@@ -3521,6 +3566,27 @@
 "t": "[Vídeo] ‘Aterrissando’ no braço do robô da plataforma de lançamento… SpaceX consegue ‘pega dupla’ pela primeira vez na história",
 "r": "(Seul = Yonhap News) Espaço SpaceX anunciou por meio de uma transmissão ao vivo no Depois de deixar a Starbase em seu 16º lançamento de teste no dia anterior, a Starship orbitou a Terra 14 vezes em 22 horas e implantou com sucesso 24 satélites Starlink. Neste dia, reentrou na atmosfera e foi capturado pelo braço…",
 "u": "https://www.yna.co.kr/amp/view/MYH20261223008900704",
+"f": "연합뉴스",
+"s": "yna.co.kr",
+"i": "https://img1.yna.co.kr/mpic/YH/2026/12/23/MYH20261223008900704_P1.jpg",
+"d": "2026-12-23T02:25-03:00",
+"c": [
+"espaco"
+],
+"l": 1,
+"to": "[영상] 발사대 로봇팔에 '착착'…스페이스X, 사상 첫 '더블 캐치' 성공",
+"lg": "ko",
+"p": 10.8,
+"cr": 3,
+"cv": "Yonhap",
+"mx": 1,
+"rx": "(Seul = Yonhap News) Espaço SpaceX anunciou por meio de uma transmissão ao vivo no Depois de deixar a Starbase em seu 16º lançamento de teste no dia anterior, a Starship orbitou a Terra 14 vezes em 22 horas e implantou com sucesso 24 satélites Starlink. Neste dia, reentrou na atmosfera e foi capturado pelo braço mecânico do lançador. Após a recuperação do Super Heavy Booster, unidade de propulsão do primeiro estágio, no dia anterior, o Space\nO próximo lançamento de teste está programado para ocorrer no Centro Espacial Kennedy, na Flórida, no final de janeiro do próximo ano."
+},
+{
+"id": "ad60cd0783fad1",
+"t": "[Vídeo] ‘Aterrissando’ no braço do robô da plataforma de lançamento… SpaceX consegue ‘pega dupla’ pela primeira vez na história",
+"r": "(Seul = Yonhap News) Espaço SpaceX anunciou por meio de uma transmissão ao vivo no Depois de deixar a Starbase em seu 16º lançamento de teste no dia anterior, a Starship orbitou a Terra 14 vezes em 22 horas e implantou com sucesso 24 satélites Starlink. Neste dia, reentrou na atmosfera e foi capturado pelo braço…",
+"u": "https://www.yna.co.kr/view/MYH20261223008900704",
 "f": "연합뉴스",
 "s": "yna.co.kr",
 "i": "https://img1.yna.co.kr/mpic/YH/2026/12/23/MYH20261223008900704_P1.jpg",
@@ -4560,27 +4626,6 @@
 "rx": "Os robôs não apenas repetem ações programadas, eles aprendem. Uma estimativa do banco britânico Barclays mostra quão grande é a oportunidade: até 2035, o mercado global de robôs apoiados pela IA poderá crescer para cerca de um bilião de dólares. Isto também inclui robôs humanóides cuja estrutura é modelada no corpo humano. Agile Robots e Neura Robotics estão entre as cinco startups de robótica mais valiosas do mundo. A carteira de pedidos está cheia: a Agile Robots tem pedidos de 7.000 a 8.000 robôs humanóides, dos quais 4.000 a 5.000 já foram entregues.\nA Neura Robotics queria trazer centenas de robôs humanóides para a indústria este ano e treinar milhares em seus próprios centros – a empresa não alcançará esse objetivo."
 },
 {
-"id": "75dd11aef19626",
-"t": "Robô de construção em seu site",
-"r": "À medida que os robôs humanóides que dançam e correm tomam o mundo de assalto, a indústria da construção, que sofre de escassez de mão-de-obra, está a acelerar a introdução de “robôs de construção” para substituir o trabalho humano. No Japão, máquinas de construção automatizadas e remotas e cortadores de grama…",
-"u": "https://xtech.nikkei.com/atcl/nxt/column/18/03639/index.html?%3Fi_cid=nbpnxt_bn_child&fieldSubSeg=fdxKEYWORDRust",
-"f": "日経クロステック",
-"s": "xtech.nikkei.com",
-"i": "",
-"d": "2026-12-23T03:03-03:00",
-"c": [
-"humanoides"
-],
-"l": 0,
-"to": "あなたの現場に建設ロボット",
-"lg": "ja",
-"p": 5.6,
-"cr": 3,
-"cv": "Nikkei Asia",
-"mx": 9,
-"rx": "À medida que os robôs humanóides que dançam e correm tomam o mundo de assalto, a indústria da construção, que sofre de escassez de mão-de-obra, está a acelerar a introdução de “robôs de construção” para substituir o trabalho humano. No Japão, máquinas de construção automatizadas e remotas e cortadores de grama autônomos estão sendo colocados em operação um após o outro em canteiros de obras, grandes e pequenos. Com os avanços na IA (inteligência artificial), o número de trabalhos que os robôs podem realizar continua a aumentar."
-},
-{
 "id": "03d221a6aaa3c1",
 "t": "Rodas sobre pernas: como os robôs humanóides estão finalmente começando a trabalhar",
 "r": "A Walden Robotics acredita que seu robô humanóide, que usa uma base com rodas, é uma abordagem mais prática e segura do que um robô com pernas. Embora a Apptronik ofereça uma versão com pernas de seu robô Apollo, a opção com rodas oferece muitas vantagens onde as pernas não são necessárias. Apptronik, um spin-off do…",
@@ -5180,27 +5225,6 @@
 "rx": "A Weflo, uma empresa de diagnóstico de mobilidade baseada em IA, uniu forças com a Red Cat Holdings, uma empresa americana que fornece soluções de ponta de drones e robôs para as áreas de defesa e segurança nacional."
 },
 {
-"id": "809d45030c4ba2",
-"t": "Atom e Renesas colaboram para desenvolver semicondutores para robôs humanóides e usá-los em locais de fabricação",
-"r": "Contribuir para o desenvolvimento da indústria de robôs humanóides enraizada na cadeia de abastecimento japonesa",
-"u": "https://dot.asahi.com/articles/-/301017",
-"f": "AERA DIGITAL",
-"s": "dot.asahi.com",
-"i": "",
-"d": "2026-12-23T23:01-03:00",
-"c": [
-"humanoides"
-],
-"l": 0,
-"to": "アトムとルネサス、ヒューマノイドロボット向け半導体の開発と、製造現場での活用に向けて協業",
-"lg": "ja",
-"p": 5.6,
-"cr": 3,
-"cv": "Asahi Shimbun",
-"mx": 9,
-"rx": "Contribuir para o desenvolvimento da indústria de robôs humanóides enraizada na cadeia de abastecimento japonesa"
-},
-{
 "id": "8fc4c0761a00eb",
 "t": "Bem-vindo, i7 PRO!",
 "r": "O i7 PRO é um robô humanóide com rodas da Simplexity Robotics com parte superior do corpo semelhante à humana, dois braços e torso ajustável. O torso sobe e inclina, alterando a altura do robô de cerca de 156 para 170 centímetros para que ele possa trabalhar em diferentes alturas de prateleiras e estações de trabalho. Sua base móvel atinge uma velocidade máxima de…",
@@ -5364,26 +5388,6 @@
 "mx": 3
 },
 {
-"id": "72a74b4d6c1b5d",
-"t": "Atom e Renesas colaboram para desenvolver semicondutores para robôs humanóides e usá-los em locais de fabricação",
-"r": "",
-"u": "https://dot.asahi.com/articles/-/301017?page=1",
-"f": "AERA DIGITAL",
-"s": "dot.asahi.com",
-"i": "",
-"d": "2026-12-23T23:01-03:00",
-"c": [
-"humanoides"
-],
-"l": 0,
-"to": "アトムとルネサス、ヒューマノイドロボット向け半導体の開発と、製造現場での活用に向けて協業",
-"lg": "ja",
-"p": 5.3,
-"cr": 3,
-"cv": "Asahi Shimbun",
-"mx": 9
-},
-{
 "id": "beb5167d506621",
 "t": "Alemanha prende 2 letões por suposto plano de incêndio criminoso contra empresa de peças de drones",
 "r": "A polícia alemã prendeu dois homens letões sob suspeita de planear um incêndio criminoso contra uma empresa que produz peças para drones. Os homens, de 26 e 34 anos, foram presos no domingo perto da empresa, no distrito de Breisgau-Hochschwarzwald, no sul de Baden-Wuerttemberg, disseram a polícia criminal do estado e…",
@@ -5425,27 +5429,6 @@
 "cv": "Yonhap",
 "mx": 1,
 "rx": "(Seul = Yonhap News) Repórter Jang Bo-in = O governo está acelerando o desenvolvimento da indústria de robôs, uma das indústrias motoras de crescimento na área da Grande Gyeonggi. O Ministério do Comércio, Indústria e Energia anunciou no dia 23 que dois acordos comerciais (MOUs) foram assinados em uma reunião de empresas de robôs realizada na EXCO em Daegu para investir na área de robôs e promover talentos. O Ministério do Comércio, Indústria e Energia, a cidade de Daegu e cinco empresas, incluindo a HD Hyundai Robotics, assinaram um memorando de entendimento de cooperação de investimento para investir um total de 1,2 trilhão de won em Daegu para expandir as instalações de produção de robôs e desenvolver peças principais. A cidade de Daegu, a Universidade Nacional de Kyungpook e as empresas locais de robótica decidiram se concentrar em formar profissionais especializados em campo, centrados na Universidade Nacional de Kyungpook, que foi designada como uma escola de pós-graduação especializada na área de robótica. Neste dia, o Ministro Kim visitou a SL Seongseo Factory, uma empresa de peças automotivas, e realizou uma reunião com empresas de investimento em motores de crescimento em Daegu, um dia de correspondência entre oferta e demanda de robôs, e uma reunião com empresas de robôs.\nNa reunião da empresa de robôs, o Ministério do Comércio, Indústria e Energia também anunciou uma 'estratégia de desenvolvimento rápido de robôs de IA' que inclui ▲ garantir a competitividade tecnológica ▲ criar demanda inicial ▲ e integrar infraestrutura e finanças locais. Além da aquisição pública de robôs por parte do governo para criar a procura inicial, a demonstração privada e a assistência à compra serão alargadas, e a I&D dos motores de crescimento, os subsídios ao investimento e os fundos nacionais de crescimento serão associados ao apoio."
-},
-{
-"id": "ad60cd0783fad1",
-"t": "[Vídeo] ‘Aterrissando’ no braço do robô da plataforma de lançamento… SpaceX consegue ‘pega dupla’ pela primeira vez na história",
-"r": "(Seul = Yonhap News) Espaço SpaceX anunciou por meio de uma transmissão ao vivo no Depois de deixar a Starbase em seu 16º lançamento de teste no dia anterior, a Starship orbitou a Terra 14 vezes em 22 horas e implantou com sucesso 24 satélites Starlink. Neste dia, reentrou na atmosfera e foi capturado pelo braço…",
-"u": "https://www.yna.co.kr/view/MYH20261223008900704",
-"f": "연합뉴스",
-"s": "yna.co.kr",
-"i": "https://img1.yna.co.kr/mpic/YH/2026/12/23/MYH20261223008900704_P1.jpg",
-"d": "2026-12-23T02:25-03:00",
-"c": [
-"geral"
-],
-"l": 0,
-"to": "[영상] 발사대 로봇팔에 '착착'…스페이스X, 사상 첫 '더블 캐치' 성공",
-"lg": "ko",
-"p": 4.8,
-"cr": 3,
-"cv": "Yonhap",
-"mx": 1,
-"rx": "(Seul = Yonhap News) Espaço SpaceX anunciou por meio de uma transmissão ao vivo no Depois de deixar a Starbase em seu 16º lançamento de teste no dia anterior, a Starship orbitou a Terra 14 vezes em 22 horas e implantou com sucesso 24 satélites Starlink. Neste dia, reentrou na atmosfera e foi capturado pelo braço mecânico do lançador. Após a recuperação do Super Heavy Booster, unidade de propulsão do primeiro estágio, no dia anterior, o Space\nO próximo lançamento de teste está programado para ocorrer no Centro Espacial Kennedy, na Flórida, no final de janeiro do próximo ano."
 },
 {
 "id": "27b11047f7dcd5",
@@ -5765,48 +5748,6 @@
 "cv": "The Economic Times",
 "mx": 2,
 "rx": "Veja notícias e artigos com a tag \"europe+ai+robotics+industry\" em enterpriseai."
-},
-{
-"id": "5f59b536de9373",
-"t": "Um filhote de tigre sai de cena e dança... Como é o ‘Robot Zoo’ (no local)",
-"r": "400 robôs praticam lavar louça 24 horas por dia... Um erro, todo mundo aprende",
-"u": "https://www.donga.com/news/Physical%20AI/article/all/20261223/135256142/2",
-"f": "동아일보",
-"s": "donga.com",
-"i": "",
-"d": "2026-12-23T05:46-03:00",
-"c": [
-"casa"
-],
-"l": 0,
-"to": "그림 밖으로 나와 춤추는 아기호랑이…‘로봇동물원’의 모습은 (현장)",
-"lg": "ko",
-"p": 4.8,
-"cr": 3,
-"cv": "Dong-A Ilbo",
-"mx": 9,
-"rx": "400 robôs praticam lavar louça 24 horas por dia... Um erro, todo mundo aprende"
-},
-{
-"id": "6f52b283f3a9d2",
-"t": "Um filhote de tigre sai de cena e dança... Como é o ‘Robot Zoo’ (no local)",
-"r": "400 robôs praticam lavar louça 24 horas por dia... Um erro, todo mundo aprende",
-"u": "https://www.donga.com/news/Physical+AI/article/all/20261223/135256142/2",
-"f": "동아일보",
-"s": "donga.com",
-"i": "",
-"d": "2026-12-23T05:46-03:00",
-"c": [
-"casa"
-],
-"l": 0,
-"to": "그림 밖으로 나와 춤추는 아기호랑이…‘로봇동물원’의 모습은 (현장)",
-"lg": "ko",
-"p": 4.8,
-"cr": 3,
-"cv": "Dong-A Ilbo",
-"mx": 9,
-"rx": "400 robôs praticam lavar louça 24 horas por dia... Um erro, todo mundo aprende"
 },
 {
 "id": "a4f328732f8c76",
@@ -6822,6 +6763,27 @@
 "rx": "As oportunidades de negócios físicos de IA estão prontas para decolar. Embora o hardware de desenvolvimento de robôs humanóides seja relativamente maduro, os modelos relativos de IA ainda estão no estágio inicial de desenvolvimento e a comercialização ainda aguarda o momento de amadurecer. A pessoa jurídica acredita que os fabricantes nacionais têm vantagens essenciais em microparafusos lineares e microengrenagens e mantém classificações de compra em Shanghai Silver (2049) e Junxing-KY (4571).\nOs robôs são divididos principalmente em duas partes: modelos de IA e hardware. Nesta fase, o desenvolvimento do hardware do robô humanóide está relativamente maduro, mas os modelos de IA ainda estão nos estágios iniciais de desenvolvimento. Os fabricantes nacionais têm muitas vantagens na qualidade, produção em massa e capacidade de produção de micro fusos de esferas, micro corrediças lineares e micro engrenagens, e têm a oportunidade de se tornar um dos fornecedores mais conhecidos de componentes de robôs humanóides."
 },
 {
+"id": "75dd11aef19626",
+"t": "Robô de construção em seu site",
+"r": "À medida que os robôs humanóides que dançam e correm tomam o mundo de assalto, a indústria da construção, que sofre de escassez de mão-de-obra, está a acelerar a introdução de “robôs de construção” para substituir o trabalho humano. No Japão, máquinas de construção automatizadas e remotas e cortadores de grama…",
+"u": "https://xtech.nikkei.com/atcl/nxt/column/18/03639/index.html?%3Fi_cid=nbpnxt_bn_child&fieldSubSeg=fdxKEYWORDRust",
+"f": "日経クロステック",
+"s": "xtech.nikkei.com",
+"i": "",
+"d": "2026-12-23T03:03-03:00",
+"c": [
+"humanoides"
+],
+"l": 0,
+"to": "あなたの現場に建設ロボット",
+"lg": "ja",
+"p": 4.6,
+"cr": 3,
+"cv": "Nikkei Asia",
+"mx": 9,
+"rx": "À medida que os robôs humanóides que dançam e correm tomam o mundo de assalto, a indústria da construção, que sofre de escassez de mão-de-obra, está a acelerar a introdução de “robôs de construção” para substituir o trabalho humano. No Japão, máquinas de construção automatizadas e remotas e cortadores de grama autônomos estão sendo colocados em operação um após o outro em canteiros de obras, grandes e pequenos. Com os avanços na IA (inteligência artificial), o número de trabalhos que os robôs podem realizar continua a aumentar."
+},
+{
 "id": "84dad2218214db",
 "t": "Humanóides+robôs+em+fábricas",
 "r": "Veja notícias e artigos com a tag \"humanoid+robots+in+factories\" em Enterpriseai.",
@@ -6907,6 +6869,27 @@
 "rx": "Morgan Stanley (Mogul) divulgou um relatório da indústria de robôs, otimista de que a tecnologia de transmissão de precisão automotiva e a experiência de produção em massa podem ser aplicadas à indústria de robôs, e apontou que o potencial de crescimento de receita dos redutores ocupa o primeiro lugar entre todos os tipos de componentes de robôs, nomeando os principais fabricantes de componentes de transmissão de precisão automotiva Heda (1536). Heda atingiu o limite diário no início do pregão do dia 24, e as ações do grupo Gao Feng atingiram simultaneamente o limite. A Alliance (2.464), que se une à Heda na implantação de redutores harmônicos, também subiu 3%.\nA Heda fornece cerca de 20 milhões de componentes de transmissão de precisão todos os anos. Sua tecnologia existente de transmissão de precisão automotiva e experiência em produção em massa podem ser transferidas para a indústria robótica. Em 2018, uniu forças com a Mengli para implantar redutores harmônicos. ※ Você pode repassar o link do artigo \"repostando\" ou \"compartilhando\"; por favor, não copie e repasse o conteúdo do artigo sem autorização."
 },
 {
+"id": "809d45030c4ba2",
+"t": "Atom e Renesas colaboram para desenvolver semicondutores para robôs humanóides e usá-los em locais de fabricação",
+"r": "Contribuir para o desenvolvimento da indústria de robôs humanóides enraizada na cadeia de abastecimento japonesa",
+"u": "https://dot.asahi.com/articles/-/301017",
+"f": "AERA DIGITAL",
+"s": "dot.asahi.com",
+"i": "",
+"d": "2026-12-23T23:01-03:00",
+"c": [
+"humanoides"
+],
+"l": 0,
+"to": "アトムとルネサス、ヒューマノイドロボット向け半導体の開発と、製造現場での活用に向けて協業",
+"lg": "ja",
+"p": 4.6,
+"cr": 3,
+"cv": "Asahi Shimbun",
+"mx": 9,
+"rx": "Contribuir para o desenvolvimento da indústria de robôs humanóides enraizada na cadeia de abastecimento japonesa"
+},
+{
 "id": "ecfd53342f8961",
 "t": "Atom e Renesas assinam acordo básico relativo à colaboração para desenvolvimento de semicondutores para robôs humanóides e utilização em locais de fabricação",
 "r": "Atom e Renesas colaboram para desenvolver semicondutores para robôs humanóides e usá-los em locais de fabricação Atom Co., Ltd. (Koto-ku, Tóquio, Diretor Representante: Shunsuke Aoki, doravante denominado \"Atom\") e Renesas Electronics Co., Ltd. (MOU) referente à colaboração para o desenvolvimento de semicondutores…",
@@ -6926,26 +6909,6 @@
 "cv": "Nikkei Asia",
 "mx": 9,
 "rx": "Atom e Renesas colaboram para desenvolver semicondutores para robôs humanóides e usá-los em locais de fabricação Atom Co., Ltd. (Koto-ku, Tóquio, Diretor Representante: Shunsuke Aoki, doravante denominado \"Atom\") e Renesas Electronics Co., Ltd. (MOU) referente à colaboração para o desenvolvimento de semicondutores para robôs humanóides e à utilização de robôs humanóides em locais de fabricação de semicondutores."
-},
-{
-"id": "767659d85c0ad1",
-"t": "Um filhote de tigre sai de cena e dança... Como é o ‘Robot Zoo’ (no local)",
-"r": "",
-"u": "https://www.donga.com/news/Physical%2BAI/article/all/20261223/135256142/2",
-"f": "동아일보",
-"s": "donga.com",
-"i": "",
-"d": "2026-12-23T05:46-03:00",
-"c": [
-"geral"
-],
-"l": 0,
-"to": "그림 밖으로 나와 춤추는 아기호랑이…‘로봇동물원’의 모습은 (현장)",
-"lg": "ko",
-"p": 4.5,
-"cr": 3,
-"cv": "Dong-A Ilbo",
-"mx": 9
 },
 {
 "id": "24335c519439e7",
@@ -7245,6 +7208,26 @@
 "rx": "A robótica é uma das três indústrias futuras na estratégia de transformação \"3+3+3\" da Foxconn, e o grupo tem acelerado sua entrada nesse campo..."
 },
 {
+"id": "72a74b4d6c1b5d",
+"t": "Atom e Renesas colaboram para desenvolver semicondutores para robôs humanóides e usá-los em locais de fabricação",
+"r": "",
+"u": "https://dot.asahi.com/articles/-/301017?page=1",
+"f": "AERA DIGITAL",
+"s": "dot.asahi.com",
+"i": "",
+"d": "2026-12-23T23:01-03:00",
+"c": [
+"humanoides"
+],
+"l": 0,
+"to": "アトムとルネサス、ヒューマノイドロボット向け半導体の開発と、製造現場での活用に向けて協業",
+"lg": "ja",
+"p": 4.3,
+"cr": 3,
+"cv": "Asahi Shimbun",
+"mx": 9
+},
+{
 "id": "acdfbc1bd1229c",
 "t": "Morgan Stanley: Espera-se que as vendas globais de hardware robótico atinjam US$ 25 trilhões até 2050",
 "r": "A IT House informou em 23 de dezembro que a equipe de Inteligência Corporativa do Morgan Stanley previu recentemente que as vendas globais de hardware robótico aumentarão de aproximadamente US$ 450 bilhões em 2030 (nota da IT House: aproximadamente 3,02 trilhões de RMB às taxas de câmbio atuais) para US$ 8,6 trilhões…",
@@ -7358,6 +7341,48 @@
 "cv": "Leiphone (雷锋网)",
 "mx": 3,
 "rx": "Lingdi publicou um exemplo de simulação em um documento de código aberto. Um braço robótico segura a alça de um saco de pano contendo 5 maçãs, levanta o saco, balança-o para a esquerda e para a direita, bate-o para cima e para baixo e depois o coloca de volta na mesa. Wang Huamin, cientista-chefe da Linear Technology, acredita que \"a simulação nunca foi um substituto para máquinas reais, mas a Internet possui um grande modelo básico de linguagem para capacidades de generalização, mas a IA física não\". Os dados para robôs que operam tais objetos são difíceis de coletar em grandes quantidades com máquinas reais e precisam ser gerados por simulação, desde que os cálculos sejam precisos.\nApós a atualização, ele pode lidar com mais objetos. Ele pode calcular tecidos, software, partículas, corpos rígidos e juntas de robôs ao mesmo tempo, e sempre suportou múltiplas cenas executadas em paralelo para treinamento de aprendizagem por reforço. Lingdi disse que o SolverStyle3D tem a mesma origem da tecnologia do mecanismo de simulação física do SynReal, o banco de dados físico de IA de alta qualidade da empresa, lançado em fevereiro deste ano."
+},
+{
+"id": "5f59b536de9373",
+"t": "Um filhote de tigre sai de cena e dança... Como é o ‘Robot Zoo’ (no local)",
+"r": "400 robôs praticam lavar louça 24 horas por dia... Um erro, todo mundo aprende",
+"u": "https://www.donga.com/news/Physical%20AI/article/all/20261223/135256142/2",
+"f": "동아일보",
+"s": "donga.com",
+"i": "",
+"d": "2026-12-23T05:46-03:00",
+"c": [
+"casa"
+],
+"l": 0,
+"to": "그림 밖으로 나와 춤추는 아기호랑이…‘로봇동물원’의 모습은 (현장)",
+"lg": "ko",
+"p": 3.8,
+"cr": 3,
+"cv": "Dong-A Ilbo",
+"mx": 9,
+"rx": "400 robôs praticam lavar louça 24 horas por dia... Um erro, todo mundo aprende"
+},
+{
+"id": "6f52b283f3a9d2",
+"t": "Um filhote de tigre sai de cena e dança... Como é o ‘Robot Zoo’ (no local)",
+"r": "400 robôs praticam lavar louça 24 horas por dia... Um erro, todo mundo aprende",
+"u": "https://www.donga.com/news/Physical+AI/article/all/20261223/135256142/2",
+"f": "동아일보",
+"s": "donga.com",
+"i": "",
+"d": "2026-12-23T05:46-03:00",
+"c": [
+"casa"
+],
+"l": 0,
+"to": "그림 밖으로 나와 춤추는 아기호랑이…‘로봇동물원’의 모습은 (현장)",
+"lg": "ko",
+"p": 3.8,
+"cr": 3,
+"cv": "Dong-A Ilbo",
+"mx": 9,
+"rx": "400 robôs praticam lavar louça 24 horas por dia... Um erro, todo mundo aprende"
 },
 {
 "id": "35d1aae7a6cea0",
@@ -7728,6 +7753,26 @@
 "mx": 3
 },
 {
+"id": "f32941793acd09",
+"t": "Um robô piezoelétrico em miniatura sem amarras que permite a micromanipulação em escala cruzada por meio da regulação espaço-temporal de trajetórias de microvibração",
+"r": "",
+"u": "https://www.nature.com/articles/s41467-026-81338-2",
+"f": "Nature",
+"s": "nature.com",
+"i": "",
+"d": "2026-12-23T02:06-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "An untethered miniature piezo robot enabling cross-scale micromanipulation via spatiotemporal regulation of micro vibration trajectories",
+"lg": "en",
+"p": 3.5,
+"cr": 3,
+"cv": "Nature",
+"mx": 1
+},
+{
 "id": "6d38186dc69513",
 "t": "ESteem expande o estágio além da moda para IA e robôs",
 "r": "A ESteem, uma empresa global de criação de conteúdos de moda que participa com a Galaxy Corporation como parceira em projetos de robôs na Coreia, Nova Iorque e Hong Kong, está a expandir as suas capacidades de planeamento e direcionamento acumuladas no campo da moda para futuras áreas tecnológicas, como a inteligência…",
@@ -7977,6 +8022,26 @@
 "cur": 1
 },
 {
+"id": "767659d85c0ad1",
+"t": "Um filhote de tigre sai de cena e dança... Como é o ‘Robot Zoo’ (no local)",
+"r": "",
+"u": "https://www.donga.com/news/Physical%2BAI/article/all/20261223/135256142/2",
+"f": "동아일보",
+"s": "donga.com",
+"i": "",
+"d": "2026-12-23T05:46-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "그림 밖으로 나와 춤추는 아기호랑이…‘로봇동물원’의 모습은 (현장)",
+"lg": "ko",
+"p": 3.5,
+"cr": 3,
+"cv": "Dong-A Ilbo",
+"mx": 9
+},
+{
 "id": "ac23a1452a4705",
 "t": "Do toque robótico às compras baseadas em IA, seis startups se juntam ao acelerador Drive TLV",
 "r": "O último grupo FastLane inclui empresas que desenvolvem tecnologias para fábricas, veículos autônomos e operações industriais, com foco na transformação de produtos em estágio inicial em parcerias comerciais.",
@@ -8200,7 +8265,7 @@
 "i": "https://img.ithome.com/m/images/logo.png",
 "d": "2026-12-23T11:02-03:00",
 "c": [
-"geral"
+"industriais"
 ],
 "l": 0,
 "to": "法拉第未来宣布 FFR 加州新工厂启动试生产和测试，设计产能 1 万台机器人",
@@ -9904,7 +9969,7 @@
 "u": "https://udn.com/news/story/7251/9955308",
 "f": "udn",
 "s": "udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-12-22T02:15-03:00",
 "c": [
 "espaco"
@@ -10162,6 +10227,35 @@
 ]
 },
 {
+"id": "6e3abcf13c71e2",
+"t": "Hon Hai e Kawasaki estabelecerão empreendimento de robótica de IA em Taiwan",
+"r": "O Hon Hai Technology Group (鴻海集團) anunciou ontem que sua subsidiária Pan-International Industrial Corp (廣宇科技) e a japonesa Kawasaki Heavy Industries Ltd assinaram um memorando de entendimento para estabelecer uma joint venture de robótica de inteligência artificial (IA) com sede em Taiwan. Numa declaração conjunta, a…",
+"u": "https://www.taipeitimes.com/News/biz/archives/2026/12/23/2003869931",
+"f": "Taipei Times",
+"s": "taipeitimes.com",
+"i": "https://img.taipeitimes.com/images/2026/12/23/P09-261223-320.jpg",
+"d": "2026-12-22T13:00-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "Hon Hai, Kawasaki to establish AI robotics venture in Taiwan",
+"lg": "en",
+"p": 6.3,
+"cr": 3,
+"cv": "Taipei Times",
+"mx": 1,
+"rx": "O Hon Hai Technology Group (鴻海集團) anunciou ontem que sua subsidiária Pan-International Industrial Corp (廣宇科技) e a japonesa Kawasaki Heavy Industries Ltd assinaram um memorando de entendimento para estabelecer uma joint venture de robótica de inteligência artificial (IA) com sede em Taiwan. Numa declaração conjunta, a Hon Hai, conhecida mundialmente como Foxconn Technology Group (富士康), disse que o seu fundo de risco e a Pan-International deterão conjuntamente uma participação de 51 por cento na nova empresa.\nA joint venture visa acelerar a comercialização de robôs alimentados por IA e tornar-se um fornecedor líder global de soluções robóticas de IA, disse Hon Hai. No curto prazo, a joint venture terá como alvo mercados especializados com altas barreiras de entrada, oferecendo vendas e aluguel de robôs, projeto e integração de sistemas de automação ponta a ponta, manutenção de equipamentos e serviços de assinatura de agentes de IA, disse Hon Hai.",
+"o": [
+{
+"f": "Focus Taiwan",
+"u": "https://focustaiwan.tw/sci-tech/202612220021",
+"s": "focustaiwan.tw",
+"id": "7b1c2c04e68fb8"
+}
+]
+},
+{
 "id": "a60deea964a214",
 "t": "Guangyu e a empresa japonesa Kawasaki Heavy Industries criaram em conjunto uma empresa em Taiwan para aproveitar oportunidades de negócios de robôs de IA",
 "r": "Guangyu (2328), uma fábrica de chicotes de fios do Grupo Hon Hai, anunciou ontem (22) que se uniria ao antigo grupo japonês Kawasaki Heavy Industries para estabelecer uma joint venture em Taiwan para estabelecer uma empresa de robôs de IA. Taiwan e o Japão formaram uma grande aliança para aproveitar as grandes…",
@@ -10197,7 +10291,7 @@
 "u": "https://money.udn.com/money/story/5612/9959025?from=edn_related_storybottom",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-12-22T20:00-03:00",
 "c": [
 "geral"
@@ -10255,7 +10349,7 @@
 "u": "https://udn.com/news/story/7240/9957044",
 "f": "udn",
 "s": "udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-12-22T23:14-03:00",
 "c": [
 "ia"
@@ -10723,6 +10817,27 @@
 "cv": "sUAS News",
 "mx": 1,
 "rx": "Eve Air Mobility (“Eve” ou “a empresa”) (NYSE: EVEX; B3: EVEB31), uma empresa global de mobilidade aérea urbana, concluiu a transição completa para o voo alado com seu protótipo de engenharia elétrico de decolagem e pouso vertical (eVTOL), marcando um marco importante no desenvolvimento de aeronaves da empresa e na campanha de testes de voo. Eve completou a campanha completa de testes de voo de transição quase um ano após o primeiro voo pairado do protótipo.\nA transição completa é fundamental para a arquitetura de elevação + cruzeiro do Eve: ela permite que a aeronave combine a flexibilidade da decolagem e aterrissagem vertical com a eficiência do cruzeiro nas asas. A transição completa é um dos marcos mais exigentes da aviação eVTOL, provando que uma aeronave pode combinar perfeitamente a decolagem e aterrissagem vertical com a eficiência do voo a bordo."
+},
+{
+"id": "5ad5cf3227a0ea",
+"t": "Artigo principal 2026 - Previsões para 2026: o que vem por aí para a robótica",
+"r": "De humanóides e robôs como serviço a operações de nearshoring e luzes apagadas, aqui estão minhas principais previsões para o que está por vir em 2026. A robótica em 2025 foi cheia de entusiasmo, com investimento recorde de capital de risco, rápido progresso em IA incorporada e novas inovações de hardware. A…",
+"u": "https://www.roboticstomorrow.com/article/2026/01/top-article-2026-predictions-for-2026-whats-next-for-robotics/25968",
+"f": "Robotics Tomorrow",
+"s": "roboticstomorrow.com",
+"i": "https://www.roboticstomorrow.com/images/facebooknews.jpg",
+"d": "2026-12-22T10:52-03:00",
+"c": [
+"humanoides"
+],
+"l": 0,
+"to": "Top Article 2026 - Predictions for 2026: what’s next for robotics",
+"lg": "en",
+"p": 5.6,
+"cr": 3,
+"cv": "Robotics Tomorrow",
+"mx": 2,
+"rx": "De humanóides e robôs como serviço a operações de nearshoring e luzes apagadas, aqui estão minhas principais previsões para o que está por vir em 2026. A robótica em 2025 foi cheia de entusiasmo, com investimento recorde de capital de risco, rápido progresso em IA incorporada e novas inovações de hardware. A geopolítica moldará tanto a robótica como a tecnologia em 2026. Este modelo híbrido, com robôs com as luzes apagadas durante parte do dia e supervisionados durante as horas de ponta, deverá expandir-se rapidamente em 2026, à medida que os operadores estabelecem as bases para locais totalmente automatizados no futuro.\nOs robôs humanóides continuarão a dominar as manchetes em 2026, mas a actividade continuará centrada em demonstrações, testes-piloto e recolha de dados, em vez de implementações de nível de produção."
 },
 {
 "id": "d5372430ad7427",
@@ -11860,10 +11975,11 @@
 "u": "https://dronexl.co/jobs/mach-industries-director-regulatory-affairs-and-permitting-804edb/",
 "f": "DroneXL",
 "s": "dronexl.co",
-"i": "https://dronexl.co/assets/og-jobs.jpg",
+"i": "",
 "d": "2026-12-22T05:00-03:00",
 "c": [
-"drones"
+"drones",
+"defesa"
 ],
 "l": 0,
 "to": "Director, Regulatory Affairs & Permitting at Mach Industries: drone job",
@@ -11871,7 +11987,7 @@
 "p": 4.8,
 "cr": 3,
 "cv": "DroneXL",
-"mx": 1,
+"mx": 9,
 "rx": "Mach Industries, uma empresa de tecnologia de defesa que constrói plataformas de defesa autônomas, está contratando um diretor para estabelecer e administrar assuntos regulatórios e funções de licenciamento em toda a empresa. A função coordena negociações com agências locais, estaduais e federais e apoia operações industriais, aquisições e expansão. Baseado em Victorville, Califórnia. Fonte: a postagem completa no quadro de empregos da Mach Industries. DroneXL resume as vagas abertas com suas próprias palavras e links para a postagem do empregador; aplique lá. Verifique o pagamento, a localização e os requisitos no original antes de se inscrever."
 },
 {
@@ -12092,27 +12208,6 @@
 "rx": "Se você trabalha com robótica e automação nos setores de manufatura, logística, cadeia de suprimentos ou armazéns, 2027 será mais um ano movimentado para conferências e feiras comerciais. Abaixo está uma lista contínua de conferências de robótica e automação em 2027, classificadas por data, para ajudar a planejar sua viagem. Inteligência Artificial Aprendizado Profundo Visão de Máquina Aprendizado de Máquina Autonomia Caminhões de elevação Robôs Móveis Automação Industrial Robôs Colaborativos Componentes de Braço Robô Baterias e Controladores de Energia Processadores Garras Controle de Movimento Motores e Drives Sensores Câmeras Software Lidar Gerenciamento de Dados em Nuvem e Borda Gerenciamento de Frota Robô Sistema Operacional Simulação Notícias Recursos Editores Escolha Associação para Avançar Automação Automatizar Conferências CES Cybernetix Ventures FABTECH IEEE Manifesto MHI NVIDIA"
 },
 {
-"id": "5ad5cf3227a0ea",
-"t": "Artigo principal 2026 - Previsões para 2026: o que vem por aí para a robótica",
-"r": "De humanóides e robôs como serviço a operações de nearshoring e luzes apagadas, aqui estão minhas principais previsões para o que está por vir em 2026. A robótica em 2025 foi cheia de entusiasmo, com investimento recorde de capital de risco, rápido progresso em IA incorporada e novas inovações de hardware. A…",
-"u": "https://www.roboticstomorrow.com/article/2026/01/top-article-2026-predictions-for-2026-whats-next-for-robotics/25968",
-"f": "Robotics Tomorrow",
-"s": "roboticstomorrow.com",
-"i": "https://www.roboticstomorrow.com/images/facebooknews.jpg",
-"d": "2026-12-22T10:52-03:00",
-"c": [
-"geral"
-],
-"l": 0,
-"to": "Top Article 2026 - Predictions for 2026: what’s next for robotics",
-"lg": "en",
-"p": 4.8,
-"cr": 3,
-"cv": "Robotics Tomorrow",
-"mx": 2,
-"rx": "De humanóides e robôs como serviço a operações de nearshoring e luzes apagadas, aqui estão minhas principais previsões para o que está por vir em 2026. A robótica em 2025 foi cheia de entusiasmo, com investimento recorde de capital de risco, rápido progresso em IA incorporada e novas inovações de hardware. A geopolítica moldará tanto a robótica como a tecnologia em 2026. Este modelo híbrido, com robôs com as luzes apagadas durante parte do dia e supervisionados durante as horas de ponta, deverá expandir-se rapidamente em 2026, à medida que os operadores estabelecem as bases para locais totalmente automatizados no futuro.\nOs robôs humanóides continuarão a dominar as manchetes em 2026, mas a actividade continuará centrada em demonstrações, testes-piloto e recolha de dados, em vez de implementações de nível de produção."
-},
-{
 "id": "eaf5151a432264",
 "t": "Cirúrgica intuitiva vs. Zimmer Biomet: qual ação de robótica vence?",
 "r": "A Intuitive Surgical ISRG ganhou 8% nos últimos três meses, enquanto a Zimmer Biomet ZBH avançou 13,2%, superando o ganho de 3,2% do setor Zacks Medical. As empresas atendem a segmentos distintos do mercado de robótica cirúrgica, com a plataforma da Vinci da ISRG focada em procedimentos minimamente invasivos de…",
@@ -12260,27 +12355,6 @@
 "cv": "United Daily News",
 "mx": 1,
 "rx": "A cadeia de fornecimento de robôs está relatando boas notícias. A Global Transmission (4540) revelou ontem (22) em coletiva de imprensa francesa que assinou cartas de intenção de cooperação com três fabricantes norte-americanos. Ela lançará produtos robóticos para membros superiores no primeiro semestre do próximo ano. Outro cliente americano está negociando um pedido experimental de 20.000 microfusos de esferas. No primeiro semestre do próximo ano, a capacidade de produção relevante será ampliada para 2,5 a três vezes o nível atual. Além disso, a Shanghai Silver e a Dongyouda estão aproveitando as oportunidades de negócios de robôs com componentes de transmissão de precisão, juntas e módulos atuadores, respectivamente. Todas as três empresas cooperaram com clientes americanos. Os seus lucros aumentaram simultaneamente este ano e no próximo ano entrarão numa fase crítica de aumento do volume de novos produtos.\nA Shanghai Silver recebeu um pedido de dezenas de milhares de pequenos trilhos deslizantes lineares de um grande fabricante americano de robôs humanóides, que deverá ser enviado em lotes no primeiro trimestre do próximo ano. Espera-se que os parafusos de rolos planetários sejam produzidos em massa até o final do ano e fornecidos no próximo ano."
-},
-{
-"id": "6e3abcf13c71e2",
-"t": "Hon Hai e Kawasaki estabelecerão empreendimento de robótica de IA em Taiwan",
-"r": "O Hon Hai Technology Group (鴻海集團) anunciou ontem que sua subsidiária Pan-International Industrial Corp (廣宇科技) e a japonesa Kawasaki Heavy Industries Ltd assinaram um memorando de entendimento para estabelecer uma joint venture de robótica de inteligência artificial (IA) com sede em Taiwan. Numa declaração conjunta, a…",
-"u": "https://www.taipeitimes.com/News/biz/archives/2026/12/23/2003869931",
-"f": "Taipei Times",
-"s": "taipeitimes.com",
-"i": "https://img.taipeitimes.com/images/2026/12/23/P09-261223-320.jpg",
-"d": "2026-12-22T13:00-03:00",
-"c": [
-"geral"
-],
-"l": 0,
-"to": "Hon Hai, Kawasaki to establish AI robotics venture in Taiwan",
-"lg": "en",
-"p": 4.8,
-"cr": 3,
-"cv": "Taipei Times",
-"mx": 1,
-"rx": "O Hon Hai Technology Group (鴻海集團) anunciou ontem que sua subsidiária Pan-International Industrial Corp (廣宇科技) e a japonesa Kawasaki Heavy Industries Ltd assinaram um memorando de entendimento para estabelecer uma joint venture de robótica de inteligência artificial (IA) com sede em Taiwan. Numa declaração conjunta, a Hon Hai, conhecida mundialmente como Foxconn Technology Group (富士康), disse que o seu fundo de risco e a Pan-International deterão conjuntamente uma participação de 51 por cento na nova empresa.\nA joint venture visa acelerar a comercialização de robôs alimentados por IA e tornar-se um fornecedor líder global de soluções robóticas de IA, disse Hon Hai. No curto prazo, a joint venture terá como alvo mercados especializados com altas barreiras de entrada, oferecendo vendas e aluguel de robôs, projeto e integração de sistemas de automação ponta a ponta, manutenção de equipamentos e serviços de assinatura de agentes de IA, disse Hon Hai."
 },
 {
 "id": "43955f4010e4e3",
@@ -15769,7 +15843,7 @@
 "u": "https://www.cna.com.tw/news/afe/202612210231.aspx",
 "f": "中央社 CNA",
 "s": "cna.com.tw",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
 "d": "2026-12-21T06:45-03:00",
 "c": [
 "quadrupedes",
@@ -15974,7 +16048,7 @@
 "u": "https://money.udn.com/money/story/5607/9954956?from=edn_related_storybottom",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-12-21T08:00-03:00",
 "c": [
 "negocios",
@@ -16259,7 +16333,7 @@
 "u": "https://money.udn.com/money/story/5612/9954855?from=edn_related_storybottom",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-12-21T07:00-03:00",
 "c": [
 "industriais"
@@ -17778,7 +17852,7 @@
 "u": "https://tech.udn.com/tech/story/123454/9953164?from=udn-relatednews_ch1024",
 "f": "udn科技玩家",
 "s": "tech.udn.com",
-"i": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/21/35631715.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&sl=W&fw=1200&exp=3600",
+"i": "",
 "d": "2026-12-21T03:30-03:00",
 "c": [
 "geral"
@@ -17789,7 +17863,7 @@
 "p": 4.8,
 "cr": 3,
 "cv": "United Daily News",
-"mx": 1,
+"mx": 9,
 "rx": "Um homem em Xangai usou a IA para recriar o clone digital da sua falecida mãe e manter conversas diárias com ela, desencadeando controvérsia sobre a cura, dependência e ética dos robôs do luto, e também destacando o dilema regulamentar da reprodução digital do falecido em vários países. A tecnologia de inteligência artificial (IA) permite que os falecidos acompanhem os seus entes queridos através da reprodução digital e da voz, mas também confunde a linha entre “enfrentar a morte” e “negar a morte” e provoca controvérsia. Diante da ascensão dos “Griefbots” de IA, os especialistas têm opiniões diferentes sobre seus efeitos curativos e riscos de dependência emocional. Os países também enfrentam dificuldades éticas, como a supervisão legal e o consentimento dos falecidos.\nA Bloomberg informou que depois que o analista de mercado de Xangai Zhou Kai (transliteração) perdeu sua mãe devido ao câncer no ano passado, ele usou IA para criar um clone digital de sua mãe e conversou por vídeo com sua \"mãe\" todas as noites."
 },
 {
@@ -17799,7 +17873,7 @@
 "u": "https://tech.udn.com/tech/story/123454/9953164?from=udn-relatednews_ch1024",
 "f": "世界新聞網",
 "s": "tech.udn.com",
-"i": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/21/35631715.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&sl=W&fw=1200&exp=3600",
+"i": "",
 "d": "2026-12-21T03:30-03:00",
 "c": [
 "geral"
@@ -17810,7 +17884,7 @@
 "p": 4.8,
 "cr": 3,
 "cv": "United Daily News",
-"mx": 1,
+"mx": 9,
 "rx": "Um homem em Xangai usou a IA para recriar o clone digital da sua falecida mãe e manter conversas diárias com ela, desencadeando controvérsia sobre a cura, dependência e ética dos robôs do luto, e também destacando o dilema regulamentar da reprodução digital do falecido em vários países. A tecnologia de inteligência artificial (IA) permite que os falecidos acompanhem os seus entes queridos através da reprodução digital e da voz, mas também confunde a linha entre “enfrentar a morte” e “negar a morte” e provoca controvérsia. Diante da ascensão dos “Griefbots” de IA, os especialistas têm opiniões diferentes sobre seus efeitos curativos e riscos de dependência emocional. Os países também enfrentam dificuldades éticas, como a supervisão legal e o consentimento dos falecidos.\nA Bloomberg informou que depois que o analista de mercado de Xangai Zhou Kai (transliteração) perdeu sua mãe devido ao câncer no ano passado, ele usou IA para criar um clone digital de sua mãe e conversou por vídeo com sua \"mãe\" todas as noites."
 },
 {
@@ -17820,7 +17894,7 @@
 "u": "https://tech.udn.com/tech/story/123454/9953164",
 "f": "udn科技玩家",
 "s": "tech.udn.com",
-"i": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/21/35631715.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&sl=W&fw=1200&exp=3600",
+"i": "",
 "d": "2026-12-21T03:30-03:00",
 "c": [
 "geral"
@@ -17831,7 +17905,7 @@
 "p": 4.8,
 "cr": 3,
 "cv": "United Daily News",
-"mx": 1,
+"mx": 9,
 "rx": "Um homem em Xangai usou a IA para recriar o clone digital da sua falecida mãe e manter conversas diárias com ela, desencadeando controvérsia sobre a cura, dependência e ética dos robôs do luto, e também destacando o dilema regulamentar da reprodução digital do falecido em vários países. A tecnologia de inteligência artificial (IA) permite que os falecidos acompanhem os seus entes queridos através da reprodução digital e da voz, mas também confunde a linha entre “enfrentar a morte” e “negar a morte” e provoca controvérsia. Diante da ascensão dos “Griefbots” de IA, os especialistas têm opiniões diferentes sobre seus efeitos curativos e riscos de dependência emocional. Os países também enfrentam dificuldades éticas, como a supervisão legal e o consentimento dos falecidos.\nA Bloomberg informou que depois que o analista de mercado de Xangai Zhou Kai (transliteração) perdeu sua mãe devido ao câncer no ano passado, ele usou IA para criar um clone digital de sua mãe e conversou por vídeo com sua \"mãe\" todas as noites."
 },
 {
@@ -30108,7 +30182,7 @@
 "u": "https://udn.com/news/story/7240/9948953",
 "f": "UDN",
 "s": "udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-12-18T05:57-03:00",
 "c": [
 "ia",
@@ -30483,7 +30557,7 @@
 "u": "https://www.cna.com.tw/news/afe/202612180124.aspx",
 "f": "中央社 CNA",
 "s": "cna.com.tw",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
 "d": "2026-12-18T02:22-03:00",
 "c": [
 "negocios",
@@ -31027,6 +31101,36 @@
 "id": "79f2890cda071f"
 }
 ]
+},
+{
+"id": "a91aaf5db579fd",
+"t": "Os pedidos disponíveis da Dongtai atingiram um recorde e expandiram componentes de robôs com refrigeração líquida de IA e equipamentos de processamento eletrônico | Sankei",
+"r": "Ansioso pela operação do negócio de equipamentos de processamento de materiais eletrônicos, Dongtai destacou que as máquinas de perfuração de PCB de alta qualidade se tornaram a força principal e os clientes reservaram antecipadamente a capacidade de produção plurianual. A capacidade de produção estará totalmente…",
+"u": "https://www.cna.com.tw/news/afe/202612180213.aspx",
+"f": "中央社 CNA",
+"s": "cna.com.tw",
+"i": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
+"d": "2026-12-18T05:30-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "東台在手訂單創高擴AI液冷機器人元件及電子加工設備| 產經",
+"lg": "en",
+"p": 6.3,
+"o": [
+{
+"f": "經濟日報",
+"u": "https://money.udn.com/money/story/5612/9948897",
+"s": "money.udn.com",
+"id": "ee653c4e206b8a"
+}
+],
+"cr": 3,
+"cv": "CNA Taiwan",
+"mx": 2,
+"rx": "Ansioso pela operação do negócio de equipamentos de processamento de materiais eletrônicos, Dongtai destacou que as máquinas de perfuração de PCB de alta qualidade se tornaram a força principal e os clientes reservaram antecipadamente a capacidade de produção plurianual. A capacidade de produção estará totalmente carregada em 2027, e a visibilidade de algumas demandas de clientes não será até o primeiro semestre de 2028. Nas aplicações de processamento de metal, Yan Lu destacou que a Dongtai aumentou seu impulso no recebimento de pedidos de máquinas-ferramentas relacionadas a semicondutores. Este ano, os semicondutores representaram mais de 20% dos pedidos recebidos no negócio de máquinas-ferramenta, tornando-se a segunda maior indústria receptora de pedidos no negócio de máquinas-ferramenta.\nNa divisão de manufatura de alta tecnologia, Dongtai destacou que continua a se concentrar nas áreas de máquinas-ferramentas e manufatura aditiva. Sua subsidiária Dongtai Technology é baseada no layout global do negócio de máquinas de perfuração de placas de circuito impresso, aprofunda a tecnologia de processamento e inspeção de alta precisão, expande ativamente o mercado de placas transportadoras de IC de alta qualidade e equipamentos relacionados a embalagens avançadas de semicondutores e fortalece o posicionamento de mercado da Dongtai Technology na cadeia de suprimentos de IA e semicondutores.",
+"cur": 1
 },
 {
 "id": "5636d31f38ee5d",
@@ -32318,36 +32422,6 @@
 "cr": 3,
 "cv": "Robot Newspaper",
 "mx": 3
-},
-{
-"id": "a91aaf5db579fd",
-"t": "Os pedidos disponíveis da Dongtai atingiram um recorde e expandiram componentes de robôs com refrigeração líquida de IA e equipamentos de processamento eletrônico | Sankei",
-"r": "Ansioso pela operação do negócio de equipamentos de processamento de materiais eletrônicos, Dongtai destacou que as máquinas de perfuração de PCB de alta qualidade se tornaram a força principal e os clientes reservaram antecipadamente a capacidade de produção plurianual. A capacidade de produção estará totalmente…",
-"u": "https://www.cna.com.tw/news/afe/202612180213.aspx",
-"f": "中央社 CNA",
-"s": "cna.com.tw",
-"i": "",
-"d": "2026-12-18T05:30-03:00",
-"c": [
-"geral"
-],
-"l": 0,
-"to": "東台在手訂單創高擴AI液冷機器人元件及電子加工設備| 產經",
-"lg": "en",
-"p": 5.3,
-"o": [
-{
-"f": "經濟日報",
-"u": "https://money.udn.com/money/story/5612/9948897",
-"s": "money.udn.com",
-"id": "ee653c4e206b8a"
-}
-],
-"cr": 3,
-"cv": "CNA Taiwan",
-"mx": 1,
-"rx": "Ansioso pela operação do negócio de equipamentos de processamento de materiais eletrônicos, Dongtai destacou que as máquinas de perfuração de PCB de alta qualidade se tornaram a força principal e os clientes reservaram antecipadamente a capacidade de produção plurianual. A capacidade de produção estará totalmente carregada em 2027, e a visibilidade de algumas demandas de clientes não será até o primeiro semestre de 2028. Nas aplicações de processamento de metal, Yan Lu destacou que a Dongtai aumentou seu impulso no recebimento de pedidos de máquinas-ferramentas relacionadas a semicondutores. Este ano, os semicondutores representaram mais de 20% dos pedidos recebidos no negócio de máquinas-ferramenta, tornando-se a segunda maior indústria receptora de pedidos no negócio de máquinas-ferramenta.\nNa divisão de manufatura de alta tecnologia, Dongtai destacou que continua a se concentrar nas áreas de máquinas-ferramentas e manufatura aditiva. Sua subsidiária Dongtai Technology é baseada no layout global do negócio de máquinas de perfuração de placas de circuito impresso, aprofunda a tecnologia de processamento e inspeção de alta precisão, expande ativamente o mercado de placas transportadoras de IC de alta qualidade e equipamentos relacionados a embalagens avançadas de semicondutores e fortalece o posicionamento de mercado da Dongtai Technology na cadeia de suprimentos de IA e semicondutores.",
-"cur": 1
 },
 {
 "id": "1d8e37f227db25",
@@ -36679,7 +36753,7 @@
 "u": "https://money.udn.com/money/story/5603/9947362",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-12-17T15:12-03:00",
 "c": [
 "geral"
@@ -43494,7 +43568,7 @@
 "u": "https://udn.com/news/story/7252/9944212",
 "f": "UDN",
 "s": "udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-12-16T06:24-03:00",
 "c": [
 "humanoides"
@@ -50642,7 +50716,7 @@
 "u": "https://money.udn.com/money/story/5612/9944025?from=edn_related_storybottom",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-12-15T13:00-03:00",
 "c": [
 "geral"
@@ -61181,7 +61255,7 @@
 "u": "https://money.udn.com/money/story/11074/9937683?from=edn_stock_index",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-12-13T13:39-03:00",
 "c": [
 "industriais"
@@ -71982,27 +72056,6 @@
 "rx": "A Hai Robotics anunciou esta semana que mais de 20.000 robôs HaiClimber foram contratados para projetos de clientes em todo o mundo até o final de novembro de 2026. “Alcançar os próximos 10.000 em apenas alguns meses reflete a crescente confiança dos clientes no HaiPick Climb”, disse Richie Chen, fundador e CEO da Hai Robotics. HaiPick Climb é um sistema automatizado simplificado de armazenamento e recuperação (ASRS) que usa robôs altos e móveis para navegar por corredores estreitos e coletar caixas de até 12 metros (39,4 pés) de altura.\nSeis projetos HaiPick Climb envolvem agora mais de 1.000 robôs contratados. A empresa afirmou que a implantação foi a maior do mundo de robôs de armazém que escalam racks, incluindo mais de 1.500 robôs HaiPick Climb. A Hai Robotics também aumentou seus robôs contratados, aumentando suas implantações existentes."
 },
 {
-"id": "ac0d61fb594883",
-"t": "Robô de construção em seu site",
-"r": "À medida que os robôs humanóides que dançam e correm tomam o mundo de assalto, a indústria da construção, que sofre de escassez de mão-de-obra, está a acelerar a introdução de “robôs de construção” para substituir o trabalho humano. No Japão, máquinas de construção automatizadas e remotas e cortadores de grama…",
-"u": "https://xtech.nikkei.com/atcl/nxt/column/18/03639/index.html?%3Fi_cid=nbpnxt_bn_child&fieldSubSeg=fdxKEYWORDChatGPTKEYWORDFCV",
-"f": "日経クロステック",
-"s": "xtech.nikkei.com",
-"i": "",
-"d": "2026-12-10T21:39-03:00",
-"c": [
-"humanoides"
-],
-"l": 0,
-"to": "あなたの現場に建設ロボット",
-"lg": "ja",
-"p": 5.6,
-"cr": 3,
-"cv": "Nikkei Asia",
-"mx": 9,
-"rx": "À medida que os robôs humanóides que dançam e correm tomam o mundo de assalto, a indústria da construção, que sofre de escassez de mão-de-obra, está a acelerar a introdução de “robôs de construção” para substituir o trabalho humano. No Japão, máquinas de construção automatizadas e remotas e cortadores de grama autônomos estão sendo colocados em operação um após o outro em canteiros de obras, grandes e pequenos. Com os avanços na IA (inteligência artificial), o número de trabalhos que os robôs podem realizar continua a aumentar."
-},
-{
 "id": "1febbd74e68969",
 "t": "A Sociedade de Controle, Robótica e Sistemas realiza uma conferência de relatório de negócios de 2026 e uma festa de final de ano.",
 "r": "A Sociedade de Controle, Robótica e Sistemas realizou sua festa de final de ano de 2026 no Hotel Crescendo Seoul 428 Restaurant a partir das 18h. no dia 11. O evento começou com todos os participantes se revezando se apresentando, e o Diretor de Assuntos Gerais Haewon Park relatando a situação da sociedade para 2026. Na festa de final de ano, cerca de 60 pessoas compareceram, incluindo o presidente Oh Jun-ho (chefe/conselheiro da divisão Future Robot da Samsung Electronics), Kwon Wook-hyun, Jo Dong-il, Jeong Jeong-ju, Kang Cheol-gu, Choi Jae-won, o ex-presidente Im Myo-taek e o novo presidente Park Boo-gyeon, vice-presidente e conselho de administração. No evento, foi realizada uma cerimônia de premiação por contribuições para quem contribuiu para o desenvolvimento da sociedade deste ano. Realizado em Daegu EXCO em julho passado",
@@ -73303,6 +73356,27 @@
 "cr": 3,
 "cv": "Robotics Tomorrow",
 "mx": 9
+},
+{
+"id": "ac0d61fb594883",
+"t": "Robô de construção em seu site",
+"r": "À medida que os robôs humanóides que dançam e correm tomam o mundo de assalto, a indústria da construção, que sofre de escassez de mão-de-obra, está a acelerar a introdução de “robôs de construção” para substituir o trabalho humano. No Japão, máquinas de construção automatizadas e remotas e cortadores de grama…",
+"u": "https://xtech.nikkei.com/atcl/nxt/column/18/03639/index.html?%3Fi_cid=nbpnxt_bn_child&fieldSubSeg=fdxKEYWORDChatGPTKEYWORDFCV",
+"f": "日経クロステック",
+"s": "xtech.nikkei.com",
+"i": "",
+"d": "2026-12-10T21:39-03:00",
+"c": [
+"humanoides"
+],
+"l": 0,
+"to": "あなたの現場に建設ロボット",
+"lg": "ja",
+"p": 4.6,
+"cr": 3,
+"cv": "Nikkei Asia",
+"mx": 9,
+"rx": "À medida que os robôs humanóides que dançam e correm tomam o mundo de assalto, a indústria da construção, que sofre de escassez de mão-de-obra, está a acelerar a introdução de “robôs de construção” para substituir o trabalho humano. No Japão, máquinas de construção automatizadas e remotas e cortadores de grama autônomos estão sendo colocados em operação um após o outro em canteiros de obras, grandes e pequenos. Com os avanços na IA (inteligência artificial), o número de trabalhos que os robôs podem realizar continua a aumentar."
 },
 {
 "id": "698d1e086dc6f8",
@@ -82576,7 +82650,7 @@
 "u": "https://money.udn.com/money/story/5612/9930630?from=edn_related_storybottom",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-12-08T18:00-03:00",
 "c": [
 "geral"
@@ -83445,7 +83519,7 @@
 "u": "https://money.udn.com/money/story/5612/9930062?from=edn_related_storybottom",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-12-08T13:00-03:00",
 "c": [
 "humanoides",
@@ -104530,6 +104604,36 @@
 ]
 },
 {
+"id": "6929b30d348ab7",
+"t": "KPMG: Empresas com aplicação em larga escala de robôs inteligentes devem prestar atenção a 3 contas | Sankei",
+"r": "Chen Qikai, apresentador da KPMG Anhou Jianye Industrial Industry, disse hoje em uma sessão de compartilhamento de mídia que, com o desenvolvimento da IA, a competição por robôs humanóides está passando da exibição completa da máquina para a comercialização e produção em massa em grande escala. A cadeia de valor…",
+"u": "https://www.cna.com.tw/news/afe/202612030213.aspx",
+"f": "中央社 CNA",
+"s": "cna.com.tw",
+"i": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
+"d": "2026-12-03T05:36-03:00",
+"c": [
+"ia",
+"humanoides"
+],
+"l": 0,
+"to": "KPMG：智慧機器人規模化應用企業留意3本帳| 產經",
+"lg": "en",
+"p": 7.1,
+"cr": 3,
+"cv": "CNA Taiwan",
+"mx": 2,
+"rx": "Chen Qikai, apresentador da KPMG Anhou Jianye Industrial Industry, disse hoje em uma sessão de compartilhamento de mídia que, com o desenvolvimento da IA, a competição por robôs humanóides está passando da exibição completa da máquina para a comercialização e produção em massa em grande escala. A cadeia de valor industrial também se estenderá desde a fabricação completa de máquinas até elos-chave, como juntas de potência, redutores, servomotores e acionamentos, sensores, visão mecânica, computadores industriais e plataformas de computação de IA.\nEm segundo lugar, no que diz respeito às contas fiscais relacionadas com a estratégia fiscal, Ye Jianlang, contabilista do Departamento Fiscal da KPMG Anhou Jianye, disse que quando as empresas planeiam investimentos no estrangeiro, podem avaliar simultaneamente as isenções de imposto sobre o rendimento, isenções fiscais e subsídios de I&D fornecidos por vários países para a produção de alta tecnologia, indústrias de IA e equipamentos inteligentes, e incorporá-los na tomada de decisões.",
+"o": [
+{
+"f": "經濟日報",
+"u": "https://money.udn.com/money/amp/story/5612/9918410",
+"s": "money.udn.com",
+"id": "a38e9324235a81"
+}
+]
+},
+{
 "id": "72bfc85bda1d09",
 "t": "Dançando, conversando... Robôs humanóides estacionados na vila de saúde de Chang Gung",
 "r": "Taiwan entrou numa sociedade superenvelhecida e tem escassez de mão-de-obra para cuidados médicos. Os robôs podem se tornar assistentes poderosos da equipe médica? O Sistema Médico Memorial Chang Gung exibiu ontem quatro robôs médicos na Exposição de Tecnologia Médica, entre os quais o robô humanóide \"Xiao Qi\" atraiu…",
@@ -105154,36 +105258,6 @@
 "u": "https://dbr.donga.com/kfocus/view/article_no/4101",
 "s": "dbr.donga.com",
 "id": "12e0b9339f597f"
-}
-]
-},
-{
-"id": "6929b30d348ab7",
-"t": "KPMG: Empresas com aplicação em larga escala de robôs inteligentes devem prestar atenção a 3 contas | Sankei",
-"r": "Chen Qikai, apresentador da KPMG Anhou Jianye Industrial Industry, disse hoje em uma sessão de compartilhamento de mídia que, com o desenvolvimento da IA, a competição por robôs humanóides está passando da exibição completa da máquina para a comercialização e produção em massa em grande escala. A cadeia de valor…",
-"u": "https://www.cna.com.tw/news/afe/202612030213.aspx",
-"f": "中央社 CNA",
-"s": "cna.com.tw",
-"i": "",
-"d": "2026-12-03T05:36-03:00",
-"c": [
-"ia",
-"humanoides"
-],
-"l": 0,
-"to": "KPMG：智慧機器人規模化應用企業留意3本帳| 產經",
-"lg": "en",
-"p": 6.1,
-"cr": 3,
-"cv": "CNA Taiwan",
-"mx": 1,
-"rx": "Chen Qikai, apresentador da KPMG Anhou Jianye Industrial Industry, disse hoje em uma sessão de compartilhamento de mídia que, com o desenvolvimento da IA, a competição por robôs humanóides está passando da exibição completa da máquina para a comercialização e produção em massa em grande escala. A cadeia de valor industrial também se estenderá desde a fabricação completa de máquinas até elos-chave, como juntas de potência, redutores, servomotores e acionamentos, sensores, visão mecânica, computadores industriais e plataformas de computação de IA.\nEm segundo lugar, no que diz respeito às contas fiscais relacionadas com a estratégia fiscal, Ye Jianlang, contabilista do Departamento Fiscal da KPMG Anhou Jianye, disse que quando as empresas planeiam investimentos no estrangeiro, podem avaliar simultaneamente as isenções de imposto sobre o rendimento, isenções fiscais e subsídios de I&D fornecidos por vários países para a produção de alta tecnologia, indústrias de IA e equipamentos inteligentes, e incorporá-los na tomada de decisões.",
-"o": [
-{
-"f": "經濟日報",
-"u": "https://money.udn.com/money/amp/story/5612/9918410",
-"s": "money.udn.com",
-"id": "a38e9324235a81"
 }
 ]
 },
@@ -111500,6 +111574,35 @@
 "rx": "Planta de produção de redutores e atuadores da SBB Tech localizada em Ipjang-myeon, Cheonan-si, Chungcheongnam-do. As empresas japonesas assumiram a liderança ao localizar com sucesso redutores harmônicos pela primeira vez na Coreia."
 },
 {
+"id": "8e2a4feff1b1f3",
+"t": "As ações de Taiwan abriram em alta, mas fecharam em queda de 288 pontos, as ações do conceito de robô se fortaleceram | Títulos",
+"r": "As principais ações de valor foram mistas. TSMC subiu 30 yuans para fechar em 2.310 yuans, ou 1,32%; MediaTek caiu 235 yuans, para fechar em 3.925 yuans, ou 5,65%; A Delta Electronics caiu. 40 yuans, fechando em 1.125 yuans, uma queda de 3,43%, Hon Hai caiu 2,5 yuans, fechando em 224 yuans, uma queda de 1,1%, Quanta…",
+"u": "https://www.cna.com.tw/news/afe/202612020165.aspx",
+"f": "中央社 CNA",
+"s": "cna.com.tw",
+"i": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
+"d": "2026-12-02T03:13-03:00",
+"c": [
+"negocios"
+],
+"l": 0,
+"to": "台股開高走低收跌288點機器人概念股走強| 證券",
+"lg": "en",
+"p": 6.3,
+"cr": 3,
+"cv": "CNA Taiwan",
+"mx": 2,
+"rx": "As principais ações de valor foram mistas. TSMC subiu 30 yuans para fechar em 2.310 yuans, ou 1,32%; MediaTek caiu 235 yuans, para fechar em 3.925 yuans, ou 5,65%; A Delta Electronics caiu. 40 yuans, fechando em 1.125 yuans, uma queda de 3,43%, Hon Hai caiu 2,5 yuans, fechando em 224 yuans, uma queda de 1,1%, Quanta caiu 3 yuans, fechando em 273,5 yuans, uma queda de 1,08%.\nAlgumas ações de conceitos de robôs tiveram um forte desempenho, com Bintai e Gongzhun fechando em seu limite diário de 30,9 yuans e 71 yuans, respectivamente; A Dayin Microsystems atingiu seu limite diário de 231 yuans e fechou em 223 yuans, um aumento de 6,19%. Mengli subiu 7,5 yuans, fechando em 170,5 yuans, um aumento de 4,6%.",
+"o": [
+{
+"f": "經濟日報",
+"u": "https://money.udn.com/money/amp/story/5607/9915631",
+"s": "money.udn.com",
+"id": "0c8ba2ed7edd10"
+}
+]
+},
+{
 "id": "fa8d3be7e195b7",
 "t": "Batalha feroz global no mercado de robôs: Associação de Máquinas: Transformação em direção a alto valor agregado | Sankei",
 "r": "Observando o impacto dos resultados da investigação tarifária 301 dos EUA na indústria de máquinas, Zhuang Dali disse que as tarifas são relativas. Se a taxa de imposto de Taiwan for a mesma dos países rivais e o ponto de partida da concorrência for o mesmo, será acompanhado para ver se a taxa tarifária é repassada…",
@@ -112742,35 +112845,6 @@
 "cv": "Liberty Times",
 "mx": 1,
 "rx": "A startup americana de robótica “Figure AI” anunciou recentemente a aposentadoria de seu robô humanóide “Figure 02”, enviando-o para a fornalha, em homenagem ao final do clássico filme de ficção científica de 1991 “Terminator 2: Judgment Day”. O robô humanóide “Figura 02” entra na fornalha de diferentes maneiras. Na imagem, o robô humanóide aposentado “Figura 02” homenageia o clássico filme O Exterminador do Futuro, pisando em um gancho de corrente para entrar na fornalha.\nA empresa \"Figure AI\" convidou o astro de Hollywood Arnold Schwarzenegger para testemunhar, e ele pessoalmente apertou o botão para enviar um dos robôs humanóides \"Figura 02\" para a fornalha."
-},
-{
-"id": "8e2a4feff1b1f3",
-"t": "As ações de Taiwan abriram em alta, mas fecharam em queda de 288 pontos, as ações do conceito de robô se fortaleceram | Títulos",
-"r": "As principais ações de valor foram mistas. TSMC subiu 30 yuans para fechar em 2.310 yuans, ou 1,32%; MediaTek caiu 235 yuans, para fechar em 3.925 yuans, ou 5,65%; A Delta Electronics caiu. 40 yuans, fechando em 1.125 yuans, uma queda de 3,43%, Hon Hai caiu 2,5 yuans, fechando em 224 yuans, uma queda de 1,1%, Quanta…",
-"u": "https://www.cna.com.tw/news/afe/202612020165.aspx",
-"f": "中央社 CNA",
-"s": "cna.com.tw",
-"i": "",
-"d": "2026-12-02T03:13-03:00",
-"c": [
-"negocios"
-],
-"l": 0,
-"to": "台股開高走低收跌288點機器人概念股走強| 證券",
-"lg": "en",
-"p": 5.3,
-"cr": 3,
-"cv": "CNA Taiwan",
-"mx": 1,
-"rx": "As principais ações de valor foram mistas. TSMC subiu 30 yuans para fechar em 2.310 yuans, ou 1,32%; MediaTek caiu 235 yuans, para fechar em 3.925 yuans, ou 5,65%; A Delta Electronics caiu. 40 yuans, fechando em 1.125 yuans, uma queda de 3,43%, Hon Hai caiu 2,5 yuans, fechando em 224 yuans, uma queda de 1,1%, Quanta caiu 3 yuans, fechando em 273,5 yuans, uma queda de 1,08%.\nAlgumas ações de conceitos de robôs tiveram um forte desempenho, com Bintai e Gongzhun fechando em seu limite diário de 30,9 yuans e 71 yuans, respectivamente; A Dayin Microsystems atingiu seu limite diário de 231 yuans e fechou em 223 yuans, um aumento de 6,19%. Mengli subiu 7,5 yuans, fechando em 170,5 yuans, um aumento de 4,6%.",
-"o": [
-{
-"f": "經濟日報",
-"u": "https://money.udn.com/money/amp/story/5607/9915631",
-"s": "money.udn.com",
-"id": "0c8ba2ed7edd10"
-}
-]
 },
 {
 "id": "2745c94b1f4c77",
@@ -117689,13 +117763,43 @@
 "rx": "O Silicon Valley Humanoids Summit será realizado de 01/12 a 02/12. Além da estreia confirmada do robô humanóide Optimus da Tesla, os principais fabricantes de componentes relacionados a robôs também estão participando do evento, o que inspirou ações globais de conceitos de robôs humanóides e ações de componentes a se recuperarem fortemente nos últimos dias, e também impulsionou a recuperação do desempenho dos três principais índices de robôs do mundo.\nEntre eles, segundo as estatísticas, em 30/11, o índice japonês AI Robot subiu 10,32% na semana passada. Zhuang Weixiang, gerente do ETF Taishin Japan AI Robot (009837), disse que os robôs estão entrando na era da \"produção em massa\". Não importa o quanto as marcas globais de robôs concorram, elas acabarão por ser altamente dependentes do fornecimento japonês de componentes de precisão de alta qualidade, o que contribui para o bom desempenho do preço das ações de médio a longo prazo do ETF Japonês de Robôs."
 },
 {
+"id": "69a941a84d5644",
+"t": "China impõe controles de exportação para alguns robôs com pernas, o preço das ações da Yushu Technology cai | Através do Estreito",
+"r": "(Agência Central de Notícias, Taipei, 1º) O Ministério do Comércio e a Administração Geral das Alfândegas da China anunciaram ontem que implementarão controles de exportação em alguns itens relacionados a robôs com pernas. A Yushu Technology, listada em Xangai e que desenvolve e produz robôs, caiu hoje, fechando em…",
+"u": "https://www.cna.com.tw/news/acn/202612010238.aspx",
+"f": "中央社 CNA",
+"s": "cna.com.tw",
+"i": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
+"d": "2026-12-01T06:05-03:00",
+"c": [
+"quadrupedes",
+"negocios"
+],
+"l": 0,
+"to": "中國對部分腿式機器人實施出口管制宇樹科技股價下挫| 兩岸",
+"lg": "en",
+"p": 7.1,
+"o": [
+{
+"f": "經濟日報",
+"u": "https://money.udn.com/money/story/5603/9913604",
+"s": "money.udn.com",
+"id": "af62cc70599268"
+}
+],
+"cr": 3,
+"cv": "CNA Taiwan",
+"mx": 2,
+"rx": "(Agência Central de Notícias, Taipei, 1º) O Ministério do Comércio e a Administração Geral das Alfândegas da China anunciaram ontem que implementarão controles de exportação em alguns itens relacionados a robôs com pernas. A Yushu Technology, listada em Xangai e que desenvolve e produz robôs, caiu hoje, fechando em queda de 8,04%. O Ministério do Comércio e a Administração Geral das Alfândegas da China emitiram ontem um anúncio, dizendo que, para salvaguardar a segurança e os interesses nacionais, decidiram implementar controlos de exportação em alguns itens relacionados com robôs com pernas.\nUm porta-voz do Ministério do Comércio chinês disse ontem que as medidas envolvem itens que podem ser usados ​​em campos militares, como reconhecimento e eliminação de explosivos (ou eliminação de bombas). São obviamente produtos de dupla utilização e a China implementou controlos de exportação sobre eles de acordo com leis e regulamentos, o que está em linha com as práticas internacionais comuns. O objetivo é salvaguardar a segurança e os interesses nacionais e cumprir obrigações internacionais, como a não proliferação."
+},
+{
 "id": "baaf9a728e3653",
 "t": "Robôs controlados por Lu têm vantagens na exportação para Shanghai Banking Corporation, Dayin Micro e Futian | Indústria de Tecnologia | Indústria e Economia",
 "r": "A China continental anunciou controles sobre a exportação de alguns robôs com pernas e componentes-chave. A cadeia global de fornecimento de robôs está enfrentando uma reorganização. Espera-se que os três principais fabricantes taiwaneses, Shangyin (2049), Dayinwei e Futian, aproveitem as oportunidades de negócios de…",
 "u": "https://udn.com/news/story/7240/9914208",
 "f": "UDN",
 "s": "udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-12-01T16:25-03:00",
 "c": [
 "quadrupedes"
@@ -117724,7 +117828,7 @@
 "u": "https://money.udn.com/money/story/5612/9914212",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-12-01T16:25-03:00",
 "c": [
 "quadrupedes"
@@ -118062,36 +118166,6 @@
 "id": "e50e15c93db746"
 }
 ]
-},
-{
-"id": "69a941a84d5644",
-"t": "China impõe controles de exportação para alguns robôs com pernas, o preço das ações da Yushu Technology cai | Através do Estreito",
-"r": "(Agência Central de Notícias, Taipei, 1º) O Ministério do Comércio e a Administração Geral das Alfândegas da China anunciaram ontem que implementarão controles de exportação em alguns itens relacionados a robôs com pernas. A Yushu Technology, listada em Xangai e que desenvolve e produz robôs, caiu hoje, fechando em…",
-"u": "https://www.cna.com.tw/news/acn/202612010238.aspx",
-"f": "中央社 CNA",
-"s": "cna.com.tw",
-"i": "",
-"d": "2026-12-01T06:05-03:00",
-"c": [
-"quadrupedes",
-"negocios"
-],
-"l": 0,
-"to": "中國對部分腿式機器人實施出口管制宇樹科技股價下挫| 兩岸",
-"lg": "en",
-"p": 6.1,
-"o": [
-{
-"f": "經濟日報",
-"u": "https://money.udn.com/money/story/5603/9913604",
-"s": "money.udn.com",
-"id": "af62cc70599268"
-}
-],
-"cr": 3,
-"cv": "CNA Taiwan",
-"mx": 1,
-"rx": "(Agência Central de Notícias, Taipei, 1º) O Ministério do Comércio e a Administração Geral das Alfândegas da China anunciaram ontem que implementarão controles de exportação em alguns itens relacionados a robôs com pernas. A Yushu Technology, listada em Xangai e que desenvolve e produz robôs, caiu hoje, fechando em queda de 8,04%. O Ministério do Comércio e a Administração Geral das Alfândegas da China emitiram ontem um anúncio, dizendo que, para salvaguardar a segurança e os interesses nacionais, decidiram implementar controlos de exportação em alguns itens relacionados com robôs com pernas.\nUm porta-voz do Ministério do Comércio chinês disse ontem que as medidas envolvem itens que podem ser usados ​​em campos militares, como reconhecimento e eliminação de explosivos (ou eliminação de bombas). São obviamente produtos de dupla utilização e a China implementou controlos de exportação sobre eles de acordo com leis e regulamentos, o que está em linha com as práticas internacionais comuns. O objetivo é salvaguardar a segurança e os interesses nacionais e cumprir obrigações internacionais, como a não proliferação."
 },
 {
 "id": "9e768fed228283",
