@@ -239,7 +239,7 @@
 "p": 5.4,
 "cr": 3,
 "cv": "Humanoid.guide",
-"mx": 2,
+"mx": 3,
 "rx": "Azure Dragon, também conhecido como Qinglong, é um robô humanóide de código aberto desenvolvido pelo National Local Joint Humanoid Robot Innovation Center em Xangai. Ele tem 185 centímetros de altura, pesa 80 quilos e possui 43 graus de liberdade ativos em todo o corpo. A distinção entre especificações e competências é importante: o robô oferece aos investigadores um corpo em tamanho real com mãos articuladas, enquanto a sua actual classificação de competências reflecte um conjunto mais restrito de tarefas.\nA prevenção de obstáculos e a classificação de mercadorias oferecem aos pesquisadores duas maneiras distintas de avaliar o Azure Dragon. Para as universidades, essa plataforma comum também oferece aos estudantes uma maneira de conectar o trabalho em percepção, controle e design mecânico a experimentos em um humanóide em tamanho real."
 },
 {
@@ -410,6 +410,27 @@
 "cv": "Corriere della Sera",
 "mx": 1,
 "rx": "Entrevista com o diretor do serviço de urologia da Policlínica Gemelli: «Graças a essas novas tecnologias um cirurgião modesto se torna muito melhor» Professor Bernardo Rocco, o senhor é o pioneiro da cirurgia robótica. «Você opera a partir do console, com o robô ao seu lado. Qual é a incidência da doença? «Entre os homens brancos, um em cada oito homens desenvolve câncer de próstata.\nOs robôs podem realmente trabalhar remotamente? «Eu consegui. Então, pode passar no máximo um décimo de segundo entre o seu movimento no console e o do robô na mesa de operação? \"Sim. Quem é o responsável em caso de erro? \"Os chineses discutiram o assunto e estabeleceram que a responsabilidade é do cirurgião que está no local, próximo ao robô operador.\""
+},
+{
+"id": "50551f48b5eedb",
+"t": "Suspeito de drone marítimo chinês encontrado em Penghu",
+"r": "O pessoal da guarda costeira encontrou ontem um drone subaquático de fabricação chinesa semelhante a um torpedo em uma praia no condado de Penghu, disse a Administração da Guarda Costeira (CGA), acrescentando que foi enviado a Taipei para exame. Pessoal do Escritório de Inspeção de Zhuwan do Sétimo Corpo de Patrulha…",
+"u": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/28/2003870207",
+"f": "Taipei Times",
+"s": "taipeitimes.com",
+"i": "https://img.taipeitimes.com/images/2026/12/28/P02-261228-002.jpg",
+"d": "2026-12-27T13:00-03:00",
+"c": [
+"drones"
+],
+"l": 0,
+"to": "Suspected Chinese sea drone found in Penghu",
+"lg": "en",
+"p": 4.8,
+"cr": 3,
+"cv": "Taipei Times",
+"mx": 1,
+"rx": "O pessoal da guarda costeira encontrou ontem um drone subaquático de fabricação chinesa semelhante a um torpedo em uma praia no condado de Penghu, disse a Administração da Guarda Costeira (CGA), acrescentando que foi enviado a Taipei para exame. Pessoal do Escritório de Inspeção de Zhuwan do Sétimo Corpo de Patrulha Costeira da guarda costeira encontrou o drone durante uma patrulha na praia às 6h, disse o 13º Comando de Área de Patrulha da CGA (Penghu).\nA China acelerou o desenvolvimento de drones de mapeamento subaquático na última década, e a descoberta do drone em Penghu sugeriu que os navios chineses estavam realizando operações regulares de mapeamento do fundo do mar no Estreito de Taiwan e nas águas da costa leste, disse ele. Se as operações chinesas de mapeamento subaquático forem detectadas no futuro, Taiwan deverá apresentar protestos formais e aumentar a vigilância para impedir que os drones entrem nos seus portos, disse ele."
 },
 {
 "id": "614ebe33acf481",
@@ -666,8 +687,8 @@
 "p": 2.2,
 "cr": 2,
 "cv": "01net",
-"cur": 1,
-"mx": 1
+"mx": 2,
+"cur": 1
 }
 ],
 "2026-12-26": [
@@ -1016,6 +1037,27 @@
 "rx": "‘Se investir desta forma em 2027, irá falhar’… Aviso de Wall Street [O Mercado Vazio] Um aviso veio de Wall Street de que a fórmula para o mercado altista da inteligência artificial (IA) que liderou o mercado de ações global nos últimos três anos está a mudar fundamentalmente. Kim Geon-hak indiciado pelo assassinato do professor do ensino médio da cidade de Sejong... “Recuperação de informações criminais usando IA” Kim Geon-hak (35), um ex-funcionário do Departamento de Educação, que visitou a escola secundária onde a vítima de perseguição trabalhava e assassinou um membro do corpo docente, foi entregue a julgamento. Descobriu-se que Kim planejou o crime com antecedência, usando serviços de inteligência artificial (IA) e portais de Internet. Ataque local em Daejeon... Naver e Kakao, as duas maiores plataformas da Coreia, criaram estratégias de sobrevivência conflitantes na era dos agentes de inteligência artificial (IA). A Naver escolheu “integração e independência”, combinando pesquisa, compras e pagamento em um aplicativo de IA e investindo em infraestrutura de grande escala."
 },
 {
+"id": "f63eb59b9d3da0",
+"t": "O que os especialistas em robótica pensam do robô Optimus da Tesla",
+"r": "O CEO da Tesla, Elon Musk, revelou o robô humanóide Optimus no AI Day em 30 de setembro. Numa breve demonstração, o robô caminhou, acenou e dançou no palco. Embora os especialistas em robótica tenham elogiado a equipe da Tesla por montar o protótipo tão rapidamente, a maioria não ficou impressionada com seu design.",
+"u": "https://spectrum.ieee.org/robotics-experts-tesla-bot-optimus/particle-16?itm_source=summaries&itm_medium=ieee-spectrum&itm_campaign=summary-particle-16&itm_content=summary-future-progress",
+"f": "IEEE Spectrum",
+"s": "spectrum.ieee.org",
+"i": "https://spectrum.ieee.org/media-library/image.jpg?id=31857078&width=1200&height=600&coordinates=0%2C157%2C0%2C158",
+"d": "2026-12-26T12:12-03:00",
+"c": [
+"humanoides"
+],
+"l": 0,
+"to": "What Robotics Experts Think of Tesla’s Optimus Robot",
+"lg": "en",
+"p": 5.6,
+"cr": 3,
+"cv": "IEEE Spectrum",
+"mx": 1,
+"rx": "O CEO da Tesla, Elon Musk, revelou o robô humanóide Optimus no AI Day em 30 de setembro. Numa breve demonstração, o robô caminhou, acenou e dançou no palco. Embora os especialistas em robótica tenham elogiado a equipe da Tesla por montar o protótipo tão rapidamente, a maioria não ficou impressionada com seu design."
+},
+{
 "id": "2cecd07f7aafc0",
 "t": "A IA pode ter resolvido um dos maiores mistérios da matemática, mas nenhum ser humano entende a prova",
 "r": "Depois de mais de 165 anos, um dos mais famosos problemas não resolvidos da matemática pode finalmente ter encontrado o seu par. O matemático Levent Alpöge usou IA para produzir uma alegada prova da hipótese generalizada de Riemann, publicando-a como mais de 17 milhões de linhas de código. Os especialistas acreditam que a prova é altamente provável que seja…",
@@ -1060,6 +1102,28 @@
 "cv": "DroneLife",
 "mx": 1,
 "rx": "Os legisladores da Carolina do Sul já estão procurando expandir as regulamentações de drones do estado antes que uma nova lei entre em vigor em 1º de janeiro de 2027. A proposta alteraria a Lei de Regulamentação e Segurança Pública de Drones da Carolina do Sul, que os legisladores aprovaram em 2026. O projeto introduziria restrições adicionais de voo, fortaleceria as proteções para operações de segurança pública com drones e abordaria a fiscalização do combate aos drones.\nÀ medida que a polícia e os bombeiros expandem os seus programas de drones, proteger essas aeronaves contra interferências está a tornar-se uma importante consideração de segurança pública. A legislação autorizaria agências policiais e correcionais qualificadas a usar tecnologia de detecção e mitigação de drones dentro dos limites da lei federal. A proposta da Carolina do Sul destaca um desafio regulatório mais amplo enfrentado pela indústria comercial de drones."
+},
+{
+"id": "f7fd85c8c401fe",
+"t": "Persona AI traz experiência calma para startups humanóides",
+"r": "A nova startup de robótica Persona AI está provocando humanóides comerciais que podem desempenhar várias funções.",
+"u": "https://spectrum.ieee.org/persona-ai-radford-pratt/particle-1?itm_source=summaries&itm_medium=ieee-spectrum&itm_campaign=summary-particle-1&itm_content=summary-exploits",
+"f": "IEEE Spectrum",
+"s": "spectrum.ieee.org",
+"i": "https://spectrum.ieee.org/media-library/image.png?id=52515062&width=1200&height=600&coordinates=0%2C158%2C0%2C159",
+"d": "2026-12-26T20:23-03:00",
+"c": [
+"humanoides",
+"negocios"
+],
+"l": 0,
+"to": "Persona AI Brings Calm Experience to Humanoid Startups",
+"lg": "en",
+"p": 5.6,
+"cr": 3,
+"cv": "IEEE Spectrum",
+"mx": 1,
+"rx": "A nova startup de robótica Persona AI está provocando humanóides comerciais que podem desempenhar várias funções."
 },
 {
 "id": "4844d53089a403",
@@ -4471,7 +4535,7 @@
 "u": "https://udn.com/news/story/7240/9961339?from=udn-relatednews_ch2",
 "f": "UDN",
 "s": "udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-12-24T14:20-03:00",
 "c": [
 "negocios"
@@ -13096,6 +13160,27 @@
 "rx": "Você pode ver artigos sobre economia coreana com mais frequência nas pesquisas do Google. A parede exterior da grande torre logística da fábrica da Hyundai Motor Company em Ulsan foi transformada num espaço de arte multimédia. Desde Fevereiro passado, a fábrica da Hyundai Motor Company em Ulsan gastou 6,7 mil milhões de won para remodelar a parede exterior da torre logística onde os veículos de produção são temporariamente armazenados. A Air Busan anunciou que venderá descontos especiais em todas as passagens aéreas internacionais durante 7 dias a partir do dia 23. O preço especial da passagem aérea é baseado na tarifa total de ida, incluindo sobretaxa de combustível e taxa de uso das instalações aeroportuárias, KRW 92.900 para rotas no Japão e KRW 109.900 para rotas no Nordeste da Ásia... No dia 23, a Korea Exchange doou 100.000 briquetes para os carentes da área de Busan e realizou trabalho voluntário para entrega de briquetes. Cerca de 20 executivos e funcionários, incluindo o presidente da Korea Exchange, Jeong Eun-bo, visitaram pessoalmente famílias vulneráveis ​​em Beomil-dong, Dong-gu, Busan para fornecer briquetes..."
 },
 {
+"id": "4d82a70433dead",
+"t": "ROBÔ DE BLAST PAINT AUTÔNOMO (38580) : siret, sirene, TVA, bilan gratuit...",
+"r": "Sentença que pronuncia liquidação judicial com atividade continuada autorizada até 31 de outubro de 2026, nomeando o liquidante Selarl Berthelot & Associés Representantes Judiciais Tomados na minha pessoa Berthelot 16 rue Général Mangin 38100 Grenoble, e pondo fim à missão do administrador Selas Aj Up, Tomados na…",
+"u": "https://entreprises.lefigaro.fr/autonomous-mobile-blast-paint-robot-38/entreprise-830865861",
+"f": "Figaro Entreprises",
+"s": "entreprises.lefigaro.fr",
+"i": "",
+"d": "2026-12-23T07:03-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "AUTONOMOUS MOBILE BLAST PAINT ROBOT (38580) : siret, siren, TVA, bilan gratuit...",
+"lg": "en",
+"p": 3.8,
+"cr": 3,
+"cv": "Le Figaro",
+"mx": 1,
+"rx": "Sentença que pronuncia liquidação judicial com atividade continuada autorizada até 31 de outubro de 2026, nomeando o liquidante Selarl Berthelot & Associés Representantes Judiciais Tomados na minha pessoa Berthelot 16 rue Général Mangin 38100 Grenoble, e pondo fim à missão do administrador Selas Aj Up, Tomados na minha pessoa Guillaume Cadeau 5 lugar Robert Schuman 38000 Grenoble.\nComentário: Sentença que pronuncia liquidação judicial com continuidade de atividade autorizada até 31 de outubro de 2026, nomeando o liquidante Selarl Berthelot & Associés - Representantes Judiciais Tomados na minha pessoa Berthelot 16 rue Général Mangin 38100 Grenoble, e pondo fim à missão do administrador Selas Aj Up, Tomado na minha pessoa Guillaume Housse 5 lugar Robert Schuman 38000Grenoble."
+},
+{
 "id": "4c8750d7ddc34c",
 "t": "A fábrica de robôs médicos Changlian Technology entrou no gabinete no dia 24 para lutar pelas perdas em 2028",
 "r": "A Changlian Technology, fabricante de robôs médicos inteligentes, será listada no IPO no dia 24 a um preço de referência de NT$ 46 por ação. O presidente Li Youzheng disse que cerca de 100 robôs de assistência médica foram enviados este ano. No quarto trimestre do próximo ano, espera-se a produção em massa de robôs de…",
@@ -15874,7 +15959,7 @@
 "u": "https://udn.com/news/story/7251/9955308",
 "f": "udn",
 "s": "udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-12-22T02:15-03:00",
 "c": [
 "espaco"
@@ -16196,7 +16281,7 @@
 "u": "https://money.udn.com/money/story/5612/9959025?from=edn_related_storybottom",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-12-22T20:00-03:00",
 "c": [
 "geral"
@@ -16254,7 +16339,7 @@
 "u": "https://udn.com/news/story/7240/9957044",
 "f": "udn",
 "s": "udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-12-22T23:14-03:00",
 "c": [
 "ia"
@@ -22028,7 +22113,7 @@
 "u": "https://www.cna.com.tw/news/afe/202612210231.aspx",
 "f": "中央社 CNA",
 "s": "cna.com.tw",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
 "d": "2026-12-21T06:45-03:00",
 "c": [
 "quadrupedes",
@@ -22233,7 +22318,7 @@
 "u": "https://money.udn.com/money/story/5607/9954956?from=edn_related_storybottom",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-12-21T08:00-03:00",
 "c": [
 "negocios",
@@ -22518,7 +22603,7 @@
 "u": "https://money.udn.com/money/story/5612/9954855?from=edn_related_storybottom",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-12-21T07:00-03:00",
 "c": [
 "industriais"
@@ -30229,6 +30314,27 @@
 "rx": "A Movu Robotics disse este mês que a Jungheinrich será o integrador preferido para seus ônibus. A Movu também se tornou um fornecedor preferencial da Jungheinrich. “Os sistemas de transporte de quatro vias combinam cada vez mais armazenamento de alta densidade com outras funcionalidades, como reabastecimento de processos de coleta e sequenciamento de mercadorias para envio just in time, tudo dentro do mesmo espaço”, afirmou Noë van Bergen, diretor de estratégia da Movu Robotics.\nParceria para facilitar a integração de sistemas completos A Movu Robotics e a Jungheinrich afirmaram que a sua parceria torna os armazéns shuttle mais rápidos de planear, mais fáceis de integrar e mais eficientes de operar. Os sistemas de transporte da Movu Robotics já contam com a confiança de mais de 200 armazéns e são utilizados em vários projetos de clientes da Jungheinrich na Europa e na América do Norte."
 },
 {
+"id": "5d06256109e38d",
+"t": "Bebês Robôs: Fofos ou Assustadores?",
+"r": "Tem havido uma proliferação de crianças robôs nos últimos anos. Diga-nos o que você acha que é o mais legal, o mais fofo e o mais assustador",
+"u": "https://spectrum.ieee.org/robot-babies-cute-or-creepy/particle-1?itm_source=summaries",
+"f": "IEEE Spectrum",
+"s": "spectrum.ieee.org",
+"i": "https://spectrum.ieee.org/media-library/the-telenoid-r1-created-at-osaka-university-is-a-telepresence-robot-that-reproduces-the-voice-and-movements-of-a-remote-operat.jpg?id=25627396&width=980",
+"d": "2026-12-20T18:26-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "Robot Babies: Cute or Creepy?",
+"lg": "en",
+"p": 4.8,
+"cr": 3,
+"cv": "IEEE Spectrum",
+"mx": 1,
+"rx": "Tem havido uma proliferação de crianças robôs nos últimos anos. Diga-nos o que você acha que é o mais legal, o mais fofo e o mais assustador"
+},
+{
 "id": "705eaebb027017",
 "t": "Fumaça espessa pode ser vista a 26 quilômetros de distância⋯Fangyuan Fábrica de Tecnologia de Proteção Ambiental, Drone de Incêndio e Robô de Ajuda em Desastres",
 "r": "Um incêndio ocorreu em uma empresa de reciclagem de plástico na Zona Industrial de Fangyuan, Changhua, e a fumaça preta era claramente visível a 26 quilômetros de distância. Um incêndio ocorreu ontem à tarde em uma empresa de tecnologia ecologicamente correta envolvida na reciclagem de plástico na Zona Industrial de…",
@@ -36640,7 +36746,7 @@
 "u": "https://udn.com/news/story/7240/9948953",
 "f": "UDN",
 "s": "udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-12-18T05:57-03:00",
 "c": [
 "ia",
@@ -37015,7 +37121,7 @@
 "u": "https://www.cna.com.tw/news/afe/202612180124.aspx",
 "f": "中央社 CNA",
 "s": "cna.com.tw",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
 "d": "2026-12-18T02:22-03:00",
 "c": [
 "negocios",
@@ -37559,6 +37665,36 @@
 "id": "79f2890cda071f"
 }
 ]
+},
+{
+"id": "a91aaf5db579fd",
+"t": "Os pedidos disponíveis da Dongtai atingiram um recorde e expandiram componentes de robôs com refrigeração líquida de IA e equipamentos de processamento eletrônico | Sankei",
+"r": "Ansioso pela operação do negócio de equipamentos de processamento de materiais eletrônicos, Dongtai destacou que as máquinas de perfuração de PCB de alta qualidade se tornaram a força principal e os clientes reservaram antecipadamente a capacidade de produção plurianual. A capacidade de produção estará totalmente…",
+"u": "https://www.cna.com.tw/news/afe/202612180213.aspx",
+"f": "中央社 CNA",
+"s": "cna.com.tw",
+"i": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
+"d": "2026-12-18T05:30-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "東台在手訂單創高擴AI液冷機器人元件及電子加工設備| 產經",
+"lg": "en",
+"p": 6.3,
+"o": [
+{
+"f": "經濟日報",
+"u": "https://money.udn.com/money/story/5612/9948897",
+"s": "money.udn.com",
+"id": "ee653c4e206b8a"
+}
+],
+"cr": 3,
+"cv": "CNA Taiwan",
+"mx": 2,
+"rx": "Ansioso pela operação do negócio de equipamentos de processamento de materiais eletrônicos, Dongtai destacou que as máquinas de perfuração de PCB de alta qualidade se tornaram a força principal e os clientes reservaram antecipadamente a capacidade de produção plurianual. A capacidade de produção estará totalmente carregada em 2027, e a visibilidade de algumas demandas de clientes não será até o primeiro semestre de 2028. Nas aplicações de processamento de metal, Yan Lu destacou que a Dongtai aumentou seu impulso no recebimento de pedidos de máquinas-ferramentas relacionadas a semicondutores. Este ano, os semicondutores representaram mais de 20% dos pedidos recebidos no negócio de máquinas-ferramenta, tornando-se a segunda maior indústria receptora de pedidos no negócio de máquinas-ferramenta.\nNa divisão de manufatura de alta tecnologia, Dongtai destacou que continua a se concentrar nas áreas de máquinas-ferramentas e manufatura aditiva. Sua subsidiária Dongtai Technology é baseada no layout global do negócio de máquinas de perfuração de placas de circuito impresso, aprofunda a tecnologia de processamento e inspeção de alta precisão, expande ativamente o mercado de placas transportadoras de IC de alta qualidade e equipamentos relacionados a embalagens avançadas de semicondutores e fortalece o posicionamento de mercado da Dongtai Technology na cadeia de suprimentos de IA e semicondutores.",
+"cur": 1
 },
 {
 "id": "5636d31f38ee5d",
@@ -38850,36 +38986,6 @@
 "cr": 3,
 "cv": "Robot Newspaper",
 "mx": 3
-},
-{
-"id": "a91aaf5db579fd",
-"t": "Os pedidos disponíveis da Dongtai atingiram um recorde e expandiram componentes de robôs com refrigeração líquida de IA e equipamentos de processamento eletrônico | Sankei",
-"r": "Ansioso pela operação do negócio de equipamentos de processamento de materiais eletrônicos, Dongtai destacou que as máquinas de perfuração de PCB de alta qualidade se tornaram a força principal e os clientes reservaram antecipadamente a capacidade de produção plurianual. A capacidade de produção estará totalmente…",
-"u": "https://www.cna.com.tw/news/afe/202612180213.aspx",
-"f": "中央社 CNA",
-"s": "cna.com.tw",
-"i": "",
-"d": "2026-12-18T05:30-03:00",
-"c": [
-"geral"
-],
-"l": 0,
-"to": "東台在手訂單創高擴AI液冷機器人元件及電子加工設備| 產經",
-"lg": "en",
-"p": 5.3,
-"o": [
-{
-"f": "經濟日報",
-"u": "https://money.udn.com/money/story/5612/9948897",
-"s": "money.udn.com",
-"id": "ee653c4e206b8a"
-}
-],
-"cr": 3,
-"cv": "CNA Taiwan",
-"mx": 1,
-"rx": "Ansioso pela operação do negócio de equipamentos de processamento de materiais eletrônicos, Dongtai destacou que as máquinas de perfuração de PCB de alta qualidade se tornaram a força principal e os clientes reservaram antecipadamente a capacidade de produção plurianual. A capacidade de produção estará totalmente carregada em 2027, e a visibilidade de algumas demandas de clientes não será até o primeiro semestre de 2028. Nas aplicações de processamento de metal, Yan Lu destacou que a Dongtai aumentou seu impulso no recebimento de pedidos de máquinas-ferramentas relacionadas a semicondutores. Este ano, os semicondutores representaram mais de 20% dos pedidos recebidos no negócio de máquinas-ferramenta, tornando-se a segunda maior indústria receptora de pedidos no negócio de máquinas-ferramenta.\nNa divisão de manufatura de alta tecnologia, Dongtai destacou que continua a se concentrar nas áreas de máquinas-ferramentas e manufatura aditiva. Sua subsidiária Dongtai Technology é baseada no layout global do negócio de máquinas de perfuração de placas de circuito impresso, aprofunda a tecnologia de processamento e inspeção de alta precisão, expande ativamente o mercado de placas transportadoras de IC de alta qualidade e equipamentos relacionados a embalagens avançadas de semicondutores e fortalece o posicionamento de mercado da Dongtai Technology na cadeia de suprimentos de IA e semicondutores.",
-"cur": 1
 },
 {
 "id": "1d8e37f227db25",
@@ -43232,7 +43338,7 @@
 "u": "https://money.udn.com/money/story/5603/9947362",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-12-17T15:12-03:00",
 "c": [
 "geral"
@@ -50047,7 +50153,7 @@
 "u": "https://udn.com/news/story/7252/9944212",
 "f": "UDN",
 "s": "udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-12-16T06:24-03:00",
 "c": [
 "humanoides"
@@ -57195,7 +57301,7 @@
 "u": "https://money.udn.com/money/story/5612/9944025?from=edn_related_storybottom",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-12-15T13:00-03:00",
 "c": [
 "geral"
@@ -67734,7 +67840,7 @@
 "u": "https://money.udn.com/money/story/11074/9937683?from=edn_stock_index",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-12-13T13:39-03:00",
 "c": [
 "industriais"
@@ -89129,7 +89235,7 @@
 "u": "https://money.udn.com/money/story/5612/9930630?from=edn_related_storybottom",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-12-08T18:00-03:00",
 "c": [
 "geral"
@@ -89998,7 +90104,7 @@
 "u": "https://money.udn.com/money/story/5612/9930062?from=edn_related_storybottom",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-12-08T13:00-03:00",
 "c": [
 "humanoides",
@@ -111083,6 +111189,36 @@
 ]
 },
 {
+"id": "6929b30d348ab7",
+"t": "KPMG: Empresas com aplicação em larga escala de robôs inteligentes devem prestar atenção a 3 contas | Sankei",
+"r": "Chen Qikai, apresentador da KPMG Anhou Jianye Industrial Industry, disse hoje em uma sessão de compartilhamento de mídia que, com o desenvolvimento da IA, a competição por robôs humanóides está passando da exibição completa da máquina para a comercialização e produção em massa em grande escala. A cadeia de valor…",
+"u": "https://www.cna.com.tw/news/afe/202612030213.aspx",
+"f": "中央社 CNA",
+"s": "cna.com.tw",
+"i": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
+"d": "2026-12-03T05:36-03:00",
+"c": [
+"ia",
+"humanoides"
+],
+"l": 0,
+"to": "KPMG：智慧機器人規模化應用企業留意3本帳| 產經",
+"lg": "en",
+"p": 7.1,
+"cr": 3,
+"cv": "CNA Taiwan",
+"mx": 2,
+"rx": "Chen Qikai, apresentador da KPMG Anhou Jianye Industrial Industry, disse hoje em uma sessão de compartilhamento de mídia que, com o desenvolvimento da IA, a competição por robôs humanóides está passando da exibição completa da máquina para a comercialização e produção em massa em grande escala. A cadeia de valor industrial também se estenderá desde a fabricação completa de máquinas até elos-chave, como juntas de potência, redutores, servomotores e acionamentos, sensores, visão mecânica, computadores industriais e plataformas de computação de IA.\nEm segundo lugar, no que diz respeito às contas fiscais relacionadas com a estratégia fiscal, Ye Jianlang, contabilista do Departamento Fiscal da KPMG Anhou Jianye, disse que quando as empresas planeiam investimentos no estrangeiro, podem avaliar simultaneamente as isenções de imposto sobre o rendimento, isenções fiscais e subsídios de I&D fornecidos por vários países para a produção de alta tecnologia, indústrias de IA e equipamentos inteligentes, e incorporá-los na tomada de decisões.",
+"o": [
+{
+"f": "經濟日報",
+"u": "https://money.udn.com/money/amp/story/5612/9918410",
+"s": "money.udn.com",
+"id": "a38e9324235a81"
+}
+]
+},
+{
 "id": "72bfc85bda1d09",
 "t": "Dançando, conversando... Robôs humanóides estacionados na vila de saúde de Chang Gung",
 "r": "Taiwan entrou numa sociedade superenvelhecida e tem escassez de mão-de-obra para cuidados médicos. Os robôs podem se tornar assistentes poderosos da equipe médica? O Sistema Médico Memorial Chang Gung exibiu ontem quatro robôs médicos na Exposição de Tecnologia Médica, entre os quais o robô humanóide \"Xiao Qi\" atraiu…",
@@ -111707,36 +111843,6 @@
 "u": "https://dbr.donga.com/kfocus/view/article_no/4101",
 "s": "dbr.donga.com",
 "id": "12e0b9339f597f"
-}
-]
-},
-{
-"id": "6929b30d348ab7",
-"t": "KPMG: Empresas com aplicação em larga escala de robôs inteligentes devem prestar atenção a 3 contas | Sankei",
-"r": "Chen Qikai, apresentador da KPMG Anhou Jianye Industrial Industry, disse hoje em uma sessão de compartilhamento de mídia que, com o desenvolvimento da IA, a competição por robôs humanóides está passando da exibição completa da máquina para a comercialização e produção em massa em grande escala. A cadeia de valor…",
-"u": "https://www.cna.com.tw/news/afe/202612030213.aspx",
-"f": "中央社 CNA",
-"s": "cna.com.tw",
-"i": "",
-"d": "2026-12-03T05:36-03:00",
-"c": [
-"ia",
-"humanoides"
-],
-"l": 0,
-"to": "KPMG：智慧機器人規模化應用企業留意3本帳| 產經",
-"lg": "en",
-"p": 6.1,
-"cr": 3,
-"cv": "CNA Taiwan",
-"mx": 1,
-"rx": "Chen Qikai, apresentador da KPMG Anhou Jianye Industrial Industry, disse hoje em uma sessão de compartilhamento de mídia que, com o desenvolvimento da IA, a competição por robôs humanóides está passando da exibição completa da máquina para a comercialização e produção em massa em grande escala. A cadeia de valor industrial também se estenderá desde a fabricação completa de máquinas até elos-chave, como juntas de potência, redutores, servomotores e acionamentos, sensores, visão mecânica, computadores industriais e plataformas de computação de IA.\nEm segundo lugar, no que diz respeito às contas fiscais relacionadas com a estratégia fiscal, Ye Jianlang, contabilista do Departamento Fiscal da KPMG Anhou Jianye, disse que quando as empresas planeiam investimentos no estrangeiro, podem avaliar simultaneamente as isenções de imposto sobre o rendimento, isenções fiscais e subsídios de I&D fornecidos por vários países para a produção de alta tecnologia, indústrias de IA e equipamentos inteligentes, e incorporá-los na tomada de decisões.",
-"o": [
-{
-"f": "經濟日報",
-"u": "https://money.udn.com/money/amp/story/5612/9918410",
-"s": "money.udn.com",
-"id": "a38e9324235a81"
 }
 ]
 },
@@ -118022,6 +118128,35 @@
 "rx": "Planta de produção de redutores e atuadores da SBB Tech localizada em Ipjang-myeon, Cheonan-si, Chungcheongnam-do. As empresas japonesas assumiram a liderança ao localizar com sucesso redutores harmônicos pela primeira vez na Coreia."
 },
 {
+"id": "8e2a4feff1b1f3",
+"t": "As ações de Taiwan abriram em alta, mas fecharam em queda de 288 pontos, as ações do conceito de robô se fortaleceram | Títulos",
+"r": "As principais ações de valor foram mistas. TSMC subiu 30 yuans para fechar em 2.310 yuans, ou 1,32%; MediaTek caiu 235 yuans, para fechar em 3.925 yuans, ou 5,65%; A Delta Electronics caiu. 40 yuans, fechando em 1.125 yuans, uma queda de 3,43%, Hon Hai caiu 2,5 yuans, fechando em 224 yuans, uma queda de 1,1%, Quanta…",
+"u": "https://www.cna.com.tw/news/afe/202612020165.aspx",
+"f": "中央社 CNA",
+"s": "cna.com.tw",
+"i": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
+"d": "2026-12-02T03:13-03:00",
+"c": [
+"negocios"
+],
+"l": 0,
+"to": "台股開高走低收跌288點機器人概念股走強| 證券",
+"lg": "en",
+"p": 6.3,
+"cr": 3,
+"cv": "CNA Taiwan",
+"mx": 2,
+"rx": "As principais ações de valor foram mistas. TSMC subiu 30 yuans para fechar em 2.310 yuans, ou 1,32%; MediaTek caiu 235 yuans, para fechar em 3.925 yuans, ou 5,65%; A Delta Electronics caiu. 40 yuans, fechando em 1.125 yuans, uma queda de 3,43%, Hon Hai caiu 2,5 yuans, fechando em 224 yuans, uma queda de 1,1%, Quanta caiu 3 yuans, fechando em 273,5 yuans, uma queda de 1,08%.\nAlgumas ações de conceitos de robôs tiveram um forte desempenho, com Bintai e Gongzhun fechando em seu limite diário de 30,9 yuans e 71 yuans, respectivamente; A Dayin Microsystems atingiu seu limite diário de 231 yuans e fechou em 223 yuans, um aumento de 6,19%. Mengli subiu 7,5 yuans, fechando em 170,5 yuans, um aumento de 4,6%.",
+"o": [
+{
+"f": "經濟日報",
+"u": "https://money.udn.com/money/amp/story/5607/9915631",
+"s": "money.udn.com",
+"id": "0c8ba2ed7edd10"
+}
+]
+},
+{
 "id": "fa8d3be7e195b7",
 "t": "Batalha feroz global no mercado de robôs: Associação de Máquinas: Transformação em direção a alto valor agregado | Sankei",
 "r": "Observando o impacto dos resultados da investigação tarifária 301 dos EUA na indústria de máquinas, Zhuang Dali disse que as tarifas são relativas. Se a taxa de imposto de Taiwan for a mesma dos países rivais e o ponto de partida da concorrência for o mesmo, será acompanhado para ver se a taxa tarifária é repassada…",
@@ -119295,35 +119430,6 @@
 "cv": "Liberty Times",
 "mx": 1,
 "rx": "A startup americana de robótica “Figure AI” anunciou recentemente a aposentadoria de seu robô humanóide “Figure 02”, enviando-o para a fornalha, em homenagem ao final do clássico filme de ficção científica de 1991 “Terminator 2: Judgment Day”. O robô humanóide “Figura 02” entra na fornalha de diferentes maneiras. Na imagem, o robô humanóide aposentado “Figura 02” homenageia o clássico filme O Exterminador do Futuro, pisando em um gancho de corrente para entrar na fornalha.\nA empresa \"Figure AI\" convidou o astro de Hollywood Arnold Schwarzenegger para testemunhar, e ele pessoalmente apertou o botão para enviar um dos robôs humanóides \"Figura 02\" para a fornalha."
-},
-{
-"id": "8e2a4feff1b1f3",
-"t": "As ações de Taiwan abriram em alta, mas fecharam em queda de 288 pontos, as ações do conceito de robô se fortaleceram | Títulos",
-"r": "As principais ações de valor foram mistas. TSMC subiu 30 yuans para fechar em 2.310 yuans, ou 1,32%; MediaTek caiu 235 yuans, para fechar em 3.925 yuans, ou 5,65%; A Delta Electronics caiu. 40 yuans, fechando em 1.125 yuans, uma queda de 3,43%, Hon Hai caiu 2,5 yuans, fechando em 224 yuans, uma queda de 1,1%, Quanta…",
-"u": "https://www.cna.com.tw/news/afe/202612020165.aspx",
-"f": "中央社 CNA",
-"s": "cna.com.tw",
-"i": "",
-"d": "2026-12-02T03:13-03:00",
-"c": [
-"negocios"
-],
-"l": 0,
-"to": "台股開高走低收跌288點機器人概念股走強| 證券",
-"lg": "en",
-"p": 5.3,
-"cr": 3,
-"cv": "CNA Taiwan",
-"mx": 1,
-"rx": "As principais ações de valor foram mistas. TSMC subiu 30 yuans para fechar em 2.310 yuans, ou 1,32%; MediaTek caiu 235 yuans, para fechar em 3.925 yuans, ou 5,65%; A Delta Electronics caiu. 40 yuans, fechando em 1.125 yuans, uma queda de 3,43%, Hon Hai caiu 2,5 yuans, fechando em 224 yuans, uma queda de 1,1%, Quanta caiu 3 yuans, fechando em 273,5 yuans, uma queda de 1,08%.\nAlgumas ações de conceitos de robôs tiveram um forte desempenho, com Bintai e Gongzhun fechando em seu limite diário de 30,9 yuans e 71 yuans, respectivamente; A Dayin Microsystems atingiu seu limite diário de 231 yuans e fechou em 223 yuans, um aumento de 6,19%. Mengli subiu 7,5 yuans, fechando em 170,5 yuans, um aumento de 4,6%.",
-"o": [
-{
-"f": "經濟日報",
-"u": "https://money.udn.com/money/amp/story/5607/9915631",
-"s": "money.udn.com",
-"id": "0c8ba2ed7edd10"
-}
-]
 },
 {
 "id": "2745c94b1f4c77",
@@ -124242,13 +124348,43 @@
 "rx": "O Silicon Valley Humanoids Summit será realizado de 01/12 a 02/12. Além da estreia confirmada do robô humanóide Optimus da Tesla, os principais fabricantes de componentes relacionados a robôs também estão participando do evento, o que inspirou ações globais de conceitos de robôs humanóides e ações de componentes a se recuperarem fortemente nos últimos dias, e também impulsionou a recuperação do desempenho dos três principais índices de robôs do mundo.\nEntre eles, segundo as estatísticas, em 30/11, o índice japonês AI Robot subiu 10,32% na semana passada. Zhuang Weixiang, gerente do ETF Taishin Japan AI Robot (009837), disse que os robôs estão entrando na era da \"produção em massa\". Não importa o quanto as marcas globais de robôs concorram, elas acabarão por ser altamente dependentes do fornecimento japonês de componentes de precisão de alta qualidade, o que contribui para o bom desempenho do preço das ações de médio a longo prazo do ETF Japonês de Robôs."
 },
 {
+"id": "69a941a84d5644",
+"t": "China impõe controles de exportação para alguns robôs com pernas, o preço das ações da Yushu Technology cai | Através do Estreito",
+"r": "(Agência Central de Notícias, Taipei, 1º) O Ministério do Comércio e a Administração Geral das Alfândegas da China anunciaram ontem que implementarão controles de exportação em alguns itens relacionados a robôs com pernas. A Yushu Technology, listada em Xangai e que desenvolve e produz robôs, caiu hoje, fechando em…",
+"u": "https://www.cna.com.tw/news/acn/202612010238.aspx",
+"f": "中央社 CNA",
+"s": "cna.com.tw",
+"i": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
+"d": "2026-12-01T06:05-03:00",
+"c": [
+"quadrupedes",
+"negocios"
+],
+"l": 0,
+"to": "中國對部分腿式機器人實施出口管制宇樹科技股價下挫| 兩岸",
+"lg": "en",
+"p": 7.1,
+"o": [
+{
+"f": "經濟日報",
+"u": "https://money.udn.com/money/story/5603/9913604",
+"s": "money.udn.com",
+"id": "af62cc70599268"
+}
+],
+"cr": 3,
+"cv": "CNA Taiwan",
+"mx": 2,
+"rx": "(Agência Central de Notícias, Taipei, 1º) O Ministério do Comércio e a Administração Geral das Alfândegas da China anunciaram ontem que implementarão controles de exportação em alguns itens relacionados a robôs com pernas. A Yushu Technology, listada em Xangai e que desenvolve e produz robôs, caiu hoje, fechando em queda de 8,04%. O Ministério do Comércio e a Administração Geral das Alfândegas da China emitiram ontem um anúncio, dizendo que, para salvaguardar a segurança e os interesses nacionais, decidiram implementar controlos de exportação em alguns itens relacionados com robôs com pernas.\nUm porta-voz do Ministério do Comércio chinês disse ontem que as medidas envolvem itens que podem ser usados ​​em campos militares, como reconhecimento e eliminação de explosivos (ou eliminação de bombas). São obviamente produtos de dupla utilização e a China implementou controlos de exportação sobre eles de acordo com leis e regulamentos, o que está em linha com as práticas internacionais comuns. O objetivo é salvaguardar a segurança e os interesses nacionais e cumprir obrigações internacionais, como a não proliferação."
+},
+{
 "id": "baaf9a728e3653",
 "t": "Robôs controlados por Lu têm vantagens na exportação para Shanghai Banking Corporation, Dayin Micro e Futian | Indústria de Tecnologia | Indústria e Economia",
 "r": "A China continental anunciou controles sobre a exportação de alguns robôs com pernas e componentes-chave. A cadeia global de fornecimento de robôs está enfrentando uma reorganização. Espera-se que os três principais fabricantes taiwaneses, Shangyin (2049), Dayinwei e Futian, aproveitem as oportunidades de negócios de…",
 "u": "https://udn.com/news/story/7240/9914208",
 "f": "UDN",
 "s": "udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-12-01T16:25-03:00",
 "c": [
 "quadrupedes"
@@ -124277,7 +124413,7 @@
 "u": "https://money.udn.com/money/story/5612/9914212",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://udn.com/static/img/UDN_BABY.png",
+"i": "https://money.udn.com/static/img/moneyudn.jpg",
 "d": "2026-12-01T16:25-03:00",
 "c": [
 "quadrupedes"
@@ -124615,36 +124751,6 @@
 "id": "e50e15c93db746"
 }
 ]
-},
-{
-"id": "69a941a84d5644",
-"t": "China impõe controles de exportação para alguns robôs com pernas, o preço das ações da Yushu Technology cai | Através do Estreito",
-"r": "(Agência Central de Notícias, Taipei, 1º) O Ministério do Comércio e a Administração Geral das Alfândegas da China anunciaram ontem que implementarão controles de exportação em alguns itens relacionados a robôs com pernas. A Yushu Technology, listada em Xangai e que desenvolve e produz robôs, caiu hoje, fechando em…",
-"u": "https://www.cna.com.tw/news/acn/202612010238.aspx",
-"f": "中央社 CNA",
-"s": "cna.com.tw",
-"i": "",
-"d": "2026-12-01T06:05-03:00",
-"c": [
-"quadrupedes",
-"negocios"
-],
-"l": 0,
-"to": "中國對部分腿式機器人實施出口管制宇樹科技股價下挫| 兩岸",
-"lg": "en",
-"p": 6.1,
-"o": [
-{
-"f": "經濟日報",
-"u": "https://money.udn.com/money/story/5603/9913604",
-"s": "money.udn.com",
-"id": "af62cc70599268"
-}
-],
-"cr": 3,
-"cv": "CNA Taiwan",
-"mx": 1,
-"rx": "(Agência Central de Notícias, Taipei, 1º) O Ministério do Comércio e a Administração Geral das Alfândegas da China anunciaram ontem que implementarão controles de exportação em alguns itens relacionados a robôs com pernas. A Yushu Technology, listada em Xangai e que desenvolve e produz robôs, caiu hoje, fechando em queda de 8,04%. O Ministério do Comércio e a Administração Geral das Alfândegas da China emitiram ontem um anúncio, dizendo que, para salvaguardar a segurança e os interesses nacionais, decidiram implementar controlos de exportação em alguns itens relacionados com robôs com pernas.\nUm porta-voz do Ministério do Comércio chinês disse ontem que as medidas envolvem itens que podem ser usados ​​em campos militares, como reconhecimento e eliminação de explosivos (ou eliminação de bombas). São obviamente produtos de dupla utilização e a China implementou controlos de exportação sobre eles de acordo com leis e regulamentos, o que está em linha com as práticas internacionais comuns. O objetivo é salvaguardar a segurança e os interesses nacionais e cumprir obrigações internacionais, como a não proliferação."
 },
 {
 "id": "9e768fed228283",
