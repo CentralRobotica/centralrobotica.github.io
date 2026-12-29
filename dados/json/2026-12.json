@@ -101,7 +101,8 @@
 "i": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/29/d98e2092-a95e-462d-9da0-ce8b0a074c64_d3016ec5.jpg?itok=tn2rHO_W&v=1798555800",
 "d": "2026-12-29T11:50-03:00",
 "c": [
-"drones"
+"drones",
+"logistica"
 ],
 "l": 1,
 "to": "Hong Kong showcases heavy-lift cargo drones as part of low-altitude economy push",
@@ -237,7 +238,7 @@
 "p": 9.3,
 "cr": 2,
 "cv": "IT之家 (IThome)",
-"mx": 1,
+"mx": 2,
 "rx": "A IT House informou em 29 de dezembro que o fabricante de hardware de código aberto Radxa anunciou ontem o lançamento do kit de desenvolvimento de robô bípede de código aberto mcDuck e o abriu para pré-venda, com um preço de pré-venda de 2.499 yuans. Segundo relatos, o mcDuck é um kit de desenvolvimento de robô bípede com 15 graus de liberdade. O controle principal utiliza placa-mãe Renesas ZERO 3W, equipada com processador Rockchip RK3566 quad-core Cortex-A55, NPU 0.8 TOPS integrado, Wi-Fi 6 onboard e Bluetooth 5.4.\nO kit também é equipado com câmera Renesas 8M 219, módulo de alcance ToF 2512, módulo IMU de seis eixos 2530 e microfones e alto-falantes duplos para formar um link completo de percepção e interação."
 },
 {
@@ -258,7 +259,7 @@
 "p": 9.3,
 "cr": 2,
 "cv": "IT之家 (IThome)",
-"mx": 1,
+"mx": 2,
 "rx": "A IT House informou em 29 de dezembro que a Zeroth Robot, uma subsidiária da Lexiang Technology, realizou hoje uma cerimônia de produção em massa e entrega off-line de 5.000 robôs humanóides em Suzhou. As autoridades afirmaram que este nó marca o Yuandian M1 como o primeiro robô humanóide de consumo do mundo a atingir esta escala de produção em massa.\nNa conferência de imprensa, Yuandian Robot também convidou a mídia e os usuários a entrar na fábrica de produção em massa de robôs humanóides autoconstruídos da Yuandian, tornando-se a primeira empresa de robôs humanóides de consumo no mundo a abrir sua fábrica de produção em massa autoconstruída para a mídia. Para referência, em janeiro deste ano, Yuandian lançou o robô humanóide M1 nos Estados Unidos. \"Zeroth lança o\" Realistic Wall-E Robot \": $ 5.599, pode mover coisas e ser um anfitrião\""
 },
 {
@@ -363,6 +364,35 @@
 "u": "https://dronelife.com/2026/12/29/ondas-secures-15-million-follow-on-order-for-ironwave-robotic-system/",
 "s": "dronelife.com",
 "id": "b50cd87324f315"
+}
+]
+},
+{
+"id": "daae567ec73b30",
+"t": "O grande avanço do robô YulongGong e o desempenho relacionado dobrarão o crescimento no próximo ano",
+"r": "A empresa revelou ontem (29) em coletiva de imprensa na França que o robô redutor humanóide passou da entrega de amostras para verificação para a própria etapa de recebimento de pedidos. Os pedidos foram obtidos e os envios começaram no primeiro semestre do próximo ano. Espera-se que o desempenho do redutor cresça…",
+"u": "https://money.udn.com/money/story/5710/9969314",
+"f": "經濟日報",
+"s": "money.udn.com",
+"i": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/29/35656419.jpg&M=1&s=Y&x=173&y=70&sw=840&sh=560&sl=W&fw=1050&exp=3600",
+"d": "2026-12-29T12:14-03:00",
+"c": [
+"humanoides"
+],
+"l": 0,
+"to": "宇隆攻機器人大突破 明年相關業績將倍數成長",
+"lg": "en",
+"p": 7.1,
+"cr": 3,
+"cv": "United Daily News",
+"mx": 1,
+"rx": "A empresa revelou ontem (29) em coletiva de imprensa na França que o robô redutor humanóide passou da entrega de amostras para verificação para a própria etapa de recebimento de pedidos. Os pedidos foram obtidos e os envios começaram no primeiro semestre do próximo ano. Espera-se que o desempenho do redutor cresça múltiplas vezes no próximo ano e 2028 entre em um período crítico de volume. Otimista em relação ao potencial explosivo do mercado de robôs humanóides, Yulon aprovou um plano redutor de despesas de capital de 500 milhões de RMB para a fábrica de Taiwan este ano, com o objetivo de aumentar a capacidade de produção anual para mais de 100.000 unidades para se preparar para a subsequente produção em massa em grande escala. O plano de fábrica de design dos EUA continua a ser cuidadosamente avaliado e o cronograma de investimento será determinado com base no layout de produção do cliente e na demanda do mercado.\nYulong destacou que o atual negócio de redutores ainda é dominado por braços robóticos industriais e aplicações de equipamentos industriais, enquanto os robôs humanóides são um importante mercado incremental.",
+"o": [
+{
+"f": "UDN",
+"u": "https://udn.com/news/story/7255/9969314?from=udn-catelistnews_ch2",
+"s": "udn.com",
+"id": "0cad16f5645574"
 }
 ]
 },
@@ -1111,27 +1141,6 @@
 "rx": "Comprar um servoconversor, um lote de sensores ou um palete de filme de embalagem significava um telefonema e um catálogo impresso. Hoje, a maior parte dessas informações está em sites públicos e muda a cada dia. Os distribuidores ajustam os preços de tabela, os fornecedores marcam as peças como fora de estoque e os concorrentes reformulam seus catálogos sem anunciá-lo. A coleta manual de dados públicos da web não ultrapassa um punhado de páginas.\nAs equipes responsáveis ​​seguem as regras: seguem o robots.txt e os termos de cada site, mantêm as taxas de solicitação modestas para não sobrecarregar o site e coletam apenas informações públicas, como preços, disponibilidade e descrições de produtos. Para empresas de robótica e automação, onde as peças percorrem uma cadeia longa e global, uma visão clara dos preços públicos e do stock é uma vantagem real."
 },
 {
-"id": "daae567ec73b30",
-"t": "O grande avanço do robô YulongGong e o desempenho relacionado dobrarão o crescimento no próximo ano",
-"r": "A empresa revelou ontem (29) em coletiva de imprensa na França que o robô redutor humanóide passou da entrega de amostras para verificação para a própria etapa de recebimento de pedidos. Os pedidos foram obtidos e os envios começaram no primeiro semestre do próximo ano. Espera-se que o desempenho do redutor cresça…",
-"u": "https://money.udn.com/money/story/5710/9969314",
-"f": "經濟日報",
-"s": "money.udn.com",
-"i": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/29/35656419.jpg&M=1&s=Y&x=173&y=70&sw=840&sh=560&sl=W&fw=1050&exp=3600",
-"d": "2026-12-29T12:14-03:00",
-"c": [
-"humanoides"
-],
-"l": 0,
-"to": "宇隆攻機器人大突破 明年相關業績將倍數成長",
-"lg": "en",
-"p": 5.6,
-"cr": 3,
-"cv": "United Daily News",
-"mx": 1,
-"rx": "A empresa revelou ontem (29) em coletiva de imprensa na França que o robô redutor humanóide passou da entrega de amostras para verificação para a própria etapa de recebimento de pedidos. Os pedidos foram obtidos e os envios começaram no primeiro semestre do próximo ano. Espera-se que o desempenho do redutor cresça múltiplas vezes no próximo ano e 2028 entre em um período crítico de volume. Otimista em relação ao potencial explosivo do mercado de robôs humanóides, Yulon aprovou um plano redutor de despesas de capital de 500 milhões de RMB para a fábrica de Taiwan este ano, com o objetivo de aumentar a capacidade de produção anual para mais de 100.000 unidades para se preparar para a subsequente produção em massa em grande escala. O plano de fábrica de design dos EUA continua a ser cuidadosamente avaliado e o cronograma de investimento será determinado com base no layout de produção do cliente e na demanda do mercado.\nYulong destacou que o atual negócio de redutores ainda é dominado por braços robóticos industriais e aplicações de equipamentos industriais, enquanto os robôs humanóides são um importante mercado incremental."
-},
-{
 "id": "baa933c604af46",
 "t": "Robô aguardando entrega... Governo prepara guia de segurança humanóide",
 "r": "O Ministério do Emprego e Trabalho e o Ministério do Comércio, Indústria e Energia prepararam e distribuíram um guia de segurança para promover a utilização de robôs humanóides em instalações industriais e garantir a segurança dos trabalhadores. Um robô humanóide programado para ser enviado do Campus Robotis realiza…",
@@ -1722,6 +1731,27 @@
 "rx": "O primeiro-ministro polaco, Donald Tusk, confirmou que o drone que caiu sobre o território polaco na noite de 26 de dezembro era russo. \"O Presidente Putin negou que o drone que caiu no nosso território fosse russo. Quero afirmar de forma inequívoca e decisiva que os nossos serviços confirmaram que se tratava de um drone russo\", disse Tusk antes da reunião de hoje do Conselho de Ministros, acrescentando que enviaria as provas recolhidas ao Kremlin. “As conclusões sobre o drone são inequívocas – explicou – com base na análise dos elementos estruturais recuperados no local do acidente é possível identificar esta estrutura como um drone de combate russo”."
 },
 {
+"id": "f3f573bf4a39c4",
+"t": "Preço e dados das ações da HORIZON ROBOTICS B (HRZRF)",
+"r": "Preço das ações HORIZON ROBOTICS B ao vivo, gráfico, preços históricos e números-chave do Markets Insider.",
+"u": "https://www.businessinsider.com/markets/stocks/hrzrf-stock",
+"f": "Business Insider",
+"s": "businessinsider.com",
+"i": "https://www.businessinsider.com/public/assets/logos/og-image-logo-social.png?v=2023-11",
+"d": "2026-12-29T10:51-03:00",
+"c": [
+"negocios"
+],
+"l": 0,
+"to": "HORIZON ROBOTICS B (HRZRF) Stock Price and Data",
+"lg": "en",
+"p": 4.8,
+"cr": 3,
+"cv": "Business Insider",
+"mx": 1,
+"rx": "Preço das ações HORIZON ROBOTICS B ao vivo, gráfico, preços históricos e números-chave do Markets Insider."
+},
+{
 "id": "e41027c3ccb6d3",
 "t": "Trump afirma que Cuba possui drones “inacreditavelmente sofisticados”. Eles podem ser comprados na Amazon",
 "r": "O presidente Donald Trump ordenou um ataque a Cuba nas primeiras horas da manhã de segunda-feira, depois de dizer que o país tinha armas “inacreditavelmente sofisticadas” que representavam uma “ameaça direta” aos EUA. Ele disse numa conferência de imprensa na sua propriedade em Mar-a-Lago, na Florida, que Cuba tem…",
@@ -1741,27 +1771,6 @@
 "cv": "The Independent",
 "mx": 1,
 "rx": "O presidente Donald Trump ordenou um ataque a Cuba nas primeiras horas da manhã de segunda-feira, depois de dizer que o país tinha armas “inacreditavelmente sofisticadas” que representavam uma “ameaça direta” aos EUA. Ele disse numa conferência de imprensa na sua propriedade em Mar-a-Lago, na Florida, que Cuba tem vindo a construir, desenvolver e testar armas perigosas, incluindo drones, torpedos e “mísseis ameaçadores e sistemas de ataque subaquático não tripulados”.\nMas os especialistas levantaram dúvidas sobre a natureza da ameaça representada por Cuba – e sobre as alegações feitas por Trump de que possuem armas perigosas. Trump disse que havia “fortes indícios” de que “algo teria acontecido em algum momento” em relação às armas. Mas Trump disse que algumas das armas vieram de fora de Cuba e foram “entregues lá” e que ele sabia das armas há “meses”."
-},
-{
-"id": "02a00aaab5b075",
-"t": "Parceiro de negócios financeiros, produção na Overland AI: trabalho com drone",
-"r": "Overland AI está contratando um parceiro de negócios financeiros para sua função de produção em Seattle, Washington. A função fica em Operações de Negócios e apoia o lado financeiro da atividade de produção da empresa. O corpo da postagem estava vazio, portanto, nenhuma obrigação ou requisito adicional foi declarado…",
-"u": "https://dronexl.co/jobs/overland-ai-finance-business-partner-production-5be477/",
-"f": "DroneXL",
-"s": "dronexl.co",
-"i": "",
-"d": "2026-12-29T11:12-03:00",
-"c": [
-"drones"
-],
-"l": 0,
-"to": "Finance Business Partner, Production at Overland AI: drone job",
-"lg": "en",
-"p": 4.8,
-"cr": 3,
-"cv": "DroneXL",
-"mx": 9,
-"rx": "Overland AI está contratando um parceiro de negócios financeiros para sua função de produção em Seattle, Washington. A função fica em Operações de Negócios e apoia o lado financeiro da atividade de produção da empresa. O corpo da postagem estava vazio, portanto, nenhuma obrigação ou requisito adicional foi declarado. Fonte: a postagem completa no quadro de empregos da Overland AI. DroneXL resume as vagas abertas com suas próprias palavras e links para a postagem do empregador; aplique lá. Verifique o pagamento, a localização e os requisitos no original antes de se inscrever."
 },
 {
 "id": "d99af02daf7c91",
@@ -1815,7 +1824,8 @@
 "i": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/29/35656944.jpg&M=1&s=Y&x=0&y=0&sw=1279&sh=853&exp=3600",
 "d": "2026-12-29T13:00-03:00",
 "c": [
-"geral"
+"medicina",
+"logistica"
 ],
 "l": 0,
 "to": "北榮手術器械回收 10台機器人接手",
@@ -1825,6 +1835,28 @@
 "cv": "United Daily News",
 "mx": 1,
 "rx": "O Taipei Wing General Hospital lançou ontem o \"Sistema de recuperação automática para carros em áreas contaminadas de salas de cirurgia\", introduzindo 10 robôs móveis autônomos (AMRs) para conectar 49 salas de cirurgia em série. Através do reconhecimento de imagem por IA, despacho inteligente e controle do elevador entre andares, é alcançada a recuperação automática de instrumentos pós-operatórios. Chen Weiming, reitor do Instituto de Educação de Taipei, disse que este projeto foi lançado em agosto de 2023. Após mais de três anos de pesquisa e desenvolvimento e cooperação entre equipes, o sonho finalmente se transformou em resultados práticos.\nChen Weiming disse que após cada operação, um grande número de instrumentos usados ​​deve ser transportado em caminhões até o centro de abastecimento para limpeza, desinfecção e esterilização. Agora, o novo sistema pode identificar a localização de veículos individuais por meio de IA, e o centro de controle envia robôs de forma inteligente para navegar de forma autônoma, evitar obstáculos, levantar veículos e completar o transporte entre pisos com controle de elevador."
+},
+{
+"id": "32c177039379a0",
+"t": "O plano de drones 'Elite 8' de US $ 11,7 bilhões de Pete Hegseth tem um problema: o Congresso não aprovou o dinheiro",
+"r": "O secretário da Defesa, Pete Hegseth, fixou um preço de 11,7 mil milhões de dólares na próxima vaga de drones do Pentágono. Em 15 de outubro, Hegseth disse aos executivos da defesa em Reston, Virgínia, que o Pentágono expandiria seu programa Drone Dominance para oito linhas de produtos. O programa começou como um…",
+"u": "https://fortune.com/2026/12/29/hegseth-elite-8-drone-dominance-funding-manufacturers/",
+"f": "Fortune",
+"s": "fortune.com",
+"i": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2311279776.jpg?resize=1200,600",
+"d": "2026-12-29T13:03-03:00",
+"c": [
+"drones",
+"negocios"
+],
+"l": 0,
+"to": "Pete Hegseth's $11.7 billion 'Elite 8' drone plan has a problem: Congress hasn’t approved the money",
+"lg": "en",
+"p": 4.8,
+"cr": 3,
+"cv": "Fortune",
+"mx": 1,
+"rx": "O secretário da Defesa, Pete Hegseth, fixou um preço de 11,7 mil milhões de dólares na próxima vaga de drones do Pentágono. Em 15 de outubro, Hegseth disse aos executivos da defesa em Reston, Virgínia, que o Pentágono expandiria seu programa Drone Dominance para oito linhas de produtos. O programa começou como um plano de cerca de US$ 1 bilhão para comprar drones de ataque baratos. O maior, de US$ 4,9 bilhões, é para sistemas anti-drones, de acordo com projeções orçamentárias divulgadas pelo Defense News.\nA administração solicitou 54,6 mil milhões de dólares para o seu esforço de guerra autónomo no exercício financeiro de 2027, com quase mil milhões de dólares vinculados a uma lei de reconciliação. Se esse projeto falhar, informou o Breaking Defense, o esforço poderá ficar com US$ 1 bilhão. O Pentágono já tentou comprar drones em alta velocidade antes."
 },
 {
 "id": "76979dc7e0b310",
@@ -2178,6 +2210,27 @@
 "rx": "A Alpine Eagle, uma empresa de defesa contra drones, está contratando seu primeiro líder interno de TI dedicado, reportando-se ao COO. A pessoa é proprietária do cenário e da segurança de TI, gerencia um parceiro de TI externo e constrói uma futura equipe de TI. A função é baseada em Munique ou Karlsruhe, Alemanha. Fonte: a postagem completa no quadro de empregos da Alpine Eagle. DroneXL resume as vagas abertas com suas próprias palavras e links para a postagem do empregador; aplique lá. Verifique o pagamento, a localização e os requisitos no original antes de se inscrever."
 },
 {
+"id": "02a00aaab5b075",
+"t": "Parceiro de negócios financeiros, produção na Overland AI: trabalho com drone",
+"r": "Overland AI está contratando um parceiro de negócios financeiros para sua função de produção em Seattle, Washington. A função fica em Operações de Negócios e apoia o lado financeiro da atividade de produção da empresa. O corpo da postagem estava vazio, portanto, nenhuma obrigação ou requisito adicional foi declarado…",
+"u": "https://dronexl.co/jobs/overland-ai-finance-business-partner-production-5be477/",
+"f": "DroneXL",
+"s": "dronexl.co",
+"i": "",
+"d": "2026-12-29T11:12-03:00",
+"c": [
+"drones"
+],
+"l": 0,
+"to": "Finance Business Partner, Production at Overland AI: drone job",
+"lg": "en",
+"p": 3.8,
+"cr": 3,
+"cv": "DroneXL",
+"mx": 9,
+"rx": "Overland AI está contratando um parceiro de negócios financeiros para sua função de produção em Seattle, Washington. A função fica em Operações de Negócios e apoia o lado financeiro da atividade de produção da empresa. O corpo da postagem estava vazio, portanto, nenhuma obrigação ou requisito adicional foi declarado. Fonte: a postagem completa no quadro de empregos da Overland AI. DroneXL resume as vagas abertas com suas próprias palavras e links para a postagem do empregador; aplique lá. Verifique o pagamento, a localização e os requisitos no original antes de se inscrever."
+},
+{
 "id": "0b001f664e3bbb",
 "t": "Gangseo-gu, o primeiro no país a pilotar ‘robô de remoção de neve com inteligência artificial’",
 "r": "Gangseo-gu anunciou no dia 29 que, em linha com o efeito de um alerta de neve forte no dia 27, iniciou a operação experimental de 'robô de remoção de neve de inteligência artificial (IA)' pela primeira vez no país, implantando dois robôs de remoção de neve na calçada perto da Estação Magok. Este projeto foi promovido…",
@@ -2258,7 +2311,7 @@
 "p": 3.5,
 "cr": 3,
 "cv": "The Australian",
-"mx": 2
+"mx": 3
 },
 {
 "id": "4e4cbf0bf9d070",
@@ -2841,6 +2894,26 @@
 "cr": 2,
 "cv": "01net",
 "mx": 3
+},
+{
+"id": "dd78c21665fd09",
+"t": "Amazon em liberdade: o Roborock Qrevo S Pro cai para -44% e sobe ao topo das vendas 🔥",
+"r": "",
+"u": "https://www.01net.com/bons-plans/amazon-en-roue-libre-le-roborock-qrevo-s-pro-passe-a-44-et-se-hisse-en-tete-des-ventes.html",
+"f": "01net.com",
+"s": "01net.com",
+"i": "",
+"d": "2026-12-29T13:43-03:00",
+"c": [
+"casa"
+],
+"l": 0,
+"to": "Amazon en roue libre : le Roborock Qrevo S Pro passe à -44% et se hisse en tête des ventes 🔥",
+"lg": "fr",
+"p": 2.2,
+"cr": 2,
+"cv": "01net",
+"mx": 1
 }
 ],
 "2026-12-28": [
@@ -2862,7 +2935,7 @@
 "to": "\"CES 2027, 국내 로봇 부품업계의 휴머노이드 공급망 경쟁 주목\"",
 "lg": "ko",
 "esp": 1,
-"p": 15.4,
+"p": 16.9,
 "cr": 3,
 "cv": "Robot Newspaper",
 "mx": 1,
@@ -2903,6 +2976,12 @@
 "u": "https://it.chosun.com/news/articleView.html?idxno=3000000004370",
 "s": "it.chosun.com",
 "id": "52f9f96fa93cea"
+},
+{
+"f": "디지틀조선TV",
+"u": "http://businessnews.chosun.com/site/data/html_dir/2026/12/29/2026122980035.html",
+"s": "businessnews.chosun.com",
+"id": "e0e6682853e1b3"
 }
 ]
 },
@@ -4777,95 +4856,6 @@
 "rx": "O Morgan Stanley estima que o mercado global de hardware robótico atingirá US$ 25 trilhões em 2050. Os componentes de máquinas de precisão deverão passar por uma reavaliação dos valores corporativos. Além disso, os principais fabricantes nacionais de componentes de transmissão e engrenagens entrarão gradualmente na fase de remessa substancial no próximo ano. As ações de conceito de robô lançaram uma ofensiva no dia 28, com Luosheng (8374), Yinghan (4562) e Heda (1536) atingindo seu limite diário, Zhide (1597), Canon (2374) disparando mais de 6% e Global Transmission (4540) subiu mais de 5%.\nO Morgan Stanley apontou recentemente no \"2027 Robot Yearbook\" que a avaliação do mercado de capitais de produtos que eram considerados indústrias maduras no passado melhorou significativamente após a ocorrência de gargalos de fornecimento, e que os componentes principais dos robôs podem desenvolver-se no mesmo caminho no futuro."
 },
 {
-"id": "81bd211ce4155a",
-"t": "Engenheiro Mecânico, Chicote de Fios e Integração Elétrica na Allen Control Systems: trabalho com drone",
-"r": "Allen Control Systems, uma empresa de tecnologia de defesa de Austin, procura um engenheiro para projetar e integrar chicotes de fios e conjuntos de cabos para suas plataformas robóticas autônomas, incluindo o sistema de armas contra drones Bullfrog. A função abrange roteamento, documentação, criação de protótipos e…",
-"u": "https://dronexl.co/jobs/allen-control-systems-mechanical-engineer-wire-harness-and-electrical-integration-986988/",
-"f": "DroneXL",
-"s": "dronexl.co",
-"i": "",
-"d": "2026-12-28T05:00-03:00",
-"c": [
-"drones",
-"defesa"
-],
-"l": 0,
-"to": "Mechanical Engineer, Wire Harness & Electrical Integration at Allen Control Systems: drone job",
-"lg": "en",
-"p": 4.8,
-"cr": 3,
-"cv": "DroneXL",
-"mx": 9,
-"rx": "Allen Control Systems, uma empresa de tecnologia de defesa de Austin, procura um engenheiro para projetar e integrar chicotes de fios e conjuntos de cabos para suas plataformas robóticas autônomas, incluindo o sistema de armas contra drones Bullfrog. A função abrange roteamento, documentação, criação de protótipos e suporte de construção junto com equipes elétricas, de firmware e mecânicas. Fonte: a postagem completa no quadro de empregos da Allen Control Systems. DroneXL resume as vagas abertas com suas próprias palavras e links para a postagem do empregador; aplique lá. Verifique o pagamento, a localização e os requisitos no original antes de se inscrever."
-},
-{
-"id": "64779e3c438b3b",
-"t": "Operador GCS na Stark Defense: trabalho com drone",
-"r": "A Stark Defense procura um Operador GCS para sua organização de testes de voo em Munique. A operadora voa plataformas autônomas de UAV a partir da estação de controle de solo durante os testes de voo de produção, monitora a telemetria, valida o comportamento autônomo e relata as descobertas para que os engenheiros…",
-"u": "https://dronexl.co/jobs/stark-defence-gcs-operator-all-genders-d16128/",
-"f": "DroneXL",
-"s": "dronexl.co",
-"i": "",
-"d": "2026-12-28T05:00-03:00",
-"c": [
-"drones",
-"defesa"
-],
-"l": 0,
-"to": "GCS Operator at Stark Defence: drone job",
-"lg": "en",
-"p": 4.8,
-"cr": 3,
-"cv": "DroneXL",
-"mx": 9,
-"rx": "A Stark Defense procura um Operador GCS para sua organização de testes de voo em Munique. A operadora voa plataformas autônomas de UAV a partir da estação de controle de solo durante os testes de voo de produção, monitora a telemetria, valida o comportamento autônomo e relata as descobertas para que os engenheiros possam melhorar os sistemas. Fonte: a postagem completa no quadro de empregos da Stark Defense. DroneXL resume as vagas abertas com suas próprias palavras e links para a postagem do empregador; aplique lá. Verifique o pagamento, a localização e os requisitos no original antes de se inscrever."
-},
-{
-"id": "6cabb64597ae32",
-"t": "Gerente Sênior de Escritório e Engajamento Nórdicos na Stark Defense: trabalho com drone",
-"r": "A Stark Defense procura um gerente sênior e de engajamento para administrar seus escritórios nórdicos em Estocolmo e Vilnius. A função abrange instalações, fornecedores, conformidade de saúde e segurança, suporte de integração e eventos para funcionários em uma empresa de tecnologia de defesa que constrói plataformas…",
-"u": "https://dronexl.co/jobs/stark-defence-senior-office-and-engagement-manager-nordics-all-genders-62c291/",
-"f": "DroneXL",
-"s": "dronexl.co",
-"i": "",
-"d": "2026-12-28T05:00-03:00",
-"c": [
-"defesa",
-"drones",
-"medicina"
-],
-"l": 0,
-"to": "Senior Office & Engagement Manager Nordics at Stark Defence: drone job",
-"lg": "en",
-"p": 4.8,
-"cr": 3,
-"cv": "DroneXL",
-"mx": 9,
-"rx": "A Stark Defense procura um gerente sênior e de engajamento para administrar seus escritórios nórdicos em Estocolmo e Vilnius. A função abrange instalações, fornecedores, conformidade de saúde e segurança, suporte de integração e eventos para funcionários em uma empresa de tecnologia de defesa que constrói plataformas autônomas e software de IA. Fonte: a postagem completa no quadro de empregos da Stark Defense. DroneXL resume as vagas abertas com suas próprias palavras e links para a postagem do empregador; aplique lá. Verifique o pagamento, a localização e os requisitos no original antes de se inscrever."
-},
-{
-"id": "3b8395e601b748",
-"t": "Montador de baterias em máquinas incomuns: trabalho com drone",
-"r": "A Unusual Machines, uma empresa norte-americana de peças para drones e FPV, está contratando montadores de baterias em Torrance, Califórnia, para o primeiro e segundo turnos. A função constrói baterias para produtos drones usados ​​em trabalhos comerciais, governamentais e de defesa. Nenhuma experiência anterior em…",
-"u": "https://dronexl.co/jobs/unusual-machines-battery-assembler-torrance-ca-ac7b50/",
-"f": "DroneXL",
-"s": "dronexl.co",
-"i": "",
-"d": "2026-12-28T05:00-03:00",
-"c": [
-"drones",
-"defesa"
-],
-"l": 0,
-"to": "Battery Assembler at Unusual Machines: drone job",
-"lg": "en",
-"p": 4.8,
-"cr": 3,
-"cv": "DroneXL",
-"mx": 9,
-"rx": "A Unusual Machines, uma empresa norte-americana de peças para drones e FPV, está contratando montadores de baterias em Torrance, Califórnia, para o primeiro e segundo turnos. A função constrói baterias para produtos drones usados ​​em trabalhos comerciais, governamentais e de defesa. Nenhuma experiência anterior em montagem de baterias é necessária. Fonte: a postagem completa no quadro de empregos da Unusual Machines. DroneXL resume as vagas abertas com suas próprias palavras e links para a postagem do empregador; aplique lá. Verifique o pagamento, a localização e os requisitos no original antes de se inscrever."
-},
-{
 "id": "ef0f1771a18c69",
 "t": "Contra drone + interceptador",
 "r": "Veja notícias e artigos com a tag \"counter drone+interceptor\" em empreendedor.",
@@ -6064,6 +6054,95 @@
 "cv": "The Robot Report",
 "mx": 3,
 "rx": "HAIPICK A42D, da Hai Robotics, um robô de manuseio de caixas que realiza separação em profundidade dupla"
+},
+{
+"id": "81bd211ce4155a",
+"t": "Engenheiro Mecânico, Chicote de Fios e Integração Elétrica na Allen Control Systems: trabalho com drone",
+"r": "Allen Control Systems, uma empresa de tecnologia de defesa de Austin, procura um engenheiro para projetar e integrar chicotes de fios e conjuntos de cabos para suas plataformas robóticas autônomas, incluindo o sistema de armas contra drones Bullfrog. A função abrange roteamento, documentação, criação de protótipos e…",
+"u": "https://dronexl.co/jobs/allen-control-systems-mechanical-engineer-wire-harness-and-electrical-integration-986988/",
+"f": "DroneXL",
+"s": "dronexl.co",
+"i": "",
+"d": "2026-12-28T05:00-03:00",
+"c": [
+"drones",
+"defesa"
+],
+"l": 0,
+"to": "Mechanical Engineer, Wire Harness & Electrical Integration at Allen Control Systems: drone job",
+"lg": "en",
+"p": 3.8,
+"cr": 3,
+"cv": "DroneXL",
+"mx": 9,
+"rx": "Allen Control Systems, uma empresa de tecnologia de defesa de Austin, procura um engenheiro para projetar e integrar chicotes de fios e conjuntos de cabos para suas plataformas robóticas autônomas, incluindo o sistema de armas contra drones Bullfrog. A função abrange roteamento, documentação, criação de protótipos e suporte de construção junto com equipes elétricas, de firmware e mecânicas. Fonte: a postagem completa no quadro de empregos da Allen Control Systems. DroneXL resume as vagas abertas com suas próprias palavras e links para a postagem do empregador; aplique lá. Verifique o pagamento, a localização e os requisitos no original antes de se inscrever."
+},
+{
+"id": "64779e3c438b3b",
+"t": "Operador GCS na Stark Defense: trabalho com drone",
+"r": "A Stark Defense procura um Operador GCS para sua organização de testes de voo em Munique. A operadora voa plataformas autônomas de UAV a partir da estação de controle de solo durante os testes de voo de produção, monitora a telemetria, valida o comportamento autônomo e relata as descobertas para que os engenheiros…",
+"u": "https://dronexl.co/jobs/stark-defence-gcs-operator-all-genders-d16128/",
+"f": "DroneXL",
+"s": "dronexl.co",
+"i": "",
+"d": "2026-12-28T05:00-03:00",
+"c": [
+"drones",
+"defesa"
+],
+"l": 0,
+"to": "GCS Operator at Stark Defence: drone job",
+"lg": "en",
+"p": 3.8,
+"cr": 3,
+"cv": "DroneXL",
+"mx": 9,
+"rx": "A Stark Defense procura um Operador GCS para sua organização de testes de voo em Munique. A operadora voa plataformas autônomas de UAV a partir da estação de controle de solo durante os testes de voo de produção, monitora a telemetria, valida o comportamento autônomo e relata as descobertas para que os engenheiros possam melhorar os sistemas. Fonte: a postagem completa no quadro de empregos da Stark Defense. DroneXL resume as vagas abertas com suas próprias palavras e links para a postagem do empregador; aplique lá. Verifique o pagamento, a localização e os requisitos no original antes de se inscrever."
+},
+{
+"id": "6cabb64597ae32",
+"t": "Gerente Sênior de Escritório e Engajamento Nórdicos na Stark Defense: trabalho com drone",
+"r": "A Stark Defense procura um gerente sênior e de engajamento para administrar seus escritórios nórdicos em Estocolmo e Vilnius. A função abrange instalações, fornecedores, conformidade de saúde e segurança, suporte de integração e eventos para funcionários em uma empresa de tecnologia de defesa que constrói plataformas…",
+"u": "https://dronexl.co/jobs/stark-defence-senior-office-and-engagement-manager-nordics-all-genders-62c291/",
+"f": "DroneXL",
+"s": "dronexl.co",
+"i": "",
+"d": "2026-12-28T05:00-03:00",
+"c": [
+"defesa",
+"drones",
+"medicina"
+],
+"l": 0,
+"to": "Senior Office & Engagement Manager Nordics at Stark Defence: drone job",
+"lg": "en",
+"p": 3.8,
+"cr": 3,
+"cv": "DroneXL",
+"mx": 9,
+"rx": "A Stark Defense procura um gerente sênior e de engajamento para administrar seus escritórios nórdicos em Estocolmo e Vilnius. A função abrange instalações, fornecedores, conformidade de saúde e segurança, suporte de integração e eventos para funcionários em uma empresa de tecnologia de defesa que constrói plataformas autônomas e software de IA. Fonte: a postagem completa no quadro de empregos da Stark Defense. DroneXL resume as vagas abertas com suas próprias palavras e links para a postagem do empregador; aplique lá. Verifique o pagamento, a localização e os requisitos no original antes de se inscrever."
+},
+{
+"id": "3b8395e601b748",
+"t": "Montador de baterias em máquinas incomuns: trabalho com drone",
+"r": "A Unusual Machines, uma empresa norte-americana de peças para drones e FPV, está contratando montadores de baterias em Torrance, Califórnia, para o primeiro e segundo turnos. A função constrói baterias para produtos drones usados ​​em trabalhos comerciais, governamentais e de defesa. Nenhuma experiência anterior em…",
+"u": "https://dronexl.co/jobs/unusual-machines-battery-assembler-torrance-ca-ac7b50/",
+"f": "DroneXL",
+"s": "dronexl.co",
+"i": "",
+"d": "2026-12-28T05:00-03:00",
+"c": [
+"drones",
+"defesa"
+],
+"l": 0,
+"to": "Battery Assembler at Unusual Machines: drone job",
+"lg": "en",
+"p": 3.8,
+"cr": 3,
+"cv": "DroneXL",
+"mx": 9,
+"rx": "A Unusual Machines, uma empresa norte-americana de peças para drones e FPV, está contratando montadores de baterias em Torrance, Califórnia, para o primeiro e segundo turnos. A função constrói baterias para produtos drones usados ​​em trabalhos comerciais, governamentais e de defesa. Nenhuma experiência anterior em montagem de baterias é necessária. Fonte: a postagem completa no quadro de empregos da Unusual Machines. DroneXL resume as vagas abertas com suas próprias palavras e links para a postagem do empregador; aplique lá. Verifique o pagamento, a localização e os requisitos no original antes de se inscrever."
 },
 {
 "id": "350a06833bfe01",
@@ -14868,7 +14947,7 @@
 "p": 2.2,
 "cr": 2,
 "cv": "TechRepublic",
-"mx": 1
+"mx": 2
 }
 ],
 "2026-12-24": [
@@ -15200,7 +15279,7 @@
 "u": "https://udn.com/news/story/7240/9961339?from=udn-relatednews_ch2",
 "f": "UDN",
 "s": "udn.com",
-"i": "https://money.udn.com/static/img/moneyudn.jpg",
+"i": "https://udn.com/static/img/UDN_BABY.png",
 "d": "2026-12-24T14:20-03:00",
 "c": [
 "negocios"
@@ -27508,7 +27587,7 @@
 "u": "https://udn.com/news/story/7251/9955308",
 "f": "udn",
 "s": "udn.com",
-"i": "https://money.udn.com/static/img/moneyudn.jpg",
+"i": "https://udn.com/static/img/UDN_BABY.png",
 "d": "2026-12-22T02:15-03:00",
 "c": [
 "espaco"
@@ -27830,7 +27909,7 @@
 "u": "https://money.udn.com/money/story/5612/9959025?from=edn_related_storybottom",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://money.udn.com/static/img/moneyudn.jpg",
+"i": "https://udn.com/static/img/UDN_BABY.png",
 "d": "2026-12-22T20:00-03:00",
 "c": [
 "geral"
@@ -27888,7 +27967,7 @@
 "u": "https://udn.com/news/story/7240/9957044",
 "f": "udn",
 "s": "udn.com",
-"i": "https://money.udn.com/static/img/moneyudn.jpg",
+"i": "https://udn.com/static/img/UDN_BABY.png",
 "d": "2026-12-22T23:14-03:00",
 "c": [
 "ia"
@@ -33940,7 +34019,7 @@
 "u": "https://www.cna.com.tw/news/afe/202612210231.aspx",
 "f": "中央社 CNA",
 "s": "cna.com.tw",
-"i": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
+"i": "https://udn.com/static/img/UDN_BABY.png",
 "d": "2026-12-21T06:45-03:00",
 "c": [
 "quadrupedes",
@@ -34145,7 +34224,7 @@
 "u": "https://money.udn.com/money/story/5607/9954956?from=edn_related_storybottom",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://money.udn.com/static/img/moneyudn.jpg",
+"i": "https://udn.com/static/img/UDN_BABY.png",
 "d": "2026-12-21T08:00-03:00",
 "c": [
 "negocios",
@@ -34430,7 +34509,7 @@
 "u": "https://money.udn.com/money/story/5612/9954855?from=edn_related_storybottom",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://money.udn.com/static/img/moneyudn.jpg",
+"i": "https://udn.com/static/img/UDN_BABY.png",
 "d": "2026-12-21T07:00-03:00",
 "c": [
 "industriais"
@@ -48638,7 +48717,7 @@
 "u": "https://udn.com/news/story/7240/9948953",
 "f": "UDN",
 "s": "udn.com",
-"i": "https://money.udn.com/static/img/moneyudn.jpg",
+"i": "https://udn.com/static/img/UDN_BABY.png",
 "d": "2026-12-18T05:57-03:00",
 "c": [
 "ia",
@@ -49013,7 +49092,7 @@
 "u": "https://www.cna.com.tw/news/afe/202612180124.aspx",
 "f": "中央社 CNA",
 "s": "cna.com.tw",
-"i": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
+"i": "https://udn.com/static/img/UDN_BABY.png",
 "d": "2026-12-18T02:22-03:00",
 "c": [
 "negocios",
@@ -49557,36 +49636,6 @@
 "id": "79f2890cda071f"
 }
 ]
-},
-{
-"id": "a91aaf5db579fd",
-"t": "Os pedidos disponíveis da Dongtai atingiram um recorde e expandiram componentes de robôs com refrigeração líquida de IA e equipamentos de processamento eletrônico | Sankei",
-"r": "Ansioso pela operação do negócio de equipamentos de processamento de materiais eletrônicos, Dongtai destacou que as máquinas de perfuração de PCB de alta qualidade se tornaram a força principal e os clientes reservaram antecipadamente a capacidade de produção plurianual. A capacidade de produção estará totalmente…",
-"u": "https://www.cna.com.tw/news/afe/202612180213.aspx",
-"f": "中央社 CNA",
-"s": "cna.com.tw",
-"i": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
-"d": "2026-12-18T05:30-03:00",
-"c": [
-"geral"
-],
-"l": 0,
-"to": "東台在手訂單創高擴AI液冷機器人元件及電子加工設備| 產經",
-"lg": "en",
-"p": 6.3,
-"o": [
-{
-"f": "經濟日報",
-"u": "https://money.udn.com/money/story/5612/9948897",
-"s": "money.udn.com",
-"id": "ee653c4e206b8a"
-}
-],
-"cr": 3,
-"cv": "CNA Taiwan",
-"mx": 2,
-"rx": "Ansioso pela operação do negócio de equipamentos de processamento de materiais eletrônicos, Dongtai destacou que as máquinas de perfuração de PCB de alta qualidade se tornaram a força principal e os clientes reservaram antecipadamente a capacidade de produção plurianual. A capacidade de produção estará totalmente carregada em 2027, e a visibilidade de algumas demandas de clientes não será até o primeiro semestre de 2028. Nas aplicações de processamento de metal, Yan Lu destacou que a Dongtai aumentou seu impulso no recebimento de pedidos de máquinas-ferramentas relacionadas a semicondutores. Este ano, os semicondutores representaram mais de 20% dos pedidos recebidos no negócio de máquinas-ferramenta, tornando-se a segunda maior indústria receptora de pedidos no negócio de máquinas-ferramenta.\nNa divisão de manufatura de alta tecnologia, Dongtai destacou que continua a se concentrar nas áreas de máquinas-ferramentas e manufatura aditiva. Sua subsidiária Dongtai Technology é baseada no layout global do negócio de máquinas de perfuração de placas de circuito impresso, aprofunda a tecnologia de processamento e inspeção de alta precisão, expande ativamente o mercado de placas transportadoras de IC de alta qualidade e equipamentos relacionados a embalagens avançadas de semicondutores e fortalece o posicionamento de mercado da Dongtai Technology na cadeia de suprimentos de IA e semicondutores.",
-"cur": 1
 },
 {
 "id": "5636d31f38ee5d",
@@ -50878,6 +50927,36 @@
 "cr": 3,
 "cv": "Robot Newspaper",
 "mx": 3
+},
+{
+"id": "a91aaf5db579fd",
+"t": "Os pedidos disponíveis da Dongtai atingiram um recorde e expandiram componentes de robôs com refrigeração líquida de IA e equipamentos de processamento eletrônico | Sankei",
+"r": "Ansioso pela operação do negócio de equipamentos de processamento de materiais eletrônicos, Dongtai destacou que as máquinas de perfuração de PCB de alta qualidade se tornaram a força principal e os clientes reservaram antecipadamente a capacidade de produção plurianual. A capacidade de produção estará totalmente…",
+"u": "https://www.cna.com.tw/news/afe/202612180213.aspx",
+"f": "中央社 CNA",
+"s": "cna.com.tw",
+"i": "",
+"d": "2026-12-18T05:30-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "東台在手訂單創高擴AI液冷機器人元件及電子加工設備| 產經",
+"lg": "en",
+"p": 5.3,
+"o": [
+{
+"f": "經濟日報",
+"u": "https://money.udn.com/money/story/5612/9948897",
+"s": "money.udn.com",
+"id": "ee653c4e206b8a"
+}
+],
+"cr": 3,
+"cv": "CNA Taiwan",
+"mx": 1,
+"rx": "Ansioso pela operação do negócio de equipamentos de processamento de materiais eletrônicos, Dongtai destacou que as máquinas de perfuração de PCB de alta qualidade se tornaram a força principal e os clientes reservaram antecipadamente a capacidade de produção plurianual. A capacidade de produção estará totalmente carregada em 2027, e a visibilidade de algumas demandas de clientes não será até o primeiro semestre de 2028. Nas aplicações de processamento de metal, Yan Lu destacou que a Dongtai aumentou seu impulso no recebimento de pedidos de máquinas-ferramentas relacionadas a semicondutores. Este ano, os semicondutores representaram mais de 20% dos pedidos recebidos no negócio de máquinas-ferramenta, tornando-se a segunda maior indústria receptora de pedidos no negócio de máquinas-ferramenta.\nNa divisão de manufatura de alta tecnologia, Dongtai destacou que continua a se concentrar nas áreas de máquinas-ferramentas e manufatura aditiva. Sua subsidiária Dongtai Technology é baseada no layout global do negócio de máquinas de perfuração de placas de circuito impresso, aprofunda a tecnologia de processamento e inspeção de alta precisão, expande ativamente o mercado de placas transportadoras de IC de alta qualidade e equipamentos relacionados a embalagens avançadas de semicondutores e fortalece o posicionamento de mercado da Dongtai Technology na cadeia de suprimentos de IA e semicondutores.",
+"cur": 1
 },
 {
 "id": "1d8e37f227db25",
@@ -55230,7 +55309,7 @@
 "u": "https://money.udn.com/money/story/5603/9947362",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://money.udn.com/static/img/moneyudn.jpg",
+"i": "https://udn.com/static/img/UDN_BABY.png",
 "d": "2026-12-17T15:12-03:00",
 "c": [
 "geral"
@@ -62045,7 +62124,7 @@
 "u": "https://udn.com/news/story/7252/9944212",
 "f": "UDN",
 "s": "udn.com",
-"i": "https://money.udn.com/static/img/moneyudn.jpg",
+"i": "https://udn.com/static/img/UDN_BABY.png",
 "d": "2026-12-16T06:24-03:00",
 "c": [
 "humanoides"
@@ -69193,7 +69272,7 @@
 "u": "https://money.udn.com/money/story/5612/9944025?from=edn_related_storybottom",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://money.udn.com/static/img/moneyudn.jpg",
+"i": "https://udn.com/static/img/UDN_BABY.png",
 "d": "2026-12-15T13:00-03:00",
 "c": [
 "geral"
@@ -79732,7 +79811,7 @@
 "u": "https://money.udn.com/money/story/11074/9937683?from=edn_stock_index",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://money.udn.com/static/img/moneyudn.jpg",
+"i": "https://udn.com/static/img/UDN_BABY.png",
 "d": "2026-12-13T13:39-03:00",
 "c": [
 "industriais"
@@ -101127,7 +101206,7 @@
 "u": "https://money.udn.com/money/story/5612/9930630?from=edn_related_storybottom",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://money.udn.com/static/img/moneyudn.jpg",
+"i": "https://udn.com/static/img/UDN_BABY.png",
 "d": "2026-12-08T18:00-03:00",
 "c": [
 "geral"
@@ -101996,7 +102075,7 @@
 "u": "https://money.udn.com/money/story/5612/9930062?from=edn_related_storybottom",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://money.udn.com/static/img/moneyudn.jpg",
+"i": "https://udn.com/static/img/UDN_BABY.png",
 "d": "2026-12-08T13:00-03:00",
 "c": [
 "humanoides",
@@ -123081,36 +123160,6 @@
 ]
 },
 {
-"id": "6929b30d348ab7",
-"t": "KPMG: Empresas com aplicação em larga escala de robôs inteligentes devem prestar atenção a 3 contas | Sankei",
-"r": "Chen Qikai, apresentador da KPMG Anhou Jianye Industrial Industry, disse hoje em uma sessão de compartilhamento de mídia que, com o desenvolvimento da IA, a competição por robôs humanóides está passando da exibição completa da máquina para a comercialização e produção em massa em grande escala. A cadeia de valor…",
-"u": "https://www.cna.com.tw/news/afe/202612030213.aspx",
-"f": "中央社 CNA",
-"s": "cna.com.tw",
-"i": "https://money.udn.com/SSI/ednvip/default_logo/logo_1280.png",
-"d": "2026-12-03T05:36-03:00",
-"c": [
-"ia",
-"humanoides"
-],
-"l": 0,
-"to": "KPMG：智慧機器人規模化應用企業留意3本帳| 產經",
-"lg": "en",
-"p": 7.1,
-"cr": 3,
-"cv": "CNA Taiwan",
-"mx": 1,
-"rx": "Chen Qikai, apresentador da KPMG Anhou Jianye Industrial Industry, disse hoje em uma sessão de compartilhamento de mídia que, com o desenvolvimento da IA, a competição por robôs humanóides está passando da exibição completa da máquina para a comercialização e produção em massa em grande escala. A cadeia de valor industrial também se estenderá desde a fabricação completa de máquinas até elos-chave, como juntas de potência, redutores, servomotores e acionamentos, sensores, visão mecânica, computadores industriais e plataformas de computação de IA.\nEm segundo lugar, no que diz respeito às contas fiscais relacionadas com a estratégia fiscal, Ye Jianlang, contabilista do Departamento Fiscal da KPMG Anhou Jianye, disse que quando as empresas planeiam investimentos no estrangeiro, podem avaliar simultaneamente as isenções de imposto sobre o rendimento, isenções fiscais e subsídios de I&D fornecidos por vários países para a produção de alta tecnologia, indústrias de IA e equipamentos inteligentes, e incorporá-los na tomada de decisões.",
-"o": [
-{
-"f": "經濟日報",
-"u": "https://money.udn.com/money/amp/story/5612/9918410",
-"s": "money.udn.com",
-"id": "a38e9324235a81"
-}
-]
-},
-{
 "id": "72bfc85bda1d09",
 "t": "Dançando, conversando... Robôs humanóides estacionados na vila de saúde de Chang Gung",
 "r": "Taiwan entrou numa sociedade superenvelhecida e tem escassez de mão-de-obra para cuidados médicos. Os robôs podem se tornar assistentes poderosos da equipe médica? O Sistema Médico Memorial Chang Gung exibiu ontem quatro robôs médicos na Exposição de Tecnologia Médica, entre os quais o robô humanóide \"Xiao Qi\" atraiu…",
@@ -123735,6 +123784,36 @@
 "u": "https://dbr.donga.com/kfocus/view/article_no/4101",
 "s": "dbr.donga.com",
 "id": "12e0b9339f597f"
+}
+]
+},
+{
+"id": "6929b30d348ab7",
+"t": "KPMG: Empresas com aplicação em larga escala de robôs inteligentes devem prestar atenção a 3 contas | Sankei",
+"r": "Chen Qikai, apresentador da KPMG Anhou Jianye Industrial Industry, disse hoje em uma sessão de compartilhamento de mídia que, com o desenvolvimento da IA, a competição por robôs humanóides está passando da exibição completa da máquina para a comercialização e produção em massa em grande escala. A cadeia de valor…",
+"u": "https://www.cna.com.tw/news/afe/202612030213.aspx",
+"f": "中央社 CNA",
+"s": "cna.com.tw",
+"i": "",
+"d": "2026-12-03T05:36-03:00",
+"c": [
+"ia",
+"humanoides"
+],
+"l": 0,
+"to": "KPMG：智慧機器人規模化應用企業留意3本帳| 產經",
+"lg": "en",
+"p": 6.1,
+"cr": 3,
+"cv": "CNA Taiwan",
+"mx": 1,
+"rx": "Chen Qikai, apresentador da KPMG Anhou Jianye Industrial Industry, disse hoje em uma sessão de compartilhamento de mídia que, com o desenvolvimento da IA, a competição por robôs humanóides está passando da exibição completa da máquina para a comercialização e produção em massa em grande escala. A cadeia de valor industrial também se estenderá desde a fabricação completa de máquinas até elos-chave, como juntas de potência, redutores, servomotores e acionamentos, sensores, visão mecânica, computadores industriais e plataformas de computação de IA.\nEm segundo lugar, no que diz respeito às contas fiscais relacionadas com a estratégia fiscal, Ye Jianlang, contabilista do Departamento Fiscal da KPMG Anhou Jianye, disse que quando as empresas planeiam investimentos no estrangeiro, podem avaliar simultaneamente as isenções de imposto sobre o rendimento, isenções fiscais e subsídios de I&D fornecidos por vários países para a produção de alta tecnologia, indústrias de IA e equipamentos inteligentes, e incorporá-los na tomada de decisões.",
+"o": [
+{
+"f": "經濟日報",
+"u": "https://money.udn.com/money/amp/story/5612/9918410",
+"s": "money.udn.com",
+"id": "a38e9324235a81"
 }
 ]
 },
@@ -130020,35 +130099,6 @@
 "rx": "Planta de produção de redutores e atuadores da SBB Tech localizada em Ipjang-myeon, Cheonan-si, Chungcheongnam-do. As empresas japonesas assumiram a liderança ao localizar com sucesso redutores harmônicos pela primeira vez na Coreia."
 },
 {
-"id": "8e2a4feff1b1f3",
-"t": "As ações de Taiwan abriram em alta, mas fecharam em queda de 288 pontos, as ações do conceito de robô se fortaleceram | Títulos",
-"r": "As principais ações de valor foram mistas. TSMC subiu 30 yuans para fechar em 2.310 yuans, ou 1,32%; MediaTek caiu 235 yuans, para fechar em 3.925 yuans, ou 5,65%; A Delta Electronics caiu. 40 yuans, fechando em 1.125 yuans, uma queda de 3,43%, Hon Hai caiu 2,5 yuans, fechando em 224 yuans, uma queda de 1,1%, Quanta…",
-"u": "https://www.cna.com.tw/news/afe/202612020165.aspx",
-"f": "中央社 CNA",
-"s": "cna.com.tw",
-"i": "https://money.udn.com/SSI/ednvip/default_logo/logo_1280.png",
-"d": "2026-12-02T03:13-03:00",
-"c": [
-"negocios"
-],
-"l": 0,
-"to": "台股開高走低收跌288點機器人概念股走強| 證券",
-"lg": "en",
-"p": 6.3,
-"cr": 3,
-"cv": "CNA Taiwan",
-"mx": 1,
-"rx": "As principais ações de valor foram mistas. TSMC subiu 30 yuans para fechar em 2.310 yuans, ou 1,32%; MediaTek caiu 235 yuans, para fechar em 3.925 yuans, ou 5,65%; A Delta Electronics caiu. 40 yuans, fechando em 1.125 yuans, uma queda de 3,43%, Hon Hai caiu 2,5 yuans, fechando em 224 yuans, uma queda de 1,1%, Quanta caiu 3 yuans, fechando em 273,5 yuans, uma queda de 1,08%.\nAlgumas ações de conceitos de robôs tiveram um forte desempenho, com Bintai e Gongzhun fechando em seu limite diário de 30,9 yuans e 71 yuans, respectivamente; A Dayin Microsystems atingiu seu limite diário de 231 yuans e fechou em 223 yuans, um aumento de 6,19%. Mengli subiu 7,5 yuans, fechando em 170,5 yuans, um aumento de 4,6%.",
-"o": [
-{
-"f": "經濟日報",
-"u": "https://money.udn.com/money/amp/story/5607/9915631",
-"s": "money.udn.com",
-"id": "0c8ba2ed7edd10"
-}
-]
-},
-{
 "id": "fa8d3be7e195b7",
 "t": "Batalha feroz global no mercado de robôs: Associação de Máquinas: Transformação em direção a alto valor agregado | Sankei",
 "r": "Observando o impacto dos resultados da investigação tarifária 301 dos EUA na indústria de máquinas, Zhuang Dali disse que as tarifas são relativas. Se a taxa de imposto de Taiwan for a mesma dos países rivais e o ponto de partida da concorrência for o mesmo, será acompanhado para ver se a taxa tarifária é repassada…",
@@ -131322,6 +131372,35 @@
 "cv": "Liberty Times",
 "mx": 1,
 "rx": "A startup americana de robótica “Figure AI” anunciou recentemente a aposentadoria de seu robô humanóide “Figure 02”, enviando-o para a fornalha, em homenagem ao final do clássico filme de ficção científica de 1991 “Terminator 2: Judgment Day”. O robô humanóide “Figura 02” entra na fornalha de diferentes maneiras. Na imagem, o robô humanóide aposentado “Figura 02” homenageia o clássico filme O Exterminador do Futuro, pisando em um gancho de corrente para entrar na fornalha.\nA empresa \"Figure AI\" convidou o astro de Hollywood Arnold Schwarzenegger para testemunhar, e ele pessoalmente apertou o botão para enviar um dos robôs humanóides \"Figura 02\" para a fornalha."
+},
+{
+"id": "8e2a4feff1b1f3",
+"t": "As ações de Taiwan abriram em alta, mas fecharam em queda de 288 pontos, as ações do conceito de robô se fortaleceram | Títulos",
+"r": "As principais ações de valor foram mistas. TSMC subiu 30 yuans para fechar em 2.310 yuans, ou 1,32%; MediaTek caiu 235 yuans, para fechar em 3.925 yuans, ou 5,65%; A Delta Electronics caiu. 40 yuans, fechando em 1.125 yuans, uma queda de 3,43%, Hon Hai caiu 2,5 yuans, fechando em 224 yuans, uma queda de 1,1%, Quanta…",
+"u": "https://www.cna.com.tw/news/afe/202612020165.aspx",
+"f": "中央社 CNA",
+"s": "cna.com.tw",
+"i": "",
+"d": "2026-12-02T03:13-03:00",
+"c": [
+"negocios"
+],
+"l": 0,
+"to": "台股開高走低收跌288點機器人概念股走強| 證券",
+"lg": "en",
+"p": 5.3,
+"cr": 3,
+"cv": "CNA Taiwan",
+"mx": 1,
+"rx": "As principais ações de valor foram mistas. TSMC subiu 30 yuans para fechar em 2.310 yuans, ou 1,32%; MediaTek caiu 235 yuans, para fechar em 3.925 yuans, ou 5,65%; A Delta Electronics caiu. 40 yuans, fechando em 1.125 yuans, uma queda de 3,43%, Hon Hai caiu 2,5 yuans, fechando em 224 yuans, uma queda de 1,1%, Quanta caiu 3 yuans, fechando em 273,5 yuans, uma queda de 1,08%.\nAlgumas ações de conceitos de robôs tiveram um forte desempenho, com Bintai e Gongzhun fechando em seu limite diário de 30,9 yuans e 71 yuans, respectivamente; A Dayin Microsystems atingiu seu limite diário de 231 yuans e fechou em 223 yuans, um aumento de 6,19%. Mengli subiu 7,5 yuans, fechando em 170,5 yuans, um aumento de 4,6%.",
+"o": [
+{
+"f": "經濟日報",
+"u": "https://money.udn.com/money/amp/story/5607/9915631",
+"s": "money.udn.com",
+"id": "0c8ba2ed7edd10"
+}
+]
 },
 {
 "id": "2745c94b1f4c77",
@@ -136240,43 +136319,13 @@
 "rx": "O Silicon Valley Humanoids Summit será realizado de 01/12 a 02/12. Além da estreia confirmada do robô humanóide Optimus da Tesla, os principais fabricantes de componentes relacionados a robôs também estão participando do evento, o que inspirou ações globais de conceitos de robôs humanóides e ações de componentes a se recuperarem fortemente nos últimos dias, e também impulsionou a recuperação do desempenho dos três principais índices de robôs do mundo.\nEntre eles, segundo as estatísticas, em 30/11, o índice japonês AI Robot subiu 10,32% na semana passada. Zhuang Weixiang, gerente do ETF Taishin Japan AI Robot (009837), disse que os robôs estão entrando na era da \"produção em massa\". Não importa o quanto as marcas globais de robôs concorram, elas acabarão por ser altamente dependentes do fornecimento japonês de componentes de precisão de alta qualidade, o que contribui para o bom desempenho do preço das ações de médio a longo prazo do ETF Japonês de Robôs."
 },
 {
-"id": "69a941a84d5644",
-"t": "China impõe controles de exportação para alguns robôs com pernas, o preço das ações da Yushu Technology cai | Através do Estreito",
-"r": "(Agência Central de Notícias, Taipei, 1º) O Ministério do Comércio e a Administração Geral das Alfândegas da China anunciaram ontem que implementarão controles de exportação em alguns itens relacionados a robôs com pernas. A Yushu Technology, listada em Xangai e que desenvolve e produz robôs, caiu hoje, fechando em…",
-"u": "https://www.cna.com.tw/news/acn/202612010238.aspx",
-"f": "中央社 CNA",
-"s": "cna.com.tw",
-"i": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
-"d": "2026-12-01T06:05-03:00",
-"c": [
-"quadrupedes",
-"negocios"
-],
-"l": 0,
-"to": "中國對部分腿式機器人實施出口管制宇樹科技股價下挫| 兩岸",
-"lg": "en",
-"p": 7.1,
-"o": [
-{
-"f": "經濟日報",
-"u": "https://money.udn.com/money/story/5603/9913604",
-"s": "money.udn.com",
-"id": "af62cc70599268"
-}
-],
-"cr": 3,
-"cv": "CNA Taiwan",
-"mx": 2,
-"rx": "(Agência Central de Notícias, Taipei, 1º) O Ministério do Comércio e a Administração Geral das Alfândegas da China anunciaram ontem que implementarão controles de exportação em alguns itens relacionados a robôs com pernas. A Yushu Technology, listada em Xangai e que desenvolve e produz robôs, caiu hoje, fechando em queda de 8,04%. O Ministério do Comércio e a Administração Geral das Alfândegas da China emitiram ontem um anúncio, dizendo que, para salvaguardar a segurança e os interesses nacionais, decidiram implementar controlos de exportação em alguns itens relacionados com robôs com pernas.\nUm porta-voz do Ministério do Comércio chinês disse ontem que as medidas envolvem itens que podem ser usados ​​em campos militares, como reconhecimento e eliminação de explosivos (ou eliminação de bombas). São obviamente produtos de dupla utilização e a China implementou controlos de exportação sobre eles de acordo com leis e regulamentos, o que está em linha com as práticas internacionais comuns. O objetivo é salvaguardar a segurança e os interesses nacionais e cumprir obrigações internacionais, como a não proliferação."
-},
-{
 "id": "baaf9a728e3653",
 "t": "Robôs controlados por Lu têm vantagens na exportação para Shanghai Banking Corporation, Dayin Micro e Futian | Indústria de Tecnologia | Indústria e Economia",
 "r": "A China continental anunciou controles sobre a exportação de alguns robôs com pernas e componentes-chave. A cadeia global de fornecimento de robôs está enfrentando uma reorganização. Espera-se que os três principais fabricantes taiwaneses, Shangyin (2049), Dayinwei e Futian, aproveitem as oportunidades de negócios de…",
 "u": "https://udn.com/news/story/7240/9914208",
 "f": "UDN",
 "s": "udn.com",
-"i": "https://money.udn.com/static/img/moneyudn.jpg",
+"i": "https://udn.com/static/img/UDN_BABY.png",
 "d": "2026-12-01T16:25-03:00",
 "c": [
 "quadrupedes"
@@ -136305,7 +136354,7 @@
 "u": "https://money.udn.com/money/story/5612/9914212",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://money.udn.com/static/img/moneyudn.jpg",
+"i": "https://udn.com/static/img/UDN_BABY.png",
 "d": "2026-12-01T16:25-03:00",
 "c": [
 "quadrupedes"
@@ -136643,6 +136692,36 @@
 "id": "e50e15c93db746"
 }
 ]
+},
+{
+"id": "69a941a84d5644",
+"t": "China impõe controles de exportação para alguns robôs com pernas, o preço das ações da Yushu Technology cai | Através do Estreito",
+"r": "(Agência Central de Notícias, Taipei, 1º) O Ministério do Comércio e a Administração Geral das Alfândegas da China anunciaram ontem que implementarão controles de exportação em alguns itens relacionados a robôs com pernas. A Yushu Technology, listada em Xangai e que desenvolve e produz robôs, caiu hoje, fechando em…",
+"u": "https://www.cna.com.tw/news/acn/202612010238.aspx",
+"f": "中央社 CNA",
+"s": "cna.com.tw",
+"i": "",
+"d": "2026-12-01T06:05-03:00",
+"c": [
+"quadrupedes",
+"negocios"
+],
+"l": 0,
+"to": "中國對部分腿式機器人實施出口管制宇樹科技股價下挫| 兩岸",
+"lg": "en",
+"p": 6.1,
+"o": [
+{
+"f": "經濟日報",
+"u": "https://money.udn.com/money/story/5603/9913604",
+"s": "money.udn.com",
+"id": "af62cc70599268"
+}
+],
+"cr": 3,
+"cv": "CNA Taiwan",
+"mx": 1,
+"rx": "(Agência Central de Notícias, Taipei, 1º) O Ministério do Comércio e a Administração Geral das Alfândegas da China anunciaram ontem que implementarão controles de exportação em alguns itens relacionados a robôs com pernas. A Yushu Technology, listada em Xangai e que desenvolve e produz robôs, caiu hoje, fechando em queda de 8,04%. O Ministério do Comércio e a Administração Geral das Alfândegas da China emitiram ontem um anúncio, dizendo que, para salvaguardar a segurança e os interesses nacionais, decidiram implementar controlos de exportação em alguns itens relacionados com robôs com pernas.\nUm porta-voz do Ministério do Comércio chinês disse ontem que as medidas envolvem itens que podem ser usados ​​em campos militares, como reconhecimento e eliminação de explosivos (ou eliminação de bombas). São obviamente produtos de dupla utilização e a China implementou controlos de exportação sobre eles de acordo com leis e regulamentos, o que está em linha com as práticas internacionais comuns. O objetivo é salvaguardar a segurança e os interesses nacionais e cumprir obrigações internacionais, como a não proliferação."
 },
 {
 "id": "9e768fed228283",
