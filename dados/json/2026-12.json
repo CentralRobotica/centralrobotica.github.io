@@ -61,7 +61,7 @@
 "p": 8.5,
 "cr": 2,
 "cv": "IT之家 (IThome)",
-"mx": 1,
+"mx": 2,
 "rx": "A IT House informou em 29 de dezembro que o robô inteligente superantropomórfico de ponta NORA de Zhiyuan foi lançado oficialmente hoje. A versão conceitual fez sua estreia e a versão comercial deverá ser lançada em 2027. Wang Chuang, sócio e vice-presidente sênior da Zhiyuan, disse que o NORA tem o dobro de articulações e graus de liberdade dos robôs comuns, mas seu formato e peso corporal são mais leves e mais humanóides do que os robôs comuns.\nNORA tem 174 cm de altura e pesa 49 kg. Ele pode usar roupas semelhantes às usadas pelos humanos e está equipado com mãos hábeis com 21 graus de liberdade. NORA aprendeu mais de 30 tipos de dança, incluindo balé, valsa, dança folclórica, etc. As pernas de NORA têm 6 graus de liberdade, permitindo dança, artes marciais, etc.; a circunferência reduzida das pernas também facilita o uso de roupas mais antropomórficas."
 },
 {
@@ -241,6 +241,27 @@
 "rx": "(Seoul = Yonhap News) Repórter Minhyuk Yoon = \"Se comparássemos o desenvolvimento de robôs humanóides a uma maratona, agora atingimos cerca de 5 km.\" Graças ao desenvolvimento da tecnologia de inteligência artificial (IA), humanóides (robôs humanóides) que andam e correm como humanos estão aparecendo um após o outro, mas mesmo tarefas simples para humanos, como abrir uma tampa de garrafa ou conectar um cabo, ainda permanecem difíceis para os robôs. O Instituto de Pesquisa Robótica da Universidade Nacional de Seul realizou um simpósio no dia 29 no Edifício de Engenharia Avançada Haedong, no Campus Gwanak, sob o tema 'A tarefa que ele deixou para trás: a essência dos humanóides'. No evento, organizado para dar continuidade ao legado acadêmico do falecido professor da Universidade Nacional de Seul, Park Jae-heung, pesquisador humanóide falecido em junho deste ano, 16 especialistas em robôs de universidades, institutos de pesquisa e empresas participaram como apresentadores. Park Jong-woo, professor do Departamento de Engenharia Mecânica da Universidade Nacional de Seul, que deu a palestra principal, destacou que embora o desenvolvimento da tecnologia de IA tenha facilitado a implementação de movimentos de robôs, a tecnologia de manipulação para manusear objetos com precisão ainda é um problema não resolvido.\nLee Jun-ki, professor do Instituto de Pesquisa de IA da Universidade Nacional de Seul, definiu o Robot Foundation Model (RFM) como “a IA central de um robô que vê, sente, entende e age”, mas apontou a limitação de que ele pode se comportar de maneira anormal em situações em que não aprendeu. Esta tarde serão realizadas apresentações sobre o desenvolvimento de uma mão robótica que imita a estrutura e o movimento da mão humana, tecnologia para adaptação às mudanças ambientais, tecnologia de manipulação autônoma para manusear objetos por conta própria e desafios de aplicação de humanóides em instalações industriais."
 },
 {
+"id": "e46c629360b783",
+"t": "Quando os robôs se tornam colegas de trabalho: a Coreia estabelece regras básicas de segurança",
+"r": "Os ministérios da Indústria e do Trabalho anunciaram na terça-feira directrizes conjuntas de segurança para robôs humanóides, procurando acelerar a sua adopção industrial e ao mesmo tempo proteger os trabalhadores antes do estabelecimento de normas de segurança internacionais dedicadas. Os fabricantes e instaladores…",
+"u": "https://www.koreaherald.com/article/10983164",
+"f": "The Korea Herald",
+"s": "koreaherald.com",
+"i": "https://wimg.heraldcorp.com/news/cms/2026/12/29/news-p.v1.20261229.8a285951218149e78c01ad9ed2ab875c_P1.png",
+"d": "2026-12-29T03:18-03:00",
+"c": [
+"humanoides"
+],
+"l": 0,
+"to": "When robots become coworkers: Korea sets safety ground rules",
+"lg": "en",
+"p": 5.6,
+"cr": 3,
+"cv": "The Korea Herald",
+"mx": 1,
+"rx": "Os ministérios da Indústria e do Trabalho anunciaram na terça-feira directrizes conjuntas de segurança para robôs humanóides, procurando acelerar a sua adopção industrial e ao mesmo tempo proteger os trabalhadores antes do estabelecimento de normas de segurança internacionais dedicadas. Os fabricantes e instaladores devem incorporar recursos de segurança nos projetos dos robôs e fornecer informações de segurança relevantes, enquanto os empregadores são responsáveis ​​por avaliar os riscos no local de trabalho, treinar os trabalhadores e estabelecer procedimentos operacionais seguros.\nDe acordo com as novas directrizes, os humanóides podem operar ao lado dos trabalhadores sem cercas de protecção se os empregadores implementarem as medidas de segurança necessárias e garantirem a segurança dos trabalhadores. Embora já existam normas de segurança internacionais para robôs colaborativos, aquelas que abordam especificamente os riscos colocados pelos robôs humanóides ainda estão em desenvolvimento."
+},
+{
 "id": "c2a30201dc056d",
 "t": "KAIST, IA de direção autônoma que já dirigiu 30.000 vezes em estradas virtuais... Vencedor do Prêmio de Inovação da Competição Internacional da Nvidia",
 "r": "A inteligência artificial (IA) aprendeu com a condução humana e depois desenvolveu as suas próprias competências ao conduzir em estradas virtuais mais de 30.000 vezes. Os pesquisadores da KAIST projetaram todo o processo de desenvolvimento de IA de direção autônoma, desde a seleção de cenas críticas para a segurança em 300.000 vídeos de direção até o treinamento real em estradas virtuais, e receberam um prêmio de inovação na Convenção Internacional da NVIDIA. KAIST (Presidente Choong-sik Bae) é um centro de pesquisa de inteligência veicular e eletrificação liderado pelo professor Geum Dong-seok da Escola de Pós-Graduação em Mobilidade Jo Cheon-sik. A equipe de pesquisa AX participou da competição internacional de IA autônoma ‘AlpaSim E2E Closed-Loop Challenge 20’, organizada pelo grupo de pesquisa autônoma da NVIDIA e outros.",
@@ -306,6 +327,53 @@
 "cv": "Robot Newspaper",
 "mx": 1,
 "rx": "A Daegyeong Robot Industry Promotion Association (Presidente Gong Gong-seung) foi selecionada para o projeto do concurso '2027 Complexo Industrial Metropolitan Industry-Academia-Research Council Organization and Operation' implementado pelo Ministério do Comércio, Indústria e Energia. Este projeto é AI·S de Daegu"
+},
+{
+"id": "59755504dfe54d",
+"t": "Welcome, RoBee M!",
+"r": "RoBee M is a wheeled humanoid robot built by Italy’s Oversonic Robotics for hospitals, rehabilitation centers, and elderly care facilities. It stands 180 centimeters tall, weighs 150 kilograms, and travels at up to 4.32 kilometers per hour. A charge provides four hours of runtime. Its wheeled base provides mobility…",
+"u": "https://humanoid.guide/welcome-robee-m/",
+"f": "Humanoid.guide",
+"s": "humanoid.guide",
+"i": "",
+"d": "2026-12-29T02:46-03:00",
+"c": [
+"humanoides",
+"medicina",
+"companhia",
+"exoesqueletos"
+],
+"l": 0,
+"to": "Welcome, RoBee M!",
+"lg": "?",
+"nt": 1,
+"esp": 1,
+"p": 5.4,
+"cr": 3,
+"cv": "Humanoid.guide",
+"mx": 0
+},
+{
+"id": "cc000a8c9a296e",
+"t": "오늘의 로봇 기업 주식 시세(2026-12-29)",
+"r": "",
+"u": "https://www.irobotnews.com/news/articleView.html?idxno=50333",
+"f": "Robot Newspaper (Coreia)",
+"s": "irobotnews.com",
+"i": "https://cdn.irobotnews.com/news/photo/202612/50333_106900_428.png",
+"d": "2026-12-29T05:07-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "오늘의 로봇 기업 주식 시세(2026-12-29)",
+"lg": "?",
+"nt": 1,
+"esp": 1,
+"p": 5.3,
+"cr": 3,
+"cv": "Robot Newspaper",
+"mx": 1
 },
 {
 "id": "54c5160b67b15e",
@@ -405,7 +473,8 @@
 "i": "https://img.etimg.com/thumb/msid-65498029,width-672,resizemode-4/et-logo.jpg",
 "d": "2026-12-29T02:02-03:00",
 "c": [
-"competicoes"
+"competicoes",
+"espaco"
 ],
 "l": 0,
 "to": "World Robot Olympiad 2027 - The Economic Times",
@@ -483,27 +552,6 @@
 "rx": "Você pode ver artigos sobre economia coreana com mais frequência nas pesquisas do Google. Guro-gu participa da CES 2027… Apoio para 5 empresas locais entrarem em mercados internacionais [Resumo do Escritório Distrital]"
 },
 {
-"id": "e46c629360b783",
-"t": "Quando os robôs se tornam colegas de trabalho: a Coreia estabelece regras básicas de segurança",
-"r": "Os ministérios da Indústria e do Trabalho anunciaram na terça-feira directrizes conjuntas de segurança para robôs humanóides, procurando acelerar a sua adopção industrial e ao mesmo tempo proteger os trabalhadores antes do estabelecimento de normas de segurança internacionais dedicadas. Os fabricantes e instaladores…",
-"u": "https://www.koreaherald.com/article/10983164",
-"f": "The Korea Herald",
-"s": "koreaherald.com",
-"i": "https://wimg.heraldcorp.com/news/cms/2026/12/29/news-p.v1.20261229.8a285951218149e78c01ad9ed2ab875c_P1.png",
-"d": "2026-12-29T03:18-03:00",
-"c": [
-"geral"
-],
-"l": 0,
-"to": "When robots become coworkers: Korea sets safety ground rules",
-"lg": "en",
-"p": 4.8,
-"cr": 3,
-"cv": "The Korea Herald",
-"mx": 1,
-"rx": "Os ministérios da Indústria e do Trabalho anunciaram na terça-feira directrizes conjuntas de segurança para robôs humanóides, procurando acelerar a sua adopção industrial e ao mesmo tempo proteger os trabalhadores antes do estabelecimento de normas de segurança internacionais dedicadas. Os fabricantes e instaladores devem incorporar recursos de segurança nos projetos dos robôs e fornecer informações de segurança relevantes, enquanto os empregadores são responsáveis ​​por avaliar os riscos no local de trabalho, treinar os trabalhadores e estabelecer procedimentos operacionais seguros.\nDe acordo com as novas directrizes, os humanóides podem operar ao lado dos trabalhadores sem cercas de protecção se os empregadores implementarem as medidas de segurança necessárias e garantirem a segurança dos trabalhadores. Embora já existam normas de segurança internacionais para robôs colaborativos, aquelas que abordam especificamente os riscos colocados pelos robôs humanóides ainda estão em desenvolvimento."
-},
-{
 "id": "3fbe56c6fbcf2a",
 "t": "WSJ “A China está à frente dos Estados Unidos na corrida para implantar robôs no campo de batalha”",
 "r": "(Seul = Yonhap News) Repórter Hwang Jeong-woo = The Wall Street Journal (WSJ) informou no dia 28 (horário local) que a China, que lidera o mundo na área de robôs industriais, também está acelerando o desenvolvimento de robôs militares. Segundo relatos, os militares chineses estão fazendo experiências com robôs para…",
@@ -513,7 +561,8 @@
 "i": "https://img0.yna.co.kr/etc/inner/KR/2026/12/29/AKR20261229125300009_01_i_P4.jpg",
 "d": "2026-12-29T03:24-03:00",
 "c": [
-"defesa"
+"defesa",
+"industriais"
 ],
 "l": 0,
 "to": "WSJ \"전장 로봇 투입 경쟁서 중국이 미국 앞서\"",
@@ -569,6 +618,27 @@
 "rx": "Um especialista em engenharia robótica diagnosticou que o desenvolvimento da tecnologia de robôs humanóides está no nível de correr 5 km de uma maratona de 42 km. Aponta-se que, embora a tecnologia de caminhada tenha atingido um nível significativo, é necessária uma nova abordagem que combine o conhecimento robótico existente e a inteligência artificial (IA) para resolver desafios técnicos, como a manipulação de precisão. O professor Park Jong-woo, do Departamento de Engenharia Mecânica da Universidade Nacional de Seul, disse isso em uma palestra no 'Simpósio Humanóide da Universidade Nacional de Seul', realizado no Edifício de Engenharia Avançada Haedong da Universidade Nacional de Seul no dia 29. O simpósio foi organizado para homenagear o falecido professor da Universidade Nacional de Seul, Jae-heung Park, que faleceu em junho passado e foi um pioneiro na pesquisa humanóide na Coréia. O falecido foi pioneiro na tecnologia de controle de corpo inteiro e se dedicou ao desenvolvimento de seus próprios humanóides desde uma época em que havia falta de interesse e apoio à pesquisa humanóide. O professor Park Jong-woo comparou o nível atual de desenvolvimento da tecnologia humanóide a uma maratona e avaliou que ela está na fase de correr cerca de 5 km de um total de 42 km. O professor Park disse: “Mesmo que a tecnologia seja perfeitamente implementada no laboratório, serão necessários mais 5 a 10 anos para realmente introduzi-la no campo”, e acrescentou: “É muito difícil aumentar a taxa de sucesso dos robôs de 90% para 99%.”"
 },
 {
+"id": "cf96501071bb8e",
+"t": "A corrida humanóide da China esquenta quando o ladrão apoiado por formigas chega a quase US$ 900 milhões",
+"r": "",
+"u": "https://analyticsindiamag.com/ai-news/ant-backed-robbyant-raises-nearly-895-mn-to-build-the-ai-brains-behind-humanoids",
+"f": "Analytics India Magazine",
+"s": "analyticsindiamag.com",
+"i": "https://analyticsindiamag.com/og/image.jpg?src=https%3A%2F%2Fgspoceeuwjazjpplxtxe.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fimported-images%2F1798521635633-kamh0f.webp&v=2",
+"d": "2026-12-29T02:58-03:00",
+"c": [
+"humanoides",
+"negocios"
+],
+"l": 0,
+"to": "China's Humanoid Race Heats Up as Ant-Backed Robbyant Lands Nearly $900 Mn",
+"lg": "en",
+"p": 4.0,
+"cr": 2,
+"cv": "Analytics India Magazine",
+"mx": 2
+},
+{
 "id": "0b001f664e3bbb",
 "t": "Gangseo-gu, o primeiro no país a pilotar ‘robô de remoção de neve com inteligência artificial’",
 "r": "Gangseo-gu anunciou no dia 29 que, em linha com o efeito de um alerta de neve forte no dia 27, iniciou a operação experimental de 'robô de remoção de neve de inteligência artificial (IA)' pela primeira vez no país, implantando dois robôs de remoção de neve na calçada perto da Estação Magok. Este projeto foi promovido…",
@@ -607,7 +677,7 @@
 "p": 3.5,
 "cr": 3,
 "cv": "The Globe and Mail",
-"mx": 1
+"mx": 2
 },
 {
 "id": "d6c1f02f979506",
@@ -616,7 +686,7 @@
 "u": "https://technode.com/2026/12/29/tencent-adapts-claude-code-and-codex-frameworks-to-control-robots/",
 "f": "TechNode",
 "s": "technode.com",
-"i": "https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&ssl=1",
+"i": "",
 "d": "2026-12-29T03:19-03:00",
 "c": [
 "geral"
@@ -627,7 +697,7 @@
 "p": 3.5,
 "cr": 2,
 "cv": "TechNode",
-"mx": 1,
+"mx": 9,
 "rx": "A Tencent revelou Hypa, abreviação de Hunyuan Physical Agent, uma estrutura de pesquisa que adapta arquiteturas de agentes de codificação de IA usadas por Claude Code e Codex da OpenAI para controlar robôs e executar tarefas físicas. A estrutura oferece aos agentes de IA cinco interfaces para acessar as especificações do robô, verificar as posições das articulações e o status das garras, observar o ambiente por meio de câmeras, executar movimentos e determinar se uma tarefa foi concluída.\nA Tencent também treinou um modelo especializado chamado Hy4-Hypa usando 300.000 sequências de interação de agentes de uso geral e 100.000 sequências robóticas. Em dois benchmarks simulados de manipulação robótica, o modelo melhorou as taxas médias de conclusão de tarefas em 30,7 pontos percentuais em relação ao Hy4 original, ao mesmo tempo que reduziu o consumo de tokens em cerca de 66%, de acordo com a Tencent. [Relatório TechNode]"
 },
 {
@@ -637,10 +707,11 @@
 "u": "https://technode.com/2026/12/29/ant-groups-robotics-startup-robbyant-raises-nearly-900-million-in-series-a-funding/",
 "f": "TechNode",
 "s": "technode.com",
-"i": "https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&ssl=1",
+"i": "",
 "d": "2026-12-29T03:20-03:00",
 "c": [
-"negocios"
+"negocios",
+"competicoes"
 ],
 "l": 0,
 "to": "Ant Group’s robotics startup Robbyant raises nearly $900 million in Series A funding",
@@ -648,7 +719,7 @@
 "p": 3.5,
 "cr": 2,
 "cv": "TechNode",
-"mx": 1,
+"mx": 9,
 "rx": "Robbyant, a empresa de IA apoiada pelo Ant Group, anunciou terça-feira que levantou 6 bilhões de RMB (US$ 896 milhões) em uma rodada de financiamento da Série A envolvendo mais de 20 investidores institucionais e estratégicos. Os participantes incluíram o fundo de investimento em IA da China Telecom, Shenzhen Capital Group, Legend Capital, Primavera Capital e Cathay Capital, juntamente com investidores industriais e fundos de robótica apoiados pelo governo. O Ant Group também participou da rodada.\nFundada em dezembro de 2024, a Robbyant desenvolve modelos básicos de IA de uso geral que permitem que os robôs percebam o ambiente ao seu redor, planejem tarefas e executem ações físicas. A empresa trabalhou com fabricantes de robótica e parceiros industriais em aplicações que incluem manuseio de materiais em fábricas, classificação de cabos e classificação de encomendas logísticas."
 },
 {
@@ -658,7 +729,7 @@
 "u": "https://technode.com/2026/12/29/unitree-open-sources-robotic-hand-controls-for-pen-spinning-and-camera-based-motion-tracking/",
 "f": "TechNode",
 "s": "technode.com",
-"i": "https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&ssl=1",
+"i": "",
 "d": "2026-12-29T03:20-03:00",
 "c": [
 "ia"
@@ -669,7 +740,7 @@
 "p": 3.5,
 "cr": 2,
 "cv": "TechNode",
-"mx": 1,
+"mx": 9,
 "rx": "A Unitree Robotics lançou um software de código aberto que permite que sua mão robótica Dex5-S gire uma caneta e reproduza os movimentos dos dedos humanos em tempo real usando uma câmera comum. O sistema de rotação da caneta da empresa usa aprendizado por reforço e um modelo mundial preditivo para simular como uma caneta se move e interage com dedos individuais. Unitree treina a mão robótica em simulações paralelas de GPU antes de transferir os movimentos aprendidos para o hardware físico, onde uma câmera de profundidade rastreia a caneta sem a necessidade de marcadores visuais.\nO sistema separado de teleoperação baseado em visão permite que os usuários controlem todos os 22 graus de liberdade da mão robótica sem usar luvas de rastreamento de movimento. O Dex5-S, lançado em setembro, pesa cerca de 620 gramas e custa a partir de 39.900 RMB (US$ 5.950) por mão. [Relatório TechNode]"
 },
 {
@@ -682,7 +753,8 @@
 "i": "https://img.digitimes.com/newsshow/20261229pd226_files/2_b.jpg",
 "d": "2026-12-29T03:55-03:00",
 "c": [
-"negocios"
+"negocios",
+"logistica"
 ],
 "l": 0,
 "to": "Ant Group robotics unit raises CNY6 billion in Series A financing",
@@ -711,29 +783,8 @@
 "p": 3.3,
 "cr": 2,
 "cv": "IT之家 (IThome)",
-"mx": 1,
+"mx": 2,
 "rx": "O Ministério da Indústria, Comércio e Indústria da Coreia do Sul e o Ministério do Emprego e Trabalho anunciaram em 29 de dezembro, hora local, que desenvolveram e divulgaram antecipadamente as \"Diretrizes de Segurança para Robôs Humanóides\", com o objetivo de promover a aplicação de robôs humanóides em instalações industriais e garantir a segurança dos trabalhadores. Embora as empresas coreanas que utilizam robôs humanóides devam cumprir as obrigações gerais de avaliação de riscos e medidas de segurança estipuladas na Lei de Segurança e Saúde Industrial da Coreia do Sul, os padrões internacionais de referência ainda não foram estabelecidos.\nA IT House consultou informações públicas do Ministério do Emprego e Trabalho da Coreia e relatórios de acompanhamento da mídia local e descobriu que um avanço fundamental da diretriz é a regra de integração homem-máquina: depois de implementar os requisitos da diretriz e as disposições da Lei de Segurança e Saúde Industrial e garantir a segurança dos trabalhadores, as empresas podem permitir que humanos e robôs humanóides trabalhem colaborativamente no mesmo espaço sem a criação de cercas de proteção adicionais."
-},
-{
-"id": "cf96501071bb8e",
-"t": "A corrida humanóide da China esquenta quando o ladrão apoiado por formigas chega a quase US$ 900 milhões",
-"r": "",
-"u": "https://analyticsindiamag.com/ai-news/ant-backed-robbyant-raises-nearly-895-mn-to-build-the-ai-brains-behind-humanoids",
-"f": "Analytics India Magazine",
-"s": "analyticsindiamag.com",
-"i": "",
-"d": "2026-12-29T02:58-03:00",
-"c": [
-"humanoides",
-"negocios"
-],
-"l": 0,
-"to": "China's Humanoid Race Heats Up as Ant-Backed Robbyant Lands Nearly $900 Mn",
-"lg": "en",
-"p": 3.0,
-"cr": 2,
-"cv": "Analytics India Magazine",
-"mx": 2
 },
 {
 "id": "ab54201708124c",
@@ -795,7 +846,7 @@
 "p": 2.5,
 "cr": 2,
 "cv": "IT之家 (IThome)",
-"mx": 1,
+"mx": 2,
 "rx": "Muitos pais planejam comprar um robô jogador de xadrez com IA. A primeira reação deles é pesquisar várias listas de recomendações e comparar o número de funções e preços. O robô jogador de xadrez Xuezhiran AI cobre quatro jogos de xadrez: Go, xadrez chinês, xadrez internacional e gamão. Consiste em um corpo de robô (com braço mecânico), um tablet protetor para os olhos com tela de tinta e um aplicativo móvel. O braço robótico adota servocontrole de precisão para completar automaticamente a captura, colocação e coleta de peças. O responsável afirma que a eficiência do braço robótico aumentou 15% em relação aos seus pares, e foi concebido para funcionar com baixo ruído e de forma silenciosa. Não perturbará os membros da família quando usado no escritório ou no quarto. O robô jogador de xadrez Xuezhiran AI está equipado com peças de xadrez físicas padrão e há feedback físico ao tocar nas peças de xadrez, que é o mesmo que clicar em xadrez na tela."
 },
 {
@@ -808,7 +859,7 @@
 "i": "",
 "d": "2026-12-29T03:56-03:00",
 "c": [
-"geral"
+"medicina"
 ],
 "l": 0,
 "to": "刘强东内部启动“涅槃计划”：在AI、机器人浪潮下力保京东一线员工岗位",
@@ -816,7 +867,7 @@
 "p": 2.5,
 "cr": 2,
 "cv": "36Kr",
-"mx": 1,
+"mx": 2,
 "rx": "Para garantir a segurança do seu acesso, o sistema está detectando o ambiente de rede atual. Este processo geralmente leva alguns segundos, aguarde pacientemente."
 }
 ],
@@ -1008,28 +1059,6 @@
 "rx": "A Samsung SDS disse no dia 29 que apresentará sua “plataforma de orquestração de robôs” pela primeira vez na CES 2027, a maior feira de tecnologia da informação (TI) e eletrônicos de consumo do mundo. A Samsung SDS recentemente ofereceu aos principais clientes nacionais e internacionais uma prévia de um vídeo teaser de sua marca de transformação de robôs (RX) em um convite. A empresa planeja revelar o nome específico da marca em seu estande na CES 2027, que será realizada no próximo mês em Las Vegas.\nA Samsung SDDS delineou anteriormente planos para usar sua plataforma de orquestração de robôs para apoiar a automação das operações de fabricação. A Samsung SDS organizará seu estande na CES 2027 em torno de três áreas: data centers e segurança de inteligência artificial (IA), transformação de IA (AX) e RX."
 },
 {
-"id": "e1683f93984680",
-"t": "“Roboslide BT”, robô que explica slides de PowerPoint, é compatível com o novo robô de comunicação “Kebbi 3”",
-"r": "A versão 1.1.0 já está disponível. Novos recursos também foram adicionados, como função de legenda que pode exibir traduções preparadas em até três idiomas, pausa por toque no peito e menu original. (sede: cidade de Kashiwa, província de Chiba, diretor representante: Akinori Imaeda) tem...",
-"u": "https://www.asahi.com/and/pressrelease/17066141",
-"f": "朝日新聞",
-"s": "asahi.com",
-"i": "",
-"d": "2026-12-28T22:37-03:00",
-"c": [
-"geral"
-],
-"l": 1,
-"to": "PowerPointのスライドをロボットが説明する「ロボスライドBT」、新型コミュニケーションロボット「Kebbi 3」に対応",
-"lg": "ja",
-"p": 10.8,
-"cr": 3,
-"cv": "Asahi Shimbun",
-"mx": 9,
-"rx": "A versão 1.1.0 já está disponível. Novos recursos também foram adicionados, como função de legenda que pode exibir traduções preparadas em até três idiomas, pausa por toque no peito e menu original. (sede: cidade de Kashiwa, província de Chiba, diretor representante: Akinori Imaeda) tem...",
-"cur": 1
-},
-{
 "id": "88822ea86ca59d",
 "t": "UBTech x Mollytea lançam a primeira loja principal de bebidas de chá com robôs inteligentes incorporados do mundo | A linha de frente",
 "r": "Em 28 de dezembro, foi inaugurada oficialmente a principal loja de chá de robôs inteligentes incorporados, cooperada por Moli Naibai e UBTECH, onde os usuários podem experimentar serviços no local, como saudação de robô, recebimento de pedidos, desempenho, interação e preparação de chá. Esta é uma tentativa prática…",
@@ -1115,6 +1144,28 @@
 "rx": "Este novo vídeo da OTSAW apresenta todos os recursos do robô móvel OTSAW Concierge. Inclui novos recursos para gerenciar a reabertura de sua empresa com segurança durante a pandemia."
 },
 {
+"id": "e1683f93984680",
+"t": "“Roboslide BT”, robô que explica slides de PowerPoint, é compatível com o novo robô de comunicação “Kebbi 3”",
+"r": "A versão 1.1.0 já está disponível. Novos recursos também foram adicionados, como função de legenda que pode exibir traduções preparadas em até três idiomas, pausa por toque no peito e menu original. (sede: cidade de Kashiwa, província de Chiba, diretor representante: Akinori Imaeda) tem...",
+"u": "https://www.asahi.com/and/pressrelease/17066141",
+"f": "朝日新聞",
+"s": "asahi.com",
+"i": "",
+"d": "2026-12-28T22:37-03:00",
+"c": [
+"geral"
+],
+"l": 1,
+"to": "PowerPointのスライドをロボットが説明する「ロボスライドBT」、新型コミュニケーションロボット「Kebbi 3」に対応",
+"lg": "ja",
+"p": 9.8,
+"cr": 3,
+"cv": "Asahi Shimbun",
+"mx": 9,
+"rx": "A versão 1.1.0 já está disponível. Novos recursos também foram adicionados, como função de legenda que pode exibir traduções preparadas em até três idiomas, pausa por toque no peito e menu original. (sede: cidade de Kashiwa, província de Chiba, diretor representante: Akinori Imaeda) tem...",
+"cur": 1
+},
+{
 "id": "4dd94235e79257",
 "t": "“Parem a revolta dos robôs hackeados antes que sejam lançados”... ‘Base de segurança de robôs de IA’ é inaugurada em Pohang",
 "r": "▲Daegu e Gyeongbuk compartilham funções para criar uma base de segurança de robôs de IA. O cluster de proteção de informações da área de Daegu e Gyeongbuk é um 'projeto de construção de cluster de segurança de informações de base regional' promovido pelo Ministério da Ciência e TIC e pela Agência Coreana de Internet e…",
@@ -1188,7 +1239,8 @@
 "d": "2026-12-28T12:00-03:00",
 "c": [
 "educacao",
-"ia"
+"ia",
+"medicina"
 ],
 "l": 1,
 "to": "一台MacBook就能训机器人，华人博士生开源世界模型新方案",
@@ -1196,7 +1248,7 @@
 "p": 8.5,
 "cr": 2,
 "cv": "36Kr",
-"mx": 1,
+"mx": 2,
 "rx": "Para garantir a segurança do seu acesso, o sistema está detectando o ambiente de rede atual. Este processo geralmente leva alguns segundos, aguarde pacientemente."
 },
 {
@@ -2159,6 +2211,30 @@
 "cur": 1
 },
 {
+"id": "ba990b40c0c0ad",
+"t": "Small Drones, Big Demands: What Front-Line Units Need From Tactical UAS",
+"r": "Small unmanned aircraft have become one of the most important tools for ground forces. They give units a view beyond the next hill, help them track movement and support decisions in real time. But the battlefield has also become a much harder place for drones to operate. Electronic warfare, jammed satellite navigation…",
+"u": "https://roboticsandautomationnews.com/2026/12/29/small-drones-big-demands-what-front-line-units-need-from-tactical-uas/109435/",
+"f": "Robotics & Automation News",
+"s": "roboticsandautomationnews.com",
+"i": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/hand-launched-ISTAR-UAS-1.jpeg",
+"d": "2026-12-28T22:33-03:00",
+"c": [
+"drones",
+"defesa",
+"espaco"
+],
+"l": 0,
+"to": "Small Drones, Big Demands: What Front-Line Units Need From Tactical UAS",
+"lg": "?",
+"nt": 1,
+"esp": 1,
+"p": 5.6,
+"cr": 3,
+"cv": "Robotics & Automation News",
+"mx": 0
+},
+{
 "id": "bbec34d86188ca",
 "t": "O gargalo esquecido: tratamento de resíduos de embalagens em armazéns automatizados",
 "r": "Os centros de distribuição e fábricas australianos investiram pesadamente em automação na última década. Sistemas de transporte, linhas de classificação e coleta robótica aceleraram o fluxo de mercadorias. No entanto, no final de muitas destas linhas, uma tarefa ainda é realizada tal como era há 20 anos: lidar com o cartão e…",
@@ -2268,6 +2344,28 @@
 "cv": "Humanoid.guide",
 "mx": 3,
 "rx": "KARNA é um humanóide industrial bípede desenvolvido pela iHub Robotics em Kochi, Índia. A empresa o projetou para montagem pesada, manuseio de materiais e fabricação em estações de trabalho construídas para pessoas. Com 163 cm de altura e 62 kg de peso, o robô tem 24 graus de liberdade total e duas mãos com cinco dedos cada. KARNA é executado em placas NVIDIA Jetson e usa Viveka, visão, linguagem e modelo de ação próprios da iHub Robotics.\nEm uma fábrica, essas tarefas se enquadram naturalmente no mesmo fluxo de trabalho: a classificação pode preparar as peças para uma estação de montagem, enquanto a montagem coloca essas peças em uso. A combinação do KARNA de um modelo de controle interno e um foco na manipulação industrial torna-o um exemplo de desenvolvimento humanóide na Índia voltado para ambientes de fabricação existentes."
+},
+{
+"id": "6c9a0534aaa37c",
+"t": "Welcome, MenteeBot V3.1!",
+"r": "MenteeBot V3.1 is a humanoid robot from Mentee Robotics, an Israeli company that is now part of Mobileye. It stands 175 centimeters tall, weighs 70 kilograms, and walks on two legs at speeds of up to 5.4 kilometers per hour. It can carry up to 25 kilograms and has a listed runtime of four hours per charge. The robot…",
+"u": "https://humanoid.guide/welcome-menteebot-v3-1/",
+"f": "Humanoid.guide",
+"s": "humanoid.guide",
+"i": "",
+"d": "2026-12-28T16:16-03:00",
+"c": [
+"humanoides"
+],
+"l": 0,
+"to": "Welcome, MenteeBot V3.1!",
+"lg": "?",
+"nt": 1,
+"esp": 1,
+"p": 5.4,
+"cr": 3,
+"cv": "Humanoid.guide",
+"mx": 0
 },
 {
 "id": "ba97035cef7ab7",
@@ -5119,7 +5217,7 @@
 "p": 2.5,
 "cr": 2,
 "cv": "36Kr",
-"mx": 2,
+"mx": 3,
 "rx": "Para garantir a segurança do seu acesso, o sistema está detectando o ambiente de rede atual. Este processo geralmente leva alguns segundos, aguarde pacientemente."
 },
 {
@@ -12580,7 +12678,7 @@
 "u": "https://udn.com/news/story/7240/9961339?from=udn-relatednews_ch2",
 "f": "UDN",
 "s": "udn.com",
-"i": "https://money.udn.com/static/img/moneyudn.jpg",
+"i": "https://udn.com/static/img/UDN_BABY.png",
 "d": "2026-12-24T14:20-03:00",
 "c": [
 "negocios"
@@ -24845,7 +24943,7 @@
 "u": "https://udn.com/news/story/7251/9955308",
 "f": "udn",
 "s": "udn.com",
-"i": "https://money.udn.com/static/img/moneyudn.jpg",
+"i": "https://udn.com/static/img/UDN_BABY.png",
 "d": "2026-12-22T02:15-03:00",
 "c": [
 "espaco"
@@ -25167,7 +25265,7 @@
 "u": "https://money.udn.com/money/story/5612/9959025?from=edn_related_storybottom",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://money.udn.com/static/img/moneyudn.jpg",
+"i": "https://udn.com/static/img/UDN_BABY.png",
 "d": "2026-12-22T20:00-03:00",
 "c": [
 "geral"
@@ -25225,7 +25323,7 @@
 "u": "https://udn.com/news/story/7240/9957044",
 "f": "udn",
 "s": "udn.com",
-"i": "https://money.udn.com/static/img/moneyudn.jpg",
+"i": "https://udn.com/static/img/UDN_BABY.png",
 "d": "2026-12-22T23:14-03:00",
 "c": [
 "ia"
@@ -31277,7 +31375,7 @@
 "u": "https://www.cna.com.tw/news/afe/202612210231.aspx",
 "f": "中央社 CNA",
 "s": "cna.com.tw",
-"i": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
+"i": "https://udn.com/static/img/UDN_BABY.png",
 "d": "2026-12-21T06:45-03:00",
 "c": [
 "quadrupedes",
@@ -31482,7 +31580,7 @@
 "u": "https://money.udn.com/money/story/5607/9954956?from=edn_related_storybottom",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://money.udn.com/static/img/moneyudn.jpg",
+"i": "https://udn.com/static/img/UDN_BABY.png",
 "d": "2026-12-21T08:00-03:00",
 "c": [
 "negocios",
@@ -31767,7 +31865,7 @@
 "u": "https://money.udn.com/money/story/5612/9954855?from=edn_related_storybottom",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://money.udn.com/static/img/moneyudn.jpg",
+"i": "https://udn.com/static/img/UDN_BABY.png",
 "d": "2026-12-21T07:00-03:00",
 "c": [
 "industriais"
@@ -45975,7 +46073,7 @@
 "u": "https://udn.com/news/story/7240/9948953",
 "f": "UDN",
 "s": "udn.com",
-"i": "https://money.udn.com/static/img/moneyudn.jpg",
+"i": "https://udn.com/static/img/UDN_BABY.png",
 "d": "2026-12-18T05:57-03:00",
 "c": [
 "ia",
@@ -46350,7 +46448,7 @@
 "u": "https://www.cna.com.tw/news/afe/202612180124.aspx",
 "f": "中央社 CNA",
 "s": "cna.com.tw",
-"i": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
+"i": "https://udn.com/static/img/UDN_BABY.png",
 "d": "2026-12-18T02:22-03:00",
 "c": [
 "negocios",
@@ -46894,36 +46992,6 @@
 "id": "79f2890cda071f"
 }
 ]
-},
-{
-"id": "a91aaf5db579fd",
-"t": "Os pedidos disponíveis da Dongtai atingiram um recorde e expandiram componentes de robôs com refrigeração líquida de IA e equipamentos de processamento eletrônico | Sankei",
-"r": "Ansioso pela operação do negócio de equipamentos de processamento de materiais eletrônicos, Dongtai destacou que as máquinas de perfuração de PCB de alta qualidade se tornaram a força principal e os clientes reservaram antecipadamente a capacidade de produção plurianual. A capacidade de produção estará totalmente…",
-"u": "https://www.cna.com.tw/news/afe/202612180213.aspx",
-"f": "中央社 CNA",
-"s": "cna.com.tw",
-"i": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
-"d": "2026-12-18T05:30-03:00",
-"c": [
-"geral"
-],
-"l": 0,
-"to": "東台在手訂單創高擴AI液冷機器人元件及電子加工設備| 產經",
-"lg": "en",
-"p": 6.3,
-"o": [
-{
-"f": "經濟日報",
-"u": "https://money.udn.com/money/story/5612/9948897",
-"s": "money.udn.com",
-"id": "ee653c4e206b8a"
-}
-],
-"cr": 3,
-"cv": "CNA Taiwan",
-"mx": 2,
-"rx": "Ansioso pela operação do negócio de equipamentos de processamento de materiais eletrônicos, Dongtai destacou que as máquinas de perfuração de PCB de alta qualidade se tornaram a força principal e os clientes reservaram antecipadamente a capacidade de produção plurianual. A capacidade de produção estará totalmente carregada em 2027, e a visibilidade de algumas demandas de clientes não será até o primeiro semestre de 2028. Nas aplicações de processamento de metal, Yan Lu destacou que a Dongtai aumentou seu impulso no recebimento de pedidos de máquinas-ferramentas relacionadas a semicondutores. Este ano, os semicondutores representaram mais de 20% dos pedidos recebidos no negócio de máquinas-ferramenta, tornando-se a segunda maior indústria receptora de pedidos no negócio de máquinas-ferramenta.\nNa divisão de manufatura de alta tecnologia, Dongtai destacou que continua a se concentrar nas áreas de máquinas-ferramentas e manufatura aditiva. Sua subsidiária Dongtai Technology é baseada no layout global do negócio de máquinas de perfuração de placas de circuito impresso, aprofunda a tecnologia de processamento e inspeção de alta precisão, expande ativamente o mercado de placas transportadoras de IC de alta qualidade e equipamentos relacionados a embalagens avançadas de semicondutores e fortalece o posicionamento de mercado da Dongtai Technology na cadeia de suprimentos de IA e semicondutores.",
-"cur": 1
 },
 {
 "id": "5636d31f38ee5d",
@@ -48215,6 +48283,36 @@
 "cr": 3,
 "cv": "Robot Newspaper",
 "mx": 3
+},
+{
+"id": "a91aaf5db579fd",
+"t": "Os pedidos disponíveis da Dongtai atingiram um recorde e expandiram componentes de robôs com refrigeração líquida de IA e equipamentos de processamento eletrônico | Sankei",
+"r": "Ansioso pela operação do negócio de equipamentos de processamento de materiais eletrônicos, Dongtai destacou que as máquinas de perfuração de PCB de alta qualidade se tornaram a força principal e os clientes reservaram antecipadamente a capacidade de produção plurianual. A capacidade de produção estará totalmente…",
+"u": "https://www.cna.com.tw/news/afe/202612180213.aspx",
+"f": "中央社 CNA",
+"s": "cna.com.tw",
+"i": "",
+"d": "2026-12-18T05:30-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "東台在手訂單創高擴AI液冷機器人元件及電子加工設備| 產經",
+"lg": "en",
+"p": 5.3,
+"o": [
+{
+"f": "經濟日報",
+"u": "https://money.udn.com/money/story/5612/9948897",
+"s": "money.udn.com",
+"id": "ee653c4e206b8a"
+}
+],
+"cr": 3,
+"cv": "CNA Taiwan",
+"mx": 1,
+"rx": "Ansioso pela operação do negócio de equipamentos de processamento de materiais eletrônicos, Dongtai destacou que as máquinas de perfuração de PCB de alta qualidade se tornaram a força principal e os clientes reservaram antecipadamente a capacidade de produção plurianual. A capacidade de produção estará totalmente carregada em 2027, e a visibilidade de algumas demandas de clientes não será até o primeiro semestre de 2028. Nas aplicações de processamento de metal, Yan Lu destacou que a Dongtai aumentou seu impulso no recebimento de pedidos de máquinas-ferramentas relacionadas a semicondutores. Este ano, os semicondutores representaram mais de 20% dos pedidos recebidos no negócio de máquinas-ferramenta, tornando-se a segunda maior indústria receptora de pedidos no negócio de máquinas-ferramenta.\nNa divisão de manufatura de alta tecnologia, Dongtai destacou que continua a se concentrar nas áreas de máquinas-ferramentas e manufatura aditiva. Sua subsidiária Dongtai Technology é baseada no layout global do negócio de máquinas de perfuração de placas de circuito impresso, aprofunda a tecnologia de processamento e inspeção de alta precisão, expande ativamente o mercado de placas transportadoras de IC de alta qualidade e equipamentos relacionados a embalagens avançadas de semicondutores e fortalece o posicionamento de mercado da Dongtai Technology na cadeia de suprimentos de IA e semicondutores.",
+"cur": 1
 },
 {
 "id": "1d8e37f227db25",
@@ -52567,7 +52665,7 @@
 "u": "https://money.udn.com/money/story/5603/9947362",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://money.udn.com/static/img/moneyudn.jpg",
+"i": "https://udn.com/static/img/UDN_BABY.png",
 "d": "2026-12-17T15:12-03:00",
 "c": [
 "geral"
@@ -59382,7 +59480,7 @@
 "u": "https://udn.com/news/story/7252/9944212",
 "f": "UDN",
 "s": "udn.com",
-"i": "https://money.udn.com/static/img/moneyudn.jpg",
+"i": "https://udn.com/static/img/UDN_BABY.png",
 "d": "2026-12-16T06:24-03:00",
 "c": [
 "humanoides"
@@ -66530,7 +66628,7 @@
 "u": "https://money.udn.com/money/story/5612/9944025?from=edn_related_storybottom",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://money.udn.com/static/img/moneyudn.jpg",
+"i": "https://udn.com/static/img/UDN_BABY.png",
 "d": "2026-12-15T13:00-03:00",
 "c": [
 "geral"
@@ -77069,7 +77167,7 @@
 "u": "https://money.udn.com/money/story/11074/9937683?from=edn_stock_index",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://money.udn.com/static/img/moneyudn.jpg",
+"i": "https://udn.com/static/img/UDN_BABY.png",
 "d": "2026-12-13T13:39-03:00",
 "c": [
 "industriais"
@@ -98464,7 +98562,7 @@
 "u": "https://money.udn.com/money/story/5612/9930630?from=edn_related_storybottom",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://money.udn.com/static/img/moneyudn.jpg",
+"i": "https://udn.com/static/img/UDN_BABY.png",
 "d": "2026-12-08T18:00-03:00",
 "c": [
 "geral"
@@ -99333,7 +99431,7 @@
 "u": "https://money.udn.com/money/story/5612/9930062?from=edn_related_storybottom",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://money.udn.com/static/img/moneyudn.jpg",
+"i": "https://udn.com/static/img/UDN_BABY.png",
 "d": "2026-12-08T13:00-03:00",
 "c": [
 "humanoides",
@@ -120424,7 +120522,7 @@
 "u": "https://www.cna.com.tw/news/afe/202612030213.aspx",
 "f": "中央社 CNA",
 "s": "cna.com.tw",
-"i": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
+"i": "https://money.udn.com/SSI/ednvip/default_logo/logo_1280.png",
 "d": "2026-12-03T05:36-03:00",
 "c": [
 "ia",
@@ -120436,7 +120534,7 @@
 "p": 7.1,
 "cr": 3,
 "cv": "CNA Taiwan",
-"mx": 2,
+"mx": 1,
 "rx": "Chen Qikai, apresentador da KPMG Anhou Jianye Industrial Industry, disse hoje em uma sessão de compartilhamento de mídia que, com o desenvolvimento da IA, a competição por robôs humanóides está passando da exibição completa da máquina para a comercialização e produção em massa em grande escala. A cadeia de valor industrial também se estenderá desde a fabricação completa de máquinas até elos-chave, como juntas de potência, redutores, servomotores e acionamentos, sensores, visão mecânica, computadores industriais e plataformas de computação de IA.\nEm segundo lugar, no que diz respeito às contas fiscais relacionadas com a estratégia fiscal, Ye Jianlang, contabilista do Departamento Fiscal da KPMG Anhou Jianye, disse que quando as empresas planeiam investimentos no estrangeiro, podem avaliar simultaneamente as isenções de imposto sobre o rendimento, isenções fiscais e subsídios de I&D fornecidos por vários países para a produção de alta tecnologia, indústrias de IA e equipamentos inteligentes, e incorporá-los na tomada de decisões.",
 "o": [
 {
@@ -127363,7 +127461,7 @@
 "u": "https://www.cna.com.tw/news/afe/202612020165.aspx",
 "f": "中央社 CNA",
 "s": "cna.com.tw",
-"i": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
+"i": "https://money.udn.com/SSI/ednvip/default_logo/logo_1280.png",
 "d": "2026-12-02T03:13-03:00",
 "c": [
 "negocios"
@@ -127374,7 +127472,7 @@
 "p": 6.3,
 "cr": 3,
 "cv": "CNA Taiwan",
-"mx": 2,
+"mx": 1,
 "rx": "As principais ações de valor foram mistas. TSMC subiu 30 yuans para fechar em 2.310 yuans, ou 1,32%; MediaTek caiu 235 yuans, para fechar em 3.925 yuans, ou 5,65%; A Delta Electronics caiu. 40 yuans, fechando em 1.125 yuans, uma queda de 3,43%, Hon Hai caiu 2,5 yuans, fechando em 224 yuans, uma queda de 1,1%, Quanta caiu 3 yuans, fechando em 273,5 yuans, uma queda de 1,08%.\nAlgumas ações de conceitos de robôs tiveram um forte desempenho, com Bintai e Gongzhun fechando em seu limite diário de 30,9 yuans e 71 yuans, respectivamente; A Dayin Microsystems atingiu seu limite diário de 231 yuans e fechou em 223 yuans, um aumento de 6,19%. Mengli subiu 7,5 yuans, fechando em 170,5 yuans, um aumento de 4,6%.",
 "o": [
 {
@@ -133577,43 +133675,13 @@
 "rx": "O Silicon Valley Humanoids Summit será realizado de 01/12 a 02/12. Além da estreia confirmada do robô humanóide Optimus da Tesla, os principais fabricantes de componentes relacionados a robôs também estão participando do evento, o que inspirou ações globais de conceitos de robôs humanóides e ações de componentes a se recuperarem fortemente nos últimos dias, e também impulsionou a recuperação do desempenho dos três principais índices de robôs do mundo.\nEntre eles, segundo as estatísticas, em 30/11, o índice japonês AI Robot subiu 10,32% na semana passada. Zhuang Weixiang, gerente do ETF Taishin Japan AI Robot (009837), disse que os robôs estão entrando na era da \"produção em massa\". Não importa o quanto as marcas globais de robôs concorram, elas acabarão por ser altamente dependentes do fornecimento japonês de componentes de precisão de alta qualidade, o que contribui para o bom desempenho do preço das ações de médio a longo prazo do ETF Japonês de Robôs."
 },
 {
-"id": "69a941a84d5644",
-"t": "China impõe controles de exportação para alguns robôs com pernas, o preço das ações da Yushu Technology cai | Através do Estreito",
-"r": "(Agência Central de Notícias, Taipei, 1º) O Ministério do Comércio e a Administração Geral das Alfândegas da China anunciaram ontem que implementarão controles de exportação em alguns itens relacionados a robôs com pernas. A Yushu Technology, listada em Xangai e que desenvolve e produz robôs, caiu hoje, fechando em…",
-"u": "https://www.cna.com.tw/news/acn/202612010238.aspx",
-"f": "中央社 CNA",
-"s": "cna.com.tw",
-"i": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
-"d": "2026-12-01T06:05-03:00",
-"c": [
-"quadrupedes",
-"negocios"
-],
-"l": 0,
-"to": "中國對部分腿式機器人實施出口管制宇樹科技股價下挫| 兩岸",
-"lg": "en",
-"p": 7.1,
-"o": [
-{
-"f": "經濟日報",
-"u": "https://money.udn.com/money/story/5603/9913604",
-"s": "money.udn.com",
-"id": "af62cc70599268"
-}
-],
-"cr": 3,
-"cv": "CNA Taiwan",
-"mx": 2,
-"rx": "(Agência Central de Notícias, Taipei, 1º) O Ministério do Comércio e a Administração Geral das Alfândegas da China anunciaram ontem que implementarão controles de exportação em alguns itens relacionados a robôs com pernas. A Yushu Technology, listada em Xangai e que desenvolve e produz robôs, caiu hoje, fechando em queda de 8,04%. O Ministério do Comércio e a Administração Geral das Alfândegas da China emitiram ontem um anúncio, dizendo que, para salvaguardar a segurança e os interesses nacionais, decidiram implementar controlos de exportação em alguns itens relacionados com robôs com pernas.\nUm porta-voz do Ministério do Comércio chinês disse ontem que as medidas envolvem itens que podem ser usados ​​em campos militares, como reconhecimento e eliminação de explosivos (ou eliminação de bombas). São obviamente produtos de dupla utilização e a China implementou controlos de exportação sobre eles de acordo com leis e regulamentos, o que está em linha com as práticas internacionais comuns. O objetivo é salvaguardar a segurança e os interesses nacionais e cumprir obrigações internacionais, como a não proliferação."
-},
-{
 "id": "baaf9a728e3653",
 "t": "Robôs controlados por Lu têm vantagens na exportação para Shanghai Banking Corporation, Dayin Micro e Futian | Indústria de Tecnologia | Indústria e Economia",
 "r": "A China continental anunciou controles sobre a exportação de alguns robôs com pernas e componentes-chave. A cadeia global de fornecimento de robôs está enfrentando uma reorganização. Espera-se que os três principais fabricantes taiwaneses, Shangyin (2049), Dayinwei e Futian, aproveitem as oportunidades de negócios de…",
 "u": "https://udn.com/news/story/7240/9914208",
 "f": "UDN",
 "s": "udn.com",
-"i": "https://money.udn.com/static/img/moneyudn.jpg",
+"i": "https://udn.com/static/img/UDN_BABY.png",
 "d": "2026-12-01T16:25-03:00",
 "c": [
 "quadrupedes"
@@ -133642,7 +133710,7 @@
 "u": "https://money.udn.com/money/story/5612/9914212",
 "f": "經濟日報",
 "s": "money.udn.com",
-"i": "https://money.udn.com/static/img/moneyudn.jpg",
+"i": "https://udn.com/static/img/UDN_BABY.png",
 "d": "2026-12-01T16:25-03:00",
 "c": [
 "quadrupedes"
@@ -133980,6 +134048,36 @@
 "id": "e50e15c93db746"
 }
 ]
+},
+{
+"id": "69a941a84d5644",
+"t": "China impõe controles de exportação para alguns robôs com pernas, o preço das ações da Yushu Technology cai | Através do Estreito",
+"r": "(Agência Central de Notícias, Taipei, 1º) O Ministério do Comércio e a Administração Geral das Alfândegas da China anunciaram ontem que implementarão controles de exportação em alguns itens relacionados a robôs com pernas. A Yushu Technology, listada em Xangai e que desenvolve e produz robôs, caiu hoje, fechando em…",
+"u": "https://www.cna.com.tw/news/acn/202612010238.aspx",
+"f": "中央社 CNA",
+"s": "cna.com.tw",
+"i": "",
+"d": "2026-12-01T06:05-03:00",
+"c": [
+"quadrupedes",
+"negocios"
+],
+"l": 0,
+"to": "中國對部分腿式機器人實施出口管制宇樹科技股價下挫| 兩岸",
+"lg": "en",
+"p": 6.1,
+"o": [
+{
+"f": "經濟日報",
+"u": "https://money.udn.com/money/story/5603/9913604",
+"s": "money.udn.com",
+"id": "af62cc70599268"
+}
+],
+"cr": 3,
+"cv": "CNA Taiwan",
+"mx": 1,
+"rx": "(Agência Central de Notícias, Taipei, 1º) O Ministério do Comércio e a Administração Geral das Alfândegas da China anunciaram ontem que implementarão controles de exportação em alguns itens relacionados a robôs com pernas. A Yushu Technology, listada em Xangai e que desenvolve e produz robôs, caiu hoje, fechando em queda de 8,04%. O Ministério do Comércio e a Administração Geral das Alfândegas da China emitiram ontem um anúncio, dizendo que, para salvaguardar a segurança e os interesses nacionais, decidiram implementar controlos de exportação em alguns itens relacionados com robôs com pernas.\nUm porta-voz do Ministério do Comércio chinês disse ontem que as medidas envolvem itens que podem ser usados ​​em campos militares, como reconhecimento e eliminação de explosivos (ou eliminação de bombas). São obviamente produtos de dupla utilização e a China implementou controlos de exportação sobre eles de acordo com leis e regulamentos, o que está em linha com as práticas internacionais comuns. O objetivo é salvaguardar a segurança e os interesses nacionais e cumprir obrigações internacionais, como a não proliferação."
 },
 {
 "id": "9e768fed228283",
