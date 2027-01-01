@@ -207,7 +207,7 @@
 "l": 0,
 "to": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
 "lg": "en",
-"p": 7.8,
+"p": 9.3,
 "cr": 3,
 "cv": "The Straits Times",
 "mx": 2,
@@ -223,6 +223,12 @@
 "u": "https://www.reuters.com/world/china/cuba-nicaragua-depending-china-drone-systems-us-intelligence-says-2027-01-01/",
 "s": "reuters.com",
 "id": "56b4b6f979882e"
+},
+{
+"f": "USA Today",
+"u": "https://www.usatoday.com/story/news/world/2027/01/01/cuba-drone-weapons-us-intelligence/93447543007/",
+"s": "usatoday.com",
+"id": "b67131709adc64"
 }
 ],
 "rx": "Cuba depende fortemente da China para desenvolver sistemas militares de drones, de acordo com uma avaliação desclassificada da inteligência dos EUA divulgada na sexta-feira, que procurou contrariar as críticas democratas ao ataque do presidente Donald Trump a Cuba esta semana. Cuba e a Nicarágua também dependem de outros parceiros, como a Rússia, para componentes especializados, formação e apoio técnico, de acordo com a avaliação.\n“Pequim provavelmente vê o envio de componentes de UAV para Cuba e Nicarágua como um meio de baixo risco de apoiar estes parceiros”, afirmou a avaliação. Os democratas questionaram o nível da suposta ameaça de Cuba depois que Trump realizou uma operação militar contra o que ele descreveu como o programa secreto de drones de Havana esta semana. Cuba disse na sexta-feira que os drones fabricados num complexo militar-industrial atingido por bombas dos EUA se destinavam estritamente a fins defensivos."
@@ -238,7 +244,8 @@
 "d": "2027-01-01T13:20-03:00",
 "c": [
 "defesa",
-"drones"
+"drones",
+"industriais"
 ],
 "l": 0,
 "to": "Cuba says drones built at bombed military site were strictly for defense",
@@ -940,6 +947,27 @@
 "rx": "Os Emirados Árabes Unidos deram as boas-vindas a 2027 com espetaculares fogos de artifício e exibição de luzes no Burj Khalifa de Dubai, o edifício mais alto do mundo. As celebrações do Ano Novo também aconteceram em Abu Dhabi, onde o Festival Sheikh Zayed anual apresentou uma elaborada queima de fogos de artifício e um show aéreo envolvendo milhares de…"
 },
 {
+"id": "d2b46a52a30ddd",
+"t": "Cuba depende da China para desenvolver drones, afirma avaliação da inteligência dos EUA",
+"r": "Cuba depende fortemente da China para desenvolver sistemas de drones não tripulados, de acordo com uma avaliação de inteligência desclassificada enviada ao Congresso dos Estados Unidos, à medida que continuam a aumentar as questões sobre a justificação do Presidente Donald Trump para ordenar ataques militares contra a…",
+"u": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report",
+"f": "Al Jazeera",
+"s": "aljazeera.com",
+"i": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b34e36e0681-1798628206.jpg?resize=1920%2C1440",
+"d": "2027-01-01T14:44-03:00",
+"c": [
+"drones"
+],
+"l": 0,
+"to": "Cuba relying on China to develop drones, US intel assessment claims",
+"lg": "en",
+"p": 4.8,
+"cr": 3,
+"cv": "Al Jazeera",
+"mx": 1,
+"rx": "Cuba depende fortemente da China para desenvolver sistemas de drones não tripulados, de acordo com uma avaliação de inteligência desclassificada enviada ao Congresso dos Estados Unidos, à medida que continuam a aumentar as questões sobre a justificação do Presidente Donald Trump para ordenar ataques militares contra a ilha das Caraíbas. “Pequim provavelmente vê o envio de componentes de UAV para Cuba e Nicarágua como um meio de baixo risco de apoiar esses parceiros”, afirmou a avaliação.\nNo entanto, as agências de espionagem dos EUA não identificaram uma ameaça iminente de Cuba antes da operação militar de Trump, informou a agência de notícias Associated Press, citando uma carta descrevendo o briefing de inteligência ao Congresso dos EUA. Os acontecimentos ocorrem depois que as forças dos EUA atacaram um estaleiro naval e uma instalação militar em Havana na segunda-feira, com Trump alegando que a operação tinha como alvo um programa cubano de drones e mísseis que representava uma ameaça direta ao país dos EUA."
+},
+{
 "id": "03e73383ca47a0",
 "t": "Autoridades de inteligência dos EUA dizem que Cuba acelerou esforços com drones",
 "r": "Várias agências de inteligência dos EUA relataram ao Congresso na sexta-feira que Cuba tem desenvolvido drones com maior urgência ao longo do ano passado para se proteger contra uma possível ação militar dos EUA, mas não forneceram provas de que a ilha estivesse a planear um ataque iminente. Uma carta das agências de…",
@@ -949,7 +977,8 @@
 "i": "https://www.eluniversal.com.mx/resizer/v2/ANM4KMPE5ZCBLAZWQDGBPPHNYY.jpeg?auth=f81c17b6c92e571be35852fa338c058983d0aca2e7b76d1239c69b9590811cbd",
 "d": "2027-01-01T15:33-03:00",
 "c": [
-"drones"
+"drones",
+"defesa"
 ],
 "l": 0,
 "to": "Funcionarios de inteligencia de EU afirman que Cuba aceleró esfuerzos sobre drones",
@@ -1023,7 +1052,7 @@
 "p": 4.6,
 "cr": 3,
 "cv": "Humanoid.guide",
-"mx": 1,
+"mx": 2,
 "rx": "Aero Hand Open é uma mão robótica de código aberto e de baixo custo da Chestnut Robotics, Inc., projetada para tornar a pesquisa de manipulação hábil acessível a estudantes, amadores e laboratórios. A mão usa motores e tendões para mover os dedos, e seu design subatuado significa que nem toda articulação precisa de um motor dedicado. A Chestnut Robotics publica arquivos CAD, esquemas de circuitos, firmware e instruções de montagem sob uma licença permissiva, para que os construtores possam inspecionar tanto o projeto mecânico quanto o código que o controla. Aero Hand Open obtém uma pontuação geral do Humanoid.Guide de 3 em 10, colocando-o na faixa de desenvolvimento.\nA Chestnut Robotics, que era conhecida como TetherIA quando a mão foi lançada em 2025, disponibiliza os arquivos do projeto e as instruções de construção no GitHub."
 },
 {
@@ -1112,6 +1141,28 @@
 "cv": "TechCrunch",
 "mx": 1,
 "rx": "Quase uma dúzia de empresas relacionadas com a robótica estrearam-se nas bolsas de valores dos EUA em 2026 através de IPOs tradicionais, fusões inversas (nas quais uma empresa privada abre o capital ao combinar-se com uma que já está cotada) e fusões com uma empresa de aquisição de propósito específico, ou SPAC, que é uma empresa de fachada sem negócios próprios. Outras empresas que se juntaram à fusão SPAC em 2026 incluem Quantum Space, uma empresa que constrói naves espaciais altamente manobráveis ​​para os militares dos EUA; a startup de software de voo autônomo Merlin Labs; empresa autônoma de frete Einride; e a empresa autônoma de drones de carga Elroy Air.\nO cofundador da Quantum Space, Kam Ghaffarian, tornou pública outra de suas empresas, a Intuitive Machines, que constrói espaçonaves para a NASA, por meio de um SPAC com Inflection Point em 2023."
+},
+{
+"id": "397e802cfb1b74",
+"t": "Tesla está ensinando seus robôs Optimus a jogar futebol",
+"r": "É hora de assinar e aceitar nossos senhores robôs humanóides dançantes que também jogam futebol (?) Em um nível que só pode ser descrito como “realmente bom para o U8”. Na demonstração mais recente do Optimus Gen 3 (que é a mais recente frota conceitual de bots humanóides da Tesla, fwiw) postada na conta da Tesla no…",
+"u": "https://mashable.com/tech/tesla-robots-play-soccer-unitree-robots-dance",
+"f": "Mashable",
+"s": "mashable.com",
+"i": "https://helios-i.mashable.com/imagery/articles/04oOSvVGwvFRu6BX12jZGhS/hero-image.fill.size_1200x675.v1798821877.jpg",
+"d": "2027-01-01T14:01-03:00",
+"c": [
+"humanoides",
+"educacao"
+],
+"l": 0,
+"to": "Tesla is teaching its Optimus robots how to play soccer",
+"lg": "en",
+"p": 4.3,
+"cr": 2,
+"cv": "Mashable",
+"mx": 1,
+"rx": "É hora de assinar e aceitar nossos senhores robôs humanóides dançantes que também jogam futebol (?) Em um nível que só pode ser descrito como “realmente bom para o U8”. Na demonstração mais recente do Optimus Gen 3 (que é a mais recente frota conceitual de bots humanóides da Tesla, fwiw) postada na conta da Tesla no YouTube, a empresa de robótica apoiada por Elon Musk mostrou o quão longe os bots chegaram. Às vezes, eles não só podem nos servir comida e correr muito rápido, mas também podem jogar uma partida de futebol amador.\nOs jogadores do Optimus estão se movendo de forma autônoma usando sensores de visão internos e tomando decisões - como quando chutar a bola, quão rápido correr e se devem ou não dar noz-moscada ao outro robô - usando seus \"cérebros\" de robô."
 },
 {
 "id": "7ae0c7f3dc9dd0",
@@ -1405,6 +1456,26 @@
 "mx": 3
 },
 {
+"id": "fb0564fd3ddb9e",
+"t": "Catar dá as boas-vindas a 2027 com espetáculo espetacular de fogos de artifício e drones no Lusail Boulevard",
+"r": "",
+"u": "https://www.ndtv.com/shorts/qatar-welcomes-2027-with-spectacular-fireworks-and-drone-show-at-lusail-boulevard-1219882",
+"f": "NDTV",
+"s": "ndtv.com",
+"i": "",
+"d": "2027-01-01T14:10-03:00",
+"c": [
+"drones"
+],
+"l": 0,
+"to": "Qatar Welcomes 2027 With Spectacular Fireworks And Drone Show At Lusail Boulevard",
+"lg": "en",
+"p": 3.5,
+"cr": 3,
+"cv": "NDTV",
+"mx": 1
+},
+{
 "id": "bc7220ea84b775",
 "t": "\"A mão robótica mais parecida com a humana\": o robô \"Optimus Prime\" de terceira geração da Tesla mostra suas habilidades únicas de apertar parafusos, e seus movimentos hábeis de mão saturam a tela",
 "r": "A IT House informou em 1º de janeiro que Tesla, de propriedade de Elon Musk, o homem mais rico do mundo, lançou um vídeo em 31 de dezembro de 2026, horário local dos Estados Unidos, mostrando pela primeira vez o primeiro vídeo de demonstração de máquina real do Optimus Prime de terceira geração (Optimus Gen 3). Seus…",
@@ -1443,7 +1514,7 @@
 "p": 3.0,
 "cr": 2,
 "cv": "ETNews",
-"mx": 2
+"mx": 3
 },
 {
 "id": "39340715fe89e3",
@@ -1483,7 +1554,7 @@
 "p": 3.0,
 "cr": 2,
 "cv": "ETNews",
-"mx": 2
+"mx": 3
 },
 {
 "id": "4343145677ef60",
@@ -1503,7 +1574,28 @@
 "p": 3.0,
 "cr": 2,
 "cv": "ETNews",
-"mx": 2
+"mx": 3
+},
+{
+"id": "33669bbf6b8b73",
+"t": "Robô de patrulha quadrúpede de inteligência artificial (IA) Intellivics ‘ARGOS’",
+"r": "",
+"u": "https://www.etnews.com/tools/image_popup.html?v=bjQ5VkNYY2dLZTZMZFBUbmNzandvWmpGcjBTK1pHYm1CUVRXR0pTMldlYVZkdE5JeGJVUFVVNURJN04rbmhKTXNiTjJ6UlVWUEQ5WU11ZFdiUnI5Qnh3S1JudGRhbm1oNTBNcUVwMWxsRzhKRW13ZXdOVkk0eWNHR1VlUDNvQ1d6R1JNNHNrVmJjKzM2c1JaNVZIK3VRYTlJTGtxNDV2SWllNURFUFFLUmFJZVprazd5KzN6RFBGNkFHUU1hM01TWStMMElVWGw5d0ozNDVLYWU5RVp6QkJIbm8ra3FhYzZWQjZEMURyQmY3aHVRckVYM2s4S0J5cVk1UWdXUlMwTW9Vd0hkNlNLc2NzK1RKUWRxeFRCODFXV2I2ODNodDhGVFNhUnRjUG83L2R0bGw2WVlTK2RlSlpQcHU5ZGpxc0NrUzZ1ZThHN3BWWEJ3aUtueTR4Q1BCcWJzUUVYYTZmbEhSeFlncVV0aC9LMytxakN3YUYyUGR5WWZjTy9DWDF2",
+"f": "전자신문",
+"s": "etnews.com",
+"i": "",
+"d": "2027-01-01T15:40-03:00",
+"c": [
+"quadrupedes",
+"inspecao"
+],
+"l": 0,
+"to": "인텔리빅스 4족보행 인공지능(AI) 순찰로봇 '아르고스(ARGOS)'",
+"lg": "ko",
+"p": 3.0,
+"cr": 2,
+"cv": "ETNews",
+"mx": 1
 },
 {
 "id": "063c35ec393ac4",
@@ -1686,7 +1778,7 @@
 "p": 2.2,
 "cr": 2,
 "cv": "ETNews",
-"mx": 2
+"mx": 3
 }
 ]
 }
