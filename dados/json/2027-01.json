@@ -235,7 +235,7 @@
 "p": 5.4,
 "cr": 3,
 "cv": "Humanoid.guide",
-"mx": 1,
+"mx": 2,
 "rx": "O TheoHand Eco12 é uma mão robótica hábil projetada para teleoperação humanóide, demonstrações e pesquisas. Seu design compacto e leve destina-se a projetos em que a mão precisa caber em um braço robótico sem ocupar muita capacidade de carga útil do braço. O Eco12 obtém uma pontuação geral de 4 em 10, colocando-o na faixa de desenvolvimento. Para uma equipe que monta uma configuração de demonstração ou pesquisa, o Eco12 é mais adequado para trabalhos que enfatizam o posicionamento e a interação das mãos do que para trabalhos centrados em cargas pesadas.\nEm ambos os casos, testar a sequência completa no braço robótico pretendido dá à equipe uma base mais clara para decidir se a mão é adequada para a tarefa. O preço dá aos grupos de pesquisa e educadores um ponto de partida para o orçamento, enquanto o status da produção torna a mão relevante para as equipes que selecionam o hardware para um projeto agora."
 },
 {
@@ -365,6 +365,68 @@
 "cv": "Korea Economic Daily",
 "mx": 1,
 "rx": "Você pode ver artigos sobre economia coreana com mais frequência nas pesquisas do Google. Este artigo foi publicado em 30 de dezembro às 15h53 no ‘Hankyung Premium 9’, a plataforma paga de informações sobre investimentos do Korea Economic Daily. Se você assinar o Hankyung Premium 9 (www.hankyung.com/premium9), receberá mais... A renovação da licença de importação de equipamentos semicondutores do governo dos EUA para as fábricas chinesas da Samsung Electronics e SK Hynix deve durar mais de um ano. À medida que os Estados Unidos apertam as rédeas nos controlos de exportação de semicondutores para a China, a incerteza em torno do funcionamento das fábricas chinesas de ambas as empresas... O número de jovens que foram empregados através do programa de contribuição social representativo do ‘Samsung Youth SW and AI Academy (SSAFY)’ do Grupo Samsung, ultrapassou os 10.000. A Samsung realizou a 15ª cerimônia de formatura no Campus SSAFY Seul em Gangnam-gu, Seul, no dia 29."
+},
+{
+"id": "7c09bd557c1609",
+"t": "Japan opens door to robotaxis, but can they save aging communities?",
+"r": "",
+"u": "https://asia.nikkei.com/business/automobiles/japan-opens-door-to-robotaxis-but-can-they-save-aging-communities",
+"f": "Nikkei Asia",
+"s": "asia.nikkei.com",
+"i": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F6%2F1%2F2%2F3%2F13673216-1-eng-GB%2F28325cea989c-Robot-Taxi.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+"d": "2027-01-01T00:46-03:00",
+"c": [
+"autonomos"
+],
+"l": 0,
+"to": "Japan opens door to robotaxis, but can they save aging communities?",
+"lg": "?",
+"nt": 1,
+"p": 4.5,
+"cr": 3,
+"cv": "Nikkei Asia",
+"mx": 0
+},
+{
+"id": "33c6fc0461d8bd",
+"t": "[영상] 원격조종 없이 축구하는 로봇…테슬라, 옵티머스 3세대 공개",
+"r": "",
+"u": "https://www.yna.co.kr/view/MYH20270101010800704",
+"f": "연합뉴스",
+"s": "yna.co.kr",
+"i": "https://img9.yna.co.kr/mpic/YH/2027/01/01/MYH20270101010800704_P1.jpg",
+"d": "2027-01-01T01:08-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "[영상] 원격조종 없이 축구하는 로봇…테슬라, 옵티머스 3세대 공개",
+"lg": "?",
+"nt": 1,
+"p": 4.5,
+"cr": 3,
+"cv": "Yonhap",
+"mx": 0
+},
+{
+"id": "0456d3e8c2d83d",
+"t": "Tenho que pegar todos eles em Marina Bay enquanto drones com tema Pokémon tocam em 2027",
+"r": "",
+"u": "https://www.straitstimes.com/videos/6410375338112",
+"f": "The Straits Times",
+"s": "straitstimes.com",
+"i": "https://www.straitstimes.com/og/st-bg-1200x630.jpg",
+"d": "2027-01-01T03:06-03:00",
+"c": [
+"drones"
+],
+"l": 0,
+"to": "Gotta catch 'em all at Marina Bay as Pokemon-themed drones ring in 2027",
+"lg": "en",
+"p": 4.5,
+"cr": 3,
+"cv": "The Straits Times",
+"mx": 2
 },
 {
 "id": "41b6520ef41bad",
@@ -534,26 +596,6 @@
 "mx": 3
 },
 {
-"id": "0456d3e8c2d83d",
-"t": "Tenho que pegar todos eles em Marina Bay enquanto drones com tema Pokémon tocam em 2027",
-"r": "",
-"u": "https://www.straitstimes.com/videos/6410375338112",
-"f": "The Straits Times",
-"s": "straitstimes.com",
-"i": "",
-"d": "2027-01-01T03:06-03:00",
-"c": [
-"drones"
-],
-"l": 0,
-"to": "Gotta catch 'em all at Marina Bay as Pokemon-themed drones ring in 2027",
-"lg": "en",
-"p": 3.5,
-"cr": 3,
-"cv": "The Straits Times",
-"mx": 2
-},
-{
 "id": "c3c607dfda2144",
 "t": "Aos 14 anos, o estudante de origem indiana Mihir Garimella, de Pittsburgh, construiu um robô inspirado na mosca da fruta e ganhou um G",
 "r": "",
@@ -595,6 +637,27 @@
 "rx": "A IT House informou em 1º de janeiro que Tesla, de propriedade de Elon Musk, o homem mais rico do mundo, lançou um vídeo em 31 de dezembro de 2026, horário local dos Estados Unidos, mostrando pela primeira vez o primeiro vídeo de demonstração de máquina real do Optimus Prime de terceira geração (Optimus Gen 3). Seus movimentos manuais para apertar os parafusos desencadearam uma discussão acalorada na tela e foram chamados de \"a mão robótica mais humana\" pelos internautas.\nO internauta Sawyer Merritt posteriormente tuitou, dizendo: “Os movimentos “semelhantes a tendões” da nova mão robótica Optimus Gen 3 da Tesla são incríveis e são as mãos robóticas mais humanóides que vimos até agora."
 },
 {
+"id": "e868394c89dc48",
+"t": "테슬라, 휴머노이드 로봇 '옵티머스' 3세대 공개",
+"r": "",
+"u": "https://www.etnews.com/20270101000106",
+"f": "전자신문",
+"s": "etnews.com",
+"i": "",
+"d": "2027-01-01T08:18-03:00",
+"c": [
+"humanoides"
+],
+"l": 0,
+"to": "테슬라, 휴머노이드 로봇 '옵티머스' 3세대 공개",
+"lg": "?",
+"nt": 1,
+"p": 3.0,
+"cr": 2,
+"cv": "ETNews",
+"mx": 1
+},
+{
 "id": "3ecc8cbc3d0758",
 "t": "Myeongjun Kim, vice-presidente da MediIntech, está desafiando o mercado de robôs cirúrgicos baseados em endoscópios elétricos.",
 "r": "",
@@ -614,6 +677,48 @@
 "cr": 2,
 "cv": "ETNews",
 "mx": 3
+},
+{
+"id": "d325f00d19ca2c",
+"t": "자율주행 물류이송차량과 자동 상·하차 로봇플랫폼 연계 물류 적재 모습",
+"r": "",
+"u": "https://www.etnews.com/tools/image_popup.html?v=bjQ5VkNYY2dLZTZMZFBUbmNzandvWmpGcjBTK1pHYm1CUVRXR0pTMldlYVZkdE5JeGJVUFVVNURJN04rbmhKTXRhcE9WVExnNkI4Y2RVNkprRFI2eUpVMk56UE1PZzZUaUR3Rkg1anNQWnUzUG5kd3RSelliQmJnK21aRVYvdDhOeVJ6cmJhc3YzSU9pTTBMRzh3NDVMNnE4UG5nZk1FL1M1Q0xnZGNGQjM4a2I5cFFndjJ6ZXVISm1DclIyaG5mTmJLYnEyOHJ2dWg2U0tFREtoTUgxVThwOFhJM2FaZ1A5VnpMMkthY3drUldoMUdWallTU3RabGZDc3EzNWJuNHBpTCtoTnZSRjd1TXlKOVRpVk9VREZtMWVtSlhtTklCY1Y4UktHQ0lGS3phd1IwN3FQNFhnWnlSRWU2aHV4bnViZHczcTcyNFpvU0FSTkNnbmFsZGh6dlF4N0k5RnFYdEgvWVFvMTNsd1dkaFgyNlB6OFlwd09rTkdRSXhjdlJmVVdJcXJCbkJvQWNqRkRrODE5VnJxcFdxMDlGcXJVOEpCOVVTZU50L2oyT0d6WEV2UVlEallIOXZia2RGL1dWRw",
+"f": "전자신문",
+"s": "etnews.com",
+"i": "",
+"d": "2027-01-01T06:44-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "자율주행 물류이송차량과 자동 상·하차 로봇플랫폼 연계 물류 적재 모습",
+"lg": "?",
+"nt": 1,
+"p": 2.2,
+"cr": 2,
+"cv": "ETNews",
+"mx": 1
+},
+{
+"id": "063c35ec393ac4",
+"t": "新年第一天扫地机器人“罢工”，科沃斯回应称正在处理",
+"r": "",
+"u": "https://www.ithome.com/1/050/811.htm",
+"f": "IT之家",
+"s": "ithome.com",
+"i": "",
+"d": "2027-01-01T08:24-03:00",
+"c": [
+"geral"
+],
+"l": 0,
+"to": "新年第一天扫地机器人“罢工”，科沃斯回应称正在处理",
+"lg": "?",
+"nt": 1,
+"p": 2.2,
+"cr": 2,
+"cv": "IT之家 (IThome)",
+"mx": 0
 }
 ]
 }
